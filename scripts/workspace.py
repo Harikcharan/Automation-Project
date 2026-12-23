@@ -187,15 +187,38 @@ def run_card_job(jid, card, inputs):
         fail(job, e)
 
 
+def learn_job(job, url, message):
+    """'Learn this <link>': read the web page / video / forum thread / PDF, keep a checked note in memory for every later
+    user, and tell the user in plain words what was learned (or why not)."""
+    t0 = time.time()
+    kind = AC.L.FORMAT_WORD.get(AC.A.format_of(url), "web page")
+    job["steps"].append(f"Reading the {kind} and learning from it")
+    rest = " ".join(W.WEB_LINK.sub(" ", message).split())             # "learn this <link>" is not a question: pass a hint only if the user asked one
+    ok, out = AC.L.learn_from_url(url, hint=rest if len(rest.split()) >= 5 else "")
+    if ok:
+        weak = AC.A.source_kind(url) in ("community", "other")
+        answer = (f"Done. I read the {kind} and saved this to my memory, so I can answer anyone who asks about it later:\n\n"
+                  f"{out}\n\nSource: {url}" + ("\n\nNote: this is not an official source, so I will mention that when I use it."
+                                               if weak else ""))
+    else:
+        answer = f"I could not learn from that link: {out}. Nothing was saved to memory."
+    finish(job, "chat", {"answer": answer, "run_id": None, "charts": [], "files": [], "seconds": round(time.time() - t0, 1),
+                         "check": {"status": "ok" if ok else "warn", "line": "saved to memory" if ok else "not saved"},
+                         "refused": False, "providers": [], "notes": [], "trace": [], "learned": ok})
+
+
 def message_job(jid, message, history, attachment):
     job = JOBS[jid]
     try:
         job["steps"].append("Reading your request")
+        url = W.learn_link(message)
+        if url:
+            return learn_job(job, url, message)
         r = W.route(message, attachment, history=history)
         job["route"] = r
         if r["action"] == "chat":
             job["steps"].append("This is a question: Finance Assistant will answer it")
-            AC.run_job(jid, W.chat_with_file(message, attachment), history)   # sets job result / error / done; chat reads the file
+            AC.run_job(jid, W.chat_prompt(message, attachment), history)   # sets job result / error / done; chat reads the file
             job["kind"] = "chat"
             return
         with WORK_LOCK:
@@ -207,7 +230,7 @@ def message_job(jid, message, history, attachment):
                 return finish(job, "run", res)
             # users never build: route() only returns run or chat; anything else is answered in chat
         job["steps"].append("No card does this yet: Finance Assistant will answer it")
-        AC.run_job(jid, W.chat_with_file(message, attachment), history)
+        AC.run_job(jid, W.chat_prompt(message, attachment), history)
         job["kind"] = "chat"
     except Exception as e:
         fail(job, e)

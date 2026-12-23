@@ -747,20 +747,40 @@ function assistant(){
 async function sendAssistant(text){
   const T = thread("assistant"); if (BUSY) return; if (VIEW.name!=="assistant") go({name:"assistant"});
   busy(true); const att = T.attach; T.attach = null; showAttach(T);
-  say(T, esc(text) + (att?`\n📎 ${esc(att.name)}`:""), "me");
+  if (att) T.pending = null;                                   // 23 Dec: a new file starts fresh, it is never an answer to an old card question
+  const ctx = att || (!T.pending && T.lastAttach) || null;      // 23 Dec: follow-up questions keep reading the file(s) the chat already explained
+  say(T, esc(text) + (att?`\n📎 ${esc(att.name)}`:ctx?`\n📎 still reading ${esc(ctx.name)}`:""), "me");
   const bub = say(T, `<div class="steps"><div>Starting</div></div>`, "ai");
   if (T.pending && !att) { await answerPending(T, text, bub); busy(false); return; }
-  try { const j = await job("/api/message", {message:text, history:T.history.slice(-6), attachment:att&&att.file}, bub);
+  try { const j = await job("/api/message", {message:text, history:T.history.slice(-6), attachment:ctx&&ctx.file}, bub);
     if (j.error) bub.innerHTML = `<b>Sorry.</b> ${esc(j.error)}`;
-    else if (j.kind==="chat") { const r = j.result; T.history.push({q:text, a:r.answer, notes:r.notes||""});
+    else if (j.kind==="chat") { const r = j.result; T.history.push({q:text, a:r.answer, notes:r.notes||""}); if (att) T.lastAttach = att;
       bub.innerHTML = md(r.answer) + r.charts.map(c=>`<img alt="Chart" src="/chart/${encodeURIComponent(r.run_id)}/${encodeURIComponent(c)}">`).join("")
         + ((r.files||[]).length?`<div class="files">${r.files.map(f=>`<a target="_blank" href="/file/${encodeURIComponent(r.run_id)}/${encodeURIComponent(f)}">⬇ ${esc(f)}</a>`).join("")}</div>`:"")
         + (r.check&&r.check.line?`<div class="fcheck ${r.check.status==="warning"?"warn":r.check.status==="ok"?"":"none"}">${esc(r.check.line)}</div>`:"")
-        + `<div class="foot">${r.seconds}s · Finance Assistant${r.providers.length?" ("+esc(r.providers.join(", "))+")":""}</div>`; }
+        + `<div class="foot">${r.seconds}s · Finance Assistant${r.providers.length?" ("+esc(r.providers.join(", "))+")":""}</div>`
+        + (r.run_id?`<div class="rate" style="display:flex;gap:6px;align-items:center;margin-top:6px;font-size:12px"><button type="button" class="ghost" data-g="1" title="Good answer">👍</button><button type="button" class="ghost" data-g="0" title="Wrong answer">👎</button><span class="fbo"></span></div>`:"");
+      if (r.run_id) wireRate(bub, text, r); }
     else if (j.kind==="build_failed") bub.innerHTML = renderFailed(j.result);
-    else { showRunHere(T, bub, j.result); T.history.push({q:text, a:j.result.summary, notes:"Ran the automation card '"+(j.result.title||j.result.card||"")+"' with inputs "+JSON.stringify(j.result.inputs||{})}); load(); }
+    else { if (att) T.lastAttach = null; showRunHere(T, bub, j.result); T.history.push({q:text, a:j.result.summary, notes:"Ran the automation card '"+(j.result.title||j.result.card||"")+"' with inputs "+JSON.stringify(j.result.inputs||{})}); load(); }
   } catch(e) { bub.innerHTML = "<b>Sorry.</b> I could not reach the workspace. Is it still running?"; }
   busy(false);
+}
+// 23 Dec: 👍/👎 on chat answers. 👎 with a reason becomes a lesson; 👎 alone puts the question on the study list
+function wireRate(bub, q, r){
+  const send = async (good, comment) => (await fetch("/api/feedback",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({run_id:r.run_id, good, question:q, answer:r.answer, comment:comment||""})})).json();
+  const out = bub.querySelector(".fbo");
+  bub.querySelectorAll(".rate button[data-g]").forEach(b => b.onclick = async () => {
+    bub.querySelectorAll(".rate button[data-g]").forEach(x => x.disabled = true);
+    try {
+      if (b.dataset.g === "1") { await send(true); out.textContent = "Thanks, I'll remember this answer was good."; return; }
+      out.innerHTML = `What was wrong? <input class="why" style="min-width:200px;border:1px solid var(--line);border-radius:8px;padding:3px 8px" placeholder="e.g. the bank balance should be 2,00,300"> <button type="button" class="ghost teach">Teach me</button>`;
+      out.querySelector(".teach").onclick = async () => { const c = out.querySelector(".why").value; out.textContent = "Thinking about my mistake…";
+        const m = await send(false, c);
+        out.textContent = m.lesson ? `Lesson learned: “${m.lesson}” I'll follow this from now on.` : "Thanks. I'll study this topic at my next learning time."; };
+    } catch(e) { out.textContent = "Could not save the feedback."; }
+  });
 }
 // a run that still needs answers keeps the conversation with that automation (business type, partners, "are you sure?")
 function showRunHere(T, bub, r){

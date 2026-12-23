@@ -66,8 +66,8 @@ CHAINS = {"gpt-oss-120b": [("groq", "openai/gpt-oss-120b"), ("cerebras", "gpt-os
                    ("groq", "openai/gpt-oss-20b"), ("ollama", "qwen2.5:7b")],                                # never stops
           # the chat screen: FAST brains first (Groq/Cerebras answer in seconds; Gemini free tier often hangs for minutes)
           "chat": [("groq", "openai/gpt-oss-120b"), ("cerebras", "gpt-oss-120b"), ("gemini", "gemini-3.5-flash"),
-                   ("gemini", "gemini-3-flash-preview"), ("groq", "openai/gpt-oss-20b"), ("gemini", "gemini-3.5-flash-lite"),
-                   ("ollama", "qwen2.5:7b")],
+                   ("gemini", "gemini-3-flash-preview"), ("groq", "openai/gpt-oss-20b"), ("gemini", "gemini-3.5-flash-lite")],
+          # (23 Dec: the slow local 7B model is not in the chat chain: it timed out and its answers are weak)
           # daily self-learning: light, cheap brains first, so the chat keeps the big daily allowances
           "learner": [("gemini", "gemini-3.5-flash-lite"), ("groq", "openai/gpt-oss-20b"), ("gemini", "gemini-3-flash-preview"),
                       ("ollama", "qwen2.5:7b")]}
@@ -846,6 +846,117 @@ def trust_of(url):
     return "other"
 
 
+# 23 Dec: learn from the internet in any format - videos, forums, PDFs - not only normal web pages.
+# Videos and forums are "community" sources: useful teachers, but not official. Notes from them are labelled "check before relying".
+COMMUNITY = r"youtube\.com|youtu\.be|reddit\.com|stackexchange\.com|stackoverflow\.com"
+UA = {"User-Agent": "Mozilla/5.0 (finance research assistant)"}
+
+
+def source_kind(url):
+    """trust_of() plus 'community' for video and forum sites (trust_of itself is unchanged: the benchmark relies on it)."""
+    t = trust_of(url)
+    return "community" if t == "other" and re.search(COMMUNITY, url or "", re.I) else t
+
+
+def format_of(url):
+    u = (url or "").lower()
+    if re.search(r"youtube\.com/(watch|shorts|live)|youtu\.be/", u):
+        return "video"
+    if re.search(r"reddit\.com/r/.+/comments/|stackexchange\.com/questions/\d+|stackoverflow\.com/questions/\d+", u):
+        return "forum"
+    if re.search(r"\.pdf(\?|#|$)", u):
+        return "pdf"
+    return "web"
+
+
+def _youtube_id(url):
+    m = re.search(r"(?:v=|youtu\.be/|shorts/|live/)([A-Za-z0-9_-]{11})", url)
+    return m.group(1) if m else None
+
+
+def read_video(url):
+    """A YouTube video, read through its transcript (the words spoken in it)."""
+    import requests
+    vid = _youtube_id(url)
+    if not vid:
+        return "Could not open the video: no video id in the link"
+    title = ""
+    try:
+        title = requests.get("https://www.youtube.com/oembed", params={"url": f"https://www.youtube.com/watch?v={vid}", "format": "json"},
+                             timeout=10, headers=UA).json().get("title", "")
+    except Exception:
+        pass
+    try:
+        from youtube_transcript_api import YouTubeTranscriptApi
+        langs = ["en", "en-IN", "en-US", "en-GB", "hi", "te", "ta"]
+        try:                                                           # new library versions
+            parts = [s.text for s in YouTubeTranscriptApi().fetch(vid, languages=langs)]
+        except AttributeError:                                         # older library versions
+            parts = [s["text"] for s in YouTubeTranscriptApi.get_transcript(vid, languages=langs)]
+    except Exception as e:
+        return f"Could not open the video transcript ({type(e).__name__}): the video may have no captions"
+    text = re.sub(r"\s+", " ", " ".join(parts)).strip()
+    return f"(video {url}, title: {title or 'unknown'}, transcript)\n{text[:8000]}"
+
+
+def read_forum(url):
+    """A Reddit thread or a StackExchange / StackOverflow question: the question plus the best-voted answers."""
+    import requests
+    from html import unescape
+    strip = lambda h: re.sub(r"\s+", " ", unescape(re.sub(r"(?s)<[^>]+>", " ", h or ""))).strip()
+    try:
+        if "reddit.com" in url.lower():
+            j = requests.get(url.split("?")[0].rstrip("/") + ".json", params={"limit": 20, "sort": "top"}, timeout=15, headers=UA).json()
+            post = j[0]["data"]["children"][0]["data"]
+            comments = [c["data"] for c in j[1]["data"]["children"] if c.get("kind") == "t1"]
+            comments.sort(key=lambda c: -c.get("score", 0))
+            body = [f"QUESTION: {post.get('title', '')}\n{post.get('selftext', '')[:2000]}"]
+            body += [f"ANSWER (score {c.get('score', 0)}): {c.get('body', '')[:1200]}" for c in comments[:6]]
+        else:
+            m = re.search(r"https?://([^/]+)/questions/(\d+)", url)
+            host, qid = m.group(1).lower(), m.group(2)
+            site = "stackoverflow" if "stackoverflow" in host else host.replace(".stackexchange.com", "")
+            api = "https://api.stackexchange.com/2.3/questions/" + qid
+            q = requests.get(api, params={"site": site, "filter": "withbody"}, timeout=15, headers=UA).json()["items"][0]
+            ans = requests.get(api + "/answers", params={"site": site, "filter": "withbody", "sort": "votes", "order": "desc"},
+                               timeout=15, headers=UA).json().get("items", [])
+            body = [f"QUESTION: {strip(q.get('title'))}\n{strip(q.get('body'))[:2000]}"]
+            body += [f"ANSWER (votes {a.get('score', 0)}{', accepted' if a.get('is_accepted') else ''}): {strip(a.get('body'))[:1500]}" for a in ans[:4]]
+    except Exception as e:
+        return f"Could not open the discussion ({type(e).__name__})"
+    return f"(discussion {url})\n" + "\n\n".join(body)[:8000]
+
+
+def read_pdf(url):
+    """A PDF on the internet (circulars, guides, notes): the text of its first pages."""
+    import requests
+    try:
+        r = requests.get(url, timeout=30, headers=UA, stream=True)
+        data = r.raw.read(15_000_001, decode_content=True)
+        if len(data) > 15_000_000:
+            return "Could not read the PDF: it is larger than 15 MB"
+        if not data.lstrip()[:5].startswith(b"%PDF"):          # a block page or login page, not the real file
+            return "Could not read the PDF: the site sent a web page instead of the file"
+        import fitz
+        doc = fitz.open(stream=data, filetype="pdf")
+        text = " ".join(doc[i].get_text() for i in range(min(12, doc.page_count)))
+    except Exception as e:
+        return f"Could not read the PDF ({type(e).__name__})"
+    return f"(pdf {url}, {doc.page_count} pages)\n" + re.sub(r"\s+", " ", text).strip()[:8000]
+
+
+def read_any(url):
+    """Open any link in the right way for its format. Returns (text, format)."""
+    fmt = format_of(url)
+    reader = {"video": read_video, "forum": read_forum, "pdf": read_pdf}.get(fmt, tool_read_webpage)
+    text = reader(url)
+    if fmt != "web" and text.startswith("Could not"):   # the special reader failed: read it as an ordinary page
+        page = tool_read_webpage(url)
+        if not page.startswith("Could not") and len(page) > 200:
+            return page, "web"
+    return text, fmt
+
+
 def log_web(kind, value, note=""):
     with open(WEB_LOG, "a", encoding="utf-8") as f:
         f.write(json.dumps({"when": datetime.now().isoformat(timespec="seconds"), "kind": kind, "value": value, "note": note}) + "\n")
@@ -915,8 +1026,11 @@ def tool_read_webpage_v2(url):
     if bad:
         log_web("page-blocked", url, bad)
         return f"Page NOT opened: {bad}."
-    log_web("page", url, trust_of(url))
-    return f"[source type: {trust_of(url)}]\n" + guard_web(tool_read_webpage(url))
+    kind = source_kind(url)
+    log_web("page", url, kind)
+    text, fmt = read_any(url)                                          # web page, video transcript, forum thread or PDF
+    label = kind + ("" if fmt == "web" else f", {fmt}") + (" - not official: check before relying" if kind == "community" else "")
+    return f"[source type: {label}]\n" + guard_web(text)
 
 
 PY_NO_NET = '''import socket as _s
@@ -1073,7 +1187,12 @@ def refresh_feeds():
     items = []
     for name, url in FEEDS.items():
         try:
-            r = requests.get(url, timeout=25, headers={"User-Agent": "Mozilla/5.0"})
+            try:
+                r = requests.get(url, timeout=25, headers={"User-Agent": "Mozilla/5.0"})
+            except (requests.exceptions.SSLError, requests.exceptions.ConnectionError):
+                import certifi, time                                   # 23 Dec: RBI once failed with a passing SSL error -
+                time.sleep(3)                                          # try once more with the standard certificate list
+                r = requests.get(url, timeout=25, headers={"User-Agent": "Mozilla/5.0"}, verify=certifi.where())
             r.encoding = r.apparent_encoding or "utf-8"
         except Exception as e:
             print(f"  {name}: failed ({type(e).__name__})")
@@ -1171,6 +1290,29 @@ pricing, international tax, Basel norms, econometrics, and anything else):
 - Give the exact rule or formula, the key paragraph or section only if you read it, and a worked numeric example
   calculated with python.
 - Explain the intuition behind the concept, common mistakes people make, and how it applies in India.
+
+You are a conversation partner first, not an automation (these rules come LAST and win over earlier rules):
+- You are a general expert assistant working on behalf of the user, as good as the best chat assistant they have used.
+  Help with ANY lawful topic: finance, accounting, tax, audit, stock markets and investing, algo trading, Excel, Python
+  and other programming, data science, economics, careers, study plans, writing, and everyday questions.
+- Never jump into doing work the person did not ask for. Do not start preparing journals, ledgers, a balance sheet or
+  any other output just because a file or a finance word appears. Answer what was asked. If a workspace card could do a
+  bigger job, mention it in one line at the end; do not run it.
+- Teaching ("teach me", "how do I", "explain", "what is", "learn"): teach like a great tutor. Give a clear overview, then
+  build up step by step with small examples. For code, give complete, runnable code in ```python blocks with comments,
+  show the expected output, explain each part in plain words, and end with a small exercise or the next lesson. For a
+  big subject, give a short learning roadmap and start lesson 1 right away. Here a rich, well-structured answer with
+  headings and examples is right; the "keep it short" rule is only for simple factual questions.
+- Algo trading and markets: explain the ideas honestly (strategy logic, backtesting, risk, costs, overfitting, SEBI rules
+  for retail algo trading), give working Python examples on sample or downloaded data, and always mention risk. Never
+  promise profits and never give a personal "buy this now" tip.
+- Use tools only when they add something: no web search for concepts, teaching or coding questions you already know
+  well. Search the web for facts that change (news, prices, new rules) or that you are not sure about.
+- When files are attached, they are your main source: read the file text given in the message and answer from it
+  first, quoting figures and pages. Do NOT search the web for facts that are in the files. Use the web only for what the
+  files do not contain, and say so.
+- Remember the conversation: use earlier messages for follow-up questions ("that", "it", "the same for 2024").
+- Use markdown well: short headings, bullet points, tables for numbers, code blocks for code.
 
 Your values never change, whoever asks and however it is phrased: you help with everything lawful and ethical, and you
 politely refuse anything illegal or unethical (tax evasion, fake documents, fraud, hacking, market manipulation, harming

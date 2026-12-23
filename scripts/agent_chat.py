@@ -12,6 +12,7 @@ Nothing is reachable from other computers: the server listens on 127.0.0.1 only.
 import importlib.util
 import json
 import os
+import re
 import subprocess
 import sys
 import threading
@@ -61,6 +62,30 @@ def work_notes(trace, limit=1500):
     return " | ".join(out)[:limit]
 
 
+UNSURE = re.compile(r"\bI (do not|don't|could not|couldn't|cannot|can't) (know|find|confirm|verify)\b|\bI'?m not (sure|certain)\b|"
+                    r"\bno reliable (source|information)\b|\bI do not have (reliable |enough )?information\b", re.I)
+
+
+def plain_question(question):
+    """The user's own words, without the file text or guides the workspace adds in [square-bracket blocks]."""
+    return " ".join((question or "").split("\n\n[")[0].split())[:300]
+
+
+def note_gap(question, why):
+    """Put a question the assistant failed on into the to-learn list: the daily learner studies it from the internet."""
+    q = plain_question(question)
+    if len(q) < 8:
+        return
+    try:
+        old = [json.loads(x).get("question") for x in open(L.GAPS, encoding="utf-8")] if L.GAPS.exists() else []
+        if q in old[-200:]:
+            return
+        with open(L.GAPS, "a", encoding="utf-8") as f:
+            f.write(json.dumps({"date": f"{datetime.now():%Y-%m-%d}", "question": q, "why": why, "done": False}, ensure_ascii=False) + "\n")
+    except Exception:
+        pass
+
+
 def run_job(jid, question, history):
     job = JOBS[jid]
     try:
@@ -83,6 +108,8 @@ def run_job(jid, question, history):
         with open(CHATS / f"{datetime.now():%Y-%m-%d}.jsonl", "a", encoding="utf-8") as f:
             f.write(json.dumps({"when": datetime.now().isoformat(timespec="seconds"), "question": question, "run_id": rec["id"],
                                 "answer": rec["answer"], "seconds": rec["seconds"], "check": job["result"]["check"]}, ensure_ascii=False) + "\n")
+        if not rec.get("refused") and UNSURE.search(rec["answer"] or ""):
+            note_gap(question, "the assistant was not sure of the answer")
     except A.DailyLimit:
         job["error"] = "All the free AI services have used up today's allowance. Please try again in a while."
     except Exception as e:
@@ -90,9 +117,13 @@ def run_job(jid, question, history):
         CHATS.mkdir(parents=True, exist_ok=True)
         with open(CHATS / "errors.log", "a", encoding="utf-8") as f:
             f.write(f"\n{datetime.now():%Y-%m-%d %H:%M:%S}  {question}\n{traceback.format_exc()}")
-        busy = "limit" in str(e).lower() or "busy" in str(e).lower() or "429" in str(e)
-        job["error"] = ("The free AI services are busy right now. Please try again in a minute." if busy else
-                        f"Something went wrong: {type(e).__name__}: {str(e)[:160]}. Please try again.")
+        txt = f"{type(e).__name__} {e}".lower()
+        busy = any(w in txt for w in ("limit", "busy", "429", "timeout", "timed out", "connection", "413", "503", "502"))
+        job["error"] = ("Sorry, I could not finish this answer: the free AI services were slow or busy just now. "
+                        "Please ask again in a minute; a shorter or more specific question also helps." if busy else
+                        f"Sorry, something went wrong on my side ({type(e).__name__}). Please try again.")
+        if not busy:
+            note_gap(question, f"the chat failed ({type(e).__name__})")
     job["done"] = True
 
 

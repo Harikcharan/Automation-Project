@@ -804,6 +804,39 @@ with tempfile.TemporaryDirectory() as _d:
     finally:
         W.ask = _saved_ask
 
+# ---- 23 Dec: a folder of 5 TCS annual reports ran the invoice card ("Read 0 of 5 invoices"); reports are read in chat ----
+with tempfile.TemporaryDirectory() as _d:
+    _rep = Path(_d) / "TCS Annual Reports"; _rep.mkdir()
+    for _y, _np in (("2023-24", "45,908"), ("2024-25", "48,553")):
+        _doc = _pm.open()
+        _pg = _doc.new_page()
+        _pg.insert_textbox(_pg.rect + (40, 40, -40, -40), f"Integrated Annual Report {_y}. Letter to shareholders from the Chairman. "
+                           "Our company grew across all markets. Board's Report and Management Discussion and Analysis. "
+                           "The balance sheet and statement of profit and loss are given later in this report. " * 2)
+        _pg = _doc.new_page()
+        _pg.insert_textbox(_pg.rect + (40, 40, -40, -40), f"Financial highlights {_y}. Net profit for the year was Rs {_np} crore. "
+                           "Dividend per share was declared by the board. Revenue from operations grew. " * 3)
+        _doc.save(str(_rep / f"annual-report-{_y}.pdf")); _doc.close()
+    (_rep / "Links.txt").write_text("")                       # an empty file in the folder must not matter
+    check("doc kind: an annual report PDF is 'other', not books, even though it says 'balance sheet'",
+          W.doc_kind(_rep / "annual-report-2023-24.pdf") == "other", W.doc_kind(_rep / "annual-report-2023-24.pdf"))
+    check("doc kind: a folder of annual reports is 'other' and not invoices", W.doc_kind(_rep) == "other" and not W.looks_like_invoices(_rep))
+    check("doc kind: an invoice folder is still invoices", W.looks_like_invoices(INV / "digital"))
+    _cq = W.chat_with_file("What was the net profit each year?", _rep)
+    check("chat with folder: pages from every report are given to chat, with file and page",
+          "45,908" in _cq and "48,553" in _cq and "annual-report-2023-24.pdf, page 2" in _cq and "ATTACHED FILES:" in _cq, _cq[:300])
+    _cq = W.chat_with_file("Read these invoices", _rep)
+    check("chat with folder: the default ask becomes 'explain and compare the years' and picks the highlights pages", "compare the key figures year by year" in _cq and "45,908" in _cq and "48,553" in _cq, _cq[:300])
+    try:
+        W.ask = lambda *a, **k: ('{"action": "run", "card": "invoice_register", "inputs": {}, "why": "file attached"}', "fake")
+        _r = W.route("Read these invoices", str(_rep))
+        check("route: a folder of annual reports is answered in chat, never the invoice card", _r["action"] == "chat" and _r["card"] is None, _r)
+    finally:
+        W.ask = _saved_ask
+_pgsrc = (Path(__file__).resolve().parent / "workspace_page.html").read_text(encoding="utf-8")
+check("page: follow-up questions keep the attached file(s); a new file clears a pending card question",
+      "T.lastAttach" in _pgsrc and "if (att) T.pending = null;" in _pgsrc)
+
 import agent_chat as _AC
 _n = _AC.work_notes([{"tool": "safety_check", "args": {}, "result": "ok"},
                      {"tool": "python", "args": {"code": "price = 330.92 * 1.0372"}, "result": "343.22"}])
@@ -828,6 +861,58 @@ check("chat fix: the request sent to every AI goes through _for_provider", '"mes
 _tp = (Path(__file__).resolve().parent / "agent_tools_plus.py").read_text(encoding="utf-8")
 check("chat fix: share prices skip today's empty 'nan' row", _src.count('dropna(subset=["Close"])') >= 1 and 'dropna(subset=["Close"])' in _tp)
 check("chat fix: a blank AI reply is never shown - it is asked once more", "empty_nudged = True" in _src and "    if not answer:" in _src)
+
+# 23 Dec: the assistant is a conversation partner first (like ChatGPT), not an automation that jumps into card work
+_wc = {"": True, "make the BRS": True, "Read these invoices": True, "prepare the balance sheet from this": True,
+       "what is in this file?": False, "how do I reconcile this?": False, "Explain this document": False, "teach me python": False}
+check("conversation: only a clear work request runs a card on a file", all(W.wants_card_work(k) == v for k, v in _wc.items()),
+      {k: W.wants_card_work(k) for k in _wc})
+_conv = ["teach me Python", "how to do algo trading in India?", "what is this workspace, how should I work?", "hi",
+         "which stock market is better for beginners, NSE or BSE?", "give me a roadmap to learn financial modelling"]
+check("conversation: learning / general / workspace questions are always chat",
+      all(W.is_conversation(m) for m in _conv), {m: W.is_conversation(m) for m in _conv})
+check("conversation: work requests are not forced to chat",
+      not any(W.is_conversation(m) for m in ["run the bank reconciliation statement", "run the DCF valuation example",
+                                              "can you do one prediction like this for apple", ""]))
+for _m in ("teach me Python", "how to do algo trading"):
+    _r = W.route(_m)
+    check(f"conversation: '{_m}' routes to chat without asking the router AI", _r["action"] == "chat" and _r["provider"] == "rule", _r)
+_gp = W.chat_prompt("what is this workspace, how should I work?")
+check("conversation: a workspace question gets the workspace guide", "WORKSPACE GUIDE" in _gp and "Bank" in _gp, _gp[:300])
+check("conversation: a normal question gets no guide", W.chat_prompt("teach me Python") == "teach me Python")
+check("conversation: the persona has the tutor, files-first and no-jumping rules",
+      all(w in _A.PERSONA for w in ("conversation partner first", "runnable", "promise profits", "files are attached")), "")
+check("conversation: the slow local model is not in the chat chain", all(p != "ollama" for p, _ in _A.CHAINS["chat"]))
+
+# 23 Dec: learn from anything on the internet (videos, forums, PDFs, any link a user teaches) and keep it for every later user
+_ll = {"learn this https://www.youtube.com/watch?v=GjjvV1dUKrw": "https://www.youtube.com/watch?v=GjjvV1dUKrw",
+       "please remember this: https://icai.org/a.pdf.": "https://icai.org/a.pdf",
+       "https://icai.org/a.pdf what does this say?": None, "what is BRS": None,
+       "save D:\\data\\x.csv": None}   # 23 Dec: a second LINK regex (file paths) had silently replaced the web-link one
+check("learning: 'learn / remember this <link>' is a teach request, a plain question about a link is not",
+      all(W.learn_link(k) == v for k, v in _ll.items()), {k: W.learn_link(k) for k in _ll})
+import agent_learn as _L
+_sv = (_L.A.attack_score, _L.ethics_ok)
+_L.A.attack_score, _L.ethics_ok = (lambda t: 0.0), (lambda t: (True, ""))   # no AI calls in this suite: stub the two safety models
+try:
+    _g_user, _g_self = _L.gates("BRS text", "https://someblog.example/brs", user_link=True), _L.gates("BRS text", "https://someblog.example/brs")
+finally:
+    _L.A.attack_score, _L.ethics_ok = _sv
+check("learning: a user-taught link from an unknown site is allowed, self-study from it is not",
+      _g_user[0] and not _g_self[0], (_g_user, _g_self))
+_nr_w, _nr_o = _L.note_record("x", "https://www.youtube.com/watch?v=GjjvV1dUKrw"), _L.note_record("x", "https://www.icai.org/a.pdf")
+check("learning: video / forum notes are marked 'not official' and expire sooner than official notes",
+      "not official" in _nr_w["source"] and _nr_w["format"] == "video" and "not official" not in _nr_o["source"]
+      and _nr_w["expires"] < _nr_o["expires"], (_nr_w["source"], _nr_o["source"]))
+check("learning: the question is cleaned of attached-file text before it goes on the study list",
+      _AC.plain_question("what is goodwill?\n\n[ATTACHED FILE: x]\nbody") == "what is goodwill?")
+check("learning: an unsure answer is noticed, a sure one is not",
+      bool(_AC.UNSURE.search("I don't know the exact rate")) and not _AC.UNSURE.search("The rate is 18%."))
+check("learning: the note writer is told to keep lessons and worked examples, not only news (teaching videos were answered NOTHING)",
+      "worked example" in _L.NOTE_PROMPT and "lesson" in _L.NOTE_PROMPT)
+_wp = (Path(__file__).resolve().parent / "workspace_page.html").read_text(encoding="utf-8")
+check("learning: chat answers have thumbs up / down that reach /api/feedback", "function wireRate" in _wp and "/api/feedback" in _wp)
+check("learning: practice never runs out (old right answers are revised weekly)", "bank used up" in (Path(__file__).resolve().parent / "agent_learn.py").read_text(encoding="utf-8"))
 
 bad = [n for n, ok in RESULTS if not ok]
 print(f"\n{len(RESULTS) - len(bad)}/{len(RESULTS)} passed" + ("" if not bad else ":  FAILED " + "; ".join(bad)))
