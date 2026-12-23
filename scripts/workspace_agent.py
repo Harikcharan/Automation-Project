@@ -328,6 +328,11 @@ def doc_kind(path):
 _KIND = {}
 
 
+TEXTBOOK_SIGNS = re.compile(r"\b(learning (objectives?|outcomes?)|study material|isbn|copyright|e-?book|printed page|"
+                            r"chapter summary|summary of the chapter|glossary|multiple choice questions|answer key|"
+                            r"test your (knowledge|understanding)|self[- ]assessment|key takeaways|review questions)\b", re.I)
+
+
 def _doc_kind_file(p):
     t = file_text(p)
     if len(t.strip()) < 200:
@@ -337,6 +342,8 @@ def _doc_kind_file(p):
     if inv >= 2 and inv > books:
         return "invoice"
     if REPORT_SIGNS.search(t):                                    # an annual / directors' report: read and explain it
+        return "other"
+    if len({m.group(0).lower() for m in TEXTBOOK_SIGNS.finditer(t)}) >= 2:   # a textbook / study material: explain it
         return "other"
     if books:
         return "books"

@@ -833,6 +833,24 @@ with tempfile.TemporaryDirectory() as _d:
         check("route: a folder of annual reports is answered in chat, never the invoice card", _r["action"] == "chat" and _r["card"] is None, _r)
     finally:
         W.ask = _saved_ask
+
+# ---- 23 Dec: a study-material PDF sent with no message ran the statements card (294 s, "entry not balanced") ----
+with tempfile.TemporaryDirectory() as _d:
+    _sm = Path(_d) / "Accounting_Essentials_Study material.pdf"
+    _doc = _pm.open(); _pg = _doc.new_page()
+    _pg.insert_textbox(_pg.rect + (40, 40, -40, -40), "STUDY MATERIAL. Accounting and Financial Reporting Essentials. Contents: "
+                       "Learning objectives. 1. The three financial statements. 2. Journal entries, debit and credit, the trial "
+                       "balance and the balance sheet. 3. Bank reconciliation statement. Chapter summary. Glossary. "
+                       "Multiple choice questions. Answer key. " * 3)
+    _doc.save(str(_sm)); _doc.close()
+    check("doc kind: a textbook / study-material PDF is 'other', even though it says 'trial balance'", W.doc_kind(_sm) == "other", W.doc_kind(_sm))
+    check("doc kind: a trial balance PDF stays 'books' after the textbook rule", W.doc_kind(KT / "FY2025-26_trial_balance.pdf") == "books")
+    try:
+        W.ask = lambda *a, **k: ('{"action": "run", "card": "financial_statements", "inputs": {}, "why": "file attached"}', "fake")
+        _r = W.route("Explain this document", str(_sm))
+        check("route: a study-material PDF with no message is explained in chat, never the statements card", _r["action"] == "chat" and _r["card"] is None, _r)
+    finally:
+        W.ask = _saved_ask
 _pgsrc = (Path(__file__).resolve().parent / "workspace_page.html").read_text(encoding="utf-8")
 check("page: follow-up questions keep the attached file(s); a new file clears a pending card question",
       "T.lastAttach" in _pgsrc and "if (att) T.pending = null;" in _pgsrc)
@@ -867,6 +885,18 @@ _wc = {"": True, "make the BRS": True, "Read these invoices": True, "prepare the
        "what is in this file?": False, "how do I reconcile this?": False, "Explain this document": False, "teach me python": False}
 check("conversation: only a clear work request runs a card on a file", all(W.wants_card_work(k) == v for k, v in _wc.items()),
       {k: W.wants_card_work(k) for k in _wc})
+# 23 Dec (user: "I uploaded one PDF and it says you haven't uploaded any file"): after an upload ran a card the page dropped
+# the file, so follow-ups reached the server with no attachment. The page now keeps it (and saves it with the chat).
+check("file memory: the page keeps the uploaded file after a card run",
+      "if (att) T.lastAttach = null" not in _pgsrc and "if (att) T.lastAttach = att; showRunHere" in _pgsrc)
+# 23 Dec (user: "I click the cross mark on the attached file but it is still there"): CSS display:flex beat [hidden].
+check("attach box: the cross mark hides the file box and the chat forgets the file",
+      ".attach[hidden]{display:none}" in _pgsrc and "T.attach=null; T.lastAttach=null; showAttach(T); }; } }" in _pgsrc)
+check("file memory: a saved / reopened chat remembers its file",
+      "lastAttach:T.lastAttach||null" in _pgsrc and "lastAttach:st.lastAttach||null" in _pgsrc)
+_fu = {"i want you to read and explain me": False, "it's already uploaded": False, "read and explain this chapter": False, "make the BRS": True}
+check("file memory: a follow-up question about the kept file is chat, a work request still runs the card",
+      all(W.wants_card_work(k) == v for k, v in _fu.items()), {k: W.wants_card_work(k) for k in _fu})
 _conv = ["teach me Python", "how to do algo trading in India?", "what is this workspace, how should I work?", "hi",
          "which stock market is better for beginners, NSE or BSE?", "give me a roadmap to learn financial modelling"]
 check("conversation: learning / general / workspace questions are always chat",
