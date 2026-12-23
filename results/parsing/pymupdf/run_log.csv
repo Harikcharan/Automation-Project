@@ -1,0 +1,277 @@
+﻿doc_id,quality,status,seconds,chars,note
+P-0001,digital,ok,0.043,1572,
+P-0001,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0001,scanned,empty,0.015,0,
+P-0004,digital,ok,0.049,1986,
+P-0004,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0004,scanned,empty,0.014,0,
+P-0005,digital,ok,0.041,1386,
+P-0005,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0005,scanned,empty,0.017,0,
+P-0006,digital,ok,0.039,1582,
+P-0006,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0006,scanned,empty,0.014,0,
+P-0009,digital,ok,0.033,1587,
+P-0009,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0009,scanned,empty,0.008,0,
+P-0011,digital,ok,0.044,1981,
+P-0011,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0011,scanned,empty,0.019,0,
+P-0012,digital,ok,0.044,1850,
+P-0012,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0012,scanned,empty,0.009,0,
+P-0013,digital,ok,0.035,1671,
+P-0013,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0013,scanned,empty,0.016,0,
+P-0014,digital,ok,0.036,1572,
+P-0014,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0014,scanned,empty,0.010,0,
+P-0015,digital,ok,0.034,1584,
+P-0015,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0015,scanned,empty,0.016,0,
+P-0016,digital,ok,0.028,1297,
+P-0016,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0016,scanned,empty,0.015,0,
+P-0017,digital,ok,0.048,1770,
+P-0017,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0017,scanned,empty,0.017,0,
+P-0018,digital,ok,0.036,1572,
+P-0018,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0018,scanned,empty,0.010,0,
+P-0020,digital,ok,0.026,1530,
+P-0020,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0020,scanned,empty,0.012,0,
+P-0021,digital,ok,0.036,1588,
+P-0021,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0021,scanned,empty,0.009,0,
+P-0022,digital,ok,0.040,1366,
+P-0022,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0022,scanned,empty,0.027,0,
+P-0024,digital,ok,0.040,1560,
+P-0024,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0024,scanned,empty,0.023,0,
+P-0026,digital,ok,0.119,1583,
+P-0026,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0026,scanned,empty,0.022,0,
+P-0027,digital,ok,0.061,1570,
+P-0027,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0027,scanned,empty,0.157,0,
+P-0028,digital,ok,0.175,1591,
+P-0028,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0028,scanned,empty,0.006,0,
+P-0029,digital,ok,0.037,1516,
+P-0029,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0029,scanned,empty,0.025,0,
+P-0030,digital,ok,0.052,1572,
+P-0030,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0030,scanned,empty,0.010,0,
+P-0031,digital,ok,0.021,1668,
+P-0031,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0031,scanned,empty,0.005,0,
+P-0033,digital,ok,0.071,1572,
+P-0033,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0033,scanned,empty,0.016,0,
+P-0034,digital,ok,0.068,1590,
+P-0034,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0034,scanned,empty,0.017,0,
+P-0035,digital,ok,0.069,1366,
+P-0035,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0035,scanned,empty,0.016,0,
+P-0036,digital,ok,0.067,2124,
+P-0036,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0036,scanned,empty,0.012,0,
+P-0039,digital,ok,0.040,1678,
+P-0039,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0039,scanned,empty,0.019,0,
+P-0040,digital,ok,0.039,1366,
+P-0040,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0040,scanned,empty,0.017,0,
+P-0041,digital,ok,0.051,1587,
+P-0041,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0041,scanned,empty,0.018,0,
+P-0043,digital,ok,0.046,1529,
+P-0043,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0043,scanned,empty,0.022,0,
+P-0044,digital,ok,0.041,1519,
+P-0044,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0044,scanned,empty,0.012,0,
+P-0045,digital,ok,0.046,1590,
+P-0045,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0045,scanned,empty,0.011,0,
+P-0046,digital,ok,0.047,1572,
+P-0046,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0046,scanned,empty,0.014,0,
+P-0047,digital,ok,0.039,1482,
+P-0047,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0047,scanned,empty,0.016,0,
+P-0048,digital,ok,0.043,1754,
+P-0048,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0048,scanned,empty,0.009,0,
+P-0049,digital,ok,0.037,1386,
+P-0049,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0049,scanned,empty,0.012,0,
+P-0052,digital,ok,0.046,1757,
+P-0052,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0052,scanned,empty,0.017,0,
+P-0053,digital,ok,0.031,1572,
+P-0053,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0053,scanned,empty,0.008,0,
+P-0056,digital,ok,0.035,1663,
+P-0056,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0056,scanned,empty,0.017,0,
+P-0057,digital,ok,0.045,1582,
+P-0057,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0057,scanned,empty,0.023,0,
+P-0058,digital,ok,0.069,1572,
+P-0058,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0058,scanned,empty,0.036,0,
+P-0060,digital,ok,0.137,1585,
+P-0060,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0060,scanned,empty,0.033,0,
+P-0061,digital,ok,0.066,1702,
+P-0061,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0061,scanned,empty,0.014,0,
+P-0065,digital,ok,0.047,1586,
+P-0065,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0065,scanned,empty,0.010,0,
+P-0066,digital,ok,0.044,1584,
+P-0066,photo,unsupported,,0,pymupdf cannot open photo documents
+P-0066,scanned,empty,0.016,0,
+S-0001,digital,ok,0.038,2270,
+S-0001,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0001,scanned,empty,0.003,0,
+S-0002,digital,ok,0.025,1657,
+S-0002,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0002,scanned,empty,0.004,0,
+S-0004,digital,ok,0.116,2013,
+S-0004,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0004,scanned,empty,0.009,0,
+S-0006,digital,ok,0.024,1800,
+S-0006,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0006,scanned,empty,0.004,0,
+S-0007,digital,ok,0.025,2281,
+S-0007,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0007,scanned,empty,0.009,0,
+S-0008,digital,ok,0.026,1798,
+S-0008,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0008,scanned,empty,0.007,0,
+S-0009,digital,ok,0.024,1693,
+S-0009,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0009,scanned,empty,0.005,0,
+S-0010,digital,ok,0.027,1542,
+S-0010,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0010,scanned,empty,0.017,0,
+S-0011,digital,ok,0.047,1663,
+S-0011,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0011,scanned,empty,0.018,0,
+S-0012,digital,ok,0.047,1521,
+S-0012,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0012,scanned,empty,0.009,0,
+S-0014,digital,ok,0.021,1460,
+S-0014,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0014,scanned,empty,0.004,0,
+S-0015,digital,ok,0.023,2279,
+S-0015,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0015,scanned,empty,0.008,0,
+S-0016,digital,ok,0.026,2104,
+S-0016,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0016,scanned,empty,0.005,0,
+S-0017,digital,ok,0.026,2286,
+S-0017,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0017,scanned,empty,0.006,0,
+S-0018,digital,ok,0.020,1705,
+S-0018,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0018,scanned,empty,0.007,0,
+S-0019,digital,ok,0.017,1543,
+S-0019,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0019,scanned,empty,0.006,0,
+S-0020,digital,ok,0.027,2284,
+S-0020,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0020,scanned,empty,0.008,0,
+S-0021,digital,ok,0.025,1693,
+S-0021,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0021,scanned,empty,0.007,0,
+S-0022,digital,ok,0.027,1980,
+S-0022,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0022,scanned,empty,0.008,0,
+S-0023,digital,ok,0.021,1977,
+S-0023,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0023,scanned,empty,0.006,0,
+S-0024,digital,ok,0.021,1922,
+S-0024,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0024,scanned,empty,0.006,0,
+S-0027,digital,ok,0.025,1933,
+S-0027,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0027,scanned,empty,0.006,0,
+S-0028,digital,ok,0.020,1565,
+S-0028,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0028,scanned,empty,0.004,0,
+S-0031,digital,ok,0.042,1930,
+S-0031,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0031,scanned,empty,0.231,0,
+S-0033,digital,ok,0.858,2034,
+S-0033,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0033,scanned,empty,0.921,0,
+S-0035,digital,ok,0.721,1918,
+S-0035,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0035,scanned,empty,0.031,0,
+S-0036,digital,ok,0.121,1765,
+S-0036,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0036,scanned,empty,0.016,0,
+S-0037,digital,ok,0.079,2008,
+S-0037,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0037,scanned,empty,0.018,0,
+S-0038,digital,ok,0.065,1655,
+S-0038,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0038,scanned,empty,0.022,0,
+S-0039,digital,ok,0.178,2053,
+S-0039,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0039,scanned,empty,0.044,0,
+S-0042,digital,ok,0.193,2282,
+S-0042,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0042,scanned,empty,0.060,0,
+S-0045,digital,ok,0.114,2256,
+S-0045,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0045,scanned,empty,0.030,0,
+S-0046,digital,ok,0.068,1794,
+S-0046,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0046,scanned,empty,0.017,0,
+S-0047,digital,ok,0.059,1779,
+S-0047,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0047,scanned,empty,0.022,0,
+S-0049,digital,ok,0.065,1666,
+S-0049,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0049,scanned,empty,0.028,0,
+S-0050,digital,ok,0.118,2267,
+S-0050,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0050,scanned,empty,0.048,0,
+S-0051,digital,ok,0.171,2038,
+S-0051,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0051,scanned,empty,0.036,0,
+S-0052,digital,ok,0.074,1659,
+S-0052,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0052,scanned,empty,0.019,0,
+S-0053,digital,ok,0.059,2142,
+S-0053,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0053,scanned,empty,0.012,0,
+S-0054,digital,ok,0.050,2159,
+S-0054,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0054,scanned,empty,0.037,0,
+S-0055,digital,ok,0.053,2156,
+S-0055,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0055,scanned,empty,0.027,0,
+S-0056,digital,ok,0.047,1657,
+S-0056,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0056,scanned,empty,0.020,0,
+S-0057,digital,ok,0.061,2283,
+S-0057,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0057,scanned,empty,0.022,0,
+S-0058,digital,ok,0.077,2128,
+S-0058,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0058,scanned,empty,0.014,0,
+S-0059,digital,ok,0.052,2143,
+S-0059,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0059,scanned,empty,0.017,0,
+S-0060,digital,ok,0.050,2137,
+S-0060,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0060,scanned,empty,0.017,0,

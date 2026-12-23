@@ -1,0 +1,18 @@
+# Python environments (reinstall with pip instead)
+.venv/
+.venv-*/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Search index stores (rebuildable, files over GitHub's 100 MB limit)
+results/rulebook/retrieval/store/
+
+# Large model files (over GitHub's 100 MB limit)
+data/kaggle_ft/output/qwen-ws-q4_k_m.gguf
+data/kaggle_ft/output/lora/adapter_model.safetensors
+
+# Secrets
+.env
+.claude/settings.local.json

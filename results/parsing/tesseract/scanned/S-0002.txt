@@ -1,0 +1,20 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Bill To: Invoice No: SLE/25-26/002
+Sai Power Solutions Invoice Date: 13-Apr-2025
+No. 2, Main Road, Mysuru, Karnataka - 560964 Place of Supply: Karnataka (29)
+GSTIN: 29BAIFQ389913ZB
+State: Karnataka (Code 29)
+| $No | Descriton ot Goods/Servcss | WGNSAC | Gy | Unt | Rato(Rs) | Amount a) |
+| 1 | MCB 32A single Pole 85362010 | 75] Nos] 23.37 | 18,252.75
+Taxable Value 47,834.95
+CGST @ 9% | 4,906.15 |
+SGST @ 9% 4,305.15
+[Rondon |S
+Total (Rs)
+Amount in words: Rupees Fifty Six Thousand Four Hundred Forty Five Only
+For Sri Lakshmi Electricals
+Authorised Signatory

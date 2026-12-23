@@ -1,0 +1,41 @@
+## Om Electricals
+
+No. 238, 1st Cross, Bengaluru, Karnataka - 562724
+
+GSTIN 29MFKPB2697M1ZI
+
+Billed To
+
+Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN: 29FTRPR1424S2ZH
+
+## INVOICE
+
+Tax Invoice (Original for Recipient)
+
+Invoice # OE/436
+
+Invoice Date 02/03/2026
+
+Place of Supply Karnataka (29)
+
+Supplier State Karnataka (29)
+
+| State: Karnataka (Code 29) 2       | HSN 85444999 85395000 Qty 10 54   | Rate 1,139.59 72.05   | Taxable 11.395.90 3,890.70   | GST% 18% 18%        | CGST 1,025.63 350.16   | SGST 1,025.63 350.16   |   IGST 0.00 0.00 |   Total 13,447.16 4,591.02 |
+|------------------------------------|-----------------------------------|-----------------------|------------------------------|---------------------|------------------------|------------------------|------------------|----------------------------|
+| # 1 Item Copper Wire 1.5 sq mm 90m |                                   |                       |                              | Sub Total (Taxable) | Sub Total (Taxable)    | Sub Total (Taxable)    |        15,286.60 |                  15,286.60 |
+| LED Bulb 9W                        |                                   |                       |                              | CGST                |                        |                        |                  |                   1,375.79 |
+|                                    |                                   |                       |                              |                     |                        |                        |                  |                   1,375.79 |
+|                                    |                                   |                       |                              | SGST                |                        |                        |                  |                       0.00 |
+|                                    |                                   |                       |                              | IGST                |                        |                        |                  |                      -0.18 |
+|                                    |                                   |                       |                              | Rounding            |                        |                        |                  |                            |
+|                                    |                                   |                       |                              |                     |                        |                        |                  |                  18,038.00 |
+
+In words: Rupees Eighteen Thousand Thirty Eight Only
+
+Thank you for your business. This is a computer-generated invoice.
+
+Grand Total (INR)

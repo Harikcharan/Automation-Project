@@ -1,0 +1,12 @@
+TAX INVOICE
+Annapurna Caterers
+No. 91, Nehru Street, Bengaluru, Karnataka - 566658 GSTIN: 29TYGCF2900N1ZJ
+State: Karnataka (Code 29)
+Invoice No: AC/908 Invoice Date: 04-Sep-2025 Place of Supply: Karnataka (29)
+Bill To:
+Sri Lakshmi Electricals No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+['SNo | Description of Goods /Services | | 1 _ | ‘Staff Tea and Snacks
+Amount in words: Rupees Two Thousand Eighty Three Only
+For Annapurna Caterers
+Authorised Signatory

@@ -1,0 +1,39 @@
+## Skyline Broadband Pvt Ltd
+
+No. 118, Market Street, Hubballi, Karnataka - 561188
+
+GSTIN 29LZZFC8808G3ZX
+
+## INVOICE
+
+Tax Invoice (Original for Recipient)
+
+## Billed To
+
+## Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+Invoice # SBP/439
+
+Invoice Date 01/02/2026
+
+Place of Supply Karnataka (29)
+
+Supplier State Karnataka (29)
+
+|   # | Item                       |    HSN |   Qty |     Rate |   Taxable | GST%                | CGST                | SGST                |   IGST |    Total |
+|-----|----------------------------|--------|-------|----------|-----------|---------------------|---------------------|---------------------|--------|----------|
+|   1 | Broadband Internet Charges | 998422 |     1 | 1,017.49 |  1,017.49 | 18%                 | 91.57               | 91.57               |   0.00 | 1,200.63 |
+|     |                            |        |       |          |           | Sub Total (Taxable) | Sub Total (Taxable) | Sub Total (Taxable) |        | 1,017.49 |
+|     |                            |        |       |          |           | CGST                |                     |                     |        |    91.57 |
+|     |                            |        |       |          |           | SGST                |                     |                     |        |    91.57 |
+|     |                            |        |       |          |           | IGST                |                     |                     |        |     0.00 |
+|     |                            |        |       |          |           | Rounding            |                     |                     |        |     0.37 |
+|     |                            |        |       |          |           | Grand Total (INR)   | Grand Total (INR)   | Grand Total (INR)   |        | 1,201.00 |
+
+In words: Rupees One Thousand Two Hundred One Only
+
+Thank you for your business. This is a computer-generated invoice.

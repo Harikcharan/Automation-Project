@@ -1,0 +1,6 @@
+{
+ "raw": "[\n  {\"account\": \"Ceiling Fan 1200mm (HSN 84145110)\", \"group\": \"Inventories\"},\n  {\"account\": \"Copper Wire 1.5 sq mm 90m (HSN 85444999)\", \"group\": \"Inventories\"},\n  {\"account\": \"LED Bulb 9W (HSN 85395000)\", \"group\": \"Inventories\"}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 14.0
+}

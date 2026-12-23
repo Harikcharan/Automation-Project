@@ -1,0 +1,168 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "Cheque issued at year-end not yet cleared by the party.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 1,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "Supplier invoice dated near year-end is in transit.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 2,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "Payment made near year-end not yet credited by the supplier.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 3,
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the bank payment received from National Power Solutions in our books.",
+   "entry": [
+    [
+     "HDFC Bank Current A/c",
+     23733.0,
+     0.0
+    ],
+    [
+     "National Power Solutions",
+     0.0,
+     23733.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "item": 4,
+   "reason": "missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Party must record our invoice SLE/25-26/043 in their books.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 5,
+   "reason": "note_missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Party must record our debit note DN/25-26/008 in their books.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 6,
+   "reason": "duplicate_in_our_books",
+   "who_corrects": "us",
+   "action": "Reverse the duplicate invoice entry recorded in our books.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 7,
+   "reason": "posted_to_wrong_party",
+   "who_corrects": "us",
+   "action": "Transfer the invoice entry from Quick Fix Services to Vision Print House.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 8,
+   "reason": "note_missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the credit note received from supplier Royal Agencies in our books.",
+   "entry": [
+    [
+     "Royal Agencies",
+     2360.0,
+     0.0
+    ],
+    [
+     "Purchase Returns",
+     0.0,
+     2000.0
+    ],
+    [
+     "Input CGST",
+     0.0,
+     180.0
+    ],
+    [
+     "Input SGST",
+     0.0,
+     180.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "item": 9,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "Payment made by customer on 31 March not yet credited in our bank account.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 10,
+   "reason": "note_missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the goods returned / debit note from customer Sai Power Solutions in our books.",
+   "entry": [
+    [
+     "Sales Returns",
+     4000.0,
+     0.0
+    ],
+    [
+     "Output CGST",
+     360.0,
+     0.0
+    ],
+    [
+     "Output SGST",
+     360.0,
+     0.0
+    ],
+    [
+     "Sai Power Solutions",
+     0.0,
+     4720.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "item": 11,
+   "reason": "amount_error_ours",
+   "who_corrects": "us",
+   "action": "Rectify the payment amount error to Surya Distributors in our books.",
+   "entry": [
+    [
+     "Surya Distributors",
+     27.0,
+     0.0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     0.0,
+     27.0
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"Cheque issued at year-end not yet cleared by the party.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 1,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"Supplier invoice dated near year-end is in transit.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 2,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"Payment made near year-end not yet credited by the supplier.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 3,\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the bank payment received from National Power Solutions in our books.\",\n    \"entry\": [\n      [\"HDFC Bank Current A/c\", 23733.0, 0.0],\n      [\"National Power Solutions\", 0.0, 23733.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 4,\n    \"reason\": \"missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Party must record our invoice SLE/25-26/043 in their books.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 5,\n    \"reason\": \"note_missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Party must record our debit note DN/25-26/008 in their books.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 6,\n    \"reason\": \"duplicate_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Reverse the duplicate invoice entry recorded in our books.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 7,\n    \"reason\": \"posted_to_wrong_party\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Transfer the invoice entry from Quick Fix Services to Vision Print House.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 8,\n    \"reason\": \"note_missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the credit note received from supplier Royal Agencies in our books.\",\n    \"entry\": [\n      [\"Royal Agencies\", 2360.0, 0.0],\n      [\"Purchase Returns\", 0.0, 2000.0],\n      [\"Input CGST\", 0.0, 180.0],\n      [\"Input SGST\", 0.0, 180.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 9,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"Payment made by customer on 31 March not yet credited in our bank account.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 10,\n    \"reason\": \"note_missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the goods returned / debit note from customer Sai Power Solutions in our books.\",\n    \"entry\": [\n      [\"Sales Returns\", 4000.0, 0.0],\n      [\"Output CGST\", 360.0, 0.0],\n      [\"Output SGST\", 360.0, 0.0],\n      [\"Sai Power Solutions\", 0.0, 4720.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 11,\n    \"reason\": \"amount_error_ours\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Rectify the payment amount error to Surya Distributors in our books.\",\n    \"entry\": [\n      [\"Surya Distributors\", 27.0, 0.0],\n      [\"HDFC Bank Current A/c\", 0.0, 27.0]\n    ],\n    \"confidence\": 1.0\n  }\n]\n```",
+ "provider": "gemini",
+ "seconds": 24.8,
+ "tokens": 7835
+}

@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Quick Fix Services",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Rent",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Telephone & Internet",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Cash",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[{\"item\": 0, \"account\": \"Quick Fix Services\", \"itc\": null, \"cash\": null}, {\"item\": 1, \"account\": \"Rent\", \"itc\": true, \"cash\": null}, {\"item\": 2, \"account\": \"Telephone & Internet\", \"itc\": true, \"cash\": null}, {\"item\": 3, \"account\": \"Cash\", \"itc\": null, \"cash\": null}]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 7.4,
+ "tokens": 4230
+}

@@ -1,0 +1,23 @@
+Surya Distributors
+No.179NhruSteetMangaluruKanataka567973 GSTIN29EFBFX8883B3ZB INVOICE
+TaxInvoice(Original forRecipient)
+BilledTo
+Sri Lakshmi Electricals Invoice#SD/335
+No.7,ndustrialArea,Bengaluru,Kanataka564012 GSTIN:29FTRPR1424S2ZH InvoiceDate30/03/2026
+State:Karnataka (Code29) Place of SupplyKarmataka(29)
+SupplierStateKarnataka(29)
+Item HSN Qty
+Rate Taxable GST% CGST
+ModularSwitch6A 85365090 239 SGST IGST Total
+47.20 11,280.80 18% 1,015.27
+1,015.27 0.00 13,311.34
+Sub Total(Taxable) 11,280.80
+CGST 1,015.27
+SGST
+1,015.27
+IGST
+0.00
+Rounding -0.34
+Grand Total(INR) 13,311.00
+Inwords:RupeesThirteen Thousand Three HundredEleven Only
+Thankyou foryourbusiness.Thisisa computer-generatedinvoice.

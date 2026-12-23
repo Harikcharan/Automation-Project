@@ -1,0 +1,48 @@
+## Surya Distributors
+
+No. 179, Nehru Street, Mangaluru, Karnataka - 567973
+
+GSTIN 29EFBFX8883B3ZB
+
+## Billed To
+
+## Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+## INVOICE
+
+Tax Invoice (Original for Recipient)
+
+Invoice # SD/250
+
+Invoice Date 13/10/2025
+
+Place of Supply Karnataka (29)
+
+Supplier State Karnataka (29)
+
+|   # | Item                      |      HSN |   Qty |     Rate |   Taxable | GST%   |     CGST |     SGST |   IGST |     Total |
+|-----|---------------------------|----------|-------|----------|-----------|--------|----------|----------|--------|-----------|
+|   1 | MCB 32A Single Pole       | 85362010 |    73 |   126.74 |  9,252.02 | 18%    |   832.68 |   832.68 |   0.00 | 10,917.38 |
+|   2 | Extension Board 4-Socket  | 85366990 |    32 |   307.52 |  9,840.64 | 18%    |   885.66 |   885.66 |   0.00 | 11,611.96 |
+|   3 | Modular Switch 6A         | 85365090 |   119 |    41.04 |  4,883.76 | 18%    |   439.54 |   439.54 |   0.00 |  5,762.84 |
+|   4 | Copper Wire 1.5 sq mm 90m | 85444999 |    37 | 1,394.55 | 51,598.35 | 18%    | 4,643.85 | 4,643.85 |   0.00 | 60,886.05 |
+|   5 | LED Tube Light 20W        | 94054900 |    64 |   198.47 | 12,702.08 | 18%    | 1,143.19 | 1,143.19 |   0.00 | 14,988.46 |
+
+In words: Rupees One Lakh Four Thousand One Hundred Sixty Seven Only
+
+Thank you for your business. This is a computer-generated invoice.
+
+| Sub Total (Taxable)   |   88,276.85 |
+|-----------------------|-------------|
+| CGST                  |    7,944.92 |
+| SGST                  |    7,944.92 |
+| IGST                  |        0.00 |
+| Rounding              |        0.31 |
+
+Grand Total (INR)
+
+104,167.00

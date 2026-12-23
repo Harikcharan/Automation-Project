@@ -1,0 +1,27 @@
+TAXINVOICE
+Sri LakshmiElectricals
+No.7,IndustrialArea,Bengaluru,Karnataka-564012
+GSTIN:29FTRPR1424S2ZH
+State:Karnataka(Code29)
+Bill To: InvoiceNo:SLE/25-26/045
+Sai PowerSolutions InvoiceDate:17-Dec-2025
+No.2,MainRoad,Mysuru,Karnataka-560964 PlaceofSupply:Karnataka(29)
+GSTIN:29BAIFQ389913ZB
+State:Karnataka(Code29)
+S.No DescriptionofGoods/Services HSN/SAC Qty Unit Rate(Rs.) Amount(Rs.)
+1 CeilingFan1200mm 84145110 2 Nos 2,200.60 4,401.20
+2 ModularSwitch6A 85365090 87 Nos 49.06 4,268.22
+3 LEDBulb9W 85395000 85 Nos 96.44 8,197.40
+4 ExtensionBoard4-Socket 85366990 28 Nos 309.86 8,676.08
+5 SolarLantern 85131010 5 Nos 825.28 4,126.40
+6 LEDTubeLight20W 94054900 51 Nos 273.09 13,927.59
+TaxableValue 43,596.89
+CGST@2.5% 103.16
+SGST@2.5% 103.16
+CGST@9% 3,552.35
+SGST @9% 3,552.35
+RoundOff 0.09
+Total (Rs.) 50,908.00
+Amount inwords:RupeesFiftyThousandNineHundredEight Only
+ForSri LakshmiElectricals
+AuthorisedSignatory

@@ -1,0 +1,6 @@
+{
+ "raw": "[{\"account\": \"Copper Wire 1.5 sq mm 90m (HSN 85444999)\", \"group\": \"Inventories\"}, {\"account\": \"LED Bulb 9W (HSN 85395000)\", \"group\": \"Inventories\"}, {\"account\": \"Solar Lantern (HSN 85131010)\", \"group\": \"Inventories\"}]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.2
+}

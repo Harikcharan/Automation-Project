@@ -1,0 +1,12 @@
+TAX INVOICE
+‘Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S22H
+State: Karnataka (Code 29)
+Bill To: Invoice No: SLE/25-26/052 Classic Sales Corporation Invoice Date: 31-Jan-2026 ‘No. 54, Industrial Area, Hubballi, Karnataka - 561169 Place of Supply: Kamataka (29) GSTIN: 290NGC0621613ZY
+[ty | unit | Rate ea [Amount (Rs) ] | 95] Nos | 80.49 7,646.55
+—
+85365090 98366990 |
+| Nos | 280.48 11,219.20 |
+Taxable Value ] 18,865.75
+1,697.92 1,697.92 0.41
+Authorised Signatory

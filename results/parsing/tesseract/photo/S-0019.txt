@@ -1,0 +1,18 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+‘No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2Z7H
+‘State: Kamataka (Code 29)
+Bill To: Invoice No: SLE/25-26/019
+Ganesh Electric Stores Invoice Date: 26-Jul-2025
+No. 40, Market Street, Mysuru, Karnataka - 562646 Place of Supply: Kamataka (29)
+GSTIN: 29YXXCT5310P1ZF
+‘State: Karnataka (Code 29)
+| SNe | Desepion otGoods/Serices = WSNSAC [ary | Unt | Rate) | Amount(Rs) |
+Taxable Value - 8,751.66 ]
+CGST @ 9% 787.65
+SGST @ 9% i ai _ _787.65 |
+Round Off | 0.04
+‘Amount in words: Rupees Ten Thousand Three Hundred Twenty Seven Only
+For Sri Lakshmi Electricals
+Authorised Signatory

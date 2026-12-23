@@ -1,0 +1,6 @@
+{
+ "raw": "[{\"account\": \"Able\", \"group\": \"Trade Receivables\"}, {\"account\": \"Lazy\", \"group\": \"Trade Receivables\"}, {\"account\": \"Weak\", \"group\": \"Trade Receivables\"}]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.4
+}

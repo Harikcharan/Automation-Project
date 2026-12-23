@@ -1,0 +1,25 @@
+TAX INVOICE
+Royal Agencies No. 49, Nehru Street, Kochi, Kerala - 687350 GSTIN: 32KHGFC726023Z2W
+Invoice No: RA/192 Invoice Date: 31-Jul-2025 Place of Supply: Karnataka (29)
+HSN/SAC
+Qty | Unit
+Rate (Rs.) Amount (Rs.)
+84145110
+15 Nos
+1,278.40
+19,176.00
+85365090
+206 | Nos
+50.29
+10:350.74 |
+Taxable Value
+29,535.74
+IGST @ 18%
+5,316.43
+Round Off
+0.17
+Total (Rs.)
+34,852.00
+Amount In words: Rupees Thirty Four Thousand Eight Hundred Filly Two Only
+For Royal Agencies
+Authorised Signatory

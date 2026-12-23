@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Electricity Charges",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 2,
+   "account": "Interest on Loan",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Colour Craft Signages",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\"item\": 0, \"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null},\n  {\"item\": 1, \"account\": \"Sales\", \"itc\": null, \"cash\": false},\n  {\"item\": 2, \"account\": \"Interest on Loan\", \"itc\": null, \"cash\": null},\n  {\"item\": 3, \"account\": \"Colour Craft Signages\", \"itc\": null, \"cash\": null}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.6,
+ "tokens": 2825
+}

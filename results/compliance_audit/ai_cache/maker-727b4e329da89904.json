@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "reason": "itc_reversal_180_days",
+   "law": "Section 16(2) second proviso, CGST Act, 2017 read with Rule 37",
+   "action": "Reverse ITC of Rs. 1,800 with applicable interest as payment was made after 180 days.",
+   "confidence": 1.0
+  },
+  {
+   "item": 1,
+   "reason": "no_issue",
+   "law": "Section 43B(h) of the Income-tax Act, 1961",
+   "action": "No MSME disallowance under s.43B(h) since the supplier is a Medium enterprise.",
+   "confidence": 1.0
+  },
+  {
+   "item": 2,
+   "reason": "msme_disallow",
+   "law": "Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act",
+   "action": "Disallow Rs. 40,000 for FY 2025-26 under s.43B(h) as payment is pending beyond the allowed time limit.",
+   "confidence": 1.0
+  },
+  {
+   "item": 3,
+   "reason": "needs_human_judgement",
+   "law": "Section 43B(h) of the Income-tax Act, 1961 and MoMSME OM dated 02.07.2021",
+   "action": "Evaluate applicability of s.43B(h) based on whether traders are covered under the scope of s.15 of the MSMED Act.",
+   "confidence": 0.8
+  },
+  {
+   "item": 4,
+   "reason": "msme_disallow",
+   "law": "Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act",
+   "action": "Disallow Rs. 8,000 for FY 2025-26 under s.43B(h) as payment is pending beyond the allowed time limit.",
+   "confidence": 1.0
+  },
+  {
+   "item": 5,
+   "reason": "no_issue",
+   "law": "Section 43B(h) of the Income-tax Act, 1961",
+   "action": "No action needed as the payment was made within the permissible time limit.",
+   "confidence": 1.0
+  },
+  {
+   "item": 6,
+   "reason": "no_issue",
+   "law": "Section 16(4) of the CGST Act, 2017",
+   "action": "No action needed as ITC was claimed before the statutory due date.",
+   "confidence": 1.0
+  },
+  {
+   "item": 7,
+   "reason": "itc_lapsed_16_4",
+   "law": "Section 16(4) of the CGST Act, 2017",
+   "action": "Reverse ITC of Rs. 180 as it was claimed after the statutory deadline.",
+   "confidence": 1.0
+  },
+  {
+   "item": 8,
+   "reason": "disallow_40A3",
+   "law": "Section 40A(3) of the Income-tax Act, 1961",
+   "action": "Disallow the cash expense of Rs. 15,000 as it exceeds the Rs. 10,000 single-day cash payment limit.",
+   "confidence": 1.0
+  },
+  {
+   "item": 9,
+   "reason": "no_issue",
+   "law": "Section 40A(3) of the Income-tax Act, 1961",
+   "action": "No disallowance required as cash payment to transporters for goods carriages is permitted up to Rs. 35,000.",
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"reason\": \"itc_reversal_180_days\",\n    \"law\": \"Section 16(2) second proviso, CGST Act, 2017 read with Rule 37\",\n    \"action\": \"Reverse ITC of Rs. 1,800 with applicable interest as payment was made after 180 days.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 1,\n    \"reason\": \"no_issue\",\n    \"law\": \"Section 43B(h) of the Income-tax Act, 1961\",\n    \"action\": \"No MSME disallowance under s.43B(h) since the supplier is a Medium enterprise.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 2,\n    \"reason\": \"msme_disallow\",\n    \"law\": \"Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act\",\n    \"action\": \"Disallow Rs. 40,000 for FY 2025-26 under s.43B(h) as payment is pending beyond the allowed time limit.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 3,\n    \"reason\": \"needs_human_judgement\",\n    \"law\": \"Section 43B(h) of the Income-tax Act, 1961 and MoMSME OM dated 02.07.2021\",\n    \"action\": \"Evaluate applicability of s.43B(h) based on whether traders are covered under the scope of s.15 of the MSMED Act.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"item\": 4,\n    \"reason\": \"msme_disallow\",\n    \"law\": \"Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act\",\n    \"action\": \"Disallow Rs. 8,000 for FY 2025-26 under s.43B(h) as payment is pending beyond the allowed time limit.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 5,\n    \"reason\": \"no_issue\",\n    \"law\": \"Section 43B(h) of the Income-tax Act, 1961\",\n    \"action\": \"No action needed as the payment was made within the permissible time limit.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 6,\n    \"reason\": \"no_issue\",\n    \"law\": \"Section 16(4) of the CGST Act, 2017\",\n    \"action\": \"No action needed as ITC was claimed before the statutory due date.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 7,\n    \"reason\": \"itc_lapsed_16_4\",\n    \"law\": \"Section 16(4) of the CGST Act, 2017\",\n    \"action\": \"Reverse ITC of Rs. 180 as it was claimed after the statutory deadline.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 8,\n    \"reason\": \"disallow_40A3\",\n    \"law\": \"Section 40A(3) of the Income-tax Act, 1961\",\n    \"action\": \"Disallow the cash expense of Rs. 15,000 as it exceeds the Rs. 10,000 single-day cash payment limit.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 9,\n    \"reason\": \"no_issue\",\n    \"law\": \"Section 40A(3) of the Income-tax Act, 1961\",\n    \"action\": \"No disallowance required as cash payment to transporters for goods carriages is permitted up to Rs. 35,000.\",\n    \"confidence\": 1.0\n  }\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 3.1,
+ "tokens": 3279
+}

@@ -1,0 +1,31 @@
+
+--- Page 1 ---
+    TAX INVOICE
+
+Sri Lakshmi Electricals
+No.7, Industrial Area, Bengaluru, Kamataka - 564012
+
+
+Invoice No: SLE/25-26/006
+Invoice Date: 23-Apr-2025
+Place of Supply: Kerala (32)
+
+
+
+                                                                      Rate (Rs.)         Amount (Rs.)
+                                                   84145110       18                 2.21568    39,882.24
+                                                   85366990       50                 431.54     21,577.00
+                                                   85444999       40                 1,716.75   68,670.00
+MCB 32A Single Pole                                85362010       69   |             20267      13,984.23
+                                                                  Taxable   Value        144,113.47     |
+                                                                  IGST @ 18%             25,940.42
+                                                                  Round Off                           011
+                                                                  Total (Rs.)            1,70,054.00    |
+
+Amount in words: Rupees One Lakh Seventy Thousand  Fifty Four Only
+
+
+                                                                                     For Sri Lakshmi Electricals
+
+
+                                                                                     Authorised Signatory

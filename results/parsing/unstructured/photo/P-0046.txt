@@ -1,0 +1,22 @@
+Prakash Properties Main Road, Bengaluru, Kan GSTIN 29PNYCG5147H2ZP
+Billed To
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+tem HSN Qty Rate Taxable ‘Shop Rent 997212 1 25,000.00 25,000.00
+In words: Rupees Twenty Nine Thousand Five Hundred Only
+Thank you for your business. This is a computer-generated invoice
+Invoice # PP/386
+Invoice Date 05/12/2025
+Place of Supply Karnataka (29) ‘Supplier State Karnataka (29)
+GsT% cGsT SGST icsT 18% 2,250.00 2,250.00
+Sub Total (Taxable) CGST
+SGST
+IGsT
+Rounding
+INVOICE
+0.00
+Total 29,500.00
+25,000.00 2,250.00 2,250.00
+0.00 0.00
+Grand Total (INR)

@@ -1,0 +1,8 @@
+INVOICE Tax Invoice (OriginalforRecipient) 
+
+Prakash Properties CB pas Fa a GSTIN 29PNYCGS5147H2ZP No. 159, Main Road, Bengaluru, Kamataka - 566868 
+
+Invoice Billed To Invoice Date 01/10/2025 Sri Lakshmi Electricals # PP/368\|Placeof Supply Karnataka (29) Sri Lacs Supplier GSTIN: 29FTRPR1424S2ZH eeeState: Karnataka State Karnataka (29) Total CGST sGst IGsT\| Taxable GST%\| No. 7, Industrial Area, Bengaluru, Karnataka - 564012(Code 29)item HSN\| Qty\| Rate)25,000.00\| 25,000.00 18%\| 2,250.00\| 2,250.00, 0,00 29,500.00 997212\| Shop Rent \| 25,000.00 Sub Total (Taxable) 2,250.00 CGST 2,250.00, SGST\| 0.00 IGST 0.00\| Rounding\| 29,500.00 Grand Total (INR)\| 
+
+In words: Rupees Twenty Nine Thousand Five Hundred Only “Thank you for your business. This is a computer-generated invoice. 
+

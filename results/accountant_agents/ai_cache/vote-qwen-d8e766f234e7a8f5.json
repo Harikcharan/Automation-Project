@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Insurance",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Sree Durga Constructions",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 3,
+   "account": "Cash",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\"item\": 0, \"account\": \"Insurance\", \"itc\": null, \"cash\": null},\n  {\"item\": 1, \"account\": \"Sree Durga Constructions\", \"itc\": null, \"cash\": null},\n  {\"item\": 2, \"account\": \"Sales\", \"itc\": null, \"cash\": false},\n  {\"item\": 3, \"account\": \"Cash\", \"itc\": null, \"cash\": null}\n]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 25.1,
+ "tokens": 3026
+}

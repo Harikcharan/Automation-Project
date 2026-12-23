@@ -1,0 +1,17 @@
+{
+ "data": [
+  {
+   "refs": "All entries match",
+   "party": "Classic Sales Corporation",
+   "reason": "other",
+   "who_corrects": "none",
+   "action": "Ledger is fully reconciled with no differences.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[{\"refs\": \"All entries match\", \"party\": \"Classic Sales Corporation\", \"reason\": \"other\", \"who_corrects\": \"none\", \"action\": \"Ledger is fully reconciled with no differences.\", \"entry\": [], \"confidence\": 1.0}]",
+ "provider": "gemini",
+ "seconds": 1.0,
+ "tokens": 1252
+}

@@ -1,0 +1,5497 @@
+{
+ "generated": "12 Dec 2026, 22:27",
+ "best": "llm_fewshot__qwen25_7b",
+ "methods": [
+  {
+   "key": "llm_fewshot__qwen25_7b",
+   "name": "Qwen 2.5 7B \u00b7 with 5 past examples",
+   "family": "AI model (Kaggle GPU)",
+   "learns_from": "5 similar past entries",
+   "variant": "fewshot",
+   "model": "qwen2.5:7b",
+   "covers": "exam+hard",
+   "sec_per_doc": 1.8719431279620853,
+   "invalid": 6,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 1.0,
+     "account": 1.0,
+     "itc": 1.0,
+     "cash": 1.0,
+     "by_source": {
+      "invoice": 1.0,
+      "bank_statement": 1.0,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.0,
+     "account": 0.0,
+     "itc": 0.9,
+     "cash": 0.8125,
+     "by_source": {
+      "bank_statement": 0.0,
+      "invoice": 0.0,
+      "cash_voucher": 0.0,
+      "debit_note": 0.0,
+      "credit_note": 0.0
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.7419354838709677,
+     "account": 0.7419354838709677,
+     "itc": 0.9629629629629629,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 0.6901408450704225,
+      "cash_voucher": 0.8333333333333334,
+      "invoice": 0.8
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      38,
+      38
+     ],
+     "bank_capital": [
+      1,
+      1
+     ],
+     "bank_salary": [
+      16,
+      16
+     ],
+     "purchase_expense": [
+      24,
+      24
+     ],
+     "bank_supplier_payment": [
+      50,
+      50
+     ],
+     "bank_electricity": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      17,
+      17
+     ],
+     "bank_customer_receipt": [
+      31,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      10,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      4,
+      4
+     ],
+     "bank_drawings": [
+      10,
+      10
+     ],
+     "bank_loan_received": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      19,
+      19
+     ],
+     "bank_loan_interest": [
+      7,
+      7
+     ],
+     "bank_loan_repayment": [
+      7,
+      7
+     ],
+     "cash_expense": [
+      18,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      7,
+      7
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      8,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      1,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      7,
+      14
+     ],
+     "cash_expense": [
+      15,
+      18
+     ],
+     "purchase_goods": [
+      9,
+      9
+     ],
+     "bank_loan_repayment": [
+      3,
+      3
+     ],
+     "bank_charges": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense": [
+      9,
+      14
+     ],
+     "sales_invoice_credit": [
+      8,
+      8
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      3,
+      3
+     ],
+     "bank_salary": [
+      6,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      3,
+      3
+     ],
+     "bank_cash_deposit": [
+      3,
+      3
+     ],
+     "bank_gst_on_charges": [
+      3,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      8,
+      12
+     ],
+     "bank_capital": [
+      3,
+      3
+     ],
+     "bank_gst_payment": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      2,
+      2
+     ],
+     "bank_insurance": [
+      1,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      3
+     ]
+    },
+    "dev": {}
+   }
+  },
+  {
+   "key": "llm_rules__qwen25_7b",
+   "name": "Qwen 2.5 7B \u00b7 with past examples + ICAI rule book",
+   "family": "AI model (Kaggle GPU)",
+   "learns_from": "5 similar past entries + ICAI rule book",
+   "variant": "rules",
+   "model": "qwen2.5:7b",
+   "covers": "exam+hard",
+   "sec_per_doc": 2.356137440758294,
+   "invalid": 9,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.9966442953020134,
+     "account": 1.0,
+     "itc": 1.0,
+     "cash": 0.98,
+     "by_source": {
+      "invoice": 0.9891304347826086,
+      "bank_statement": 1.0,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.0,
+     "account": 0.0,
+     "itc": 0.9,
+     "cash": 0.8125,
+     "by_source": {
+      "bank_statement": 0.0,
+      "invoice": 0.0,
+      "cash_voucher": 0.0,
+      "debit_note": 0.0,
+      "credit_note": 0.0
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.7258064516129032,
+     "account": 0.7258064516129032,
+     "itc": 0.9629629629629629,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 0.6619718309859155,
+      "cash_voucher": 0.8333333333333334,
+      "invoice": 0.8
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      37,
+      38
+     ],
+     "bank_capital": [
+      1,
+      1
+     ],
+     "bank_salary": [
+      16,
+      16
+     ],
+     "purchase_expense": [
+      24,
+      24
+     ],
+     "bank_supplier_payment": [
+      50,
+      50
+     ],
+     "bank_electricity": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      17,
+      17
+     ],
+     "bank_customer_receipt": [
+      31,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      10,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      4,
+      4
+     ],
+     "bank_drawings": [
+      10,
+      10
+     ],
+     "bank_loan_received": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      19,
+      19
+     ],
+     "bank_loan_interest": [
+      7,
+      7
+     ],
+     "bank_loan_repayment": [
+      7,
+      7
+     ],
+     "cash_expense": [
+      18,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      7,
+      7
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      8,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      1,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      7,
+      14
+     ],
+     "cash_expense": [
+      15,
+      18
+     ],
+     "purchase_goods": [
+      9,
+      9
+     ],
+     "bank_loan_repayment": [
+      3,
+      3
+     ],
+     "bank_charges": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense": [
+      9,
+      14
+     ],
+     "sales_invoice_credit": [
+      8,
+      8
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      3,
+      3
+     ],
+     "bank_salary": [
+      6,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      3,
+      3
+     ],
+     "bank_cash_deposit": [
+      3,
+      3
+     ],
+     "bank_gst_on_charges": [
+      3,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      7,
+      12
+     ],
+     "bank_capital": [
+      3,
+      3
+     ],
+     "bank_gst_payment": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      2,
+      2
+     ],
+     "bank_insurance": [
+      0,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      3
+     ]
+    },
+    "dev": {}
+   }
+  },
+  {
+   "key": "llm_fewshot__llama31_8b",
+   "name": "Llama 3.1 8B \u00b7 with 5 past examples",
+   "family": "AI model (Kaggle GPU)",
+   "learns_from": "5 similar past entries",
+   "variant": "fewshot",
+   "model": "llama3.1:8b",
+   "covers": "exam+hard",
+   "sec_per_doc": 1.5946208530805686,
+   "invalid": 4,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.9865771812080537,
+     "account": 1.0,
+     "itc": 1.0,
+     "cash": 0.92,
+     "by_source": {
+      "invoice": 0.9565217391304348,
+      "bank_statement": 1.0,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.0,
+     "account": 0.0,
+     "itc": 0.9,
+     "cash": 0.8125,
+     "by_source": {
+      "bank_statement": 0.0,
+      "invoice": 0.0,
+      "cash_voucher": 0.0,
+      "debit_note": 0.0,
+      "credit_note": 0.0
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.7661290322580645,
+     "account": 0.7661290322580645,
+     "itc": 1.0,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 0.704225352112676,
+      "cash_voucher": 0.8333333333333334,
+      "invoice": 0.8571428571428571
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      34,
+      38
+     ],
+     "bank_capital": [
+      1,
+      1
+     ],
+     "bank_salary": [
+      16,
+      16
+     ],
+     "purchase_expense": [
+      24,
+      24
+     ],
+     "bank_supplier_payment": [
+      50,
+      50
+     ],
+     "bank_electricity": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      17,
+      17
+     ],
+     "bank_customer_receipt": [
+      31,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      10,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      4,
+      4
+     ],
+     "bank_drawings": [
+      10,
+      10
+     ],
+     "bank_loan_received": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      19,
+      19
+     ],
+     "bank_loan_interest": [
+      7,
+      7
+     ],
+     "bank_loan_repayment": [
+      7,
+      7
+     ],
+     "cash_expense": [
+      18,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      7,
+      7
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      8,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      1,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      7,
+      14
+     ],
+     "cash_expense": [
+      15,
+      18
+     ],
+     "purchase_goods": [
+      9,
+      9
+     ],
+     "bank_loan_repayment": [
+      3,
+      3
+     ],
+     "bank_charges": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense": [
+      11,
+      14
+     ],
+     "sales_invoice_credit": [
+      8,
+      8
+     ],
+     "bank_electricity": [
+      2,
+      3
+     ],
+     "bank_loan_interest": [
+      3,
+      3
+     ],
+     "bank_salary": [
+      6,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      3,
+      3
+     ],
+     "bank_cash_deposit": [
+      3,
+      3
+     ],
+     "bank_gst_on_charges": [
+      3,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      7,
+      12
+     ],
+     "bank_capital": [
+      3,
+      3
+     ],
+     "bank_gst_payment": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      2,
+      2
+     ],
+     "bank_insurance": [
+      1,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      3
+     ]
+    },
+    "dev": {}
+   }
+  },
+  {
+   "key": "llm_rules__llama31_8b",
+   "name": "Llama 3.1 8B \u00b7 with past examples + ICAI rule book",
+   "family": "AI model (Kaggle GPU)",
+   "learns_from": "5 similar past entries + ICAI rule book",
+   "variant": "rules",
+   "model": "llama3.1:8b",
+   "covers": "exam+hard",
+   "sec_per_doc": 2.1665165876777253,
+   "invalid": 6,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.9832214765100671,
+     "account": 1.0,
+     "itc": 1.0,
+     "cash": 0.9,
+     "by_source": {
+      "invoice": 0.9456521739130435,
+      "bank_statement": 1.0,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.0,
+     "account": 0.0,
+     "itc": 0.9,
+     "cash": 0.8125,
+     "by_source": {
+      "bank_statement": 0.0,
+      "invoice": 0.0,
+      "cash_voucher": 0.0,
+      "debit_note": 0.0,
+      "credit_note": 0.0
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.7096774193548387,
+     "account": 0.717741935483871,
+     "itc": 1.0,
+     "cash": 0.875,
+     "by_source": {
+      "bank_statement": 0.6619718309859155,
+      "cash_voucher": 0.7222222222222222,
+      "invoice": 0.8
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      33,
+      38
+     ],
+     "bank_capital": [
+      1,
+      1
+     ],
+     "bank_salary": [
+      16,
+      16
+     ],
+     "purchase_expense": [
+      24,
+      24
+     ],
+     "bank_supplier_payment": [
+      50,
+      50
+     ],
+     "bank_electricity": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      17,
+      17
+     ],
+     "bank_customer_receipt": [
+      31,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      10,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      4,
+      4
+     ],
+     "bank_drawings": [
+      10,
+      10
+     ],
+     "bank_loan_received": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      19,
+      19
+     ],
+     "bank_loan_interest": [
+      7,
+      7
+     ],
+     "bank_loan_repayment": [
+      7,
+      7
+     ],
+     "cash_expense": [
+      18,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      7,
+      7
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      8,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      1,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      6,
+      14
+     ],
+     "cash_expense": [
+      13,
+      18
+     ],
+     "purchase_goods": [
+      9,
+      9
+     ],
+     "bank_loan_repayment": [
+      3,
+      3
+     ],
+     "bank_charges": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense": [
+      10,
+      14
+     ],
+     "sales_invoice_credit": [
+      7,
+      8
+     ],
+     "bank_electricity": [
+      2,
+      3
+     ],
+     "bank_loan_interest": [
+      3,
+      3
+     ],
+     "bank_salary": [
+      6,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      3,
+      3
+     ],
+     "bank_cash_deposit": [
+      3,
+      3
+     ],
+     "bank_gst_on_charges": [
+      3,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      5,
+      12
+     ],
+     "bank_capital": [
+      3,
+      3
+     ],
+     "bank_gst_payment": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      2,
+      2
+     ],
+     "bank_insurance": [
+      1,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      3
+     ]
+    },
+    "dev": {}
+   }
+  },
+  {
+   "key": "rules",
+   "name": "Accountant's rules",
+   "family": "rules",
+   "learns_from": "none",
+   "variant": null,
+   "model": null,
+   "covers": "all",
+   "sec_per_doc": 5.0997947744066033e-05,
+   "invalid": 0,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.9832214765100671,
+     "account": 0.9832214765100671,
+     "itc": 1.0,
+     "cash": 1.0,
+     "by_source": {
+      "invoice": 1.0,
+      "bank_statement": 0.9726775956284153,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 1.0,
+     "account": 1.0,
+     "itc": 1.0,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 1.0,
+      "invoice": 1.0,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.3629032258064516,
+     "account": 0.3629032258064516,
+     "itc": 0.9259259259259259,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 0.28169014084507044,
+      "cash_voucher": 0.3333333333333333,
+      "invoice": 0.5428571428571428
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      38,
+      38
+     ],
+     "bank_capital": [
+      1,
+      1
+     ],
+     "bank_salary": [
+      16,
+      16
+     ],
+     "purchase_expense": [
+      24,
+      24
+     ],
+     "bank_supplier_payment": [
+      45,
+      50
+     ],
+     "bank_electricity": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      17,
+      17
+     ],
+     "bank_customer_receipt": [
+      31,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      10,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      4,
+      4
+     ],
+     "bank_drawings": [
+      10,
+      10
+     ],
+     "bank_loan_received": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      19,
+      19
+     ],
+     "bank_loan_interest": [
+      7,
+      7
+     ],
+     "bank_loan_repayment": [
+      7,
+      7
+     ],
+     "cash_expense": [
+      18,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      7,
+      7
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      8,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      1,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      7,
+      14
+     ],
+     "cash_expense": [
+      6,
+      18
+     ],
+     "purchase_goods": [
+      9,
+      9
+     ],
+     "bank_loan_repayment": [
+      0,
+      3
+     ],
+     "bank_charges": [
+      0,
+      3
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense": [
+      2,
+      14
+     ],
+     "sales_invoice_credit": [
+      8,
+      8
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      3
+     ],
+     "bank_salary": [
+      0,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      0,
+      3
+     ],
+     "bank_cash_deposit": [
+      0,
+      3
+     ],
+     "bank_gst_on_charges": [
+      3,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      4,
+      12
+     ],
+     "bank_capital": [
+      3,
+      3
+     ],
+     "bank_gst_payment": [
+      0,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_insurance": [
+      0,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      3
+     ]
+    },
+    "dev": {
+     "bank_salary": [
+      8,
+      8
+     ],
+     "purchase_expense": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      8,
+      8
+     ],
+     "sales_invoice_credit": [
+      12,
+      12
+     ],
+     "bank_charges": [
+      5,
+      5
+     ],
+     "purchase_expense_blocked_itc": [
+      2,
+      2
+     ],
+     "bank_supplier_payment": [
+      14,
+      14
+     ],
+     "bank_insurance": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      5,
+      5
+     ],
+     "bank_customer_receipt": [
+      14,
+      14
+     ],
+     "bank_electricity": [
+      3,
+      3
+     ],
+     "bank_loan_interest": [
+      4,
+      4
+     ],
+     "bank_loan_repayment": [
+      4,
+      4
+     ],
+     "cash_expense": [
+      6,
+      6
+     ],
+     "bank_drawings": [
+      2,
+      2
+     ],
+     "bank_cash_deposit": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      2,
+      2
+     ],
+     "bank_cash_withdrawal": [
+      2,
+      2
+     ],
+     "purchase_return": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      1,
+      1
+     ],
+     "bank_gst_payment": [
+      2,
+      2
+     ],
+     "sales_return": [
+      2,
+      2
+     ],
+     "purchase_fixed_asset": [
+      1,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "key": "tfidf_lr",
+   "name": "TF-IDF + logistic regression",
+   "family": "machine learning",
+   "learns_from": "last year's books (410 entries)",
+   "variant": null,
+   "model": null,
+   "covers": "all",
+   "sec_per_doc": 0.013011431156706721,
+   "invalid": 0,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.9362416107382551,
+     "account": 0.9530201342281879,
+     "itc": 1.0,
+     "cash": 0.9,
+     "by_source": {
+      "invoice": 0.9347826086956522,
+      "bank_statement": 0.9289617486338798,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.9035087719298246,
+     "account": 0.9210526315789473,
+     "itc": 1.0,
+     "cash": 0.875,
+     "by_source": {
+      "bank_statement": 0.8840579710144928,
+      "invoice": 0.9411764705882353,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 0.5
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.3629032258064516,
+     "account": 0.3629032258064516,
+     "itc": 0.9259259259259259,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 0.30985915492957744,
+      "cash_voucher": 0.3333333333333333,
+      "invoice": 0.4857142857142857
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      38,
+      38
+     ],
+     "bank_capital": [
+      1,
+      1
+     ],
+     "bank_salary": [
+      16,
+      16
+     ],
+     "purchase_expense": [
+      24,
+      24
+     ],
+     "bank_supplier_payment": [
+      45,
+      50
+     ],
+     "bank_electricity": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      17,
+      17
+     ],
+     "bank_customer_receipt": [
+      23,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      10,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      4,
+      4
+     ],
+     "bank_drawings": [
+      10,
+      10
+     ],
+     "bank_loan_received": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      19,
+      19
+     ],
+     "bank_loan_interest": [
+      7,
+      7
+     ],
+     "bank_loan_repayment": [
+      7,
+      7
+     ],
+     "cash_expense": [
+      18,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      7,
+      7
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      3,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      0,
+      14
+     ],
+     "cash_expense": [
+      6,
+      18
+     ],
+     "purchase_goods": [
+      9,
+      9
+     ],
+     "bank_loan_repayment": [
+      3,
+      3
+     ],
+     "bank_charges": [
+      0,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense": [
+      0,
+      14
+     ],
+     "sales_invoice_credit": [
+      8,
+      8
+     ],
+     "bank_electricity": [
+      2,
+      3
+     ],
+     "bank_loan_interest": [
+      3,
+      3
+     ],
+     "bank_salary": [
+      6,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      3,
+      3
+     ],
+     "bank_cash_deposit": [
+      3,
+      3
+     ],
+     "bank_gst_on_charges": [
+      0,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      0,
+      12
+     ],
+     "bank_capital": [
+      0,
+      3
+     ],
+     "bank_gst_payment": [
+      2,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_insurance": [
+      0,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      3
+     ]
+    },
+    "dev": {
+     "bank_salary": [
+      8,
+      8
+     ],
+     "purchase_expense": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      8,
+      8
+     ],
+     "sales_invoice_credit": [
+      12,
+      12
+     ],
+     "bank_charges": [
+      5,
+      5
+     ],
+     "purchase_expense_blocked_itc": [
+      2,
+      2
+     ],
+     "bank_supplier_payment": [
+      11,
+      14
+     ],
+     "bank_insurance": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      5,
+      5
+     ],
+     "bank_customer_receipt": [
+      9,
+      14
+     ],
+     "bank_electricity": [
+      3,
+      3
+     ],
+     "bank_loan_interest": [
+      4,
+      4
+     ],
+     "bank_loan_repayment": [
+      4,
+      4
+     ],
+     "cash_expense": [
+      6,
+      6
+     ],
+     "bank_drawings": [
+      2,
+      2
+     ],
+     "bank_cash_deposit": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      1,
+      2
+     ],
+     "bank_cash_withdrawal": [
+      2,
+      2
+     ],
+     "purchase_return": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      1,
+      1
+     ],
+     "bank_gst_payment": [
+      2,
+      2
+     ],
+     "sales_return": [
+      1,
+      2
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "key": "knn_e5_base",
+   "name": "Nearest past entry (E5 base)",
+   "family": "meaning search",
+   "learns_from": "last year's books (410 entries)",
+   "variant": null,
+   "model": null,
+   "covers": "all",
+   "sec_per_doc": 1.0048900154850806,
+   "invalid": 0,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.889261744966443,
+     "account": 0.9328859060402684,
+     "itc": 1.0,
+     "cash": 0.74,
+     "by_source": {
+      "invoice": 0.8804347826086957,
+      "bank_statement": 0.8907103825136612,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 0.5
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.8596491228070176,
+     "account": 0.8947368421052632,
+     "itc": 1.0,
+     "cash": 0.75,
+     "by_source": {
+      "bank_statement": 0.8260869565217391,
+      "invoice": 0.9117647058823529,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 0.5
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.4596774193548387,
+     "account": 0.4596774193548387,
+     "itc": 1.0,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 0.2676056338028169,
+      "cash_voucher": 0.6111111111111112,
+      "invoice": 0.7714285714285715
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      34,
+      38
+     ],
+     "bank_capital": [
+      1,
+      1
+     ],
+     "bank_salary": [
+      16,
+      16
+     ],
+     "purchase_expense": [
+      24,
+      24
+     ],
+     "bank_supplier_payment": [
+      43,
+      50
+     ],
+     "bank_electricity": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      17,
+      17
+     ],
+     "bank_customer_receipt": [
+      18,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      10,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      4,
+      4
+     ],
+     "bank_drawings": [
+      10,
+      10
+     ],
+     "bank_loan_received": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      19,
+      19
+     ],
+     "bank_loan_interest": [
+      7,
+      7
+     ],
+     "bank_loan_repayment": [
+      7,
+      7
+     ],
+     "cash_expense": [
+      18,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      7,
+      7
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      1,
+      8
+     ],
+     "sales_return": [
+      2,
+      4
+     ],
+     "purchase_fixed_asset": [
+      1,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      0,
+      14
+     ],
+     "cash_expense": [
+      11,
+      18
+     ],
+     "purchase_goods": [
+      7,
+      9
+     ],
+     "bank_loan_repayment": [
+      3,
+      3
+     ],
+     "bank_charges": [
+      0,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense": [
+      10,
+      14
+     ],
+     "sales_invoice_credit": [
+      8,
+      8
+     ],
+     "bank_electricity": [
+      3,
+      3
+     ],
+     "bank_loan_interest": [
+      1,
+      3
+     ],
+     "bank_salary": [
+      6,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      0,
+      3
+     ],
+     "bank_cash_deposit": [
+      3,
+      3
+     ],
+     "bank_gst_on_charges": [
+      0,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      0,
+      12
+     ],
+     "bank_capital": [
+      0,
+      3
+     ],
+     "bank_gst_payment": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      2,
+      2
+     ],
+     "bank_insurance": [
+      0,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      3
+     ]
+    },
+    "dev": {
+     "bank_salary": [
+      8,
+      8
+     ],
+     "purchase_expense": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      8,
+      8
+     ],
+     "sales_invoice_credit": [
+      11,
+      12
+     ],
+     "bank_charges": [
+      5,
+      5
+     ],
+     "purchase_expense_blocked_itc": [
+      2,
+      2
+     ],
+     "bank_supplier_payment": [
+      11,
+      14
+     ],
+     "bank_insurance": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      5,
+      5
+     ],
+     "bank_customer_receipt": [
+      5,
+      14
+     ],
+     "bank_electricity": [
+      3,
+      3
+     ],
+     "bank_loan_interest": [
+      4,
+      4
+     ],
+     "bank_loan_repayment": [
+      4,
+      4
+     ],
+     "cash_expense": [
+      6,
+      6
+     ],
+     "bank_drawings": [
+      2,
+      2
+     ],
+     "bank_cash_deposit": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      0,
+      2
+     ],
+     "bank_cash_withdrawal": [
+      2,
+      2
+     ],
+     "purchase_return": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      1,
+      1
+     ],
+     "bank_gst_payment": [
+      2,
+      2
+     ],
+     "sales_return": [
+      1,
+      2
+     ],
+     "purchase_fixed_asset": [
+      1,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "key": "knn_bge_small",
+   "name": "Nearest past entry (BGE small)",
+   "family": "meaning search",
+   "learns_from": "last year's books (410 entries)",
+   "variant": null,
+   "model": null,
+   "covers": "all",
+   "sec_per_doc": 0.3290333522387816,
+   "invalid": 0,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.8758389261744967,
+     "account": 0.9295302013422819,
+     "itc": 1.0,
+     "cash": 0.68,
+     "by_source": {
+      "invoice": 0.8152173913043478,
+      "bank_statement": 0.8961748633879781,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 0.75
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.8508771929824561,
+     "account": 0.9122807017543859,
+     "itc": 1.0,
+     "cash": 0.5625,
+     "by_source": {
+      "bank_statement": 0.855072463768116,
+      "invoice": 0.8529411764705882,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 0.0
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.4596774193548387,
+     "account": 0.47580645161290325,
+     "itc": 1.0,
+     "cash": 0.75,
+     "by_source": {
+      "bank_statement": 0.29577464788732394,
+      "cash_voucher": 0.6111111111111112,
+      "invoice": 0.7142857142857143
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      27,
+      38
+     ],
+     "bank_capital": [
+      1,
+      1
+     ],
+     "bank_salary": [
+      16,
+      16
+     ],
+     "purchase_expense": [
+      24,
+      24
+     ],
+     "bank_supplier_payment": [
+      45,
+      50
+     ],
+     "bank_electricity": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      15,
+      17
+     ],
+     "bank_customer_receipt": [
+      17,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      10,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      4,
+      4
+     ],
+     "bank_drawings": [
+      10,
+      10
+     ],
+     "bank_loan_received": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      19,
+      19
+     ],
+     "bank_loan_interest": [
+      7,
+      7
+     ],
+     "bank_loan_repayment": [
+      7,
+      7
+     ],
+     "cash_expense": [
+      18,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      7,
+      7
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      4,
+      8
+     ],
+     "sales_return": [
+      3,
+      4
+     ],
+     "purchase_fixed_asset": [
+      1,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      0,
+      14
+     ],
+     "cash_expense": [
+      11,
+      18
+     ],
+     "purchase_goods": [
+      5,
+      9
+     ],
+     "bank_loan_repayment": [
+      3,
+      3
+     ],
+     "bank_charges": [
+      0,
+      3
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense": [
+      12,
+      14
+     ],
+     "sales_invoice_credit": [
+      6,
+      8
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      3,
+      3
+     ],
+     "bank_salary": [
+      3,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      3,
+      3
+     ],
+     "bank_cash_deposit": [
+      3,
+      3
+     ],
+     "bank_gst_on_charges": [
+      0,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      0,
+      12
+     ],
+     "bank_capital": [
+      0,
+      3
+     ],
+     "bank_gst_payment": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      2,
+      2
+     ],
+     "bank_insurance": [
+      0,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      3
+     ]
+    },
+    "dev": {
+     "bank_salary": [
+      8,
+      8
+     ],
+     "purchase_expense": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      8,
+      8
+     ],
+     "sales_invoice_credit": [
+      9,
+      12
+     ],
+     "bank_charges": [
+      5,
+      5
+     ],
+     "purchase_expense_blocked_itc": [
+      2,
+      2
+     ],
+     "bank_supplier_payment": [
+      12,
+      14
+     ],
+     "bank_insurance": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      5,
+      5
+     ],
+     "bank_customer_receipt": [
+      6,
+      14
+     ],
+     "bank_electricity": [
+      3,
+      3
+     ],
+     "bank_loan_interest": [
+      4,
+      4
+     ],
+     "bank_loan_repayment": [
+      4,
+      4
+     ],
+     "cash_expense": [
+      6,
+      6
+     ],
+     "bank_drawings": [
+      2,
+      2
+     ],
+     "bank_cash_deposit": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      0,
+      2
+     ],
+     "bank_cash_withdrawal": [
+      2,
+      2
+     ],
+     "purchase_return": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      1,
+      1
+     ],
+     "bank_gst_payment": [
+      2,
+      2
+     ],
+     "sales_return": [
+      0,
+      2
+     ],
+     "purchase_fixed_asset": [
+      1,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "key": "llm_zero__qwen25_7b",
+   "name": "Qwen 2.5 7B \u00b7 zero-shot",
+   "family": "AI model (laptop)",
+   "learns_from": "nothing (chart of accounts only)",
+   "variant": "zero",
+   "model": "qwen2.5:7b",
+   "covers": "all",
+   "sec_per_doc": 11.71544776119403,
+   "invalid": 62,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.4966442953020134,
+     "account": 0.4966442953020134,
+     "itc": 0.8478260869565217,
+     "cash": 1.0,
+     "by_source": {
+      "invoice": 0.5869565217391305,
+      "bank_statement": 0.3879781420765027,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.43859649122807015,
+     "account": 0.45614035087719296,
+     "itc": 0.85,
+     "cash": 0.875,
+     "by_source": {
+      "bank_statement": 0.3333333333333333,
+      "invoice": 0.5,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 0.5
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.3467741935483871,
+     "account": 0.3467741935483871,
+     "itc": 0.8518518518518519,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 0.323943661971831,
+      "cash_voucher": 0.5555555555555556,
+      "invoice": 0.2857142857142857
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      38,
+      38
+     ],
+     "bank_capital": [
+      1,
+      1
+     ],
+     "bank_salary": [
+      0,
+      16
+     ],
+     "purchase_expense": [
+      8,
+      24
+     ],
+     "bank_supplier_payment": [
+      38,
+      50
+     ],
+     "bank_electricity": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      0,
+      17
+     ],
+     "bank_customer_receipt": [
+      13,
+      31
+     ],
+     "bank_cash_deposit": [
+      0,
+      8
+     ],
+     "bank_gst_payment": [
+      0,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      4
+     ],
+     "bank_drawings": [
+      8,
+      10
+     ],
+     "bank_loan_received": [
+      0,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      19
+     ],
+     "bank_loan_interest": [
+      0,
+      7
+     ],
+     "bank_loan_repayment": [
+      0,
+      7
+     ],
+     "cash_expense": [
+      18,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      2,
+      7
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      4
+     ],
+     "sales_invoice_cash": [
+      8,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      7,
+      14
+     ],
+     "cash_expense": [
+      10,
+      18
+     ],
+     "purchase_goods": [
+      0,
+      9
+     ],
+     "bank_loan_repayment": [
+      0,
+      3
+     ],
+     "bank_charges": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      3,
+      3
+     ],
+     "purchase_expense": [
+      2,
+      14
+     ],
+     "sales_invoice_credit": [
+      8,
+      8
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      3
+     ],
+     "bank_salary": [
+      3,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      0,
+      3
+     ],
+     "bank_cash_deposit": [
+      0,
+      3
+     ],
+     "bank_gst_on_charges": [
+      0,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      4,
+      12
+     ],
+     "bank_capital": [
+      3,
+      3
+     ],
+     "bank_gst_payment": [
+      0,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_insurance": [
+      0,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      3
+     ]
+    },
+    "dev": {
+     "bank_salary": [
+      0,
+      8
+     ],
+     "purchase_expense": [
+      4,
+      9
+     ],
+     "purchase_goods": [
+      0,
+      8
+     ],
+     "sales_invoice_credit": [
+      12,
+      12
+     ],
+     "bank_charges": [
+      1,
+      5
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_supplier_payment": [
+      12,
+      14
+     ],
+     "bank_insurance": [
+      0,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      5
+     ],
+     "bank_customer_receipt": [
+      6,
+      14
+     ],
+     "bank_electricity": [
+      3,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      4
+     ],
+     "bank_loan_repayment": [
+      0,
+      4
+     ],
+     "cash_expense": [
+      6,
+      6
+     ],
+     "bank_drawings": [
+      1,
+      2
+     ],
+     "bank_cash_deposit": [
+      0,
+      4
+     ],
+     "sales_invoice_cash": [
+      1,
+      2
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      2
+     ],
+     "purchase_return": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      1
+     ],
+     "bank_gst_payment": [
+      0,
+      2
+     ],
+     "sales_return": [
+      1,
+      2
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "key": "llm_zero__llama31_8b",
+   "name": "Llama 3.1 8B \u00b7 zero-shot",
+   "family": "AI model (laptop)",
+   "learns_from": "nothing (chart of accounts only)",
+   "variant": "zero",
+   "model": "llama3.1:8b",
+   "covers": "all",
+   "sec_per_doc": 11.247929104477613,
+   "invalid": 4,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.47651006711409394,
+     "account": 0.6040268456375839,
+     "itc": 0.9130434782608695,
+     "cash": 0.24,
+     "by_source": {
+      "invoice": 0.30434782608695654,
+      "bank_statement": 0.5628415300546448,
+      "cash_voucher": 0.3333333333333333,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.4298245614035088,
+     "account": 0.543859649122807,
+     "itc": 0.9,
+     "cash": 0.1875,
+     "by_source": {
+      "bank_statement": 0.43478260869565216,
+      "invoice": 0.29411764705882354,
+      "cash_voucher": 0.8333333333333334,
+      "debit_note": 1.0,
+      "credit_note": 0.5
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.3548387096774194,
+     "account": 0.43548387096774194,
+     "itc": 0.9259259259259259,
+     "cash": 0.0,
+     "by_source": {
+      "bank_statement": 0.39436619718309857,
+      "cash_voucher": 0.2777777777777778,
+      "invoice": 0.3142857142857143
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      0,
+      38
+     ],
+     "bank_capital": [
+      1,
+      1
+     ],
+     "bank_salary": [
+      0,
+      16
+     ],
+     "purchase_expense": [
+      3,
+      24
+     ],
+     "bank_supplier_payment": [
+      39,
+      50
+     ],
+     "bank_electricity": [
+      9,
+      9
+     ],
+     "purchase_goods": [
+      17,
+      17
+     ],
+     "bank_customer_receipt": [
+      15,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      10,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      4
+     ],
+     "bank_drawings": [
+      10,
+      10
+     ],
+     "bank_loan_received": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      19
+     ],
+     "bank_loan_interest": [
+      5,
+      7
+     ],
+     "bank_loan_repayment": [
+      0,
+      7
+     ],
+     "cash_expense": [
+      6,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      5,
+      7
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      4
+     ],
+     "sales_invoice_cash": [
+      8,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      6,
+      14
+     ],
+     "cash_expense": [
+      5,
+      18
+     ],
+     "purchase_goods": [
+      9,
+      9
+     ],
+     "bank_loan_repayment": [
+      3,
+      3
+     ],
+     "bank_charges": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense": [
+      2,
+      14
+     ],
+     "sales_invoice_credit": [
+      0,
+      8
+     ],
+     "bank_electricity": [
+      3,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      3
+     ],
+     "bank_salary": [
+      3,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      2,
+      3
+     ],
+     "bank_cash_deposit": [
+      0,
+      3
+     ],
+     "bank_gst_on_charges": [
+      0,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      2,
+      12
+     ],
+     "bank_capital": [
+      3,
+      3
+     ],
+     "bank_gst_payment": [
+      3,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_insurance": [
+      0,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      3
+     ]
+    },
+    "dev": {
+     "bank_salary": [
+      0,
+      8
+     ],
+     "purchase_expense": [
+      0,
+      9
+     ],
+     "purchase_goods": [
+      8,
+      8
+     ],
+     "sales_invoice_credit": [
+      0,
+      12
+     ],
+     "bank_charges": [
+      5,
+      5
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_supplier_payment": [
+      9,
+      14
+     ],
+     "bank_insurance": [
+      0,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      5
+     ],
+     "bank_customer_receipt": [
+      2,
+      14
+     ],
+     "bank_electricity": [
+      3,
+      3
+     ],
+     "bank_loan_interest": [
+      3,
+      4
+     ],
+     "bank_loan_repayment": [
+      0,
+      4
+     ],
+     "cash_expense": [
+      5,
+      6
+     ],
+     "bank_drawings": [
+      2,
+      2
+     ],
+     "bank_cash_deposit": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      2,
+      2
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      2
+     ],
+     "purchase_return": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      1
+     ],
+     "bank_gst_payment": [
+      2,
+      2
+     ],
+     "sales_return": [
+      1,
+      2
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "key": "llm_zero__qwen25_3b",
+   "name": "Qwen 2.5 3B \u00b7 zero-shot",
+   "family": "AI model (laptop)",
+   "learns_from": "nothing (chart of accounts only)",
+   "variant": "zero",
+   "model": "qwen2.5:3b",
+   "covers": "all",
+   "sec_per_doc": 6.470354477611941,
+   "invalid": 12,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.3221476510067114,
+     "account": 0.348993288590604,
+     "itc": 0.9130434782608695,
+     "cash": 0.84,
+     "by_source": {
+      "invoice": 0.5978260869565217,
+      "bank_statement": 0.12568306010928962,
+      "cash_voucher": 0.7222222222222222,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.2807017543859649,
+     "account": 0.30701754385964913,
+     "itc": 0.9,
+     "cash": 0.8125,
+     "by_source": {
+      "bank_statement": 0.08695652173913043,
+      "invoice": 0.5882352941176471,
+      "cash_voucher": 0.3333333333333333,
+      "debit_note": 1.0,
+      "credit_note": 0.5
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.28225806451612906,
+     "account": 0.28225806451612906,
+     "itc": 0.9259259259259259,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 0.16901408450704225,
+      "cash_voucher": 0.3333333333333333,
+      "invoice": 0.4857142857142857
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      38,
+      38
+     ],
+     "bank_capital": [
+      0,
+      1
+     ],
+     "bank_salary": [
+      0,
+      16
+     ],
+     "purchase_expense": [
+      0,
+      24
+     ],
+     "bank_supplier_payment": [
+      0,
+      50
+     ],
+     "bank_electricity": [
+      0,
+      9
+     ],
+     "purchase_goods": [
+      17,
+      17
+     ],
+     "bank_customer_receipt": [
+      1,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      10,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      3,
+      4
+     ],
+     "bank_drawings": [
+      0,
+      10
+     ],
+     "bank_loan_received": [
+      1,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      19
+     ],
+     "bank_loan_interest": [
+      0,
+      7
+     ],
+     "bank_loan_repayment": [
+      0,
+      7
+     ],
+     "cash_expense": [
+      13,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      0,
+      7
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      4
+     ],
+     "sales_invoice_cash": [
+      0,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      0,
+      14
+     ],
+     "cash_expense": [
+      6,
+      18
+     ],
+     "purchase_goods": [
+      9,
+      9
+     ],
+     "bank_loan_repayment": [
+      0,
+      3
+     ],
+     "bank_charges": [
+      0,
+      3
+     ],
+     "bank_interest_received": [
+      2,
+      3
+     ],
+     "purchase_expense": [
+      0,
+      14
+     ],
+     "sales_invoice_credit": [
+      8,
+      8
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      3
+     ],
+     "bank_salary": [
+      0,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      0,
+      3
+     ],
+     "bank_cash_deposit": [
+      3,
+      3
+     ],
+     "bank_gst_on_charges": [
+      0,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      0,
+      12
+     ],
+     "bank_capital": [
+      3,
+      3
+     ],
+     "bank_gst_payment": [
+      1,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_insurance": [
+      0,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      3,
+      3
+     ]
+    },
+    "dev": {
+     "bank_salary": [
+      0,
+      8
+     ],
+     "purchase_expense": [
+      0,
+      9
+     ],
+     "purchase_goods": [
+      8,
+      8
+     ],
+     "sales_invoice_credit": [
+      12,
+      12
+     ],
+     "bank_charges": [
+      0,
+      5
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_supplier_payment": [
+      0,
+      14
+     ],
+     "bank_insurance": [
+      0,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      5
+     ],
+     "bank_customer_receipt": [
+      0,
+      14
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      4
+     ],
+     "bank_loan_repayment": [
+      0,
+      4
+     ],
+     "cash_expense": [
+      2,
+      6
+     ],
+     "bank_drawings": [
+      0,
+      2
+     ],
+     "bank_cash_deposit": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      0,
+      2
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      2
+     ],
+     "purchase_return": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      1
+     ],
+     "bank_gst_payment": [
+      2,
+      2
+     ],
+     "sales_return": [
+      1,
+      2
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "key": "llm_zero__phi35",
+   "name": "Phi 3.5 (3.8B) \u00b7 zero-shot",
+   "family": "AI model (laptop)",
+   "learns_from": "nothing (chart of accounts only)",
+   "variant": "zero",
+   "model": "phi3.5",
+   "covers": "all",
+   "sec_per_doc": 9.610167910447762,
+   "invalid": 5,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.31543624161073824,
+     "account": 0.3389261744966443,
+     "itc": 0.717391304347826,
+     "cash": 0.86,
+     "by_source": {
+      "invoice": 0.7282608695652174,
+      "bank_statement": 0.06557377049180328,
+      "cash_voucher": 0.5555555555555556,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.37719298245614036,
+     "account": 0.39473684210526316,
+     "itc": 0.8,
+     "cash": 0.875,
+     "by_source": {
+      "bank_statement": 0.08695652173913043,
+      "invoice": 0.7941176470588235,
+      "cash_voucher": 1.0,
+      "debit_note": 1.0,
+      "credit_note": 0.5
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.22580645161290322,
+     "account": 0.23387096774193547,
+     "itc": 0.7777777777777778,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 0.08450704225352113,
+      "cash_voucher": 0.3333333333333333,
+      "invoice": 0.45714285714285713
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      38,
+      38
+     ],
+     "bank_capital": [
+      0,
+      1
+     ],
+     "bank_salary": [
+      0,
+      16
+     ],
+     "purchase_expense": [
+      8,
+      24
+     ],
+     "bank_supplier_payment": [
+      0,
+      50
+     ],
+     "bank_electricity": [
+      0,
+      9
+     ],
+     "purchase_goods": [
+      16,
+      17
+     ],
+     "bank_customer_receipt": [
+      0,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      0,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      4,
+      4
+     ],
+     "bank_drawings": [
+      0,
+      10
+     ],
+     "bank_loan_received": [
+      0,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      19
+     ],
+     "bank_loan_interest": [
+      0,
+      7
+     ],
+     "bank_loan_repayment": [
+      0,
+      7
+     ],
+     "cash_expense": [
+      10,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      0,
+      7
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      1,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      0,
+      14
+     ],
+     "cash_expense": [
+      6,
+      18
+     ],
+     "purchase_goods": [
+      6,
+      9
+     ],
+     "bank_loan_repayment": [
+      0,
+      3
+     ],
+     "bank_charges": [
+      0,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense": [
+      2,
+      14
+     ],
+     "sales_invoice_credit": [
+      8,
+      8
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      3
+     ],
+     "bank_salary": [
+      0,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      0,
+      3
+     ],
+     "bank_cash_deposit": [
+      3,
+      3
+     ],
+     "bank_gst_on_charges": [
+      0,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      0,
+      12
+     ],
+     "bank_capital": [
+      0,
+      3
+     ],
+     "bank_gst_payment": [
+      0,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_insurance": [
+      0,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      3,
+      3
+     ]
+    },
+    "dev": {
+     "bank_salary": [
+      0,
+      8
+     ],
+     "purchase_expense": [
+      4,
+      9
+     ],
+     "purchase_goods": [
+      8,
+      8
+     ],
+     "sales_invoice_credit": [
+      12,
+      12
+     ],
+     "bank_charges": [
+      0,
+      5
+     ],
+     "purchase_expense_blocked_itc": [
+      2,
+      2
+     ],
+     "bank_supplier_payment": [
+      0,
+      14
+     ],
+     "bank_insurance": [
+      0,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      5
+     ],
+     "bank_customer_receipt": [
+      0,
+      14
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      4
+     ],
+     "bank_loan_repayment": [
+      0,
+      4
+     ],
+     "cash_expense": [
+      6,
+      6
+     ],
+     "bank_drawings": [
+      0,
+      2
+     ],
+     "bank_cash_deposit": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      1,
+      2
+     ],
+     "bank_cash_withdrawal": [
+      2,
+      2
+     ],
+     "purchase_return": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      1
+     ],
+     "bank_gst_payment": [
+      0,
+      2
+     ],
+     "sales_return": [
+      1,
+      2
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "key": "llm_zero__gemma2_2b",
+   "name": "Gemma 2 2B \u00b7 zero-shot",
+   "family": "AI model (laptop)",
+   "learns_from": "nothing (chart of accounts only)",
+   "variant": "zero",
+   "model": "gemma2:2b",
+   "covers": "all",
+   "sec_per_doc": 11.431231343283583,
+   "invalid": 43,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.23825503355704697,
+     "account": 0.2651006711409396,
+     "itc": 0.9130434782608695,
+     "cash": 0.84,
+     "by_source": {
+      "invoice": 0.5869565217391305,
+      "bank_statement": 0.06557377049180328,
+      "cash_voucher": 0.0,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.2543859649122807,
+     "account": 0.2807017543859649,
+     "itc": 0.9,
+     "cash": 0.8125,
+     "by_source": {
+      "bank_statement": 0.08695652173913043,
+      "invoice": 0.5588235294117647,
+      "cash_voucher": 0.0,
+      "debit_note": 1.0,
+      "credit_note": 0.5
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.18548387096774194,
+     "account": 0.18548387096774194,
+     "itc": 0.9259259259259259,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 0.08450704225352113,
+      "cash_voucher": 0.0,
+      "invoice": 0.4857142857142857
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      38,
+      38
+     ],
+     "bank_capital": [
+      0,
+      1
+     ],
+     "bank_salary": [
+      0,
+      16
+     ],
+     "purchase_expense": [
+      0,
+      24
+     ],
+     "bank_supplier_payment": [
+      0,
+      50
+     ],
+     "bank_electricity": [
+      0,
+      9
+     ],
+     "purchase_goods": [
+      16,
+      17
+     ],
+     "bank_customer_receipt": [
+      0,
+      31
+     ],
+     "bank_cash_deposit": [
+      8,
+      8
+     ],
+     "bank_gst_payment": [
+      0,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      4,
+      4
+     ],
+     "bank_drawings": [
+      0,
+      10
+     ],
+     "bank_loan_received": [
+      0,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      19
+     ],
+     "bank_loan_interest": [
+      0,
+      7
+     ],
+     "bank_loan_repayment": [
+      0,
+      7
+     ],
+     "cash_expense": [
+      0,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      0,
+      7
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      4
+     ],
+     "sales_invoice_cash": [
+      0,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      0,
+      14
+     ],
+     "cash_expense": [
+      0,
+      18
+     ],
+     "purchase_goods": [
+      9,
+      9
+     ],
+     "bank_loan_repayment": [
+      0,
+      3
+     ],
+     "bank_charges": [
+      0,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense": [
+      0,
+      14
+     ],
+     "sales_invoice_credit": [
+      8,
+      8
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      3
+     ],
+     "bank_salary": [
+      0,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      0,
+      3
+     ],
+     "bank_cash_deposit": [
+      3,
+      3
+     ],
+     "bank_gst_on_charges": [
+      0,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      0,
+      12
+     ],
+     "bank_capital": [
+      0,
+      3
+     ],
+     "bank_gst_payment": [
+      0,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_insurance": [
+      0,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      3,
+      3
+     ]
+    },
+    "dev": {
+     "bank_salary": [
+      0,
+      8
+     ],
+     "purchase_expense": [
+      0,
+      9
+     ],
+     "purchase_goods": [
+      7,
+      8
+     ],
+     "sales_invoice_credit": [
+      12,
+      12
+     ],
+     "bank_charges": [
+      0,
+      5
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_supplier_payment": [
+      0,
+      14
+     ],
+     "bank_insurance": [
+      0,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      5
+     ],
+     "bank_customer_receipt": [
+      0,
+      14
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      4
+     ],
+     "bank_loan_repayment": [
+      0,
+      4
+     ],
+     "cash_expense": [
+      0,
+      6
+     ],
+     "bank_drawings": [
+      0,
+      2
+     ],
+     "bank_cash_deposit": [
+      4,
+      4
+     ],
+     "sales_invoice_cash": [
+      0,
+      2
+     ],
+     "bank_cash_withdrawal": [
+      2,
+      2
+     ],
+     "purchase_return": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      1
+     ],
+     "bank_gst_payment": [
+      0,
+      2
+     ],
+     "sales_return": [
+      1,
+      2
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "key": "llm_zero__llama32_3b",
+   "name": "Llama 3.2 3B \u00b7 zero-shot",
+   "family": "AI model (laptop)",
+   "learns_from": "nothing (chart of accounts only)",
+   "variant": "zero",
+   "model": "llama3.2:3b",
+   "covers": "all",
+   "sec_per_doc": 4.329421641791045,
+   "invalid": 145,
+   "summ": {
+    "test": {
+     "n": 298,
+     "entry": 0.12080536912751678,
+     "account": 0.14093959731543623,
+     "itc": 0.8478260869565217,
+     "cash": 0.88,
+     "by_source": {
+      "invoice": 0.33695652173913043,
+      "bank_statement": 0.0,
+      "cash_voucher": 0.0,
+      "debit_note": 1.0,
+      "credit_note": 1.0
+     }
+    },
+    "dev": {
+     "n": 114,
+     "entry": 0.12280701754385964,
+     "account": 0.14912280701754385,
+     "itc": 0.85,
+     "cash": 0.8125,
+     "by_source": {
+      "bank_statement": 0.0,
+      "invoice": 0.29411764705882354,
+      "cash_voucher": 0.0,
+      "debit_note": 1.0,
+      "credit_note": 0.5
+     }
+    },
+    "hard": {
+     "n": 124,
+     "entry": 0.06451612903225806,
+     "account": 0.06451612903225806,
+     "itc": 0.8148148148148148,
+     "cash": 1.0,
+     "by_source": {
+      "bank_statement": 0.014084507042253521,
+      "cash_voucher": 0.0,
+      "invoice": 0.2
+     }
+    }
+   },
+   "by_cat": {
+    "test": {
+     "sales_invoice_credit": [
+      29,
+      38
+     ],
+     "bank_capital": [
+      0,
+      1
+     ],
+     "bank_salary": [
+      0,
+      16
+     ],
+     "purchase_expense": [
+      0,
+      24
+     ],
+     "bank_supplier_payment": [
+      0,
+      50
+     ],
+     "bank_electricity": [
+      0,
+      9
+     ],
+     "purchase_goods": [
+      0,
+      17
+     ],
+     "bank_customer_receipt": [
+      0,
+      31
+     ],
+     "bank_cash_deposit": [
+      0,
+      8
+     ],
+     "bank_gst_payment": [
+      0,
+      10
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      4
+     ],
+     "bank_drawings": [
+      0,
+      10
+     ],
+     "bank_loan_received": [
+      0,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      19
+     ],
+     "bank_loan_interest": [
+      0,
+      7
+     ],
+     "bank_loan_repayment": [
+      0,
+      7
+     ],
+     "cash_expense": [
+      0,
+      18
+     ],
+     "purchase_return": [
+      1,
+      1
+     ],
+     "bank_charges": [
+      0,
+      7
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      4
+     ],
+     "sales_invoice_cash": [
+      2,
+      8
+     ],
+     "sales_return": [
+      4,
+      4
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    },
+    "hard": {
+     "bank_supplier_payment": [
+      0,
+      14
+     ],
+     "cash_expense": [
+      0,
+      18
+     ],
+     "purchase_goods": [
+      0,
+      9
+     ],
+     "bank_loan_repayment": [
+      0,
+      3
+     ],
+     "bank_charges": [
+      0,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      3
+     ],
+     "purchase_expense": [
+      0,
+      14
+     ],
+     "sales_invoice_credit": [
+      7,
+      8
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      3
+     ],
+     "bank_salary": [
+      1,
+      6
+     ],
+     "bank_stationery": [
+      0,
+      3
+     ],
+     "bank_drawings": [
+      0,
+      3
+     ],
+     "bank_cash_deposit": [
+      0,
+      3
+     ],
+     "bank_gst_on_charges": [
+      0,
+      3
+     ],
+     "purchase_fixed_asset": [
+      0,
+      2
+     ],
+     "bank_customer_receipt": [
+      0,
+      12
+     ],
+     "bank_capital": [
+      0,
+      3
+     ],
+     "bank_gst_payment": [
+      0,
+      3
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_insurance": [
+      0,
+      3
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      3
+     ]
+    },
+    "dev": {
+     "bank_salary": [
+      0,
+      8
+     ],
+     "purchase_expense": [
+      0,
+      9
+     ],
+     "purchase_goods": [
+      0,
+      8
+     ],
+     "sales_invoice_credit": [
+      10,
+      12
+     ],
+     "bank_charges": [
+      0,
+      5
+     ],
+     "purchase_expense_blocked_itc": [
+      0,
+      2
+     ],
+     "bank_supplier_payment": [
+      0,
+      14
+     ],
+     "bank_insurance": [
+      0,
+      1
+     ],
+     "bank_gst_on_charges": [
+      0,
+      5
+     ],
+     "bank_customer_receipt": [
+      0,
+      14
+     ],
+     "bank_electricity": [
+      0,
+      3
+     ],
+     "bank_loan_interest": [
+      0,
+      4
+     ],
+     "bank_loan_repayment": [
+      0,
+      4
+     ],
+     "cash_expense": [
+      0,
+      6
+     ],
+     "bank_drawings": [
+      0,
+      2
+     ],
+     "bank_cash_deposit": [
+      0,
+      4
+     ],
+     "sales_invoice_cash": [
+      0,
+      2
+     ],
+     "bank_cash_withdrawal": [
+      0,
+      2
+     ],
+     "purchase_return": [
+      3,
+      3
+     ],
+     "bank_interest_received": [
+      0,
+      1
+     ],
+     "bank_gst_payment": [
+      0,
+      2
+     ],
+     "sales_return": [
+      1,
+      2
+     ],
+     "purchase_fixed_asset": [
+      0,
+      1
+     ]
+    }
+   }
+  }
+ ],
+ "tests": {
+  "test": [
+   {
+    "other": "llm_rules__qwen25_7b",
+    "both": 297,
+    "only_best": 1,
+    "only_other": 0,
+    "neither": 0,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "other": "llm_fewshot__llama31_8b",
+    "both": 294,
+    "only_best": 4,
+    "only_other": 0,
+    "neither": 0,
+    "p": 0.125,
+    "p_holm": 0.25
+   },
+   {
+    "other": "llm_rules__llama31_8b",
+    "both": 293,
+    "only_best": 5,
+    "only_other": 0,
+    "neither": 0,
+    "p": 0.0625,
+    "p_holm": 0.25
+   },
+   {
+    "other": "rules",
+    "both": 293,
+    "only_best": 5,
+    "only_other": 0,
+    "neither": 0,
+    "p": 0.0625,
+    "p_holm": 0.25
+   },
+   {
+    "other": "tfidf_lr",
+    "both": 279,
+    "only_best": 19,
+    "only_other": 0,
+    "neither": 0,
+    "p": 3.814697265625e-06,
+    "p_holm": 1.9073486328125e-05
+   },
+   {
+    "other": "knn_e5_base",
+    "both": 265,
+    "only_best": 33,
+    "only_other": 0,
+    "neither": 0,
+    "p": 2.3283064365386963e-10,
+    "p_holm": 1.3969838619232178e-09
+   },
+   {
+    "other": "knn_bge_small",
+    "both": 261,
+    "only_best": 37,
+    "only_other": 0,
+    "neither": 0,
+    "p": 1.4551915228366852e-11,
+    "p_holm": 1.0186340659856796e-10
+   },
+   {
+    "other": "llm_zero__qwen25_7b",
+    "both": 148,
+    "only_best": 150,
+    "only_other": 0,
+    "neither": 0,
+    "p": 1.401298464324817e-45,
+    "p_holm": 1.1210387714598537e-44
+   },
+   {
+    "other": "llm_zero__llama31_8b",
+    "both": 142,
+    "only_best": 156,
+    "only_other": 0,
+    "neither": 0,
+    "p": 2.1895288505075267e-47,
+    "p_holm": 1.970575965456774e-46
+   },
+   {
+    "other": "llm_zero__qwen25_3b",
+    "both": 96,
+    "only_best": 202,
+    "only_other": 0,
+    "neither": 0,
+    "p": 3.111507638930571e-61,
+    "p_holm": 3.111507638930571e-60
+   },
+   {
+    "other": "llm_zero__phi35",
+    "both": 94,
+    "only_best": 204,
+    "only_other": 0,
+    "neither": 0,
+    "p": 7.778769097326427e-62,
+    "p_holm": 8.55664600705907e-61
+   },
+   {
+    "other": "llm_zero__gemma2_2b",
+    "both": 71,
+    "only_best": 227,
+    "only_other": 0,
+    "neither": 0,
+    "p": 9.273015376718553e-69,
+    "p_holm": 1.1127618452062264e-67
+   },
+   {
+    "other": "llm_zero__llama32_3b",
+    "both": 36,
+    "only_best": 262,
+    "only_other": 0,
+    "neither": 0,
+    "p": 2.698802673467014e-79,
+    "p_holm": 3.508443475507118e-78
+   }
+  ],
+  "hard": [
+   {
+    "other": "llm_rules__qwen25_7b",
+    "both": 90,
+    "only_best": 2,
+    "only_other": 0,
+    "neither": 32,
+    "p": 0.5,
+    "p_holm": 1.0
+   },
+   {
+    "other": "llm_fewshot__llama31_8b",
+    "both": 88,
+    "only_best": 4,
+    "only_other": 7,
+    "neither": 25,
+    "p": 0.548828125,
+    "p_holm": 1.0
+   },
+   {
+    "other": "llm_rules__llama31_8b",
+    "both": 81,
+    "only_best": 11,
+    "only_other": 7,
+    "neither": 25,
+    "p": 0.480682373046875,
+    "p_holm": 1.0
+   },
+   {
+    "other": "rules",
+    "both": 41,
+    "only_best": 51,
+    "only_other": 4,
+    "neither": 28,
+    "p": 2.0474233419776056e-11,
+    "p_holm": 1.433196339384324e-10
+   },
+   {
+    "other": "tfidf_lr",
+    "both": 43,
+    "only_best": 49,
+    "only_other": 2,
+    "neither": 30,
+    "p": 1.1786127629420662e-12,
+    "p_holm": 1.0607514866478596e-11
+   },
+   {
+    "other": "knn_e5_base",
+    "both": 52,
+    "only_best": 40,
+    "only_other": 5,
+    "neither": 27,
+    "p": 7.878384167270269e-08,
+    "p_holm": 3.1513536669081077e-07
+   },
+   {
+    "other": "knn_bge_small",
+    "both": 54,
+    "only_best": 38,
+    "only_other": 3,
+    "neither": 29,
+    "p": 1.0479197953827679e-08,
+    "p_holm": 5.2395989769138396e-08
+   },
+   {
+    "other": "llm_zero__qwen25_7b",
+    "both": 40,
+    "only_best": 52,
+    "only_other": 3,
+    "neither": 29,
+    "p": 1.5418777365994174e-12,
+    "p_holm": 1.233502189279534e-11
+   },
+   {
+    "other": "llm_zero__llama31_8b",
+    "both": 38,
+    "only_best": 54,
+    "only_other": 6,
+    "neither": 26,
+    "p": 9.722961671898567e-11,
+    "p_holm": 5.83377700313914e-10
+   },
+   {
+    "other": "llm_zero__qwen25_3b",
+    "both": 32,
+    "only_best": 60,
+    "only_other": 3,
+    "neither": 29,
+    "p": 9.048317650695026e-15,
+    "p_holm": 9.048317650695026e-14
+   },
+   {
+    "other": "llm_zero__phi35",
+    "both": 25,
+    "only_best": 67,
+    "only_other": 3,
+    "neither": 29,
+    "p": 9.694461487914918e-17,
+    "p_holm": 1.066390763670641e-15
+   },
+   {
+    "other": "llm_zero__gemma2_2b",
+    "both": 20,
+    "only_best": 72,
+    "only_other": 3,
+    "neither": 29,
+    "p": 3.72567441849804e-18,
+    "p_holm": 4.470809302197648e-17
+   },
+   {
+    "other": "llm_zero__llama32_3b",
+    "both": 8,
+    "only_best": 84,
+    "only_other": 0,
+    "neither": 32,
+    "p": 1.0339757656912846e-25,
+    "p_holm": 1.34416849539867e-24
+   }
+  ]
+ },
+ "counts": {
+  "test": 298,
+  "hard": 124,
+  "dev": 114,
+  "history": 410
+ },
+ "ledgers": 77,
+ "categories": [
+  "bank_capital",
+  "bank_cash_deposit",
+  "bank_cash_withdrawal",
+  "bank_charges",
+  "bank_customer_receipt",
+  "bank_drawings",
+  "bank_electricity",
+  "bank_gst_on_charges",
+  "bank_gst_payment",
+  "bank_insurance",
+  "bank_interest_received",
+  "bank_loan_interest",
+  "bank_loan_received",
+  "bank_loan_repayment",
+  "bank_salary",
+  "bank_stationery",
+  "bank_supplier_payment",
+  "cash_expense",
+  "purchase_expense",
+  "purchase_expense_blocked_itc",
+  "purchase_fixed_asset",
+  "purchase_goods",
+  "purchase_return",
+  "sales_invoice_cash",
+  "sales_invoice_credit",
+  "sales_return"
+ ],
+ "confusions": {
+  "llm_fewshot__qwen25_7b": [
+   [
+    "Electricity Charges",
+    "Mahalakshmi Electric Stores",
+    3
+   ],
+   [
+    "Printing & Stationery",
+    "Interest on Loan",
+    2
+   ],
+   [
+    "Travelling Expenses",
+    "Carriage Outward",
+    2
+   ],
+   [
+    "Professional Fees",
+    "Legal Fees",
+    2
+   ],
+   [
+    "Cash",
+    "Drawings",
+    2
+   ],
+   [
+    "Advertisement",
+    "Repairs & Maintenance",
+    1
+   ],
+   [
+    "Volt Care Services",
+    "Vasavi Lighting House",
+    1
+   ],
+   [
+    "Colour Craft Signages",
+    "Comfort Furniture Mart",
+    1
+   ],
+   [
+    "Hegde & Kamath LLP",
+    "K S Rao & Associates",
+    1
+   ],
+   [
+    "Computers",
+    "Purchases  (Purchases of Stock-in-Trade)",
+    1
+   ],
+   [
+    "Coastal Builders & Developers",
+    "Nandi Krishna Enterprises",
+    1
+   ],
+   [
+    "Repairs & Maintenance",
+    "Other Expenses",
+    1
+   ]
+  ],
+  "llm_rules__qwen25_7b": [
+   [
+    "Travelling Expenses",
+    "Carriage Outward",
+    3
+   ],
+   [
+    "Advertisement",
+    "Purchases  (Purchases of Stock-in-Trade)",
+    2
+   ],
+   [
+    "Electricity Charges",
+    "Mahalakshmi Electric Stores",
+    2
+   ],
+   [
+    "Professional Fees",
+    "Legal Fees",
+    2
+   ],
+   [
+    "Insurance",
+    "Input CGST",
+    2
+   ],
+   [
+    "Cash",
+    "Drawings",
+    2
+   ],
+   [
+    "Volt Care Services",
+    "Vidya Care Services",
+    1
+   ],
+   [
+    "Colour Craft Signages",
+    "GST Cash Ledger",
+    1
+   ],
+   [
+    "Printing & Stationery",
+    "Cash",
+    1
+   ],
+   [
+    "Hegde & Kamath LLP",
+    "Professional Fees",
+    1
+   ],
+   [
+    "Computers",
+    "Purchases  (Purchases of Stock-in-Trade)",
+    1
+   ],
+   [
+    "Coastal Builders & Developers",
+    "M/s C B A Developers",
+    1
+   ]
+  ],
+  "llm_fewshot__llama31_8b": [
+   [
+    "Printing & Stationery",
+    "Bank Charges",
+    3
+   ],
+   [
+    "Cash",
+    "Bank Charges",
+    3
+   ],
+   [
+    "Advertisement",
+    "Purchases",
+    2
+   ],
+   [
+    "Travelling Expenses",
+    "Bank Charges",
+    2
+   ],
+   [
+    "Insurance",
+    "Salaries",
+    2
+   ],
+   [
+    "Volt Care Services",
+    "V C Services",
+    1
+   ],
+   [
+    "Electricity Charges",
+    "Round Off",
+    1
+   ],
+   [
+    "Colour Craft Signages",
+    "Salaries",
+    1
+   ],
+   [
+    "Deccan Cables & Conduits",
+    "Salaries",
+    1
+   ],
+   [
+    "Hegde & Kamath LLP",
+    "Salaries",
+    1
+   ],
+   [
+    "Computers",
+    "Purchases",
+    1
+   ],
+   [
+    "Coastal Builders & Developers",
+    "C B A Developers",
+    1
+   ]
+  ],
+  "llm_rules__llama31_8b": [
+   [
+    "Printing & Stationery",
+    "Cash",
+    3
+   ],
+   [
+    "Travelling Expenses",
+    "Drawings",
+    3
+   ],
+   [
+    "Cash",
+    "Bank Charges",
+    3
+   ],
+   [
+    "Advertisement",
+    "Purchases",
+    2
+   ],
+   [
+    "Sree Durga Constructions",
+    "Interest Income",
+    2
+   ],
+   [
+    "Repairs & Maintenance",
+    "Purchases",
+    2
+   ],
+   [
+    "Volt Care Services",
+    "V C Services",
+    1
+   ],
+   [
+    "Electricity Charges",
+    "Output CGST",
+    1
+   ],
+   [
+    "Colour Craft Signages",
+    "Salaries",
+    1
+   ],
+   [
+    "Deccan Cables & Conduits",
+    "Salaries",
+    1
+   ],
+   [
+    "Hegde & Kamath LLP",
+    "Drawings",
+    1
+   ],
+   [
+    "Shree Bhagya Estates",
+    "S B Estates",
+    1
+   ]
+  ],
+  "rules": [
+   [
+    "Printing & Stationery",
+    "Suspense",
+    6
+   ],
+   [
+    "Salaries",
+    "Suspense",
+    6
+   ],
+   [
+    "Carriage Outward",
+    "Suspense",
+    6
+   ],
+   [
+    "Cash",
+    "Suspense",
+    6
+   ],
+   [
+    "Mahalakshmi Electric Stores",
+    "Mahalakshmi Power Solutions",
+    5
+   ],
+   [
+    "Professional Fees",
+    "Purchases",
+    4
+   ],
+   [
+    "HDFC Term Loan",
+    "Suspense",
+    3
+   ],
+   [
+    "Bank Charges",
+    "Suspense",
+    3
+   ],
+   [
+    "Electricity Charges",
+    "Suspense",
+    3
+   ],
+   [
+    "Interest on Loan",
+    "Suspense",
+    3
+   ],
+   [
+    "Drawings",
+    "Suspense",
+    3
+   ],
+   [
+    "GST Cash Ledger",
+    "Suspense",
+    3
+   ]
+  ],
+  "tfidf_lr": [
+   [
+    "Repairs & Maintenance",
+    "Purchases",
+    4
+   ],
+   [
+    "Professional Fees",
+    "Purchases",
+    4
+   ],
+   [
+    "Kaveri Agencies",
+    "Royal Agencies",
+    3
+   ],
+   [
+    "Interest Income",
+    "Cash",
+    3
+   ],
+   [
+    "Carriage Outward",
+    "Travelling Expenses",
+    3
+   ],
+   [
+    "Postage & Courier",
+    "Travelling Expenses",
+    3
+   ],
+   [
+    "Input IGST",
+    "Input CGST",
+    3
+   ],
+   [
+    "Sree Durga Constructions",
+    "Cash",
+    3
+   ],
+   [
+    "Coastal Builders & Developers",
+    "Cash",
+    3
+   ],
+   [
+    "Travelling Expenses",
+    "Postage & Courier",
+    3
+   ],
+   [
+    "Bharat Agencies",
+    "Shree Agencies",
+    2
+   ],
+   [
+    "Ganesh Electric Stores",
+    "Cash",
+    2
+   ]
+  ],
+  "knn_e5_base": [
+   [
+    "Bank Charges",
+    "Om Electricals",
+    3
+   ],
+   [
+    "Drawings",
+    "Prakash Properties",
+    3
+   ],
+   [
+    "Postage & Courier",
+    "Carriage Outward",
+    3
+   ],
+   [
+    "Capital",
+    "Interest Income",
+    3
+   ],
+   [
+    "Travelling Expenses",
+    "Carriage Outward",
+    3
+   ],
+   [
+    "Kaveri Agencies",
+    "Prakash Properties",
+    2
+   ],
+   [
+    "Interest Income",
+    "HDFC Term Loan",
+    2
+   ],
+   [
+    "Advertisement",
+    "Rent",
+    2
+   ],
+   [
+    "Repairs & Maintenance",
+    "Rent",
+    2
+   ],
+   [
+    "Printing & Stationery",
+    "Electricity Charges",
+    2
+   ],
+   [
+    "Hegde & Kamath LLP",
+    "Royal Agencies",
+    2
+   ],
+   [
+    "Coastal Builders & Developers",
+    "Interest Income",
+    2
+   ]
+  ],
+  "knn_bge_small": [
+   [
+    "Purchases",
+    "Sales",
+    5
+   ],
+   [
+    "Bank Charges",
+    "Om Electricals",
+    3
+   ],
+   [
+    "Electricity Charges",
+    "Mahalakshmi Electric Stores",
+    3
+   ],
+   [
+    "Printing & Stationery",
+    "Interest on Loan",
+    3
+   ],
+   [
+    "Postage & Courier",
+    "Carriage Outward",
+    3
+   ],
+   [
+    "Capital",
+    "Interest Income",
+    3
+   ],
+   [
+    "Travelling Expenses",
+    "Carriage Outward",
+    3
+   ],
+   [
+    "Cash",
+    "Bank Charges",
+    3
+   ],
+   [
+    "Bharat Agencies",
+    "Classic Sales Corporation",
+    2
+   ],
+   [
+    "Salaries",
+    "Om Electricals",
+    2
+   ],
+   [
+    "Sree Durga Constructions",
+    "Interest Income",
+    2
+   ],
+   [
+    "Kaveri Electro Traders",
+    "Interest Income",
+    2
+   ]
+  ],
+  "llm_zero__qwen25_7b": [
+   [
+    "Purchases",
+    "Purchases  (Purchases of Stock-in-Trade)",
+    25
+   ],
+   [
+    "Cash",
+    "HDFC Bank Current A/c",
+    18
+   ],
+   [
+    "GST Cash Ledger",
+    "HDFC Bank Current A/c",
+    13
+   ],
+   [
+    "Salaries",
+    "Drawings",
+    12
+   ],
+   [
+    "HDFC Term Loan",
+    "HDFC Bank Current A/c",
+    11
+   ],
+   [
+    "Telephone & Internet",
+    "Purchases  (Purchases of Stock-in-Trade)",
+    9
+   ],
+   [
+    "Interest on Loan",
+    "Interest Income",
+    7
+   ],
+   [
+    "Repairs & Maintenance",
+    "Purchases  (Purchases of Stock-in-Trade)",
+    6
+   ],
+   [
+    "Input CGST",
+    "HDFC Bank Current A/c",
+    6
+   ],
+   [
+    "Bank Charges",
+    "HDFC Bank Current A/c",
+    5
+   ],
+   [
+    "Input SGST",
+    "GST Cash Ledger",
+    5
+   ],
+   [
+    "Drawings",
+    "HDFC Bank Current A/c",
+    5
+   ]
+  ],
+  "llm_zero__llama31_8b": [
+   [
+    "Salaries",
+    "Drawings",
+    18
+   ],
+   [
+    "Rent",
+    "Purchases",
+    8
+   ],
+   [
+    "Telephone & Internet",
+    "Purchases",
+    8
+   ],
+   [
+    "Carriage Outward",
+    "Electricity Charges",
+    8
+   ],
+   [
+    "Cash",
+    "Drawings",
+    7
+   ],
+   [
+    "Input CGST",
+    "GST Cash Ledger",
+    7
+   ],
+   [
+    "Input SGST",
+    "Output SGST",
+    7
+   ],
+   [
+    "HDFC Term Loan",
+    "Drawings",
+    7
+   ],
+   [
+    "Professional Fees",
+    "Purchases",
+    7
+   ],
+   [
+    "Repairs & Maintenance",
+    "Purchases",
+    6
+   ],
+   [
+    "Interest on Loan",
+    "HDFC Term Loan",
+    5
+   ],
+   [
+    "Advertisement",
+    "Purchases",
+    4
+   ]
+  ],
+  "llm_zero__qwen25_3b": [
+   [
+    "Salaries",
+    "HDFC Bank Current A/c",
+    17
+   ],
+   [
+    "Drawings",
+    "Cash",
+    11
+   ],
+   [
+    "Rent",
+    "Purchases",
+    10
+   ],
+   [
+    "Input CGST",
+    "GST Cash Ledger",
+    10
+   ],
+   [
+    "Bank Charges",
+    "HDFC Bank Current A/c",
+    10
+   ],
+   [
+    "Electricity Charges",
+    "HDFC Bank Current A/c",
+    9
+   ],
+   [
+    "Input SGST",
+    "GST Cash Ledger",
+    9
+   ],
+   [
+    "Telephone & Internet",
+    "Purchases",
+    9
+   ],
+   [
+    "Prakash Properties",
+    "Cash",
+    9
+   ],
+   [
+    "Skyline Broadband Pvt Ltd",
+    "Cash",
+    8
+   ],
+   [
+    "Interest on Loan",
+    "Cash",
+    6
+   ],
+   [
+    "Carriage Outward",
+    "Petty Cash",
+    6
+   ]
+  ],
+  "llm_zero__phi35": [
+   [
+    "Salaries",
+    "Cash",
+    22
+   ],
+   [
+    "GST Cash Ledger",
+    "Cash",
+    13
+   ],
+   [
+    "Drawings",
+    "Cash",
+    13
+   ],
+   [
+    "Electricity Charges",
+    "Cash",
+    12
+   ],
+   [
+    "HDFC Term Loan",
+    "Cash",
+    11
+   ],
+   [
+    "Carriage Outward",
+    "Travelling Expenses",
+    11
+   ],
+   [
+    "Prakash Properties",
+    "Cash",
+    10
+   ],
+   [
+    "Input CGST",
+    "Cash",
+    10
+   ],
+   [
+    "Interest on Loan",
+    "Cash",
+    10
+   ],
+   [
+    "Bank Charges",
+    "Cash",
+    10
+   ],
+   [
+    "Input SGST",
+    "Cash",
+    9
+   ],
+   [
+    "Telephone & Internet",
+    "Bank Charges",
+    9
+   ]
+  ],
+  "llm_zero__gemma2_2b": [
+   [
+    "Salaries",
+    "Cash",
+    22
+   ],
+   [
+    "GST Cash Ledger",
+    "Cash",
+    13
+   ],
+   [
+    "Drawings",
+    "Cash",
+    13
+   ],
+   [
+    "Electricity Charges",
+    "Cash",
+    12
+   ],
+   [
+    "Prakash Properties",
+    "Cash",
+    11
+   ],
+   [
+    "Input CGST",
+    "Cash",
+    10
+   ],
+   [
+    "HDFC Term Loan",
+    "Cash",
+    10
+   ],
+   [
+    "Bank Charges",
+    "Cash",
+    10
+   ],
+   [
+    "Telephone & Internet",
+    "Purchases",
+    9
+   ],
+   [
+    "Skyline Broadband Pvt Ltd",
+    "Cash",
+    9
+   ],
+   [
+    "Rent",
+    "Purchases",
+    8
+   ],
+   [
+    "Input SGST",
+    "Cash",
+    8
+   ]
+  ],
+  "llm_zero__llama32_3b": [
+   [
+    "Purchases",
+    "Purchases for goods bought for resale",
+    26
+   ],
+   [
+    "Salaries",
+    "HDFC Bank Current A/c",
+    19
+   ],
+   [
+    "Cash",
+    "HDFC Bank Current A/c",
+    18
+   ],
+   [
+    "GST Cash Ledger",
+    "HDFC Bank Current A/c",
+    13
+   ],
+   [
+    "Drawings",
+    "HDFC Bank Current A/c",
+    13
+   ],
+   [
+    "Electricity Charges",
+    "HDFC Bank Current A/c",
+    12
+   ],
+   [
+    "HDFC Term Loan",
+    "HDFC Bank Current A/c",
+    11
+   ],
+   [
+    "Telephone & Internet",
+    "Purchases for goods bought for resale",
+    11
+   ],
+   [
+    "Carriage Outward",
+    "Expense account",
+    11
+   ],
+   [
+    "Rent",
+    "Purchases for goods bought for resale",
+    10
+   ],
+   [
+    "Prakash Properties",
+    "HDFC Bank Current A/c",
+    10
+   ],
+   [
+    "Sales",
+    "Sales  (Revenue from Operations)",
+    10
+   ]
+  ]
+ }
+}

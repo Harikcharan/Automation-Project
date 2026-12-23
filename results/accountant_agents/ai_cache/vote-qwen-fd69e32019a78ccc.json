@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Travelling Expenses",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Electricity Charges",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Repairs & Maintenance",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Repairs & Maintenance",
+   "itc": true,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"account\": \"Travelling Expenses\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Electricity Charges\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Repairs & Maintenance\",\n    \"itc\": true,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Repairs & Maintenance\",\n    \"itc\": true,\n    \"cash\": null\n  }\n]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 24.7,
+ "tokens": 2999
+}

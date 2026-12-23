@@ -1,0 +1,17 @@
+﻿
+======================================================================
+ docling
+======================================================================
+
+[docling] parsing 92 invoices x 3 versions = 276 documents
+.\.venv\Scripts\python : 
+At line:1 char:354
++ ... HREADS='3'; .\.venv\Scripts\python -u scripts\parsing\run_all.py --on ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
+Loading weights:  26%|██▌       | 197/770 [00:00<00:00, 1945.00it/s]
+Loading weights:  51%|█████     | 392/770 [00:00<00:00, 1256.67it/s]
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 2016.36it/s]

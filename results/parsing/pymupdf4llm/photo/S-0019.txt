@@ -1,0 +1,8 @@
+# TAX INVOICE 
+
+GSTIN: 29FTRPR1424S22H 
+
+Bill To: invoice No: SLE/25-26/019 Ganesh Electric Stores Place ofSupply: Karnataka (29) GSTIN: 29YXXCT5310P1ZF\| ‘State: Karnataka (Code 29)\| S.No. Description HSNISAC\| Qty\| Unit Rate (Rs.) Amount (Rs.) 1 of Goods / ServicesCopper Wire 1.5 sq mm 90m\| 85444999 6 Coil 1,458.61 8,751.66\| Taxable Value\| 8,751.66 CGST @ 9%\| 787.65 SGST 787.65 Round Off\|@ 9% 0.04\| Total (Rs.) 10,327.00 Amount in words: Rupees Ten Thousand Three Hundred Twenty Seven Only 
+
+For Sri Lakshmi Electricals 
+

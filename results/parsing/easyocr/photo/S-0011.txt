@@ -1,0 +1,23 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+N:7 Industrial Area, Bengaluru; Karnalaka - 564012
+GSTIN: 29FTRPRi424S2ZH
+State: Karnataka (Code 291
+BIlI To: Involce No: SLE25-26,011
+Om Distributors Invoice Date: 30 ~2025
+No.29. Industrial Area, Hubballi ;, Karnataka May:
+567123 Place of Supply: Karnataka (29)
+GSTIN: 29LYWFIB2OIYIZA
+State: Karnataka (Code 29)
+S No Description ol Goods Services  HSN SAC Oty
+Unit Rate (As-) Amount (Rs )
+LED Bulb 9W 85395000 161 Nos 104.75 16,864.75
+Copper Wire 1 5 s4 mm 90m 85444999 Coll 1,387,.78 2,775 56
+Taxable Value 19,640.31
+CGST @ 9% 1,767.63
+SGST @ 9% 1,767.63
+Round Olf 0.43
+Total (Rs ) 23,176.00
+Amount in words: Rupees Twenty Three Thousand One Hundred Seventy Six Only
+For Sri Lakshmi Electricals
+Authorised Signatory

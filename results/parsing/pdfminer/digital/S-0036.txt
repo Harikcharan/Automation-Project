@@ -1,0 +1,100 @@
+TAX INVOICE
+
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+
+Bill To:
+Ganesh Electric Stores
+No. 40, Market Street, Mysuru, Karnataka - 562646
+GSTIN: 29YXXCT5310P1ZF
+State: Karnataka (Code 29)
+
+Invoice No: SLE/25-26/036
+Invoice Date: 15-Oct-2025
+Place of Supply: Karnataka (29)
+
+S.No
+
+Description of Goods / Services
+
+HSN/SAC
+
+Qty
+
+Unit
+
+Rate (Rs.)
+
+Amount (Rs.)
+
+1
+
+2
+
+3
+
+LED Bulb 9W
+
+Ceiling Fan 1200mm
+
+Modular Switch 6A
+
+85395000
+
+84145110
+
+85365090
+
+86
+
+19
+
+270
+
+Nos
+
+Nos
+
+Nos
+
+114.31
+
+2,598.96
+
+83.94
+
+Taxable Value
+
+CGST @ 9%
+
+SGST @ 9%
+
+Round Off
+
+Total (Rs.)
+
+Amount in words: Rupees Ninety Six Thousand Six Hundred Twelve Only
+
+9,830.66
+
+49,380.24
+
+22,663.80
+
+81,874.70
+
+7,368.72
+
+7,368.72
+
+-0.14
+
+96,612.00
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory
+
+

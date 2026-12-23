@@ -1,0 +1,33 @@
+TAXINVOICE
+Sri Lakshmi Electricals
+No.7,IndustrialArea,Bengaluru,Karnataka-564012
+GSTIN:29FTRPR1424S2ZH
+State:Karnataka(Code29)
+InvoiceNo:SLE/25-26/058
+Bill To: InvoiceDate:18-Mar-2026
+Royal Enterprises Place of Supply:Maharashtra(27)
+No.41,RingRoad,Nagpur,Maharashtra-419771
+GSTIN:27KPMF19064A3Z3
+State:Maharashtra(Code27)
+HSN/SAC Qty Unit Rate (Rs.) Amount(Rs.)
+S.No Description of Goods/Services
+85395000 157 Nos 102.76 16,133.32
+1 LEDBulb9W
+84145110 5 Nos 2,273.90 11,369.50
+2 CeilingFan1200mm
+85362010 33 Nos 244.73 8,076.09
+3 MCB32ASinglePole
+85366990 24 Nos 423.71 10,169.04
+4 ExtensionBoard4-Socket
+85365090 208 Nos 50.17 10,435.36
+5 ModularSwitch6A
+85131010 9 Nos 750.94 6,758.46
+6 Solar Lantern
+TaxableValue 62,941.77
+IGST@5% 337.92
+IGST @ 18% 10,113.00
+Round Off 0.31
+Total (Rs.) 73,393.00
+Amount inwords:RupeesSeventyThreeThousandThreeHundredNinetyThreeOnly
+ForSri Lakshmi Electricals
+AuthorisedSignatory

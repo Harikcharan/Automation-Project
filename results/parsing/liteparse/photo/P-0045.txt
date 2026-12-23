@@ -1,0 +1,22 @@
+
+--- Page 1 ---
+    Skyline      Broadband     Pvt          Ltd                                       INVOICE
+    No. 118, Market  Street, Hubball,                 561188
+    GSTIN                                                                         Invoice # SBP/399
+                                                                                  Invoice Date02/12/2025
+    Billed To                                                                     Place of  Supply Kamalaka(29)
+    Sri  Lakshmi     Electricals                      = 564012                    ‘Supplier State Karnataka (29)
+             Industrial Area,Bengaluru,     Kamataka
+    GSTIN:       (Code 29
+    State:   Kamataka                                                                 Total
+             tem                            HSN.        ay      Rate                  13405      13408      000  175751
+    1        Broadoand InternetCharges.     908422          1,489.41                                           1,489.41
+                                                                                  Sub Total   (Taxable)          134.05
+                                                                                  SGST                           134.05
+                                                                                                                   0.00
+                                                                                  1GST                              049
+                                                                                  Rounding
+                                                                                  Grand     Total (INR)        1,758.00
+
+             words:  Rupees  One    Thousand Sever!   Hundred     Fifty Eight Only
+Thank you        for your business.    This is acomputergenerated invoice.

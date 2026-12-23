@@ -1,0 +1,9 @@
+TAX INVOICE
+ri Lakshmi Electricals Sr Laatral Area, Bengalur, Karnataka 964012 GSTIN: 29FTAPRI424S22H State: Kamataka (Code 29) { Bin to: Invoice No: SLE/25-26/002 Sai Power Solutions Invoice Date: 13-Apr-2025 aaa Main Road, Mysuru, Kamataka - 560964 Plave of Supply: Karnataka (29) GSTIN: 29BAIFQ38991328 State: Kamataka (Code 29)
+1 Goods / Services rerT a ol el) ‘Amount (Rs.)
+MCB 32A Single Pole gsoez010 | 75 | __Nes 243,37 18,252.75
+Copper Wire 1.5 sq mm 90m | ssaaaone 20| Coil 4,479.11 29,582.20
+Taxable Value 47,834.95 CGST @ 9% 4,305.15 SGST @ 9% 4,305.15 Round Off -0.25 Total (Rs.) 56,445.00
+‘Amount in words: Rupees Fifty Six Thousand Four Hundred Forty Five Only
+For Sri Lakshmi Electricals
+‘Authorised Signatory

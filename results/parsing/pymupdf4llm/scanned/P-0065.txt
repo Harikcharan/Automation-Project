@@ -1,0 +1,16 @@
+|Digital World Syste<br>No. 190, Gandhi Nagar, Chenna<br>GSTIN 33LABCW2442R1ZQ|ms<br>i, Tamil Nad|u - 609|038||IN<br>Tax Invoice (Original|VOICE<br>for Recipient)|
+|---|---|---|---|---|---|---|
+|Billed To}<br>Sri Lakshmi Electricals<br>No. 7, Industrial Area, Bengaluru,<br>GSTIN: 29FTRPR1424S2ZH<br>State: Karnataka (Code 29)|Karnataka -|564012|\|||Invoice # DWS/696\|<br>Invoice Date 21/03/2026]<br>Place of Supply Karnataka (29)\|<br>Supplier State Tamil Nadu (33)||
+|#]<br>Item]<br>1<br>Laptop i5 16GB|HSN<br>84713010|aty <br>1|Rate<br>56,408.16|Taxable<br>56,408.16|GST%\| CGST<br>SGST<br>IGST<br>18%\|<br>0.00<br>0.00 10,153.47|Total<br>66,561.63|
+||||||Sub Total (Taxable)<br>CGST|56,408.16<br>0.00)|
+||||||SGST\||0.00\||
+||||||IGST|10,153.47\||
+||||||Rounding|0.37|
+||||||Grand Total (INR)|66,562.00,|
+
+
+
+In words: Rupees Sixty Six Thousand Five Hundred Sixty Two Only) 
+
+Thank you for your business. This is a computer-generated invoice. 
+

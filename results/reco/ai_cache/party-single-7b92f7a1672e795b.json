@@ -1,0 +1,28 @@
+{
+ "data": [
+  {
+   "refs": "RA/CN/014 for Rs. 2360.0",
+   "party": "Royal Agencies",
+   "reason": "note_missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the credit note issued by Royal Agencies in our books",
+   "entry": [
+    [
+     "Sales Returns",
+     2360.0,
+     0.0
+    ],
+    [
+     "Royal Agencies",
+     0.0,
+     2360.0
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"refs\": \"RA/CN/014 for Rs. 2360.0\",\n    \"party\": \"Royal Agencies\",\n    \"reason\": \"note_missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the credit note issued by Royal Agencies in our books\",\n    \"entry\": [\n      [\"Sales Returns\", 2360.0, 0.0],\n      [\"Royal Agencies\", 0.0, 2360.0]\n    ],\n    \"confidence\": 1.0\n  }\n]\n```",
+ "provider": "gemini",
+ "seconds": 1.6,
+ "tokens": 1621
+}

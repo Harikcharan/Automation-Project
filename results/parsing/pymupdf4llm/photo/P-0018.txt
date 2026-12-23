@@ -1,0 +1,18 @@
+INVOICE Tax Invoice (Original for Recipient) 
+
+|Prakash Properties<br>tT tG@mees 5 oeeeE-—”<br> <br>GSTIN 29PNYCG5147H2ZP||||INVOICE<br>Tax Invoice (Original for Recipient)|
+|---|---|---|---|---|
+|No. 159, Main Road, Bengaluru, Karnataka -566868<br>Billed To\|||||Invoice<br> <br>Invoice Date 01/07/2025]<br>|
+|<br>aw Laas EYEE<br>No. 7, Industrial Area, Bengaluru, Karnataka-564012\|<br>GSTIN: 29FTRPR1424S2ZH<br>State: Karnataka (Code 29)||||# PP/296<br> <br>Place<br>of Supply Karnataka (29)<br>Supplier State Karnataka (29)<br><br>|
+|<br>HSN\|<br>997212<br>|Qty\||<sup>Rate</sup><br>2500000|Taxable\|<br>25,000.00|GST%\|<br>18%<br>CGST\|<br>2,250.00<br>SGST\|<br>2,250.00\|<br>1GsT<br>0.00\|<br>Total,<br>29,500.00|
+|Sho Rent||,.|||
+|p||||25,000.00]<br>Sub Total (Taxable)<br>2,250.00<br>CGST|
+|||||2,250.00,<br>SGST\||
+|||||0.00<br>IGST|
+|||||0.00\|<br>Rounding<br>|
+|||||29,500.00<br>Grand Total (INR)|
+
+
+
+In words: Rupees Twenty Nine Thousand Five Hundred Only ‘Thank you for your business. This is a computer-generated invoice. 
+

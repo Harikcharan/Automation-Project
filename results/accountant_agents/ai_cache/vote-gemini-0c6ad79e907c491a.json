@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Rent",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Postage & Courier",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "HDFC Term Loan",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Sales",
+   "itc": null,
+   "cash": true
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"account\": \"Rent\",\n    \"itc\": true,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Postage & Courier\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"HDFC Term Loan\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Sales\",\n    \"itc\": null,\n    \"cash\": true\n  }\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 12.0,
+ "tokens": 3147
+}

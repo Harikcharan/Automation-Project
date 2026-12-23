@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Input SGST",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 2,
+   "account": "Telephone & Internet",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Salaries",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"account\": \"Input SGST\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Sales\",\n    \"itc\": null,\n    \"cash\": false\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Telephone & Internet\",\n    \"itc\": true,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Salaries\",\n    \"itc\": null,\n    \"cash\": null\n  }\n]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 12.4,
+ "tokens": 3034
+}

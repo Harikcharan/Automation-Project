@@ -1,0 +1,23 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S27H
+State: Karnataka (Code 29)
+Bill To:
+Classic Sales Corporation
+No. 54, Industrial Area, Hubballi, Karnataka - 561169 GSTIN: 290NGCO621613ZY
+State: Karnataka (Code 29)
+Description of Goods / Services
+Solar Lantern
+Modular Switch 6A
+Extension Board 4-Socket
+Copper Wire 1.5 sq mm 90m
+MCB 32A Single Pole
+LED Bulb 9w
+104.26 20,852.00
+CGST @ 2.5% SGST @ 2.5%
+99,849.36 48:
+CGST @ 9%
+Total (Rs.)
+‘Amount in words: Rupees One Lakh Seventeen Thousand Five Hundred Sixty Eight Only
+97 48.97
+8,810.14 [| .17568.00 |

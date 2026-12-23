@@ -1,0 +1,26 @@
+TAXINVOICE
+Royal Agencies
+No.49,NehruStreet,Kochi,Kerala-687350
+GSTIN:32KHGFC7260Z3ZW
+State:Kerala(Code32)
+Bill To: Invoice No:RA/201
+Sri Lakshmi Electricals Invoice Date:02-Jan-2026
+No.7,IndustrialArea,Bengaluru,Karnataka-564012 PlaceofSupply:Karnataka(29)
+GSTIN:29FTRPR1424S2ZH
+State:Karnataka(Code29)
+HSN/SAC Qty Unit Rate (Rs.) Amount(Rs.)
+S.No Description of Goods/Services
+85131010 5 Nos 438.74 2,193.70
+Solar Lantern
+94054900 42 Nos 202.22 8,493.24
+2 LEDTubeLight20W
+85366990 8 Nos 256.00 2,048.00
+3 Extension Board4-Socket
+TaxableValue 12,734.94
+IGST@5% 109.69
+IGST@18% 1,897.42
+RoundOff -0.05
+Total(Rs.) 14,742.00
+Amount in words:RupeesFourteen ThousandSeven HundredForty Two Only
+For Royal Agencies
+Authorised Signatory

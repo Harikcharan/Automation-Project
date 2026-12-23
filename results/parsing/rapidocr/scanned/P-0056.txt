@@ -1,0 +1,20 @@
+Kaveri Agencies
+No.207,RingRoad,Mangaluru,arnataka-563119
+GSTIN:29CLLFO0887V3Z6
+GST BILL
+BillNo:KA/246 Dated:2026-01-15
+M/sSriLakshmiElectricals,No.7,IndustrialArea,Bengaluru,Karnataka-564012
+PartyGSTIN:29FTRPR1424S2ZH State Code:29
+Particulars Qty Rate Amount (Rs)
+SolarLantern(HSN85131010) 25 Nos 540.93 13523.25
+Copper Wire 1.5 sq mm 90m (HSN 85444999) 38Coil 1207.12 45870.56
+Total 59393.81
+Add:CGST2.5% 338.08
+Add:SGST2.5% 338.08
+Add:CGST9% 4128.35
+Add:SGST9% 4128.35
+Less/Add:R/O 0.33
+Grand Total 68327.00
+RupeesSixtyEightThousandThreeHundredTwentySevenOnly
+Receiver'sSignature
+forKaveri Agencies

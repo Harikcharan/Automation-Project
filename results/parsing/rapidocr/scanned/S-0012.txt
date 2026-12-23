@@ -1,0 +1,20 @@
+TAXINVOICE
+Sri Lakshmi Electricals
+No.7,IndustrialArea,Bengaluru,Karnataka-564012
+GSTIN:29FTRPR1424S2ZH
+State:Karnataka(Code29)
+Bill To: InvoiceNo:SLE/25-26/012
+NationalPowerSolutions InvoiceDate:21-Jun-2025
+No.181,MainRoad,Mysuru,Karnataka-560750 Place of Supply:Karnataka(29)
+GSTIN:29FHCCH1654M2ZQ
+State:Karnataka(Code29)
+S.No Description of Goods/Services HSN/SAC Qty Unit Rate (Rs.) Amount(Rs.)
+MCB32ASinglePole 85362010 53 Nos 192.74 10,215.22
+TaxableValue 10,215.22
+CGST@9% 919.37
+SGST @ 9% 919.37
+Round Off 0.04
+Total(Rs.) 12,054.00
+Amountinwords:RupeesTwelveThousandFiftyFourOnly
+ForSri LakshmiElectricals
+AuthorisedSignatory

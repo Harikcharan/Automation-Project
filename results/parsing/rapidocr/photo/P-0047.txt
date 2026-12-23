@@ -1,0 +1,19 @@
+No.15,Nehru Street,Lucknow,UttarPradesh-221312 MahalakshmiElectricStores
+GSTIN:09BBWFM1964S1ZX
+GSTBILL
+Dated:2025-12-16
+Bill No:MES/752 M/sSriahmictricalso7ndustialAraBngaluruaatak62 State Code:29
+PartyGSTIN:29FTRPR1424S2ZH Amount(Rs)
+Qty Rate
+44.07 2379.78
+Particulars 54Nos 8592.26
+ModularSwitch6A(HSN85365090) 43Nos 199.82
+LEDTubeLight20W(HSN94054900) 1069.66 40647.08
+38Coil 51619.12
+CopperWire1.5sqmm90m(HSN85444999) Total
+Add:IGST18% 9291.44
+Less/Add:R/O 0.44
+GrandTotal 60911.00
+RupeesSixtyThousand Nine HundredElevenOnly
+forMahalakshmi ElectricStores
+Receiver'sSignature

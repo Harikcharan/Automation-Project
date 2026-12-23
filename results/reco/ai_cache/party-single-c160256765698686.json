@@ -1,0 +1,17 @@
+{
+ "data": [
+  {
+   "refs": "SLE/25-26/057 amount 123687.0 vs 123678.0",
+   "party": "Surya Enterprises",
+   "reason": "amount_error_theirs",
+   "who_corrects": "them",
+   "action": "Their statement shows bill SLE/25-26/057 as 123678.0 instead of our 123687.0 (transposition error of 9.0). They must correct their statement.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"refs\": \"SLE/25-26/057 amount 123687.0 vs 123678.0\",\n    \"party\": \"Surya Enterprises\",\n    \"reason\": \"amount_error_theirs\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Their statement shows bill SLE/25-26/057 as 123678.0 instead of our 123687.0 (transposition error of 9.0). They must correct their statement.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 1.7,
+ "tokens": 1898
+}

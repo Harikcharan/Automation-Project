@@ -1,0 +1,27 @@
+Bill No:VPH/417
+
+## Vision Print House
+
+No. 226, Main Road, Hubballi, Karnataka - 564002 GSTIN:29HLOPJ8666A3ZG
+
+## GSTBILL
+
+M/s Sri Lakshmi Electricals, No. 7, Industrial Area, Bengaluru, Karnataka - 564012 Party GSTIN:29FTRPR1424S2ZH
+
+Dated:2025-12-20
+
+State Code: 29
+
+Particulars
+
+| Printing of Pamphlets (HSN 998912)   | Qty - 1 Lot   | Rate Amount (Rs) - 8940.17   |   Rate Amount (Rs) - 8940.17 |
+|--------------------------------------|---------------|------------------------------|------------------------------|
+|                                      |               | Total                        |                      8940.17 |
+|                                      |               | Add: CGST 9%                 |                       804.62 |
+|                                      |               | Add: SGST 9%                 |                       804.62 |
+|                                      |               | Less/Add: R/O                |                        -0.41 |
+|                                      |               | Grand Total                  |                     10549.00 |
+
+Rupees Ten Thousand Five Hundred Forty Nine Only
+
+Receiver's Signature for Vision Print House

@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Royal Enterprises",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Electricity Charges",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Sales",
+   "itc": null,
+   "cash": true
+  },
+  {
+   "item": 3,
+   "account": "Ganesh Electric Stores",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\"item\": 0, \"account\": \"Royal Enterprises\", \"itc\": null, \"cash\": null},\n  {\"item\": 1, \"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null},\n  {\"item\": 2, \"account\": \"Sales\", \"itc\": null, \"cash\": true},\n  {\"item\": 3, \"account\": \"Ganesh Electric Stores\", \"itc\": null, \"cash\": null}\n]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 47.3,
+ "tokens": 3084
+}

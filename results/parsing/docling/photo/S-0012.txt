@@ -1,0 +1,36 @@
+## Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH State: Karnataka (Code 29)
+
+## Bill To:
+
+No. 181, Main Road, Mysuru, Karnataka - 560750
+
+## National Power Solutions
+
+GSTIN: 29FHCCH1654M2ZQ
+
+State: Karnataka (Code 29)
+
+## TAX INVOICE
+
+Invoice No: SLE/25-26/012
+
+Place of Supply: Karnataka (29)
+
+Invoice Date: 21-Jun-2025
+
+| S.No - 1                                                                      | Description of Goods / Services - MCB 32A Single Pole                         | Description of Goods / Services - HSN/SAC - 85362010                          | Description of Goods / Services                                               | Description of Goods / Services                                               | Description of Goods / Services - Qty Unit - Rate (Rs.)                       | Description of Goods / Services - Qty Unit - Amount (Rs.)                     |
+|-------------------------------------------------------------------------------|-------------------------------------------------------------------------------|-------------------------------------------------------------------------------|-------------------------------------------------------------------------------|-------------------------------------------------------------------------------|-------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
+|                                                                               |                                                                               |                                                                               | 53                                                                            | Nos                                                                           | 192.74                                                                        | 10,215.22                                                                     |
+|                                                                               |                                                                               |                                                                               | Taxable Value                                                                 | Taxable Value                                                                 | Taxable Value                                                                 | Taxable Value                                                                 |
+|                                                                               |                                                                               |                                                                               |                                                                               |                                                                               |                                                                               | 10,215.22                                                                     |
+|                                                                               |                                                                               |                                                                               | CGST @ 9%                                                                     | CGST @ 9%                                                                     | CGST @ 9%                                                                     | 919.37                                                                        |
+|                                                                               |                                                                               |                                                                               | SGST @ 9%                                                                     | SGST @ 9%                                                                     | SGST @ 9%                                                                     |                                                                               |
+|                                                                               |                                                                               |                                                                               | Round Off                                                                     | Round Off                                                                     | Round Off                                                                     | 919.37                                                                        |
+|                                                                               |                                                                               |                                                                               |                                                                               |                                                                               |                                                                               | 0.04                                                                          |
+| Total (Rs.) Amount in words: Rupees Twelve Thousand Fifty Four Only 12,054.00 | Total (Rs.) Amount in words: Rupees Twelve Thousand Fifty Four Only 12,054.00 | Total (Rs.) Amount in words: Rupees Twelve Thousand Fifty Four Only 12,054.00 | Total (Rs.) Amount in words: Rupees Twelve Thousand Fifty Four Only 12,054.00 | Total (Rs.) Amount in words: Rupees Twelve Thousand Fifty Four Only 12,054.00 | Total (Rs.) Amount in words: Rupees Twelve Thousand Fifty Four Only 12,054.00 | Total (Rs.) Amount in words: Rupees Twelve Thousand Fifty Four Only 12,054.00 |
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory

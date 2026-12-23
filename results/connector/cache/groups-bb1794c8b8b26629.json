@@ -1,0 +1,6 @@
+{
+ "raw": "[\n  {\"account\": \"Ceiling Fan 1200mm (HSN 84145110)\", \"group\": \"Inventories\"},\n  {\"account\": \"LED Tube Light 20W (HSN 94054900)\", \"group\": \"Inventories\"},\n  {\"account\": \"MCB 32A Single Pole (HSN 85362010)\", \"group\": \"Inventories\"},\n  {\"account\": \"Modular Switch 6A (HSN 85365090)\", \"group\": \"Inventories\"}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.0
+}

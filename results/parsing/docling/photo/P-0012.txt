@@ -1,0 +1,54 @@
+## Surya a Distributors
+
+No. 179, Nehru Street, Mangaluru, Karnataka - 567973 GSTIN 29EFBFX8883B3ZB GSTIN 29EFBFX8883B3ZB
+
+## Billed To Sri Lakshmi Electricals
+
+GSTIN: 29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+## INVOICE
+
+Tax Invoice (Original for Recipient)
+
+Invoice # SD/194
+
+Place of Supply Karnataka (29)
+
+Invoice Date 16/05/2025
+
+Supplier State Karnataka (29)
+
+| # 1 2 3   | Item LED Tube Light 20W Copper Wire 1.5 sq mm 90m LED Bulb 9W   | 94054900 HSN 85444999 85395000   | Qty 46 40 186   | Rate 168.59 1,211.03 78.40   | Taxable 7,755.14 48,441.20 14,582.40   | GST% 18% 18% 18%   | CGST 697.96 4,359.71 1,312.42   | SGST 697.96 4,359.71 1,312.42   | IGST 0.00 0.00 0.00   | Total 9,151.06 57,160.62 17.207.24   |
+|-----------|-----------------------------------------------------------------|----------------------------------|-----------------|------------------------------|----------------------------------------|--------------------|---------------------------------|---------------------------------|-----------------------|--------------------------------------|
+
+Sub Total (Taxable)
+
+CGST
+
+SGST
+
+IGST
+
+Rounding
+
+70,778.74
+
+6,370.09
+
+6,370.09
+
+0.00
+
+0.08
+
+Grand Total (INR)
+
+83,519.00
+
+In words: Rupees Eighty Three Thousand Five Hundred Nineteen Only
+
+Thank you for your business. This is a computer-generated invoice.

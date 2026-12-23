@@ -1,0 +1,48 @@
+## Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+State: Karnataka (Code 29)
+
+GSTIN: 29FTRPR1424S2ZH
+
+## Bill To:
+
+## Bharat Agencies
+
+No. 183, Industrial Area, Kolkata, West Bengal - 706537
+
+GSTIN:19QLNCD4061H1ZD
+
+State: West Bengal (Code 19)
+
+## TAX INVOICE
+
+Invoice No: SLE/25-26/004
+
+Place of Supply: West Bengal (19)
+
+Invoice Date: 20-Apr-2025
+
+|   S.No | Description of Goods / Services   | Description of Goods / Services   | Description of Goods / Services   | Description of Goods / Services   | Description of Goods / Services   | Description of Goods / Services   |
+|--------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
+|      1 | Modular Switch 6A                 | HSN/SAC                           | Qty                               | Unit                              | Rate (Rs.)                        | Amount (Rs.)                      |
+|      2 | LED Bulb 9W                       | 85365090                          | 121                               | Nos                               | 51.63                             | 6,247.23                          |
+|      3 | LED Tube Light 20W                | 85395000                          | 21                                | Nos                               | 93.57                             | 1,964.97                          |
+|      4 | Ceiling Fan 1200mm                | 94054900                          | 65                                | Nos                               | 281.13                            | 18,273.45                         |
+|      5 | Solar Lantern                     | 84145110                          | 25                                | Nos                               | 1,719.19                          | 42,979.75                         |
+|        |                                   | 85131010                          | 14                                | Nos                               | 860.15                            | 12,042.10                         |
+
+Amount in words: Rupees Ninety Four Thousand Six Hundred Thirteen Only
+
+| Taxable Value   |   81,507.50 |
+|-----------------|-------------|
+| IGST @ 5%       |             |
+| IGST @ 18%      |      602.11 |
+| Round Off       |   12,503.77 |
+|                 |       -0.38 |
+| Total (Rs.)     |   94,613.00 |
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory

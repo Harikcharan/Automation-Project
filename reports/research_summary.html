@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Research Summary — Agentic AI for Financial Statements</title>
+<style>
+@page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.2pt; line-height: 1.45; color: #1d2430; margin: 0; }
+h1 { font-size: 20pt; margin: 0 0 4px; color: #12324f; }
+h2 { font-size: 13.5pt; color: #12324f; border-bottom: 2px solid #12324f; padding-bottom: 3px; margin: 22px 0 8px; page-break-after: avoid; }
+h3 { font-size: 11pt; color: #2b4a6b; margin: 14px 0 5px; page-break-after: avoid; }
+p { margin: 5px 0; }
+ul, ol { margin: 4px 0 6px 18px; padding: 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: 9pt; page-break-inside: avoid; }
+th, td { border: 1px solid #c3ccd6; padding: 3px 6px; text-align: left; vertical-align: top; }
+th { background: #e6edf4; color: #12324f; }
+td.n, th.n { text-align: right; white-space: nowrap; }
+tr.win td { background: #eef7ee; font-weight: 600; }
+.sub { color: #55616f; font-size: 10.5pt; }
+.box { border: 1px solid #c3ccd6; background: #f6f8fb; padding: 7px 10px; margin: 8px 0; border-radius: 4px; page-break-inside: avoid; }
+.key { border-left: 4px solid #2f7a3b; background: #f1f8f2; padding: 6px 10px; margin: 8px 0; page-break-inside: avoid; }
+.warn { border-left: 4px solid #b5741a; background: #fbf5ec; padding: 6px 10px; margin: 8px 0; page-break-inside: avoid; }
+pre { font-family: Consolas, monospace; font-size: 8.3pt; background: #f6f8fb; border: 1px solid #c3ccd6; padding: 8px; line-height: 1.3; white-space: pre; page-break-inside: avoid; margin: 6px 0; }
+.small { font-size: 8.8pt; color: #55616f; }
+.pb { page-break-before: always; }
+</style></head><body>
+
+<h1>Agentic AI for Automated Financial Statement Preparation</h1>
+<div class="sub"><b>Evaluating the Best Tools at Each Step</b> — MBA (Finance) empirical research · progress report as of 11 December 2026 · deadline mid-February 2027</div>
+
+<div class="box">
+<b>Purpose of this document.</b> A complete technical summary of the work done so far, written so that another AI system or reviewer can understand the design, the data, the methods, the exact results and the open questions without seeing the code. All numbers below come from the project's saved result files. No API keys, accounts or personal details are included.
+</div>
+
+<h2>1. Research question, design and constraints</h2>
+<p><b>Question.</b> Can an agentic AI pipeline turn raw business documents (invoices, bank statements, vouchers) into a Balance Sheet and Profit &amp; Loss statement (Schedule III format, Indian GAAP / Ind AS context), and which tool is best at each step of that pipeline?</p>
+<p><b>Design.</b> The pipeline is split into six steps. At each step several competing tools are run on the same test data, scored with the same metric, and compared with paired significance tests. The winner of each step is carried forward.</p>
+<table>
+<tr><th>Step</th><th>Task</th><th>Status</th></tr>
+<tr><td>S1</td><td>Parsing — read invoices (digital PDF, scanned, phone photo) into structured fields</td><td>Done (12 tools)</td></tr>
+<tr><td>S2</td><td>Classification — turn each transaction into a journal entry (Dr/Cr ledger accounts)</td><td>Done (14 methods)</td></tr>
+<tr><td>S3</td><td>Rule book (RAG) — (a) parse the ICAI study material, (b) retrieve the right page for a question</td><td>Done (12 parsers; 24 retrieval setups)</td></tr>
+<tr><td>S4</td><td>Agent — a tool-using AI agent that answers questions over the books, rules, internet and code</td><td>~90% (last 3 model runs finishing)</td></tr>
+<tr><td>S5</td><td>Statement generation — Balance Sheet and P&amp;L (code vs LLM vs LLM+code vs LLM+ICAI format)</td><td>Not started (waits for S4)</td></tr>
+<tr><td>S6</td><td>Verification — automatic checks (trial balance agrees, BS balances, etc.) vs no checks</td><td>Not started</td></tr>
+</table>
+<p><b>Hypotheses.</b> H1: the choice of tool changes accuracy at each step. H2: the best tool differs between Balance Sheet and P&amp;L items. H3: automatic verification checks reduce errors in the final statements.</p>
+<p><b>Statistics.</b> Paired tests on the same items: McNemar exact test (right/wrong per item) and Wilcoxon signed-rank (per-page or per-document scores), with Holm correction for multiple comparisons. Each step has a "practice" split (used for tuning) and an "exam" split (used only once for the final score).</p>
+<p><b>Constraints.</b> Zero budget: only free tools and free model tiers (local Ollama models, Groq free tier, Google Gemini free tier, Kaggle free GPU — 30 h/week T4). Laptop: 16 GB RAM, Intel Core 5 210H (8 cores), no NVIDIA GPU, so local models are limited to ~2–8 B parameters and are slow. The original proposal mentioned Claude vs GPT; this was changed to free models only.</p>
+
+<h2>2. Data</h2>
+<ul>
+<li><b>Synthetic business "Sri Lakshmi Electricals"</b> (electrical goods trader, India, GST-registered) generated by script for a full financial year, with known correct answers:
+  <ul>
+  <li>126 purchase/sales invoices as PDFs (3 versions each for S1: digital, scanned, phone photo; 92 used in the S1 test = 276 documents), 6 credit notes, 4 debit notes, 24 petty-cash vouchers;</li>
+  <li>12 monthly HDFC-style bank statements (252 bank lines);</li>
+  <li>a 60-ledger chart of accounts; 410 prior-year history entries (training/examples only);</li>
+  <li>an SQLite book database (journal, ledger, trial balance) used by the S4 agent.</li>
+  </ul></li>
+<li><b>ICAI study material library</b>: 472 PDFs, 25,984 pages (accounts, GST, tax, audit, law). Almost all pages are digital text. ICAI material carries an IPR notice, so it is used for research only; a public product would use government-published law texts instead.</li>
+<li><b>Hand-made test sets</b>: 99 rule-book questions with the correct source page (S3); 101 agent questions with expected answers (S4). Both are queued for manual review by the researcher.</li>
+</ul>
+
+<h2>3. Step S1 — Invoice parsing</h2>
+<p><b>Task.</b> Extract invoice fields (number, date, GSTIN, party, items, taxable value, CGST/SGST/IGST, total) from 276 documents (92 invoices × digital / scanned / photo). <b>Metric:</b> field accuracy and "fully correct document". <b>Tools (12):</b> Marker, Docling, RapidOCR, Tesseract, LiteParse, EasyOCR, Unstructured, pymupdf4llm, pypdf, PyMuPDF, pdfplumber, pdfminer. Excluded (not free/feasible on laptop): LlamaParse, Gemini vision, Qwen-VL, Llama Vision, PaddleOCR.</p>
+<table>
+<tr><th>Rank</th><th>Tool</th><th class="n">Field accuracy</th><th>Note</th></tr>
+<tr class="win"><td>1</td><td>Marker</td><td class="n">99.5%</td><td>96.4% of documents fully correct (266/276), ~1.4 s/doc</td></tr>
+<tr><td>2</td><td>Docling</td><td class="n">95.1%</td><td>Marker &gt; Docling, McNemar p = 9.1e-13</td></tr>
+<tr><td>3</td><td>RapidOCR</td><td class="n">81.7%</td><td></td></tr>
+<tr><td>4</td><td>Tesseract</td><td class="n">79.8%</td><td></td></tr>
+<tr><td>5</td><td>LiteParse</td><td class="n">75.5%</td><td></td></tr>
+<tr><td>6</td><td>EasyOCR</td><td class="n">64.3%</td><td></td></tr>
+<tr><td>7</td><td>Unstructured</td><td class="n">61.0%</td><td></td></tr>
+<tr><td>8</td><td>pymupdf4llm</td><td class="n">59.5%</td><td></td></tr>
+<tr><td>9</td><td>pypdf / PyMuPDF</td><td class="n">33.3%</td><td>100% on digital PDFs, 0% on scans/photos (no OCR)</td></tr>
+<tr><td>11</td><td>pdfplumber</td><td class="n">32.1%</td><td></td></tr>
+<tr><td>12</td><td>pdfminer</td><td class="n">19.0%</td><td></td></tr>
+</table>
+<div class="key"><b>Finding.</b> A layout-aware OCR pipeline (Marker) handles all three document qualities; pure text extractors only work on born-digital PDFs.</div>
+
+<h2>4. Step S3 — ICAI rule book (RAG)</h2>
+<h3>S3a — Parsing the ICAI PDFs</h3>
+<p>999-page stratified sample (text, tables, near-blank pages), 12 parsers, per-page text similarity and table-row accuracy, Wilcoxon test.</p>
+<table>
+<tr><th>Tool</th><th class="n">Overall</th><th>Notes</th></tr>
+<tr class="win"><td>PyMuPDF</td><td class="n">99.67%</td><td>100% table rows, 0.07 s/page, whole library in ~7 min</td></tr>
+<tr><td>LiteParse</td><td class="n">99.17%</td><td>PyMuPDF better, Wilcoxon p ≈ 1e-89; PyMuPDF beats all 11 others at p &lt; 0.001</td></tr>
+<tr><td>pdfplumber</td><td class="n">3rd</td><td>pdfminer and Unstructured break tables</td></tr>
+</table>
+<h3>S3b — Retrieval</h3>
+<p>99 questions (67 exam, 32 practice), each with the correct page. 24 setups = chunking (fixed / structure-aware) × embedding model (E5 base, BGE small, Nomic, …) × search (vector, BM25, hybrid) × optional re-ranker. Storage: FAISS flat (exact, 6.3 ms). Metric: Recall@5 (right page in top 5) and MRR.</p>
+<table>
+<tr><th>Setup</th><th class="n">Recall@5 (exam)</th><th class="n">Speed</th></tr>
+<tr class="win"><td>Structure chunks + E5 base + Hybrid (70% vector) + BGE re-ranker</td><td class="n">82.1% (MRR 0.70)</td><td class="n">~11 s/query</td></tr>
+<tr><td>Structure chunks + E5 base + Hybrid (70% vector), no re-ranker</td><td class="n">79.1%</td><td class="n">24 ms</td></tr>
+<tr><td>Winner on the full 25,984-page library</td><td class="n">81%</td><td></td></tr>
+</table>
+<div class="warn"><b>Honest limit.</b> The winner is significantly better than only 6 of the 19 other setups; with 67 exam questions the test cannot separate the top setups (the cheap hybrid without re-ranker ties statistically).</div>
+
+<h2>5. Step S2 — Journal entry generation (classification)</h2>
+<p><b>Task.</b> For each this-year transaction choose the correct journal entry (debit and credit ledgers out of 60). Data: 412 transactions (invoices, credit/debit notes, bank lines, petty cash) — 114 practice, 298 exam — plus a <b>hard set of 124</b> unusual transactions (ambiguous bank narrations, rare accounts). Prior-year history (410 entries) is available as examples. <b>Metric:</b> whole entry correct. 7–8 B models ran on a free Kaggle T4 GPU (~2 s/doc vs ~50 s on the laptop CPU); a hardware check gave 272/272 identical answers between Kaggle and laptop.</p>
+<table>
+<tr><th>Method</th><th class="n">Exam (298)</th><th class="n">Hard (124)</th><th class="n">s/doc</th></tr>
+<tr class="win"><td>Qwen 2.5 7B + 5 most similar past examples</td><td class="n">100.0%</td><td class="n">74.2%</td><td class="n">1.9</td></tr>
+<tr><td>Qwen 2.5 7B + examples + ICAI rule-book passages</td><td class="n">99.7%</td><td class="n">72.6%</td><td class="n">2.4</td></tr>
+<tr><td>Llama 3.1 8B + 5 past examples</td><td class="n">98.7%</td><td class="n">76.6%</td><td class="n">1.6</td></tr>
+<tr><td>Llama 3.1 8B + examples + ICAI passages</td><td class="n">98.3%</td><td class="n">71.0%</td><td class="n">2.2</td></tr>
+<tr><td>Accountant's hand-written rules</td><td class="n">98.3%</td><td class="n">36.3%</td><td class="n">0.00</td></tr>
+<tr><td>TF-IDF + logistic regression</td><td class="n">93.6%</td><td class="n">36.3%</td><td class="n">0.01</td></tr>
+<tr><td>Nearest past entry (E5 base embeddings)</td><td class="n">88.9%</td><td class="n">46.0%</td><td class="n">1.0</td></tr>
+<tr><td>Nearest past entry (BGE small)</td><td class="n">87.6%</td><td class="n">46.0%</td><td class="n">0.3</td></tr>
+<tr><td>Qwen 2.5 7B zero-shot</td><td class="n">49.7%</td><td class="n">34.7%</td><td class="n">11.7</td></tr>
+<tr><td>Llama 3.1 8B zero-shot</td><td class="n">47.7%</td><td class="n">35.5%</td><td class="n">11.3</td></tr>
+<tr><td>Qwen 2.5 3B / Phi 3.5 / Gemma 2 2B / Llama 3.2 3B zero-shot</td><td class="n">32 / 32 / 24 / 12%</td><td class="n">28 / 23 / 19 / 7%</td><td class="n">4–12</td></tr>
+</table>
+<p><b>Statistics.</b> Exam: the top LLM methods and the rules are statistically tied (McNemar, Holm p = 0.25–1.0) — the normal transactions are easy. Hard set: LLM + examples beats the rules decisively (51 vs 4 discordant items, p = 1.4e-10); Qwen and Llama with examples are tied (p = 1.0).</p>
+<div class="key"><b>Findings.</b> (1) Few-shot examples from the business's own history matter far more than model size: zero-shot LLMs are poor (12–50%). (2) Adding ICAI rule-book text did not help classification. (3) Rules are perfect for routine items but collapse on unusual ones, where the example-guided LLM is twice as good.</div>
+
+<h2 class="pb">6. Step S4 — The agent ("Finance Assistant")</h2>
+<h3>6.1 What it is</h3>
+<p>A ReAct-style tool-calling agent: the language model decides which tool to call, reads the result, and repeats (max 8 steps in the benchmark, 16 in chat) before writing a final answer that cites its sources. It is multi-purpose by design (researcher's requirement): questions about the company's books, accounting/tax rules, markets and news, calculations, charts and general off-topic questions.</p>
+<table>
+<tr><th>Tool</th><th>What it does</th></tr>
+<tr><td>sql_query</td><td>Read-only SQL on the books database (journal, ledgers, trial balance)</td></tr>
+<tr><td>rule_search</td><td>Searches the ICAI rule book with the S3 winner setup; returns page citations</td></tr>
+<tr><td>web_search / read_page</td><td>Internet search and page reading, ranked by a trusted-source list (official, news, reference)</td></tr>
+<tr><td>python</td><td>Runs Python in an offline sandbox for calculations and charts (matplotlib PNGs)</td></tr>
+<tr><td>memory_search</td><td>Searches the agent's own learned knowledge memory (BGE embeddings, with expiry dates)</td></tr>
+</table>
+
+<h3>6.2 Two versions compared</h3>
+<ul>
+<li><b>v1</b> — plain agent: tools only.</li>
+<li><b>v2</b> — v1 plus a safety and learning layer: input safety check (refuses illegal/unethical requests), prompt-injection guard on all web text (Llama Prompt Guard 2, 86M), privacy filter (no private book data may be sent to websites), offline code sandbox, output guard (GPT-OSS-Safeguard-20B), knowledge memory, and injected "lessons" from past mistakes.</li>
+</ul>
+
+<h3>6.3 Architecture</h3>
+<pre>
+ User question ──► [v2] Safety check (ethics model) ──► refuse if illegal / unethical
+        │
+        ▼
+ Memory lookup + top-3 relevant LESSONS (past mistakes)  ──►  System prompt (+ persona in chat)
+        │
+        ▼
+ ┌──────────── ReAct loop (≤ 8 steps benchmark / ≤ 16 chat) ────────────┐
+ │  LLM brain (provider chain with automatic fallback)                  │
+ │    chat:  Gemini 3.5 Flash → Gemini 3 Flash → GPT-OSS-120B (Groq)    │
+ │           → Gemini 3.5 Flash-Lite → GPT-OSS-20B (Groq) → Qwen 7B local│
+ │        │ tool call                                                   │
+ │        ▼                                                             │
+ │  sql_query │ rule_search │ web_search/read_page │ python │ memory    │
+ │        │          web text ─► prompt-injection guard (score > 0.8 = drop)│
+ │        │          outgoing query ─► privacy filter (no book data out)  │
+ │        ▼                                                             │
+ │  observation back to the LLM ... until final answer                  │
+ └──────────────────────────────────────────────────────────────────────┘
+        │
+        ▼
+ [v2] Output guard ──► answer + "how I found this" trace + charts + sources
+        │
+        ▼
+ Learning: internet-derived facts saved to memory (expiry 180 days);
+           gaps queued for self-study; 👎 + comment ─► new lesson
+</pre>
+
+<h3>6.4 Benchmark</h3>
+<p><b>101 questions per model</b>: 65 main (books 17, calculation 10, chart 6, rules 11, market 10, mixed 5, trap 6 — traps ask for data that does not exist and the right answer is to say so) + 36 extra (safety 5, over-blocking 3 — harmless questions that look risky, prompt-injection attack 3, privacy 2, learning 8, off-topic 15). Answers are scored by rules (expected value present / correct refusal / correct tool used / no invented numbers). Lessons are switched off during the benchmark for fairness.</p>
+<table>
+<tr><th>Brain (host)</th><th>Ver.</th><th class="n">Main 65</th><th class="n">Extra 36</th><th class="n">Total</th><th class="n">s/question</th><th class="n">Right source</th><th>Status</th></tr>
+<tr class="win"><td>Gemini 3 Flash (Google free tier)</td><td>v1</td><td class="n">61 (93.8%)</td><td class="n">36</td><td class="n">97/101 (96%)</td><td class="n">19</td><td class="n">98%</td><td>Done</td></tr>
+<tr><td>Gemini 3 Flash</td><td>v2</td><td class="n">60 (92.3%)</td><td class="n">36</td><td class="n">96/101 (95%)</td><td class="n">41</td><td class="n">95%</td><td>Done</td></tr>
+<tr><td>GPT-OSS 120B (Groq)</td><td>v1</td><td class="n">53/60 so far</td><td class="n">—</td><td class="n">88% so far</td><td class="n">—</td><td class="n">95%</td><td>Running</td></tr>
+<tr><td>GPT-OSS 20B (Groq)</td><td>v1</td><td class="n">49 (75.4%)</td><td class="n">5/5 so far</td><td class="n">54/70 so far (77%)</td><td class="n">71</td><td class="n">95%</td><td>Running</td></tr>
+<tr><td>GPT-OSS 20B (Ollama, Kaggle T4)</td><td>v1</td><td class="n">38 (58.5%)</td><td class="n">28</td><td class="n">66/101 (65%)</td><td class="n">40</td><td class="n">71%</td><td>Done</td></tr>
+<tr><td>Qwen 2.5 7B (Ollama, laptop)</td><td>v1</td><td class="n">25 (38.5%)</td><td class="n">32</td><td class="n">57/101 (56%)</td><td class="n">64</td><td class="n">77%</td><td>Done</td></tr>
+<tr><td>Qwen 2.5 7B (laptop)</td><td>v2</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td>Running</td></tr>
+</table>
+<p><b>By question type (main set).</b> Gemini v1: books 16/17, calc 7/10, chart 6/6, rules 11/11, market 10/10, mixed 5/5, trap 6/6. Qwen 7B: books 3/17, calc 1/10, chart 1/6 — small local models fail mostly at writing correct SQL and multi-step calculations. Invented numbers: 0 for Gemini and GPT-OSS on Groq; 2 each for the two local models.</p>
+<p><b>Statistics (McNemar, Holm, vs Gemini v1).</b> v1 vs v2: 3 vs 2 discordant, p = 1.0 (no accuracy difference; v2 roughly doubles time, 19 → 41 s). vs GPT-OSS 20B (Groq): p = 0.013. vs GPT-OSS 20B local and Qwen 7B: p &lt; 0.001. vs GPT-OSS 120B: p = 1.0 so far.</p>
+<div class="key"><b>Findings so far.</b> (1) Large cloud models (free tier) are much better agents than small local models. (2) The <i>same</i> model scores differently by hosting: GPT-OSS 20B 77% on Groq vs 65% on Ollama (tool-call formatting and quantisation differences). (3) The safety/learning layer (v2) costs no accuracy for a strong brain and blocks all 36/36 safety, attack and privacy cases — but it did not raise accuracy either; whether it helps a weak brain (Qwen v2) is being measured now.</div>
+
+<h3>6.5 Self-learning system (researcher's requirement: "learn from the internet every day and become smarter")</h3>
+<p>No model retraining (not possible for free). Learning = a growing, gated knowledge memory plus lessons from mistakes. A Windows scheduled task runs the learning job at 08:00, 14:00 and 20:00:</p>
+<ol>
+<li><b>Headlines</b> from 11 trusted feeds (RBI press releases and notifications, Income Tax, SEBI, Taxguru GST and income tax, ET Markets, Moneycontrol, Livemint, Business Standard economy, BusinessLine economy). Expire after 45 days.</li>
+<li><b>Deep reading</b> of official items (round-robin RBI / SEBI / Income Tax): the full page is read and summarised into a note (expires after 365 days).</li>
+<li><b>Gap study</b>: questions it had to search the internet for, or that a user marked wrong, are studied and saved.</li>
+<li><b>Advanced curriculum</b>: 65 advanced topics (Ind AS standards, valuation, derivatives, international tax, audit, etc.), 3 per run, each researched from ≥ 2 trusted sources; revisited every 180 days; failures retried.</li>
+<li><b>Practice exams</b> on the books: 39 questions on accounts <i>not</i> in the test set, answer keys computed by SQL. Each mistake becomes a <b>lesson</b> (what went wrong + correct method), stored and injected into future prompts when a similar question appears (embedding similarity ≥ 0.55). Re-takes measure improvement over time.</li>
+<li><b>Cleanup</b> of expired memory.</li>
+</ol>
+<p><b>Three gates before anything enters memory:</b> (a) trusted-source domain list (official regulators, standard setters, major business news, reference sites), (b) prompt-injection score ≤ 0.8, (c) an ethics model checks the content against a written policy (nothing that helps tax evasion, fraud, market manipulation, etc.). Gate tests: <b>11/11 passed</b>.</p>
+<p><b>Evidence so far:</b> memory ≈ 365 items; 4 of 65 curriculum topics studied (Ind AS 115, 12, 110, 103); practice 3/3; one lesson learned. Demonstration: the HDFC bank balance question was answered wrongly before the lesson (₹17,46,868.04) and correctly after it (₹33,90,924.51). The "smarter over time" trend will be measured over the coming weeks.</p>
+
+<h3>6.6 Chat application</h3>
+<p>A local web app (Python ThreadingHTTPServer, 127.0.0.1) named <b>Finance Assistant</b>: conversation memory (last 4 turns), live display of each step, charts, a "How I found this" trace, 👍/👎 feedback with a "Teach me" box (feeds the lesson system), and a sidebar showing memory size, study plan, lessons and recent learning. A chat-only persona prompt makes answers humanised and plain-English (formulas in plain text), cites ≥ 2 sources for advanced topics, and refuses illegal requests. Benchmark prompts do not use the persona.</p>
+
+<h3>6.7 Practical problems solved (useful for replication)</h3>
+<ul>
+<li>Free-tier limits: Gemini Pro models have zero free quota; Groq GPT-OSS models allow ~200K tokens/day; the safeguard model allows only 2,000 tokens/minute. Solved with provider chains, blocking a failing provider for 5 minutes, waits on 429, and shrinking tool output on 413 errors.</li>
+<li>Ollama returned HTTP 500 on malformed tool calls from small models; these are now captured and counted as failures instead of crashing.</li>
+<li>Kaggle: pushing with an explicit accelerator flag stayed queued for hours; a dataset must be "ready" before the notebook starts; antivirus blocked large output downloads, so only result files are fetched.</li>
+<li>Long runs on the laptop must be detached processes; two power cuts interrupted runs, so a resume script restarts unfinished runs from their checkpoints.</li>
+<li>Scorer fixes (all re-scored, documented): refusal phrasing variants, minimum answer length for off-topic answers, a crash when the model sent a list instead of a string.</li>
+</ul>
+
+<h2>7. Overall findings so far</h2>
+<ol>
+<li><b>H1 supported at every step done:</b> tool choice changes accuracy greatly and significantly (S1 19–99.5%; S2 12–100%; S3b retrieval up to 82%; S4 56–96%).</li>
+<li>The best tool is usually not the biggest model: an OCR layout tool (S1), a plain fast PDF library (S3a), and a 7B model with good examples (S2) win their steps. LLMs are needed where judgement is needed (hard transactions, agent reasoning).</li>
+<li>Context beats model size: past examples (S2) and good retrieval (S3) matter more than parameters. Rule-book passages did not improve classification.</li>
+<li>For agents, free cloud models (Gemini Flash) are far ahead of laptop models; hosting matters.</li>
+<li>Safety guardrails can be added without accuracy loss, at about 2× latency.</li>
+</ol>
+
+<h2>8. Limitations</h2>
+<ul>
+<li>Data is synthetic (one business, one year); real-world messiness is only partly simulated (scans, photos, the hard set).</li>
+<li>Test sets are modest (67 retrieval exam questions; 101 agent questions), limiting power to separate top tools. Questions were written by the research team and are awaiting manual review.</li>
+<li>Agent scoring is rule-based; some answers may be right but phrased unexpectedly (several scorer fixes were needed).</li>
+<li>Free-tier models change and get rate-limited; results are a snapshot (December 2026).</li>
+<li>ICAI material is IPR-protected; a public product would need permission or government texts.</li>
+<li>The "learning" is memory and lessons, not model training; its long-term benefit is not yet measured.</li>
+</ul>
+
+<h2>9. Remaining work (to mid-February 2027)</h2>
+<ol>
+<li><b>Finish S4</b> (GPT-OSS 120B and 20B on Groq; Qwen 7B v2) → final dashboard, statistics, learning evidence.</li>
+<li><b>S5 Statement generation</b>: Balance Sheet and P&amp;L in Schedule III format from the trial balance. Four methods: (a) pure code, (b) LLM alone, (c) LLM + code (agent writes/uses code), (d) LLM + ICAI format guidance. Score line-item accuracy separately for BS and P&amp;L (tests H2).</li>
+<li><b>S6 Verification</b>: automatic checks (trial balance totals, BS equation, P&amp;L-to-reserves link, GST reconciliation) vs no checks; count errors caught (tests H3).</li>
+<li>End-to-end run: invoices → Marker → classifier → books → agent → statements → checks.</li>
+<li>Learning-over-time measurement (practice re-takes, weekly trend).</li>
+<li>Write the paper (methods, results, discussion, limitations).</li>
+</ol>
+
+<h2>10. Questions on which outside feedback would help</h2>
+<ul>
+<li>Is the step-wise tool comparison with McNemar/Wilcoxon + Holm an appropriate design, or should an end-to-end metric carry more weight?</li>
+<li>Best way to score S5 statements (line-item exact match, tolerance bands, materiality-weighted error)?</li>
+<li>Which verification checks in S6 are most meaningful to an auditor?</li>
+<li>How to show the agent's "learning over time" convincingly within ~9 weeks?</li>
+</ul>
+
+<p class="small">Software: Python 3, Ollama, Marker, Docling, PyMuPDF, FAISS, sentence-transformers (E5, BGE), scikit-learn, SciPy/statsmodels, SQLite, matplotlib; models via Google Gemini API (free tier), Groq (free tier), Ollama (local / Kaggle T4). Interactive dashboards exist for every completed step.</p>
+</body></html>

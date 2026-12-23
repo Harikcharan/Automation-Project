@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Salaries",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Cash",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Carriage Outward",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Colour Craft Signages",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"account\": \"Salaries\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Cash\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Carriage Outward\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Colour Craft Signages\",\n    \"itc\": null,\n    \"cash\": null\n  }\n]\n```",
+ "error": "",
+ "provider": "groq",
+ "seconds": 22.0,
+ "tokens": 2633
+}

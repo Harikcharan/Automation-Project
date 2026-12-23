@@ -1,0 +1,18 @@
+TAX INVOICE
+Royal Agencies
+No. 49, Nehru Street, Kochi, Kerala - 687350
+GSTIN: 32KHGFC7260Z3ZW
+State: Kerala (Code 32)
+Bill To: Invoice No: RA/192
+Sri Lakshmi Electricals Invoice Date: 31-Jul-2025
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 Place of Supply: Karnataka (29)
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Ceiling Fan 1200mm 84145110 1,278.40 19,176.00
+Modular Switch 6A 85365090 50.29 10,359.74
+Taxable Value 29,535.74
+IGST @ 18% 5,316.43
+Total (Rs.) 34,852.00
+Amount in words: Rupees Thirty Four Thousand Eight Hundred Fifty Two Only
+For Royal Agencies
+Authorised Signatory

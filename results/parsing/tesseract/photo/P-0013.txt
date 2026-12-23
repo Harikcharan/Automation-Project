@@ -1,0 +1,32 @@
+i
+i
+y
+| TAX INVOICE
+Royal Agencies
+‘No. 49, Nehru Street, Kochi, Kerala - 687350
+GSTIN: 32KHGFC7260232W
+‘State: Kerala (Code 32)
+i Bill To: jnvoice No: RA/IS1 on |
+‘Sri Lakshmi Electricals Invoice Date: 19-May-2025 |
+No. 7, industrial Area, Bengaluru, Karnataka - 564012 Place of Supply: Kamataka (29) |
+GSTIN: 29FTRPR1424822H |
+Stato: Kamataka (Code 23) =)
+———— |
+en
+———
+{ Taxable Vale | 71,847.07
+| IGST @ 18% i _ 12,932 47
+Round Off | 0.46
+SS |
+Total (Rs) _| 84,780.00
+W Amount in words: Fupees Eighty Four Thousand Seven Hundred Eighty On
+( For Royal Agencies:
+Authorised Signatory
+i
+"
+{
+i
+|
+i
+i
+i

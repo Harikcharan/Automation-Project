@@ -1,0 +1,19 @@
+Kaveri Agencies
+No.207,Ring Road,Mangaluru,Karnataka563119
+GSTIN:29CLLFO0887V3Z6
+GSTBILL
+BillNo:KA/204 Dated:2025-08-25
+M/sSriLakshmiElectricals,No.7,IndustrialArea,Bengaluru,Karnataka-564012
+PartyGSTIN:29FTRPR1424S2ZH State Code:29
+Particulars Qty Rate Amount(Rs)
+CopperWire1.5 sq mm90m(HSN85444999) 7Coil 1343.71 9405.97
+LEDBulb9W(HSN85395000) 176 Nos 66.71 11740.96
+CeilingFan1200mm（HSN84145110) 5Nos 1339.44 6697.20
+Total 27844.13
+Add:CGST9% 2505.98
+Add:SGST9% 2505.98
+Less/Add:R/O -0.09
+Grand Total 32856.00
+RupeesThirtyTwoThousandEightHundredFiftySixOnly
+Receiver'sSignature
+forKaveriAgencies

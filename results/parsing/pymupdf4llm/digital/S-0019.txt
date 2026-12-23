@@ -1,0 +1,24 @@
+# **TAX INVOICE** 
+
+## **Sri Lakshmi Electricals** 
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH State: Karnataka (Code 29) 
+
+|**Bill To**<br>**Ganes**<br>No. 40<br>GSTIN<br>State:|**:**<br>**h Electric Stores**<br>, Market Street, Mysuru, Karnataka - 562646<br>: 29YXXCT5310P1ZF<br>Karnataka (Code 29)||Inv<br>Inv<br>Pla|oice No:**S**<br>oice Date:<br>ce of Supp|**LE/25-26/019**<br>26-Jul-2025<br>ly: Karnataka (29)||
+|---|---|---|---|---|---|---|
+|**S.No**|**Description of Goods / Services**|**HSN/SAC**|**Qty**|**Unit**|**Rate (Rs.)**|**Amount (Rs.)**|
+|1|Copper Wire 1.5 sq mm 90m|85444999|6|Coil|1,458.61|8,751.66|
+||||Taxable|Value||8,751.66|
+||||CGST|@ 9%||787.65|
+||||SGST|@ 9%||787.65|
+||||Round|Off||0.04|
+||||**Total (R**|**s.)**||**10,327.00**|
+
+
+
+**Amount in words:** Rupees Ten Thousand Three Hundred Twenty Seven Only 
+
+For **Sri Lakshmi Electricals** 
+
+Authorised Signatory 
+

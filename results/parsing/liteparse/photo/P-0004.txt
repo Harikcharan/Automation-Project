@@ -1,0 +1,29 @@
+
+--- Page 1 ---
+                                                            INVOICE
+ru,  Kamataka  -  567673    Tax Invoice (Original    for Recipient)
+
+
+                                                                                     Invoice # SD/158
+                                                                                     Invoice Date 10/04/2025
+Sri Lakshmi  Electricals                                                             Place of Supply Kamataka (29)
+No. 7, Industrial Area, Bengaluru,      Karnataka -  564012                          Supplier State Karnataka    (29)
+GSTIN:
+State: Karnataka (Code     29
+     tem                                HSN          aty  Rate      Taxable             GST%  CGST                   Total
+             Fan                        84145110     2           139957             18%       2897.11     2897.1     37,984.33
+1    Celing
+                 1200mm                                                              18%      137042      137042     18,085.76
+     LED TubeLight  20W                              76           20167    153692    18%      222573      222573     2918175
+             Wire                       85444998     2           107523    2473029
+     Copper                                                                                                          13,195.98
+     MCB 32A Single Pole                                          11206    1118304   18%      1.00647     1.00647
+                                                                                    Sub Total (Taxable)              83,430.36
+                                                                                    CGST                              7,508.73
+                                                                                    SGST                              7,508.73
+                                                                                    IGST                                  0.00
+                                                                                    Rounding                              0.18
+                                                                                    Grand     Total     (INR)        98,448.00
+
+   Inwords:  Rupees Ninety EightThousand     Four Hundred Forty Eight      Only
+   Thankyou  for your business. This is acomputer-generated    invoice.

@@ -1,0 +1,23 @@
+TAXINVOICE
+No.7,IndustrialArea,Bengaluru,Karnataka-564012 Sri Lakshmi Electricals
+GSTIN:29FTRPR1424S2ZH
+State:Karnataka(Code29) Invoice No:SLE/25-26/002
+InvoiceDate:13-Apr-2025 PlaceofSupply:Karnataka(29)
+Bill To:
+No.2,MainRoadMysuru,Karnataka-560964 Sai PowerSolutions
+GSTIN:29BAIFQ389913ZB Amount(Rs.)
+State:Karnataka(Code 29) Qty Unit Rate (Rs.)
+HSN/SAC 243.37 18,252.75
+DescriptionofGoods/Services 75 Nos
+S.No 85362010 29,582.20
+MCB32ASinglePole 20 Coil 1,479.11
+1 85444999
+2 CopperWire1.5sqmm90m 47,834.95
+TaxableValue 4,305.15
+CGST@9% 4,305.15
+SGST@9% -0.25
+RoundOff 56,445.00
+Total(Rs.)
+Amountinwords:RupeesFiftySixThousandFourHundredFortyFiveOnly
+For Sri Lakshmi Electricals
+Authorised Signatory

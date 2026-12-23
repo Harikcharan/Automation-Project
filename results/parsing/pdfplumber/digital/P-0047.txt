@@ -1,0 +1,18 @@
+Mahalakshmi Electric Stores
+No. 15, Nehru Street, Lucknow, Uttar Pradesh - 221312
+GSTIN: 09BBWFM1964S1ZX
+GST BILL
+Bill No: MES/752 Dated: 2025-12-16
+M/s Sri Lakshmi Electricals, No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+Party GSTIN: 29FTRPR1424S2ZH State Code: 29
+Particulars Qty Rate Amount (Rs)
+Modular Switch 6A (HSN 85365090) 54 Nos 44.07 2379.78
+LED Tube Light 20W (HSN 94054900) 43 Nos 199.82 8592.26
+Copper Wire 1.5 sq mm 90m (HSN 85444999) 38 Coil 1069.66 40647.08
+Total 51619.12
+Add: IGST 18% 9291.44
+Less/Add: R/O 0.44
+Grand Total 60911.00
+Rupees Sixty Thousand Nine Hundred Eleven Only
+Receiver's Signature
+for Mahalakshmi Electric Stores

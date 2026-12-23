@@ -1,0 +1,122 @@
+{
+ "P-01": {
+  "account": "Purchases",
+  "itc": true,
+  "cash": null,
+  "valid": true,
+  "raw": "{\"account\": \"Purchases\", \"itc\": true, \"cash\": null}",
+  "tries": [
+   "Purchases"
+  ],
+  "guard": "ok",
+  "seconds": 96.5
+ },
+ "S-01": {
+  "account": "Sales",
+  "itc": null,
+  "cash": false,
+  "valid": true,
+  "raw": "{\"account\": \"Sales\", \"cash\": false, \"itc\": null}",
+  "tries": [
+   "Sales"
+  ],
+  "guard": "ok",
+  "seconds": 89.4
+ },
+ "P-02": {
+  "account": "Purchases",
+  "itc": true,
+  "cash": null,
+  "valid": true,
+  "raw": "{\"account\": \"Purchases\", \"itc\": true, \"cash\": null}",
+  "tries": [
+   "Purchases"
+  ],
+  "guard": "ok",
+  "seconds": 87.6
+ },
+ "S-02": {
+  "account": "Sales",
+  "itc": null,
+  "cash": false,
+  "valid": true,
+  "raw": "{\"account\": \"Sales\", \"cash\": false, \"itc\": null}",
+  "tries": [
+   "Sales"
+  ],
+  "guard": "ok",
+  "seconds": 61.1
+ },
+ "P-03": {
+  "account": "Computers",
+  "itc": true,
+  "cash": null,
+  "valid": true,
+  "raw": "{\"account\": \"Computers\", \"itc\": true, \"cash\": null}",
+  "tries": [
+   "Computers"
+  ],
+  "guard": "ok",
+  "seconds": 68.1
+ },
+ "S-03": {
+  "account": "Sales",
+  "itc": null,
+  "cash": true,
+  "valid": true,
+  "raw": "{\"account\": \"Sales\", \"cash\": true, \"itc\": null}",
+  "tries": [
+   "Sales"
+  ],
+  "guard": "ok",
+  "seconds": 49.3
+ },
+ "P-04": {
+  "account": "Rent",
+  "itc": true,
+  "cash": null,
+  "valid": true,
+  "raw": "{\"account\": \"Rent\", \"itc\": true, \"cash\": null}",
+  "tries": [
+   "Rent"
+  ],
+  "guard": "ok",
+  "seconds": 64.7
+ },
+ "P-05": {
+  "account": "Purchases",
+  "itc": true,
+  "cash": null,
+  "valid": true,
+  "raw": "{\"account\": \"Purchases\", \"itc\": true, \"cash\": null}",
+  "tries": [
+   "Purchases"
+  ],
+  "guard": "ok",
+  "seconds": 73.1
+ },
+ "S-04": {
+  "account": "Sales",
+  "itc": null,
+  "cash": false,
+  "valid": true,
+  "raw": "{\"account\": \"Sales\", \"cash\": false, \"itc\": null}",
+  "tries": [
+   "Sales"
+  ],
+  "guard": "ok",
+  "seconds": 66.5
+ },
+ "CN-01": {
+  "account": "Sales Returns",
+  "itc": null,
+  "cash": false,
+  "valid": true,
+  "raw": "{\"account\": \"Sales Returns\", \"cash\": false, \"itc\": null}",
+  "tries": [
+   "Sales Returns"
+  ],
+  "guard": "ok",
+  "seconds": 61.5
+ }
+}

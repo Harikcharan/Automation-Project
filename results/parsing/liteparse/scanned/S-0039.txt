@@ -1,0 +1,39 @@
+
+--- Page 1 ---
+                TAX INVOICE
+
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka     - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29
+
+Bill To:                                                               Invoice No: SLE/25-26/039
+Anil Reddy                                                             Invoice Date: 28-Oct-2025
+Bengaluru, Karnataka                                                   Place of Supply: Karnataka (29)
+GSTIN: Unregistered
+State: Karnataka (Code 29
+
+S.No   |    Description of   Goods / Services            HSN/SAC   Qty     Unit       Rate (Rs.)      Amount (Rs.)
+1           Ceiling Fan 1200mm                           84145110      1"         Nos     2,242.10    24,663.10
+2           LED Bulb SW                                  85395000  m              Nos       107.74    11,959.14
+3           Copper Wire 1.5 sq mm 90m                    85444999      22         Coil    1,733.55    38,138.10
+4           Solar Lantern                                85131010      28         Nos       736.77    20,629.56
+
+                                                                   Taxable Value                         95,389.90
+
+                                                                   CGST @ 2.5%                        515.74
+                                                                   SGST @ 2.5%                        515.74
+                                                                   CGST @ 9%                              6,728.43
+                                                                   SGST @ 9%                              6,728.43
+                                                                   Round Off                                 -0.24
+                                                                   Total (Rs.)                         1,09,878.00
+
+Amount in words: Rupees One Lakh Nine Thousand Eight     Hundred Seventy Eight Only
+
+
+
+                                                                                  For Sri Lakshmi Electricals
+
+
+
+                                                                                  Authorised Signatory

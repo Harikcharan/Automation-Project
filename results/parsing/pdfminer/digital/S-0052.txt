@@ -1,0 +1,86 @@
+TAX INVOICE
+
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+
+Bill To:
+Classic Sales Corporation
+No. 54, Industrial Area, Hubballi, Karnataka - 561169
+GSTIN: 29QNGCO6216I3ZY
+State: Karnataka (Code 29)
+
+Invoice No: SLE/25-26/052
+Invoice Date: 31-Jan-2026
+Place of Supply: Karnataka (29)
+
+S.No
+
+Description of Goods / Services
+
+HSN/SAC
+
+Qty
+
+Unit
+
+Rate (Rs.)
+
+Amount (Rs.)
+
+1
+
+2
+
+Modular Switch 6A
+
+Extension Board 4-Socket
+
+85365090
+
+85366990
+
+95
+
+40
+
+Nos
+
+Nos
+
+80.49
+
+280.48
+
+7,646.55
+
+11,219.20
+
+Taxable Value
+
+CGST @ 9%
+
+SGST @ 9%
+
+Round Off
+
+Total (Rs.)
+
+18,865.75
+
+1,697.92
+
+1,697.92
+
+0.41
+
+22,262.00
+
+Amount in words: Rupees Twenty Two Thousand Two Hundred Sixty Two Only
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory
+
+

@@ -1,0 +1,16 @@
+{
+ "data": [
+  {
+   "item": 17,
+   "reason": "unusual_entry_review",
+   "law": "",
+   "action": "Ask for the invoice and work order to verify if this is a genuine repair or a capital asset purchase before closing.",
+   "confidence": 0.95
+  }
+ ],
+ "raw": "[{\"item\": 17, \"reason\": \"unusual_entry_review\", \"law\": \"\", \"action\": \"Ask for the invoice and work order to verify if this is a genuine repair or a capital asset purchase before closing.\", \"confidence\": 0.95}]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 0.6,
+ "tokens": 971
+}

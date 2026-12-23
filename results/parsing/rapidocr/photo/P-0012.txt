@@ -1,0 +1,26 @@
+Surya Distributors
+GSTIN29EFBFX8883B3ZB No.179NhruStreetMangaluru,Kaataka567973
+INVOICE
+Billed To Tax Invoice(Original for Recipient)
+Sri Lakshmi Electricals Invoice#SD/194
+GSTIN:29FTRPR1424S2ZH No.7,IndustrialArea,Bengaluru,Karnataka-564012 InvoiceDate16/05/2025
+State:Karnataka(Code 29) Place of Supply Karnataka(29) SupplierStateKarnataka(29)
+Item HSN
+Qty Rate Taxable
+LEDTube Light20W 94054900 GST% CGST SGST IGST
+46 168.59 7,755.14 Total
+2 18% 697.96 697.96
+CopperWire1.5sqmm90m 85444999 40 1,211.03 48.441.20 0.00 9.151.06
+3 LEDBulb9W 18% 4.359.71 4,359.71
+85395000 186 78.40 0.00 57,160.62
+14,582.40 18% 1,312.42 1,312.42
+0.00 17,207.24
+Sub Total(Taxable) 70,778.74
+CGST
+SGST 6,370.09
+IGST 6,370.09
+Rounding 0.00
+0.08
+Grand Total(INR) 83,519.00
+Inwords:RupeesEighty Three ThousandFiveHundred Nineteen Only
+Thankyouforyourbusiness.Thisisacomputer-generated invoice.

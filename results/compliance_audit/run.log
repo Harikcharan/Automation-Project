@@ -1,0 +1,4 @@
+code checkers: 24 candidates  {'itc180': 1, 'msme': 5, 'itc_16_4': 2, 'cash_payment': 2, 'cash_receipt': 1, 'tds': 1, 'duplicate_invoice': 2, 'duplicate_payment': 1, 'gstin': 1, 'unusual_entry': 4, 'capital_vs_revenue': 2, 'cutoff': 2}
+{"system": "multi", "problems_planted": 14, "found": 14, "right": 14, "to_human": 3, "silent_errors": 0, "traps": 7, "traps_cleared": 7, "false_alarms": 0, "ai_calls": 4, "ai_seconds": 7.7, "providers": ["gemini", "groq"]}
+{"system": "single", "problems_planted": 14, "found": 5, "right": 1, "to_human": 0, "silent_errors": 13, "traps": 7, "traps_cleared": 5, "false_alarms": 2, "ai_calls": 1, "ai_seconds": 2.9, "providers": ["gemini"]}
+-> D:\Empirical_Research\Automation Project\results\compliance_audit\results.json

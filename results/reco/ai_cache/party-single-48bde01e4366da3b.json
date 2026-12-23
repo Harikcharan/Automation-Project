@@ -1,0 +1,28 @@
+{
+ "data": [
+  {
+   "refs": "SPS/DN/07",
+   "party": "Sai Power Solutions",
+   "reason": "note_missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the debit note for goods returned from Sai Power Solutions in our books.",
+   "entry": [
+    [
+     "Purchase Returns",
+     0,
+     4720.0
+    ],
+    [
+     "Sai Power Solutions",
+     4720.0,
+     0
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"refs\": \"SPS/DN/07\",\n    \"party\": \"Sai Power Solutions\",\n    \"reason\": \"note_missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the debit note for goods returned from Sai Power Solutions in our books.\",\n    \"entry\": [\n      [\"Purchase Returns\", 0, 4720.0],\n      [\"Sai Power Solutions\", 4720.0, 0]\n    ],\n    \"confidence\": 1.0\n  }\n]\n```",
+ "provider": "gemini",
+ "seconds": 1.7,
+ "tokens": 1834
+}

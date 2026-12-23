@@ -1,0 +1,19 @@
+INVOICE Tax Invoice (Original for Recipient) 
+
+|Quick Fix Services<br>NT ta<br> <br>GSTIN 29XTEFJ9909G3Z7||||||Tax Invoic|IN<br>e (Original f|OICE<br>or Recipient)|
+|---|---|---|---|---|---|---|---|---|
+|act nated tind inca<br>No. 241, Station Road, Bengaluru, Karnataka<br>Billed To<br>Sri Lakshmi Electricals]<br>vl Leno eee<br>No. 7, Industri**a**l Area, Bengaluru, Kar<br>GSTIN:29FTRPR1424S22H<br>State: Karn taka (Code 29)|- 564333<br>nataka - 564012)|||Invoice<br>Invoice<br>Place o<br>Supplie|# QFS/3<br>Date26/0<br>f Supply<br>rState Kar|18<br>2/2026\|<br>Karnataka<br>nataka (29|(29)<br>) \|<br>||
+||HSN|Qty <sup>Rate</sup>|Taxable|GST%<br>c|GsT|SGsT<br>|IGST<br>|Total<br>|
+|1<br>Sh Eltil Ri|998719|<br>2,787.50,|2,787.50|18%\||250.88|250.88|0.00|3,289.26|
+|op ecrca epars|||||||||
+|||||Sub Tot|al (Taxa|ble)||2,787.50<br>|
+|||||cGSsT||||250.88<br>|
+|||||SGST||||250.88\||
+|||||GST||||0.00}|
+|||||Roundi|ng|||-0.26<br>|
+|||||Grand|Total (I|NR)||3,289.00|
+
+
+
+In words: Rupees Three Thousand Two Hundred Eighty NineOnly Thank you for your business. This is a computer-generated invoice \| 
+

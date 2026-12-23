@@ -1,0 +1,3691 @@
+{
+ "cleared_by_code": [
+  {
+   "what": "date differs by a few days (same invoice)",
+   "books": "KSR/395",
+   "2b": "KSR/395"
+  }
+ ],
+ "systems": {
+  "multi": {
+   "summary": {
+    "system": "multi",
+    "planted": 27,
+    "detected": 27,
+    "reason_ok": 26,
+    "entry_ok": 25,
+    "fully_correct": 25,
+    "flagged_for_human": 2,
+    "silent_errors": 0,
+    "false_alarms": 0,
+    "ai_calls": 7,
+    "ai_seconds": 18.7,
+    "providers": [
+     "gemini",
+     "groq"
+    ]
+   },
+   "per_plant": [
+    {
+     "plant": "P1",
+     "reason": "missing_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "missing_in_our_books",
+       "entry": [
+        [
+         "Purchases",
+         10000.0,
+         0.0
+        ],
+        [
+         "Input CGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Input SGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Kaveri Agencies",
+         0.0,
+         11800.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P2",
+     "reason": "amount_error_ours",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "amount_error_ours",
+       "entry": [
+        [
+         "Surya Distributors",
+         27.0,
+         0.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         0.0,
+         27.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P3",
+     "reason": "timing_in_transit",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "timing_in_transit",
+       "entry": []
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P4",
+     "reason": "note_missing_in_their_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "note_missing_in_their_books",
+       "entry": []
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P5",
+     "reason": "note_missing_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "note_missing_in_our_books",
+       "entry": [
+        [
+         "Royal Agencies",
+         2360.0,
+         0.0
+        ],
+        [
+         "Purchases",
+         0.0,
+         2000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         180.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         180.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P6",
+     "reason": "duplicate_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "duplicate_in_our_books",
+       "entry": [
+        [
+         "Rent",
+         0.0,
+         25000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Prakash Properties",
+         29500.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P7",
+     "reason": "posted_to_wrong_party",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "posted_to_wrong_party",
+       "entry": [
+        [
+         "Quick Fix Services",
+         5774.0,
+         0.0
+        ],
+        [
+         "Vision Print House",
+         0.0,
+         5774.0
+        ]
+       ]
+      },
+      {
+       "reason": "posted_to_wrong_party",
+       "entry": [
+        [
+         "Quick Fix Services",
+         5774.0,
+         0.0
+        ],
+        [
+         "Vision Print House",
+         0.0,
+         5774.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P8",
+     "reason": "timing_in_transit",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "timing_in_transit",
+       "entry": []
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P9",
+     "reason": "note_missing_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": true,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "note_missing_in_our_books",
+       "entry": [
+        [
+         "Sales Returns",
+         4720.0,
+         0.0
+        ],
+        [
+         "Output GST",
+         0.0,
+         4720.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P10",
+     "reason": "amount_error_theirs",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "amount_error_theirs",
+       "entry": []
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P11",
+     "reason": "missing_in_their_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "missing_in_their_books",
+       "entry": []
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P12",
+     "reason": "missing_in_our_books",
+     "detected": true,
+     "reason_ok": false,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": true,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "missing_in_their_books",
+       "entry": []
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P13",
+     "reason": "timing_in_transit",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "timing_in_transit",
+       "entry": []
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "G2a",
+     "reason": "not_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "not_in_our_books",
+       "entry": [
+        [
+         "Purchases",
+         10000.0,
+         0.0
+        ],
+        [
+         "Input CGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Input SGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Kaveri Agencies",
+         0.0,
+         11800.0
+        ]
+       ]
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "G1",
+     "reason": "supplier_not_filed",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "supplier_not_filed",
+       "entry": []
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "G2b",
+     "reason": "not_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "not_in_our_books",
+       "entry": []
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "G3",
+     "reason": "tax_head_mismatch",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "tax_head_mismatch",
+       "entry": []
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "G5",
+     "reason": "taxable_value_mismatch",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "taxable_value_mismatch",
+       "entry": []
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "G7",
+     "reason": "duplicate_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "duplicate_in_our_books",
+       "entry": [
+        [
+         "Rent",
+         0.0,
+         25000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Prakash Properties",
+         29500.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "G8",
+     "reason": "not_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "not_in_our_books",
+       "entry": [
+        [
+         "Royal Agencies",
+         2360.0,
+         0.0
+        ],
+        [
+         "Purchase Returns",
+         0.0,
+         2000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         180.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         180.0
+        ]
+       ]
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "B5",
+     "reason": "amount_error_in_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "amount_error_in_books",
+       "entry": [
+        [
+         "Surya Distributors",
+         27.0,
+         0.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         0.0,
+         27.0
+        ]
+       ]
+      }
+     ],
+     "reco": "bank"
+    },
+    {
+     "plant": "B4",
+     "reason": "direct_credit_not_in_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "direct_credit_not_in_books",
+       "entry": [
+        [
+         "HDFC Bank Current A/c",
+         23733.0,
+         0.0
+        ],
+        [
+         "National Power Solutions",
+         0.0,
+         23733.0
+        ]
+       ]
+      }
+     ],
+     "reco": "bank"
+    },
+    {
+     "plant": "B1",
+     "reason": "cheque_not_presented",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "cheque_not_presented",
+       "entry": []
+      }
+     ],
+     "reco": "bank"
+    },
+    {
+     "plant": "B2",
+     "reason": "deposit_not_credited",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "deposit_not_credited",
+       "entry": []
+      }
+     ],
+     "reco": "bank"
+    },
+    {
+     "plant": "B3",
+     "reason": "charges_not_in_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "charges_not_in_books",
+       "entry": [
+        [
+         "Bank Charges",
+         100.0,
+         0.0
+        ],
+        [
+         "Input CGST",
+         9.0,
+         0.0
+        ],
+        [
+         "Input SGST",
+         9.0,
+         0.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         0.0,
+         118.0
+        ]
+       ]
+      }
+     ],
+     "reco": "bank"
+    },
+    {
+     "plant": "B6",
+     "reason": "interest_not_in_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "interest_not_in_books",
+       "entry": [
+        [
+         "HDFC Bank Current A/c",
+         1680.82,
+         0.0
+        ],
+        [
+         "Interest Income",
+         0.0,
+         1680.82
+        ]
+       ]
+      }
+     ],
+     "reco": "bank"
+    },
+    {
+     "plant": "B7",
+     "reason": "duplicate_in_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "duplicate_in_books",
+       "entry": [
+        [
+         "Salaries",
+         0.0,
+         18000.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         18000.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "reco": "bank"
+    }
+   ],
+   "items": {
+    "party": [
+     {
+      "exception": {
+       "type": "only_ours",
+       "party": "Annapurna Caterers",
+       "ours": {
+        "side": "ours",
+        "n": 13,
+        "date": "2026-03-28",
+        "type": "payment",
+        "ref": "CHQ 004512",
+        "amount": 4720.0,
+        "group": "Trade Payables"
+       },
+       "amount": 4720.0,
+       "hints": [
+        "a PAYMENT/RECEIPT dated in the last week of the year (possible timing difference)"
+       ]
+      },
+      "answer": {
+       "item": 0,
+       "reason": "timing_in_transit",
+       "who_corrects": "none",
+       "action": "Cheque issued near year-end; clear in next financial year, no entry required.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 0,
+       "reason": "timing_in_transit",
+       "who_corrects": "none",
+       "action": "Cheque issued near year-end; clear in next financial year, no entry required.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_theirs",
+       "party": "Kaveri Agencies",
+       "theirs": {
+        "side": "theirs",
+        "n": 12,
+        "date": "2026-03-24",
+        "type": "To Sales A/c - Inv",
+        "ref": "KA/889",
+        "amount": -11800.0
+       },
+       "amount": -11800.0,
+       "hints": [
+        "an INVOICE/NOTE dated in the last week: a document is not a timing difference - it must be recorded",
+        "this document is also in GSTR-2B: the supplier really issued and filed it"
+       ]
+      },
+      "answer": {
+       "item": 1,
+       "reason": "missing_in_our_books",
+       "who_corrects": "us",
+       "action": "Record missing purchase invoice from supplier along with input tax.",
+       "entry": [
+        [
+         "Purchases",
+         10000.0,
+         0.0
+        ],
+        [
+         "Input CGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Input SGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Kaveri Agencies",
+         0.0,
+         11800.0
+        ]
+       ],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 1,
+       "reason": "missing_in_our_books",
+       "who_corrects": "us",
+       "action": "Record missing purchase invoice from supplier along with input tax.",
+       "entry": [
+        [
+         "Purchases",
+         10000.0,
+         0.0
+        ],
+        [
+         "Input CGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Input SGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Kaveri Agencies",
+         0.0,
+         11800.0
+        ]
+       ],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_ours",
+       "party": "Mahalakshmi Electric Stores",
+       "ours": {
+        "side": "ours",
+        "n": 81,
+        "date": "2026-03-30",
+        "type": "payment",
+        "ref": "IMPS DR-KKBK0008123-MAHALAKSHMI ELECTRIC-MES/764",
+        "amount": 28900.0,
+        "group": "Trade Payables"
+       },
+       "amount": 28900.0,
+       "hints": [
+        "a PAYMENT/RECEIPT dated in the last week of the year (possible timing difference)"
+       ]
+      },
+      "answer": {
+       "item": 2,
+       "reason": "timing_in_transit",
+       "who_corrects": "none",
+       "action": "IMPS payment made on 30-Mar-2026 cleared by bank subsequently, timing difference.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 2,
+       "reason": "timing_in_transit",
+       "who_corrects": "none",
+       "action": "IMPS payment made on 30-Mar-2026 cleared by bank subsequently, timing difference.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_theirs",
+       "party": "National Power Solutions",
+       "theirs": {
+        "side": "theirs",
+        "n": 6,
+        "date": "2025-10-03",
+        "type": "To Bank - paid",
+        "ref": "RTGS CR-HDFC0001234-NATIONAL POWER SOLUT-SLE/25-26/034",
+        "amount": -23733.0
+       },
+       "amount": -23733.0,
+       "hints": []
+      },
+      "answer": {
+       "item": 3,
+       "reason": "missing_in_their_books",
+       "who_corrects": "them",
+       "action": "Customer made payment which is missing in their books; they must record it.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 3,
+       "reason": "missing_in_their_books",
+       "who_corrects": "them",
+       "action": "Customer made payment which is missing in their books; they must record it.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [
+       "reason 'missing_in_their_books' is not possible for a 'only_theirs' item (allowed: missing_in_our_books, note_missing_in_our_books, other, posted_to_wrong_party, timing_in_transit)"
+      ],
+      "status": "human_review"
+     },
+     {
+      "exception": {
+       "type": "only_ours",
+       "party": "Om Distributors",
+       "ours": {
+        "side": "ours",
+        "n": 108,
+        "date": "2025-11-22",
+        "type": "invoice",
+        "ref": "SLE/25-26/043",
+        "amount": 36102.0,
+        "group": "Trade Receivables"
+       },
+       "amount": 36102.0,
+       "hints": [
+        "OUR amount agrees with the original document SLE/25-26/043 (Rs 36,102.00) - so the difference is on THEIR side"
+       ]
+      },
+      "answer": {
+       "item": 4,
+       "reason": "missing_in_their_books",
+       "who_corrects": "them",
+       "action": "Our invoice is missing in their books; they must record it.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 4,
+       "reason": "missing_in_their_books",
+       "who_corrects": "them",
+       "action": "Our invoice is missing in their books; they must record it.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_ours",
+       "party": "Om Electricals",
+       "ours": {
+        "side": "ours",
+        "n": 117,
+        "date": "2025-10-30",
+        "type": "debit_note",
+        "ref": "DN/25-26/008",
+        "amount": 4403.0,
+        "group": "Trade Payables"
+       },
+       "amount": 4403.0,
+       "hints": [
+        "OUR amount agrees with the original document DN/25-26/008 (Rs 4,403.00) - so the difference is on THEIR side"
+       ]
+      },
+      "answer": {
+       "item": 5,
+       "reason": "note_missing_in_their_books",
+       "who_corrects": "them",
+       "action": "Our debit note is not recorded in their books; they must record it.",
+       "entry": [],
+       "confidence": 1.0,
+       "reason_by": "code"
+      },
+      "maker": {
+       "item": 5,
+       "reason": "note_missing_in_their_books",
+       "who_corrects": "them",
+       "action": "Our debit note is not recorded in their books; they must record it.",
+       "entry": [],
+       "confidence": 1.0,
+       "reason_by": "code"
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "duplicate_ours",
+       "party": "Prakash Properties",
+       "ours": {
+        "side": "ours",
+        "n": 142,
+        "date": "2026-02-04",
+        "type": "invoice",
+        "ref": "PP/456",
+        "amount": -29500.0,
+        "group": "Trade Payables"
+       },
+       "amount": -29500.0,
+       "hints": [
+        "this document is also in GSTR-2B: the supplier really issued and filed it",
+        "the same document number appears twice in our ledger",
+        "OUR amount agrees with the original document PP/456 (Rs 29,500.00) - so the difference is on THEIR side"
+       ]
+      },
+      "answer": {
+       "item": 6,
+       "reason": "duplicate_in_our_books",
+       "who_corrects": "us",
+       "action": "Reverse duplicate purchase invoice entered in our books.",
+       "entry": [
+        [
+         "Rent",
+         0.0,
+         25000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Prakash Properties",
+         29500.0,
+         0.0
+        ]
+       ],
+       "confidence": 1.0,
+       "entry_by": "code"
+      },
+      "maker": {
+       "item": 6,
+       "reason": "duplicate_in_our_books",
+       "who_corrects": "us",
+       "action": "Reverse duplicate purchase invoice entered in our books.",
+       "entry": [
+        [
+         "Rent",
+         0.0,
+         25000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Prakash Properties",
+         29500.0,
+         0.0
+        ]
+       ],
+       "confidence": 1.0,
+       "entry_by": "code"
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_ours",
+       "party": "Quick Fix Services",
+       "ours": {
+        "side": "ours",
+        "n": 149,
+        "date": "2026-01-04",
+        "type": "invoice",
+        "ref": "VPH/421",
+        "amount": -5774.0,
+        "group": "Trade Payables"
+       },
+       "amount": -5774.0,
+       "other_party": "Vision Print House",
+       "hints": [
+        "this document is also in GSTR-2B: the supplier really issued and filed it",
+        "the same document VPH/421 is also unmatched in the account of Vision Print House",
+        "OUR amount agrees with the original document VPH/421 (Rs 5,774.00) - so the difference is on THEIR side"
+       ]
+      },
+      "answer": {
+       "item": 7,
+       "reason": "posted_to_wrong_party",
+       "who_corrects": "us",
+       "action": "Transfer purchase entry erroneously posted to Quick Fix Services to correct party Vision Print House.",
+       "entry": [
+        [
+         "Quick Fix Services",
+         5774.0,
+         0.0
+        ],
+        [
+         "Vision Print House",
+         0.0,
+         5774.0
+        ]
+       ],
+       "confidence": 1.0,
+       "entry_by": "code"
+      },
+      "maker": {
+       "item": 7,
+       "reason": "posted_to_wrong_party",
+       "who_corrects": "us",
+       "action": "Transfer purchase entry erroneously posted to Quick Fix Services to correct party Vision Print House.",
+       "entry": [
+        [
+         "Quick Fix Services",
+         5774.0,
+         0.0
+        ],
+        [
+         "Vision Print House",
+         0.0,
+         5774.0
+        ]
+       ],
+       "confidence": 1.0,
+       "entry_by": "code"
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_theirs",
+       "party": "Royal Agencies",
+       "theirs": {
+        "side": "theirs",
+        "n": 9,
+        "date": "2026-03-15",
+        "type": "By Credit Note",
+        "ref": "RA/CN/014",
+        "amount": 2360.0
+       },
+       "amount": 2360.0,
+       "hints": [
+        "this document is also in GSTR-2B: the supplier really issued and filed it"
+       ]
+      },
+      "answer": {
+       "item": 8,
+       "reason": "note_missing_in_our_books",
+       "who_corrects": "us",
+       "action": "Record missing credit note received from supplier.",
+       "entry": [
+        [
+         "Royal Agencies",
+         2360.0,
+         0.0
+        ],
+        [
+         "Purchases",
+         0.0,
+         2000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         180.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         180.0
+        ]
+       ],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 8,
+       "reason": "note_missing_in_our_books",
+       "who_corrects": "us",
+       "action": "Record missing credit note received from supplier.",
+       "entry": [
+        [
+         "Royal Agencies",
+         2360.0,
+         0.0
+        ],
+        [
+         "Purchases",
+         0.0,
+         2000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         180.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         180.0
+        ]
+       ],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_theirs",
+       "party": "Royal Traders",
+       "theirs": {
+        "side": "theirs",
+        "n": 10,
+        "date": "2026-03-31",
+        "type": "To Bank - paid",
+        "ref": "NEFT/RT/310326",
+        "amount": -25960.0
+       },
+       "amount": -25960.0,
+       "hints": [
+        "a PAYMENT/RECEIPT dated in the last week of the year (possible timing difference)"
+       ]
+      },
+      "answer": {
+       "item": 9,
+       "reason": "timing_in_transit",
+       "who_corrects": "none",
+       "action": "Customer bank payment on 31-Mar-2026 is a timing difference; no entry required.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 9,
+       "reason": "timing_in_transit",
+       "who_corrects": "none",
+       "action": "Customer bank payment on 31-Mar-2026 is a timing difference; no entry required.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_theirs",
+       "party": "Sai Power Solutions",
+       "theirs": {
+        "side": "theirs",
+        "n": 11,
+        "date": "2026-03-20",
+        "type": "To Debit Note (goods returned)",
+        "ref": "SPS/DN/07",
+        "amount": -4720.0
+       },
+       "amount": -4720.0,
+       "hints": []
+      },
+      "answer": {
+       "item": 10,
+       "reason": "note_missing_in_our_books",
+       "who_corrects": "us",
+       "action": "Record the customer’s debit note for goods returned.",
+       "entry": [
+        [
+         "Sales Returns",
+         4720.0,
+         0.0
+        ],
+        [
+         "Output GST",
+         0.0,
+         4720.0
+        ]
+       ],
+       "confidence": 0.9,
+       "reason_by": "code"
+      },
+      "maker": {
+       "item": 10,
+       "reason": "note_missing_in_their_books",
+       "who_corrects": "them",
+       "action": "Our debit note (goods returned) is not yet recorded by customer; they must record it.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "reviewer": {
+       "item": 10,
+       "reason": "missing_in_our_books",
+       "who_corrects": "us",
+       "action": "Record the customer’s debit note for goods returned.",
+       "entry": [
+        [
+         "Sales Returns",
+         4720.0,
+         0.0
+        ],
+        [
+         "Output GST",
+         0.0,
+         4720.0
+        ]
+       ],
+       "confidence": 0.9
+      },
+      "problems": [
+       "unknown account(s): Output GST",
+       "the entry must credit Sai Power Solutions by 4,720.00 to remove this difference (it moves Sai Power Solutions by +0.00): wrong side or wrong account"
+      ],
+      "status": "human_review"
+     },
+     {
+      "exception": {
+       "type": "amount_diff",
+       "party": "Surya Distributors",
+       "ours": {
+        "side": "ours",
+        "n": 239,
+        "date": "2026-03-10",
+        "type": "payment",
+        "ref": "CHQ PAID-SURYA DISTRIBUTORS",
+        "amount": 83769.0,
+        "group": "Trade Payables",
+        "matched": true
+       },
+       "theirs": {
+        "side": "theirs",
+        "n": 15,
+        "date": "2026-03-10",
+        "type": "By Bank - received",
+        "ref": "CHQ PAID-SURYA DISTRIBUTORS",
+        "amount": 83796.0
+       },
+       "amount": -27.0,
+       "hints": [
+        "difference divisible by 9 / digits look swapped (typing error)"
+       ]
+      },
+      "answer": {
+       "item": 11,
+       "reason": "amount_error_ours",
+       "who_corrects": "us",
+       "action": "Rectify typing error in payment amount recorded in our books.",
+       "entry": [
+        [
+         "Surya Distributors",
+         27.0,
+         0.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         0.0,
+         27.0
+        ]
+       ],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 11,
+       "reason": "amount_error_ours",
+       "who_corrects": "us",
+       "action": "Rectify typing error in payment amount recorded in our books.",
+       "entry": [
+        [
+         "Surya Distributors",
+         27.0,
+         0.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         0.0,
+         27.0
+        ]
+       ],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "amount_diff",
+       "party": "Surya Enterprises",
+       "ours": {
+        "side": "ours",
+        "n": 250,
+        "date": "2026-03-14",
+        "type": "invoice",
+        "ref": "SLE/25-26/057",
+        "amount": 123687.0,
+        "group": "Trade Receivables",
+        "matched": true
+       },
+       "theirs": {
+        "side": "theirs",
+        "n": 9,
+        "date": "2026-03-14",
+        "type": "By Purchase A/c - Bill",
+        "ref": "SLE/25-26/057",
+        "amount": 123678.0
+       },
+       "amount": 9.0,
+       "hints": [
+        "difference divisible by 9 / digits look swapped (typing error)",
+        "OUR amount agrees with the original document SLE/25-26/057 (Rs 123,687.00) - so the difference is on THEIR side"
+       ]
+      },
+      "answer": {
+       "item": 12,
+       "reason": "amount_error_theirs",
+       "who_corrects": "them",
+       "action": "Notify the customer Surya Enterprises to correct the invoice amount in their books from 123,678 to 123,687.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 12,
+       "reason": "amount_error_theirs",
+       "who_corrects": "them",
+       "action": "Notify the customer Surya Enterprises to correct the invoice amount in their books from 123,678 to 123,687.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_theirs",
+       "party": "Vision Print House",
+       "theirs": {
+        "side": "theirs",
+        "n": 4,
+        "date": "2026-01-04",
+        "type": "To Sales A/c - Inv",
+        "ref": "VPH/421",
+        "amount": -5774.0
+       },
+       "amount": -5774.0,
+       "other_party": "Quick Fix Services",
+       "hints": [
+        "this document is also in GSTR-2B: the supplier really issued and filed it",
+        "the same document VPH/421 is also unmatched in the account of Quick Fix Services"
+       ]
+      },
+      "answer": {
+       "item": 13,
+       "reason": "posted_to_wrong_party",
+       "who_corrects": "us",
+       "action": "Transfer the invoice VPH/421 erroneously posted under Quick Fix Services to the correct supplier account Vision Print House.",
+       "entry": [
+        [
+         "Quick Fix Services",
+         5774.0,
+         0.0
+        ],
+        [
+         "Vision Print House",
+         0.0,
+         5774.0
+        ]
+       ],
+       "confidence": 1.0,
+       "entry_by": "code"
+      },
+      "maker": {
+       "item": 13,
+       "reason": "posted_to_wrong_party",
+       "who_corrects": "us",
+       "action": "Transfer the invoice VPH/421 erroneously posted under Quick Fix Services to the correct supplier account Vision Print House.",
+       "entry": [
+        [
+         "Quick Fix Services",
+         5774.0,
+         0.0
+        ],
+        [
+         "Vision Print House",
+         0.0,
+         5774.0
+        ]
+       ],
+       "confidence": 1.0,
+       "entry_by": "code"
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     }
+    ],
+    "gst": [
+     {
+      "exception": {
+       "type": "value_diff",
+       "party": "Skyline Broadband Pvt Ltd",
+       "books": {
+        "supplier": "Skyline Broadband Pvt Ltd",
+        "gstin": "29LZZFC8808G3ZX",
+        "inv_no": "SBP/439",
+        "date": "2026-02-01",
+        "taxable": "1017.49",
+        "igst": "0.00",
+        "cgst": "91.57",
+        "sgst": "91.57",
+        "total": "1201.00"
+       },
+       "2b": {
+        "inum": "SBP/439",
+        "dt": "2026-02-01",
+        "val": 1201.0,
+        "txval": 1467.49,
+        "igst": 0.0,
+        "cgst": 91.57,
+        "sgst": 91.57,
+        "ctin": "29LZZFC8808G3ZX",
+        "trdnm": "Skyline Broadband Pvt Ltd"
+       },
+       "amount": 450.0,
+       "hints": []
+      },
+      "answer": {
+       "item": 0,
+       "reason": "taxable_value_mismatch",
+       "who_corrects": "them",
+       "action": "Supplier reported a different taxable value in GSTR-2B; supplier must amend.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 0,
+       "reason": "taxable_value_mismatch",
+       "who_corrects": "them",
+       "action": "Supplier reported a different taxable value in GSTR-2B; supplier must amend.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "duplicate_books",
+       "party": "Prakash Properties",
+       "books": {
+        "supplier": "Prakash Properties",
+        "gstin": "29PNYCG5147H2ZP",
+        "inv_no": "PP/456",
+        "date": "2026-02-04",
+        "taxable": "25000.00",
+        "igst": "0.00",
+        "cgst": "2250.00",
+        "sgst": "2250.00",
+        "total": "29500.00"
+       },
+       "amount": 29500.0,
+       "hints": [
+        "the same invoice number appears twice in our purchase register"
+       ]
+      },
+      "answer": {
+       "item": 1,
+       "reason": "duplicate_in_our_books",
+       "who_corrects": "us",
+       "action": "Reverse the duplicate purchase entry passed in our books.",
+       "entry": [
+        [
+         "Rent",
+         0.0,
+         25000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Prakash Properties",
+         29500.0,
+         0.0
+        ]
+       ],
+       "confidence": 1.0,
+       "entry_by": "code"
+      },
+      "maker": {
+       "item": 1,
+       "reason": "duplicate_in_our_books",
+       "who_corrects": "us",
+       "action": "Reverse the duplicate purchase entry passed in our books.",
+       "entry": [
+        [
+         "Rent",
+         0.0,
+         25000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Prakash Properties",
+         29500.0,
+         0.0
+        ]
+       ],
+       "confidence": 1.0,
+       "entry_by": "code"
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_books",
+       "party": "Mahalakshmi Electric Stores",
+       "books": {
+        "supplier": "Mahalakshmi Electric Stores",
+        "gstin": "09BBWFM1964S1ZX",
+        "inv_no": "MES/764",
+        "date": "2026-02-07",
+        "taxable": "24491.36",
+        "igst": "4408.45",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "total": "28900.00"
+       },
+       "amount": 28900.0,
+       "hints": []
+      },
+      "answer": {
+       "item": 2,
+       "reason": "supplier_not_filed",
+       "who_corrects": "them",
+       "action": "Invoice in our purchase register but not reflected in GSTR-2B; hold ITC and follow up.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 2,
+       "reason": "supplier_not_filed",
+       "who_corrects": "them",
+       "action": "Invoice in our purchase register but not reflected in GSTR-2B; hold ITC and follow up.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "head_diff",
+       "party": "Om Electricals",
+       "books": {
+        "supplier": "Om Electricals",
+        "gstin": "29MFKPB2697M1ZI",
+        "inv_no": "OE/436",
+        "date": "2026-03-02",
+        "taxable": "15286.60",
+        "igst": "0.00",
+        "cgst": "1375.79",
+        "sgst": "1375.79",
+        "total": "18038.00"
+       },
+       "2b": {
+        "inum": "OE/436",
+        "dt": "2026-03-02",
+        "val": 18038.0,
+        "txval": 15286.6,
+        "igst": 2751.58,
+        "cgst": 0.0,
+        "sgst": 0.0,
+        "ctin": "29MFKPB2697M1ZI",
+        "trdnm": "Om Electricals"
+       },
+       "amount": 2751.58,
+       "hints": [
+        "supplier state code 29, our state 29: intra-state, CGST+SGST is correct"
+       ]
+      },
+      "answer": {
+       "item": 3,
+       "reason": "tax_head_mismatch",
+       "who_corrects": "them",
+       "action": "Supplier reported IGST instead of CGST+SGST for intra-state transaction; supplier must amend.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 3,
+       "reason": "tax_head_mismatch",
+       "who_corrects": "them",
+       "action": "Supplier reported IGST instead of CGST+SGST for intra-state transaction; supplier must amend.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_2b",
+       "party": "Kaveri Agencies",
+       "2b": {
+        "inum": "KA/889",
+        "dt": "2026-03-24",
+        "val": 11800.0,
+        "txval": 10000.0,
+        "igst": 0.0,
+        "cgst": 900.0,
+        "sgst": 900.0,
+        "ctin": "29CLLFO0887V3Z6",
+        "trdnm": "Kaveri Agencies"
+       },
+       "amount": 11800.0,
+       "hints": [
+        "supplier is in our vendor list",
+        "GSTIN check digit correct"
+       ]
+      },
+      "answer": {
+       "item": 4,
+       "reason": "not_in_our_books",
+       "who_corrects": "us",
+       "action": "Record the genuine missing purchase invoice and claim ITC.",
+       "entry": [
+        [
+         "Purchases",
+         10000.0,
+         0.0
+        ],
+        [
+         "Input CGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Input SGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Kaveri Agencies",
+         0.0,
+         11800.0
+        ]
+       ],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 4,
+       "reason": "not_in_our_books",
+       "who_corrects": "us",
+       "action": "Record the genuine missing purchase invoice and claim ITC.",
+       "entry": [
+        [
+         "Purchases",
+         10000.0,
+         0.0
+        ],
+        [
+         "Input CGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Input SGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Kaveri Agencies",
+         0.0,
+         11800.0
+        ]
+       ],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_2b",
+       "party": "Royal Agencies",
+       "2b": {
+        "inum": "RA/CN/014",
+        "dt": "2026-03-15",
+        "val": 2360.0,
+        "txval": 2000.0,
+        "igst": 0.0,
+        "cgst": 180.0,
+        "sgst": 180.0,
+        "note": "credit note",
+        "ctin": "32KHGFC7260Z3ZW",
+        "trdnm": "Royal Agencies"
+       },
+       "amount": 2360.0,
+       "hints": [
+        "supplier is in our vendor list",
+        "GSTIN check digit correct",
+        "this 2B line is a CREDIT NOTE from the supplier"
+       ]
+      },
+      "answer": {
+       "item": 5,
+       "reason": "not_in_our_books",
+       "who_corrects": "us",
+       "action": "Record the supplier credit note to reduce purchases and ITC.",
+       "entry": [
+        [
+         "Royal Agencies",
+         2360.0,
+         0.0
+        ],
+        [
+         "Purchase Returns",
+         0.0,
+         2000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         180.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         180.0
+        ]
+       ],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 5,
+       "reason": "not_in_our_books",
+       "who_corrects": "us",
+       "action": "Record the supplier credit note to reduce purchases and ITC.",
+       "entry": [
+        [
+         "Royal Agencies",
+         2360.0,
+         0.0
+        ],
+        [
+         "Purchase Returns",
+         0.0,
+         2000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         180.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         180.0
+        ]
+       ],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_2b",
+       "party": "Sunrise Trading Co",
+       "2b": {
+        "inum": "STC/1180",
+        "dt": "2026-02-11",
+        "val": 49560.0,
+        "txval": 42000.0,
+        "igst": 0.0,
+        "cgst": 3780.0,
+        "sgst": 3780.0,
+        "ctin": "29AAKFS4471P1ZJ",
+        "trdnm": "Sunrise Trading Co"
+       },
+       "amount": 49560.0,
+       "hints": [
+        "supplier NOT in our vendor list (never bought from them)",
+        "GSTIN check digit WRONG"
+       ]
+      },
+      "answer": {
+       "item": 6,
+       "reason": "not_in_our_books",
+       "who_corrects": "none",
+       "action": "Unknown supplier with incorrect GSTIN found in GSTR-2B; do not claim ITC or record in books.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "maker": {
+       "item": 6,
+       "reason": "not_in_our_books",
+       "who_corrects": "none",
+       "action": "Unknown supplier with incorrect GSTIN found in GSTR-2B; do not claim ITC or record in books.",
+       "entry": [],
+       "confidence": 1.0
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     }
+    ],
+    "bank": [
+     {
+      "exception": {
+       "type": "amount_diff",
+       "book": {
+        "side": "book",
+        "date": "2026-03-10",
+        "text": "CHQ PAID-SURYA DISTRIBUTORS",
+        "ref": "B-0238",
+        "amount": -83769.0
+       },
+       "bank": {
+        "side": "bank",
+        "date": "2026-03-10",
+        "text": "CHQ PAID-SURYA DISTRIBUTORS",
+        "amount": -83796.0
+       },
+       "amount": 27.0,
+       "hints": [
+        "difference divisible by 9 / digits look swapped",
+        "narration suggests: cheque"
+       ]
+      },
+      "answer": {
+       "item": 0,
+       "reason": "amount_error_in_books",
+       "who_corrects": "us",
+       "action": "Correct the cash book amount for the cheque paid to Surya Distributors.",
+       "entry": [
+        [
+         "Surya Distributors",
+         27.0,
+         0.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         0.0,
+         27.0
+        ]
+       ],
+       "confidence": 0.98
+      },
+      "maker": {
+       "item": 0,
+       "reason": "amount_error_in_books",
+       "who_corrects": "us",
+       "action": "Rectify the amount error for payment to Surya Distributors in cash book.",
+       "entry": [
+        [
+         "Surya Distributors",
+         0.0,
+         27.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         27.0,
+         0.0
+        ]
+       ],
+       "confidence": 0.95
+      },
+      "reviewer": {
+       "item": 0,
+       "reason": "amount_error_in_books",
+       "who_corrects": "us",
+       "action": "Correct the cash book amount for the cheque paid to Surya Distributors.",
+       "entry": [
+        [
+         "Surya Distributors",
+         27.0,
+         0.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         0.0,
+         27.0
+        ]
+       ],
+       "confidence": 0.98
+      },
+      "problems": [],
+      "status": "reviewed"
+     },
+     {
+      "exception": {
+       "type": "duplicate_book",
+       "book": {
+        "side": "book",
+        "date": "2026-03-05",
+        "text": "NEFT DR-SBIN0007788-RAVI KUMAR-SAL MAR26",
+        "ref": "B-0233",
+        "amount": -18000.0
+       },
+       "amount": -18000.0,
+       "hints": [
+        "an identical line (same date, text, amount) appears twice in the cash book"
+       ]
+      },
+      "answer": {
+       "item": 1,
+       "reason": "duplicate_in_books",
+       "who_corrects": "us",
+       "action": "Reverse the duplicate salary payment entry recorded in the cash book.",
+       "entry": [
+        [
+         "Salaries",
+         0.0,
+         18000.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         18000.0,
+         0.0
+        ]
+       ],
+       "confidence": 0.98,
+       "entry_by": "code"
+      },
+      "maker": {
+       "item": 1,
+       "reason": "duplicate_in_books",
+       "who_corrects": "us",
+       "action": "Reverse the duplicate salary payment entry recorded in the cash book.",
+       "entry": [
+        [
+         "Salaries",
+         0.0,
+         18000.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         18000.0,
+         0.0
+        ]
+       ],
+       "confidence": 0.98,
+       "entry_by": "code"
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_book",
+       "book": {
+        "side": "book",
+        "date": "2026-03-28",
+        "text": "Cheque 004512 to Annapurna Caterers",
+        "ref": "CHQ 004512",
+        "amount": -4720.0
+       },
+       "amount": -4720.0,
+       "hints": [
+        "dated in the last week of the year",
+        "narration suggests: cheque"
+       ]
+      },
+      "answer": {
+       "item": 2,
+       "reason": "cheque_not_presented",
+       "who_corrects": "them",
+       "action": "No entry needed as cheque is not yet presented in the bank.",
+       "entry": [],
+       "confidence": 0.99
+      },
+      "maker": {
+       "item": 2,
+       "reason": "cheque_not_presented",
+       "who_corrects": "them",
+       "action": "No entry needed as cheque is not yet presented in the bank.",
+       "entry": [],
+       "confidence": 0.99
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_book",
+       "book": {
+        "side": "book",
+        "date": "2026-03-31",
+        "text": "Cash deposited into bank",
+        "ref": "CASH DEP 31/03",
+        "amount": 25000.0
+       },
+       "amount": 25000.0,
+       "hints": [
+        "dated in the last week of the year",
+        "narration suggests: cash deposit"
+       ]
+      },
+      "answer": {
+       "item": 3,
+       "reason": "deposit_not_credited",
+       "who_corrects": "them",
+       "action": "No entry needed as cash deposit is not yet credited by the bank.",
+       "entry": [],
+       "confidence": 0.99
+      },
+      "maker": {
+       "item": 3,
+       "reason": "deposit_not_credited",
+       "who_corrects": "them",
+       "action": "No entry needed as cash deposit is not yet credited by the bank.",
+       "entry": [],
+       "confidence": 0.99
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_bank",
+       "bank": {
+        "side": "bank",
+        "date": "2025-10-03",
+        "text": "RTGS CR-HDFC0001234-NATIONAL POWER SOLUT-SLE/25-26/034",
+        "amount": 23733.0
+       },
+       "amount": 23733.0,
+       "hints": [
+        "narration suggests: incoming RTGS"
+       ]
+      },
+      "answer": {
+       "item": 4,
+       "reason": "direct_credit_not_in_books",
+       "who_corrects": "us",
+       "action": "Record direct RTGS receipt from National Power Solutions in books.",
+       "entry": [
+        [
+         "HDFC Bank Current A/c",
+         23733.0,
+         0.0
+        ],
+        [
+         "National Power Solutions",
+         0.0,
+         23733.0
+        ]
+       ],
+       "confidence": 0.95
+      },
+      "maker": {
+       "item": 4,
+       "reason": "direct_credit_not_in_books",
+       "who_corrects": "us",
+       "action": "Record direct RTGS receipt from National Power Solutions in books.",
+       "entry": [
+        [
+         "HDFC Bank Current A/c",
+         23733.0,
+         0.0
+        ],
+        [
+         "National Power Solutions",
+         0.0,
+         23733.0
+        ]
+       ],
+       "confidence": 0.95
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_bank",
+       "bank": {
+        "side": "bank",
+        "date": "2026-03-31",
+        "text": "INT.CR SWEEP FD 4004195530",
+        "amount": 1680.82
+       },
+       "amount": 1680.82,
+       "hints": [
+        "dated in the last week of the year",
+        "narration suggests: interest"
+       ]
+      },
+      "answer": {
+       "item": 5,
+       "reason": "interest_not_in_books",
+       "who_corrects": "us",
+       "action": "Record sweep FD interest credited by the bank.",
+       "entry": [
+        [
+         "HDFC Bank Current A/c",
+         1680.82,
+         0.0
+        ],
+        [
+         "Interest Income",
+         0.0,
+         1680.82
+        ]
+       ],
+       "confidence": 0.99
+      },
+      "maker": {
+       "item": 5,
+       "reason": "interest_not_in_books",
+       "who_corrects": "us",
+       "action": "Record sweep FD interest credited by the bank.",
+       "entry": [
+        [
+         "HDFC Bank Current A/c",
+         1680.82,
+         0.0
+        ],
+        [
+         "Interest Income",
+         0.0,
+         1680.82
+        ]
+       ],
+       "confidence": 0.99
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     },
+     {
+      "exception": {
+       "type": "only_bank",
+       "bank": {
+        "side": "bank",
+        "date": "2026-03-31",
+        "text": "CHRG: SMS ALERT CHGS",
+        "amount": -118.0
+       },
+       "amount": -118.0,
+       "hints": [
+        "dated in the last week of the year",
+        "narration suggests: bank charges"
+       ]
+      },
+      "answer": {
+       "item": 6,
+       "reason": "charges_not_in_books",
+       "who_corrects": "us",
+       "action": "Record SMS alert charges debited by the bank.",
+       "entry": [
+        [
+         "Bank Charges",
+         100.0,
+         0.0
+        ],
+        [
+         "Input CGST",
+         9.0,
+         0.0
+        ],
+        [
+         "Input SGST",
+         9.0,
+         0.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         0.0,
+         118.0
+        ]
+       ],
+       "confidence": 0.95
+      },
+      "maker": {
+       "item": 6,
+       "reason": "charges_not_in_books",
+       "who_corrects": "us",
+       "action": "Record SMS alert charges debited by the bank.",
+       "entry": [
+        [
+         "Bank Charges",
+         100.0,
+         0.0
+        ],
+        [
+         "Input CGST",
+         9.0,
+         0.0
+        ],
+        [
+         "Input SGST",
+         9.0,
+         0.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         0.0,
+         118.0
+        ]
+       ],
+       "confidence": 0.95
+      },
+      "reviewer": null,
+      "problems": [],
+      "status": "auto"
+     }
+    ]
+   },
+   "log": [
+    {
+     "agent": "explainer",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 5.1,
+     "items": 12
+    },
+    {
+     "agent": "explainer",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.6,
+     "items": 2
+    },
+    {
+     "agent": "reviewer",
+     "reco": "party",
+     "provider": "groq",
+     "seconds": 3.5,
+     "items": 1
+    },
+    {
+     "agent": "reviewer",
+     "reco": "party",
+     "provider": "groq",
+     "seconds": 2.0,
+     "items": 1
+    },
+    {
+     "agent": "explainer",
+     "reco": "gst",
+     "provider": "gemini",
+     "seconds": 2.7,
+     "items": 7
+    },
+    {
+     "agent": "explainer",
+     "reco": "bank",
+     "provider": "gemini",
+     "seconds": 2.5,
+     "items": 7
+    },
+    {
+     "agent": "reviewer",
+     "reco": "bank",
+     "provider": "groq",
+     "seconds": 1.3,
+     "items": 1
+    }
+   ]
+  },
+  "single": {
+   "summary": {
+    "system": "single",
+    "planted": 27,
+    "detected": 21,
+    "reason_ok": 19,
+    "entry_ok": 10,
+    "fully_correct": 10,
+    "flagged_for_human": 0,
+    "silent_errors": 17,
+    "false_alarms": 5,
+    "ai_calls": 27,
+    "ai_seconds": 83.9,
+    "providers": [
+     "gemini"
+    ]
+   },
+   "per_plant": [
+    {
+     "plant": "P1",
+     "reason": "missing_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [
+      {
+       "reason": "missing_in_our_books",
+       "entry": [
+        [
+         "Kaveri Agencies",
+         11800.0,
+         0.0
+        ],
+        [
+         "Sales",
+         0.0,
+         11800.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P2",
+     "reason": "amount_error_ours",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [
+      {
+       "reason": "amount_error_ours",
+       "entry": [
+        [
+         "Surya Distributors",
+         27.0,
+         0.0
+        ],
+        [
+         "Bank Charges",
+         0.0,
+         27.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P3",
+     "reason": "timing_in_transit",
+     "detected": false,
+     "reason_ok": false,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [],
+     "reco": "party"
+    },
+    {
+     "plant": "P4",
+     "reason": "note_missing_in_their_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "note_missing_in_their_books",
+       "entry": []
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P5",
+     "reason": "note_missing_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [
+      {
+       "reason": "note_missing_in_our_books",
+       "entry": [
+        [
+         "Sales Returns",
+         2360.0,
+         0.0
+        ],
+        [
+         "Royal Agencies",
+         0.0,
+         2360.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P6",
+     "reason": "duplicate_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [
+      {
+       "reason": "duplicate_in_our_books",
+       "entry": [
+        [
+         "Prakash Properties",
+         29500.0,
+         0.0
+        ],
+        [
+         "Sales",
+         0.0,
+         29500.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P7",
+     "reason": "posted_to_wrong_party",
+     "detected": true,
+     "reason_ok": false,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [
+      {
+       "reason": "missing_in_their_books",
+       "entry": []
+      },
+      {
+       "reason": "missing_in_our_books",
+       "entry": [
+        [
+         "Printing & Stationery",
+         5774.0,
+         0.0
+        ],
+        [
+         "Vision Print House",
+         0.0,
+         5774.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P8",
+     "reason": "timing_in_transit",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "timing_in_transit",
+       "entry": []
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P9",
+     "reason": "note_missing_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [
+      {
+       "reason": "note_missing_in_our_books",
+       "entry": [
+        [
+         "Purchase Returns",
+         0,
+         4720.0
+        ],
+        [
+         "Sai Power Solutions",
+         4720.0,
+         0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P10",
+     "reason": "amount_error_theirs",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "amount_error_theirs",
+       "entry": []
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P11",
+     "reason": "missing_in_their_books",
+     "detected": false,
+     "reason_ok": false,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [],
+     "reco": "party"
+    },
+    {
+     "plant": "P12",
+     "reason": "missing_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "missing_in_our_books",
+       "entry": [
+        [
+         "HDFC Bank Current A/c",
+         23733.0,
+         0.0
+        ],
+        [
+         "National Power Solutions",
+         0.0,
+         23733.0
+        ]
+       ]
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "P13",
+     "reason": "timing_in_transit",
+     "detected": true,
+     "reason_ok": false,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [
+      {
+       "reason": "missing_in_their_books",
+       "entry": []
+      }
+     ],
+     "reco": "party"
+    },
+    {
+     "plant": "G2a",
+     "reason": "not_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "not_in_our_books",
+       "entry": [
+        [
+         "Purchases",
+         10000.0,
+         0.0
+        ],
+        [
+         "Input CGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Input SGST",
+         900.0,
+         0.0
+        ],
+        [
+         "Kaveri Agencies",
+         0.0,
+         11800.0
+        ]
+       ]
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "G1",
+     "reason": "supplier_not_filed",
+     "detected": false,
+     "reason_ok": false,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [],
+     "reco": "gst"
+    },
+    {
+     "plant": "G2b",
+     "reason": "not_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "not_in_our_books",
+       "entry": []
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "G3",
+     "reason": "tax_head_mismatch",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "tax_head_mismatch",
+       "entry": []
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "G5",
+     "reason": "taxable_value_mismatch",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "taxable_value_mismatch",
+       "entry": []
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "G7",
+     "reason": "duplicate_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [
+      {
+       "reason": "duplicate_in_our_books",
+       "entry": [
+        [
+         "Prakash Properties",
+         29500.0,
+         0.0
+        ],
+        [
+         "Purchases",
+         0.0,
+         25000.0
+        ],
+        [
+         "Input CGST",
+         0.0,
+         2250.0
+        ],
+        [
+         "Input SGST",
+         0.0,
+         2250.0
+        ]
+       ]
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "G8",
+     "reason": "not_in_our_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [
+      {
+       "reason": "not_in_our_books",
+       "entry": [
+        [
+         "Royal Agencies",
+         2360.0,
+         0.0
+        ],
+        [
+         "Purchase Returns",
+         0.0,
+         2000.0
+        ],
+        [
+         "Input IGST",
+         0.0,
+         180.0
+        ]
+       ]
+      }
+     ],
+     "reco": "gst"
+    },
+    {
+     "plant": "B5",
+     "reason": "amount_error_in_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [
+      {
+       "reason": "amount_error_in_books",
+       "entry": [
+        [
+         "Surya Distributors",
+         0.0,
+         27.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         27.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "reco": "bank"
+    },
+    {
+     "plant": "B4",
+     "reason": "direct_credit_not_in_books",
+     "detected": false,
+     "reason_ok": false,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [],
+     "reco": "bank"
+    },
+    {
+     "plant": "B1",
+     "reason": "cheque_not_presented",
+     "detected": false,
+     "reason_ok": false,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [],
+     "reco": "bank"
+    },
+    {
+     "plant": "B2",
+     "reason": "deposit_not_credited",
+     "detected": false,
+     "reason_ok": false,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [],
+     "reco": "bank"
+    },
+    {
+     "plant": "B3",
+     "reason": "charges_not_in_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": false,
+     "correct": false,
+     "flagged_for_human": false,
+     "silent_error": true,
+     "got": [
+      {
+       "reason": "charges_not_in_books",
+       "entry": [
+        [
+         "Bank Charges",
+         118.0,
+         0.0
+        ],
+        [
+         "Input CGST",
+         10.62,
+         0.0
+        ],
+        [
+         "Input SGST",
+         10.62,
+         0.0
+        ],
+        [
+         "HDFC Bank Current A/c",
+         0.0,
+         139.24
+        ]
+       ]
+      }
+     ],
+     "reco": "bank"
+    },
+    {
+     "plant": "B6",
+     "reason": "interest_not_in_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "interest_not_in_books",
+       "entry": [
+        [
+         "HDFC Bank Current A/c",
+         1680.82,
+         0.0
+        ],
+        [
+         "Interest Income",
+         0.0,
+         1680.82
+        ]
+       ]
+      }
+     ],
+     "reco": "bank"
+    },
+    {
+     "plant": "B7",
+     "reason": "duplicate_in_books",
+     "detected": true,
+     "reason_ok": true,
+     "entry_ok": true,
+     "correct": true,
+     "flagged_for_human": false,
+     "silent_error": false,
+     "got": [
+      {
+       "reason": "duplicate_in_books",
+       "entry": [
+        [
+         "HDFC Bank Current A/c",
+         18000.0,
+         0.0
+        ],
+        [
+         "Salaries",
+         0.0,
+         18000.0
+        ]
+       ]
+      }
+     ],
+     "reco": "bank"
+    }
+   ],
+   "items": {
+    "party": [
+     {
+      "refs": "CHQ 004512, 4720.0",
+      "party": "Annapurna Caterers",
+      "reason": "missing_in_their_books",
+      "who_corrects": "them",
+      "action": "Their statement does not reflect the payment of Rs. 4720 made on 28-03-2026 via Cheque 004512. They need to record this receipt.",
+      "entry": [],
+      "confidence": 1.0
+     },
+     {
+      "refs": "All entries match",
+      "party": "Classic Sales Corporation",
+      "reason": "other",
+      "who_corrects": "none",
+      "action": "Ledger is fully reconciled with no differences.",
+      "entry": [],
+      "confidence": 1.0
+     },
+     {
+      "refs": "All entries match completely",
+      "party": "Ganesh Electric Stores",
+      "reason": "other",
+      "who_corrects": "none",
+      "action": "No reconciliation items found; both books match completely with a closing balance of nil.",
+      "entry": [],
+      "confidence": 1.0
+     },
+     {
+      "refs": "KA/889, -11800.0",
+      "party": "Kaveri Agencies",
+      "reason": "missing_in_our_books",
+      "who_corrects": "us",
+      "action": "Record invoice KA/889 for Rs. 11,800.00 in our books.",
+      "entry": [
+       [
+        "Kaveri Agencies",
+        11800.0,
+        0.0
+       ],
+       [
+        "Sales",
+        0.0,
+        11800.0
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "MES/764, 28900.0",
+      "party": "Mahalakshmi Electric Stores",
+      "reason": "timing_in_transit",
+      "who_corrects": "none",
+      "action": "Payment made on 30-03-2026 recorded by us but realized/reflected in their books after 31-03-2026. Timing difference; no entry required.",
+      "entry": [],
+      "confidence": 1.0
+     },
+     {
+      "refs": "RTGS CR-HDFC0001234-NATIONAL POWER SOLUT-SLE/25-26/034 (23733.0)",
+      "party": "National Power Solutions",
+      "reason": "missing_in_our_books",
+      "who_corrects": "us",
+      "action": "Record the receipt/payment against invoice SLE/25-26/034 in our books",
+      "entry": [
+       [
+        "HDFC Bank Current A/c",
+        23733.0,
+        0.0
+       ],
+       [
+        "National Power Solutions",
+        0.0,
+        23733.0
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "SLE/25-26/025 (amount difference: our books Rs 71580.0, their statement Rs 63347.0 against receipt)",
+      "party": "Om Distributors",
+      "reason": "amount_error_ours",
+      "who_corrects": "us",
+      "action": "Rectify receipt entry amount for invoice SLE/25-26/025 to match actual receipt of Rs 71580.0 (short-recorded by Rs 8233.0, equal to credit note CN/25-26/006).",
+      "entry": [
+       [
+        "Bank Charges",
+        8233.0,
+        0.0
+       ],
+       [
+        "Om Distributors",
+        0.0,
+        8233.0
+       ]
+      ],
+      "confidence": 0.95
+     },
+     {
+      "refs": "DN/25-26/008 (4403.0)",
+      "party": "Om Electricals",
+      "reason": "note_missing_in_their_books",
+      "who_corrects": "them",
+      "action": "Our debit note dated 30-10-2025 for Rs. 4,403 is missing in their books. They must record it.",
+      "entry": [],
+      "confidence": 1.0
+     },
+     {
+      "refs": "PP/456, amount 29500.0",
+      "party": "Prakash Properties",
+      "reason": "duplicate_in_our_books",
+      "who_corrects": "us",
+      "action": "Reverse duplicate invoice entry for PP/456 in our books",
+      "entry": [
+       [
+        "Prakash Properties",
+        29500.0,
+        0.0
+       ],
+       [
+        "Sales",
+        0.0,
+        29500.0
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "VPH/421, amount 5774.0",
+      "party": "Quick Fix Services",
+      "reason": "missing_in_their_books",
+      "who_corrects": "them",
+      "action": "They should record our invoice VPH/421 for Rs. 5774.0 in their books.",
+      "entry": [],
+      "confidence": 1.0
+     },
+     {
+      "refs": "RA/CN/014 for Rs. 2360.0",
+      "party": "Royal Agencies",
+      "reason": "note_missing_in_our_books",
+      "who_corrects": "us",
+      "action": "Record the credit note issued by Royal Agencies in our books",
+      "entry": [
+       [
+        "Sales Returns",
+        2360.0,
+        0.0
+       ],
+       [
+        "Royal Agencies",
+        0.0,
+        2360.0
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "NEFT/RT/310326, 25960.0",
+      "party": "Royal Traders",
+      "reason": "timing_in_transit",
+      "who_corrects": "none",
+      "action": "Payment made by customer on 31-03-2026 recorded in their books but realized/recorded in our books in the next financial year. This is a timing difference in transit.",
+      "entry": [],
+      "confidence": 1.0
+     },
+     {
+      "refs": "SPS/DN/07",
+      "party": "Sai Power Solutions",
+      "reason": "note_missing_in_our_books",
+      "who_corrects": "us",
+      "action": "Record the debit note for goods returned from Sai Power Solutions in our books.",
+      "entry": [
+       [
+        "Purchase Returns",
+        0,
+        4720.0
+       ],
+       [
+        "Sai Power Solutions",
+        4720.0,
+        0
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "CHQ PAID-SURYA DISTRIBUTORS (2026-03-10)",
+      "party": "Surya Distributors",
+      "reason": "amount_error_ours",
+      "who_corrects": "us",
+      "action": "Rectify the payment amount entered as 83769.0 instead of actual 83796.0",
+      "entry": [
+       [
+        "Surya Distributors",
+        27.0,
+        0.0
+       ],
+       [
+        "Bank Charges",
+        0.0,
+        27.0
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "SLE/25-26/057 amount 123687.0 vs 123678.0",
+      "party": "Surya Enterprises",
+      "reason": "amount_error_theirs",
+      "who_corrects": "them",
+      "action": "Their statement shows bill SLE/25-26/057 as 123678.0 instead of our 123687.0 (transposition error of 9.0). They must correct their statement.",
+      "entry": [],
+      "confidence": 1.0
+     },
+     {
+      "refs": "VPH/421",
+      "party": "Vision Print House",
+      "reason": "missing_in_our_books",
+      "who_corrects": "us",
+      "action": "Record the missing purchase invoice VPH/421 in our books.",
+      "entry": [
+       [
+        "Printing & Stationery",
+        5774.0,
+        0.0
+       ],
+       [
+        "Vision Print House",
+        0.0,
+        5774.0
+       ]
+      ],
+      "confidence": 1.0
+     }
+    ],
+    "gst": [
+     {
+      "refs": "PP/456, 2026-02-04, 29500.00",
+      "party": "Prakash Properties",
+      "reason": "duplicate_in_our_books",
+      "who_corrects": "us",
+      "action": "Reverse duplicate purchase entry recorded in our purchase register",
+      "entry": [
+       [
+        "Prakash Properties",
+        29500.0,
+        0.0
+       ],
+       [
+        "Purchases",
+        0.0,
+        25000.0
+       ],
+       [
+        "Input CGST",
+        0.0,
+        2250.0
+       ],
+       [
+        "Input SGST",
+        0.0,
+        2250.0
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "KA/889, 2026-03-24, 11800.0",
+      "party": "Kaveri Agencies",
+      "reason": "not_in_our_books",
+      "who_corrects": "us",
+      "action": "Record genuine missed invoice from GSTR-2B in our purchase register",
+      "entry": [
+       [
+        "Purchases",
+        10000.0,
+        0.0
+       ],
+       [
+        "Input CGST",
+        900.0,
+        0.0
+       ],
+       [
+        "Input SGST",
+        900.0,
+        0.0
+       ],
+       [
+        "Kaveri Agencies",
+        0.0,
+        11800.0
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "STC/1180, 2026-02-11, 49560.0",
+      "party": "Sunrise Trading Co",
+      "reason": "not_in_our_books",
+      "who_corrects": "us",
+      "action": "Verify unknown supplier invoice; if fake or wrong GSTIN, do not record; if genuine, record it.",
+      "entry": [],
+      "confidence": 0.95
+     },
+     {
+      "refs": "RA/CN/014, 2026-03-15, 2360.0",
+      "party": "Royal Agencies",
+      "reason": "not_in_our_books",
+      "who_corrects": "us",
+      "action": "Record credit note from GSTR-2B in our books and reduce ITC / ledger balance",
+      "entry": [
+       [
+        "Royal Agencies",
+        2360.0,
+        0.0
+       ],
+       [
+        "Purchase Returns",
+        0.0,
+        2000.0
+       ],
+       [
+        "Input IGST",
+        0.0,
+        180.0
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "SBP/439, 2026-02-01, 1201.0",
+      "party": "Skyline Broadband Pvt Ltd",
+      "reason": "taxable_value_mismatch",
+      "who_corrects": "them",
+      "action": "Supplier reported different taxable value in GSTR-2B (our books: 1017.49, GSTR-2B: 1467.49). Supplier must amend.",
+      "entry": [],
+      "confidence": 1.0
+     },
+     {
+      "refs": "KSR/395, 2025-10-24, 7080.0",
+      "party": "K S Rao & Associates",
+      "reason": "taxable_value_mismatch",
+      "who_corrects": "them",
+      "action": "Invoice date mismatch between our books (2025-10-22) and GSTR-2B (2025-10-24). Supplier must amend.",
+      "entry": [],
+      "confidence": 1.0
+     },
+     {
+      "refs": "OE/436, 2026-03-02, 18038.0",
+      "party": "Om Electricals",
+      "reason": "tax_head_mismatch",
+      "who_corrects": "them",
+      "action": "Supplier reported IGST instead of CGST+SGST. Supplier must amend.",
+      "entry": [],
+      "confidence": 1.0
+     }
+    ],
+    "bank": [
+     {
+      "refs": "2026-03-05 | NEFT DR-SBIN0007788-RAVI KUMAR-SAL MAR26 | -18000.0 (duplicated in cash book)",
+      "party": "Ravi Kumar",
+      "reason": "duplicate_in_books",
+      "who_corrects": "us",
+      "action": "Reverse the duplicate salary payment entry recorded in the cash book.",
+      "entry": [
+       [
+        "HDFC Bank Current A/c",
+        18000.0,
+        0.0
+       ],
+       [
+        "Salaries",
+        0.0,
+        18000.0
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "2026-03-10 | CHQ PAID-SURYA DISTRIBUTORS | -83769.0 (Bank: -83796.0)",
+      "party": "Surya Distributors",
+      "reason": "amount_error_in_books",
+      "who_corrects": "us",
+      "action": "Rectify the amount error in cash book for the cheque paid to Surya Distributors (Difference of 27.0).",
+      "entry": [
+       [
+        "Surya Distributors",
+        0.0,
+        27.0
+       ],
+       [
+        "HDFC Bank Current A/c",
+        27.0,
+        0.0
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "2026-03-31 | INT.CR SWEEP FD 4004195530 | 1680.82 (Bank statement only)",
+      "party": "HDFC Bank Current A/c",
+      "reason": "interest_not_in_books",
+      "who_corrects": "us",
+      "action": "Record the sweep FD interest credited by the bank in our cash book.",
+      "entry": [
+       [
+        "HDFC Bank Current A/c",
+        1680.82,
+        0.0
+       ],
+       [
+        "Interest Income",
+        0.0,
+        1680.82
+       ]
+      ],
+      "confidence": 1.0
+     },
+     {
+      "refs": "2026-03-31 | CHRG: SMS ALERT CHGS | -118.0, CGST @9% -10.62, SGST @9% -10.62 (Bank statement only)",
+      "party": "HDFC Bank Current A/c",
+      "reason": "charges_not_in_books",
+      "who_corrects": "us",
+      "action": "Record bank charges and GST debited by the bank in our cash book.",
+      "entry": [
+       [
+        "Bank Charges",
+        118.0,
+        0.0
+       ],
+       [
+        "Input CGST",
+        10.62,
+        0.0
+       ],
+       [
+        "Input SGST",
+        10.62,
+        0.0
+       ],
+       [
+        "HDFC Bank Current A/c",
+        0.0,
+        139.24
+       ]
+      ],
+      "confidence": 1.0
+     }
+    ]
+   },
+   "log": [
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.2,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.5,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.0,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.3,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.2,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.5,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.1,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.1,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.7,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.4,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.3,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.3,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.7,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 22.2,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 22.4,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.4,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.6,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.0,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.6,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.7,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.6,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.3,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.5,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.7,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "party",
+     "provider": "gemini",
+     "seconds": 1.8,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "gst",
+     "provider": "gemini",
+     "seconds": 3.2,
+     "items": 1
+    },
+    {
+     "agent": "single",
+     "reco": "bank",
+     "provider": "gemini",
+     "seconds": 3.6,
+     "items": 1
+    }
+   ]
+  }
+ }
+}

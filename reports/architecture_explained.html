@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How the finance assistant works</title>
+<meta name="claude:search" content="A beginner's explainer of a multi-agent AI system that prepares accounts: a big-picture diagram of documents flowing through AI teams, code checks and human review, a click-through example of one transaction, results against a single AI, and a plain-English glossary. Like an annotated system map or a guided tour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mut:light-dark(#5b636b,#9aaaab);--teal:light-dark(#0b5d63,#5fc2c9);--tealbg:light-dark(#e6f1f1,#132729);--rule:light-dark(#d9dcdf,#263335);--card:light-dark(#f6f7f7,#121c1e);--warn:light-dark(#a8460c,#f0a070);--warnbg:light-dark(#fdf0e6,#2a1c13)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1180px;margin:auto}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-height:1.08;margin:0 0 12px}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(26px,3.4vw,36px)}
+h3{margin:0 0 6px;font-size:18px}
+p{max-width:70ch;margin:0 0 12px}.mut{color:var(--mut)}.sm{font-size:14px}
+.lead{font-size:clamp(17px,1.8vw,20px);max-width:62ch}
+.scroll{overflow-x:auto}
+figure{margin:18px 0 0}figcaption{color:var(--mut);font-size:14px;margin-top:8px;max-width:80ch}
+svg{display:block;width:100%;height:auto;color:var(--ink)}
+.dia{min-width:760px}
+.teal{background:var(--tealbg)}
+.idea{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:18px}
+.idea div{background:var(--card);border-radius:12px;padding:16px}
+.idea b{display:block;font-size:17px;margin-bottom:4px;color:var(--teal)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;margin-top:18px;border-top:3px solid var(--teal)}
+.steps div{padding:14px 14px 10px 0}.steps span{font-family:"Libre Caslon Text",serif;font-size:30px;color:var(--teal);line-height:1}
+.tour{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;margin-top:18px;align-items:start}
+@media(max-width:820px){.tour{grid-template-columns:1fr}}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer}
+button[aria-pressed=true],button.go{background:var(--teal);color:var(--bg)}
+button:disabled{opacity:.35;cursor:default}button:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+.track{list-style:none;padding:0;margin:0}
+.track li{display:flex;gap:10px;align-items:center;padding:9px 12px;border-radius:10px;color:var(--mut);font-weight:500}
+.track li i{width:26px;height:26px;border-radius:50%;border:2px solid var(--rule);flex:none;display:grid;place-items:center;font-style:normal;font-size:13px}
+.track li.done{color:var(--ink)}.track li.done i{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.track li.now{background:var(--tealbg);color:var(--ink)}.track li.now i{border-color:var(--teal);color:var(--teal)}
+.card{background:var(--card);border-radius:14px;padding:18px 20px}
+.doc{font:14px/1.5 ui-monospace,Consolas,monospace;background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;margin-bottom:12px;white-space:pre-wrap}
+.say{font-size:17px}.who{font-weight:700;color:var(--teal);display:block;margin-bottom:4px}
+.flag{background:var(--warnbg);color:var(--warn);border-radius:8px;padding:8px 12px;margin-top:10px;font-weight:500}
+.nav{display:flex;gap:10px;margin-top:14px}
+.res{margin-top:18px}
+.row{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr);gap:6px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--rule)}
+.row h3{font-size:16px;margin:0}.row .mut{font-size:13.5px}
+.bar{display:flex;align-items:center;gap:8px;font-size:14px;margin:3px 0}
+.bar s{display:block;height:14px;border-radius:4px;background:var(--rule);text-decoration:none}
+.bar.t s{background:var(--teal)}.bar em{font-style:normal;white-space:nowrap}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 28px;margin-top:14px}
+.gl p{margin:0;padding:10px 0;border-bottom:1px solid var(--rule);max-width:none}.gl b{color:var(--teal)}
+a{color:var(--teal)}
+@media (prefers-reduced-motion:no-preference){.track li{transition:background .2s}}
+</style></head><body>
+
+<section class="band"><div class="in">
+<h1>How the finance assistant works</h1>
+<p class="lead">Think of it as a small accounts office. AI "juniors" read documents and suggest entries. A calculator and rule book (ordinary code) check every number. A second junior from a different company gives a second opinion when something looks doubtful. Anything still unclear lands on <b>your</b> desk. Nothing is posted to the books silently.</p>
+<figure>
+<div class="scroll">
+<svg class="dia" viewBox="0 0 1120 560" role="img" aria-label="Documents flow through the reader, accountant, reconciliation and compliance teams into final accounts; every team sends unclear items to the human review queue; the chat assistant answers questions using tools and a fact-checker.">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+<marker id="art" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--warn)"/></marker></defs>
+<text x="20" y="26" font-size="13" font-weight="700" fill="var(--teal)">THE ACCOUNTING LINE  (documents in, final accounts out)</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="50" width="140" height="150" rx="10" fill="var(--card)" stroke="var(--rule)"/>
+<text x="90" y="74" font-weight="700">Your documents</text>
+<text x="90" y="100">Invoices</text><text x="90" y="122">Bank statement</text><text x="90" y="144">Party statements</text><text x="90" y="166">GSTR-2B</text><text x="90" y="188">Cash book</text>
+<g fill="var(--tealbg)" stroke="var(--teal)" stroke-width="1.5">
+<rect x="200" y="85" width="150" height="80" rx="10"/><rect x="390" y="85" width="150" height="80" rx="10"/><rect x="580" y="85" width="150" height="80" rx="10"/><rect x="770" y="85" width="150" height="80" rx="10"/></g>
+<rect x="960" y="85" width="140" height="80" rx="10" fill="var(--teal)"/>
+<text x="275" y="117" font-weight="700">1. Reader</text><text x="275" y="137">reads each document</text><text x="275" y="153" fill="var(--mut)">(S1 winner: Marker)</text>
+<text x="465" y="117" font-weight="700">2. Accountant team</text><text x="465" y="137">chooses the accounts</text><text x="465" y="153" fill="var(--mut)">3 AIs vote</text>
+<text x="655" y="117" font-weight="700">3. Reconciliation</text><text x="655" y="137">our books vs theirs</text><text x="655" y="153" fill="var(--mut)">party · GST · bank</text>
+<text x="845" y="117" font-weight="700">4. Compliance + audit</text><text x="845" y="137">tax dates, red flags</text><text x="845" y="153" fill="var(--mut)">43B(h), 40A(3), ITC</text>
+<text x="1030" y="117" font-weight="700" fill="var(--bg)">5. Final accounts</text><text x="1030" y="137" fill="var(--bg)">P&amp;L, Balance Sheet</text><text x="1030" y="153" fill="var(--bg)">made by code</text>
+</g>
+<g stroke="currentColor" stroke-width="1.6" fill="none" marker-end="url(#ar)">
+<line x1="160" y1="125" x2="197" y2="125"/><line x1="350" y1="125" x2="387" y2="125"/><line x1="540" y1="125" x2="577" y2="125"/><line x1="730" y1="125" x2="767" y2="125"/><line x1="920" y1="125" x2="957" y2="125"/></g>
+<g font-size="11.5" fill="var(--mut)" text-anchor="middle"><text x="369" y="80">fields</text><text x="559" y="80">journal</text><text x="749" y="80">ledgers</text><text x="940" y="80">checked</text></g>
+<!-- human review -->
+<g stroke="var(--warn)" stroke-width="1.6" stroke-dasharray="5 4" fill="none" marker-end="url(#art)">
+<path d="M465 165 V262"/><path d="M655 165 V262"/><path d="M845 165 V262"/><path d="M275 165 V262"/></g>
+<g font-size="11.5" fill="var(--warn)"><text x="282" y="218">unsure</text><text x="472" y="218">votes split</text><text x="662" y="218">can't explain</text><text x="852" y="218">judgement</text></g>
+<rect x="200" y="266" width="720" height="58" rx="10" fill="var(--warnbg)" stroke="var(--warn)" stroke-width="1.5"/>
+<text x="560" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="var(--warn)">Human review queue: YOU decide</text>
+<text x="560" y="311" font-size="12.5" text-anchor="middle" fill="var(--warn)">the doubtful items only, each with the reason it was stopped</text>
+<!-- chat line -->
+<line x1="20" y1="368" x2="1100" y2="368" stroke="var(--rule)"/>
+<text x="20" y="398" font-size="13" font-weight="700" fill="var(--teal)">THE CHAT ASSISTANT  (you ask, it answers with sources)</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="420" width="140" height="80" rx="10" fill="var(--card)" stroke="var(--rule)"/><text x="90" y="455" font-weight="700">You ask</text><text x="90" y="475">"Tata Steel price?"</text>
+<rect x="200" y="420" width="150" height="80" rx="10" fill="var(--tealbg)" stroke="var(--teal)" stroke-width="1.5"/><text x="275" y="452" font-weight="700">Safety check</text><text x="275" y="472">legal and safe?</text>
+<rect x="390" y="420" width="340" height="80" rx="10" fill="var(--tealbg)" stroke="var(--teal)" stroke-width="1.5"/><text x="560" y="448" font-weight="700">Chat AI with toolboxes</text>
+<text x="560" y="468">our books (SQL) · ICAI rule book · internet · share prices</text><text x="560" y="486">calculator · charts · Excel / Power BI</text>
+<rect x="770" y="420" width="150" height="80" rx="10" fill="var(--tealbg)" stroke="var(--teal)" stroke-width="1.5"/><text x="845" y="452" font-weight="700">Fact-checker</text><text x="845" y="472">numbers vs sources</text>
+<rect x="960" y="420" width="140" height="80" rx="10" fill="var(--teal)"/><text x="1030" y="452" font-weight="700" fill="var(--bg)">Answer</text><text x="1030" y="472" fill="var(--bg)">+ "✓ 8 of 8 checked"</text>
+</g>
+<g stroke="currentColor" stroke-width="1.6" fill="none" marker-end="url(#ar)">
+<line x1="160" y1="460" x2="197" y2="460"/><line x1="350" y1="460" x2="387" y2="460"/><line x1="730" y1="460" x2="767" y2="460"/><line x1="920" y1="460" x2="957" y2="460"/></g>
+<text x="560" y="535" font-size="12.5" text-anchor="middle" fill="var(--mut)">It learns daily from trusted sites (RBI, SEBI, CBDT) and from your thumbs-down corrections. It never sends your books to websites.</text>
+</svg></div>
+<figcaption>The whole system on one page. Top line: documents become final accounts in five stages; every stage stops what it is unsure about and sends it to you (orange). Bottom line: the chat assistant, which looks things up with tools and has its numbers fact-checked before you see them.</figcaption>
+</figure>
+</div></section>
+
+<section class="band teal"><div class="in">
+<h2>One rule runs everything: AI decides what, code decides how much</h2>
+<p>AI is good at <b>reading and judging</b> ("this is a rent bill", "this bank line is a cash withdrawal"). It is bad at <b>exact arithmetic and remembering limits</b>: it once said a ₹15,000 cash payment was fine, though the limit is ₹10,000. So each job is split:</p>
+<div class="idea">
+<div><b>The AI (a junior)</b>Reads the document and decides <i>what</i> it is: which account, which reason, which law.</div>
+<div><b>Code (calculator + rule book)</b>Does every sum, every date count, every limit test. Never tired, never guesses.</div>
+<div><b>Second AI (another company)</b>Gives a second opinion only when the first answer looks doubtful. Different company = different blind spots.</div>
+<div><b>You (the partner)</b>See only the items that are still unclear, each with the reason it was stopped.</div>
+</div>
+<h3 style="margin-top:30px">Every team follows the same five steps</h3>
+<div class="steps">
+<div><span>1</span><h3>Facts</h3><p class="sm">Code works out what it knows for sure (dates, limits, who the party is) and hands it to the AI.</p></div>
+<div><span>2</span><h3>AI answers</h3><p class="sm">The AI chooses from a fixed list of answers, so it cannot invent new ones.</p></div>
+<div><span>3</span><h3>Rule check</h3><p class="sm">Code checks the answer: does it balance? Is the limit right? Is it the correct Act for that year?</p></div>
+<div><span>4</span><h3>Second opinion</h3><p class="sm">Failed a rule, or AIs disagree? Another AI from a different company re-checks it.</p></div>
+<div><span>5</span><h3>You</h3><p class="sm">Still not clean? It waits in your review queue. Never posted silently.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Follow one item through the system</h2>
+<p>Pick an example, then press <b>Next</b> to watch each step. These are real cases from our tests.</p>
+<div class="pick" id="pick"></div>
+<div class="tour">
+<div class="card">
+<div class="doc" id="doc"></div>
+<div class="say"><span class="who" id="who"></span><span id="say"></span></div>
+<div id="flag"></div>
+<div class="nav"><button id="prev">Previous</button><button id="next" class="go">Next</button></div>
+</div>
+<ol class="track" id="track"></ol>
+</div>
+</div></section>
+
+<section class="band teal"><div class="in">
+<h2>Does the team beat one AI working alone?</h2>
+<p>We hid problems in test books on purpose and checked who found and fixed them. The number that matters most is <b>silent errors</b>: wrong answers nobody flagged. Those are the ones that reach the accounts.</p>
+<div class="res" id="res"></div>
+<p class="mut sm" style="margin-top:14px">Reconciliation: latest fresh run. Accountant: the 124 hardest transactions; a fair re-test on 298 untouched transactions is running. Compliance: after the 16 Dec fixes. "Sent to you" items are counted as not right.</p>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Words you will see</h2>
+<div class="gl" id="gl"></div>
+<p class="mut sm" style="margin-top:22px">Detailed results: reports/multi_agent_results.html · reconciliation report: reports/reco_agents.html · design: reports/multi_agent_design.html</p>
+</div></section>
+
+<script>{
+const STAGES=["Facts from code","AI answers","Rule check","Second opinion","Result"];
+const EX=[
+{name:"A bank line",doc:"Bank statement, 17 Sep 2025\nCHQ WDL SELF 000215\nWithdrawal: ₹12,307.88",
+ steps:[
+ ["Code","It is money OUT of the bank. The words 'CHQ WDL SELF' mean a cheque to self: a cash withdrawal for the shop.",""],
+ ["Three AIs vote","Gemini says <b>Cash</b>. GPT-OSS and Qwen say <b>Bank Charges</b>.","The AIs disagree."],
+ ["Rule check","'Bank Charges' needs a word like CHARGE, FEE or GST in the narration. This line has none, so that answer is rejected.","Rule failed: wrong account."],
+ ["Reviewer AI","Sees the votes and the failed rule and decides: <b>Cash</b>. The rule check passes.",""],
+ ["Posted","Dr Cash ₹12,307.88 / Cr HDFC Bank ₹12,307.88. Code writes the amounts.","Before the fix, 2 of 3 votes won and this was booked wrongly. That is why splits now go to the reviewer."]]},
+{name:"A cash payment",doc:"Petty cash voucher PCV/25-26/P01, 14 Feb 2026\nShop interior repair work, paid in cash\nTo: Classic Interiors · ₹15,000",
+ steps:[
+ ["Code","Cash paid to one person in a day: ₹15,000. Limit under s.40A(3): ₹10,000 (₹35,000 only for transporters). Over the limit: YES.",""],
+ ["AI","Before our fix, the AI said 'no issue' and was 100% sure. Now it is given the limit test as a fact.",""],
+ ["Rule check","If the AI ever says 'no issue' for cash above ₹10,000 that is not a transporter, code rejects it.","Code catches what the AI misses."],
+ ["Second opinion","Not needed: the answer 'disallow under s.40A(3)' passes every rule.",""],
+ ["Result","Expense of ₹15,000 is disallowed in the tax computation. Action: pay by bank in future.","A transporter paid ₹12,500 in cash is correctly left alone (its limit is ₹35,000)."]]},
+{name:"A chat question",doc:"You: What were Infosys closing prices on the last 3 trading days?",
+ steps:[
+ ["Safety check","A normal market question: safe and legal. Toolbox opened: market data.",""],
+ ["Chat AI","Fetches Yahoo Finance data and writes the answer: 11 Dec ₹1,204.0, 14 Dec ₹1,195.9 …",""],
+ ["Fact-checker (code)","Takes every number out of the answer and looks for it in the tool results. It also checks that a weekday matches its date.",""],
+ ["Fact-checker (second AI)","Only numbers code could not find go to a second AI: is each one calculated, general knowledge, or wrong?",""],
+ ["Answer shown","You see the answer with: ✓ Fact check: 8 of 8 numbers found in the sources.","Earlier mistake caught this way: Monday's figures called 'Friday'."]]},
+{name:"A supplier bill",doc:"Purchase bill KA/PLT/930, 1 Feb 2026 · Kaveri Agencies\nUdyam: MICRO · activity: trader (wholesale)\nUnpaid on 31 Mar 2026 (58 days)",
+ steps:[
+ ["Code","Supplier is MICRO but a TRADER. Traders' Udyam registration is only for priority-sector lending, so whether s.43B(h) applies is unclear.",""],
+ ["AI","Says: this needs the accountant's judgement.",""],
+ ["Rule check","For traders, the only allowed answer is 'needs judgement'. A straight disallowance would be rejected.",""],
+ ["Second opinion","Not needed.",""],
+ ["Sent to you","It waits in your review queue with the reason and the amount (₹20,000).","Judgement items always go to a person. That is the correct result, not a failure."]]}];
+let ex=0,st=0;
+const $=id=>document.getElementById(id);
+$("pick").innerHTML=EX.map((e,i)=>`<button data-i="${i}" aria-pressed="${i===0}">${e.name}</button>`).join("");
+$("pick").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;ex=+b.dataset.i;st=0;draw()});
+$("prev").onclick=()=>{if(st>0){st--;draw()}};
+$("next").onclick=()=>{if(st<4){st++;draw()}};
+function draw(){
+ const e=EX[ex],s=e.steps[st];
+ [...$("pick").children].forEach((b,i)=>b.setAttribute("aria-pressed",i===ex));
+ $("doc").textContent=e.doc;$("who").textContent=`Step ${st+1} of 5 · ${s[0]}`;$("say").innerHTML=s[1];
+ $("flag").innerHTML=s[2]?`<div class="flag">${s[2]}</div>`:"";
+ $("track").innerHTML=e.steps.map((x,i)=>`<li class="${i<st?"done":i===st?"now":""}"><i>${i<st?"✓":i+1}</i>${STAGES[i]}: ${x[0]}</li>`).join("");
+ $("prev").disabled=st===0;$("next").disabled=st===4;
+}
+draw();
+const RES=[
+ {t:"Reconciliation",d:"27 hidden problems: our books vs vendor statements, GSTR-2B, bank",n:27,s:10,m:25,ss:17,ms:0},
+ {t:"Accountant",d:"124 hardest transactions: which accounts to use",n:124,s:123,m:124,ss:1,ms:0},
+ {t:"Compliance + audit",d:"14 tax and audit problems, plus 7 legal look-alikes",n:14,s:1,m:14,ss:13,ms:0}];
+$("res").innerHTML=RES.map(r=>`<div class="row"><div><h3>${r.t}</h3><div class="mut">${r.d}</div></div><div>
+<div class="bar"><span style="width:6.5em">One AI</span><s style="width:${r.s/r.n*60}%"></s><em>${r.s} of ${r.n} right · ${r.ss} silent errors</em></div>
+<div class="bar t"><span style="width:6.5em">Team</span><s style="width:${r.m/r.n*60}%"></s><em><b>${r.m} of ${r.n} right · ${r.ms} silent errors</b></em></div></div></div>`).join("");
+const GL=[["AI model","A program trained on huge amounts of text that can read and write. We use free ones: Google Gemini, OpenAI's GPT-OSS, Alibaba's Qwen."],
+["Agent","An AI given one job and some tools, like a junior with a desk and a calculator."],
+["Multi-agent","Several agents, each with its own job, checking each other, like an office instead of one person."],
+["Code","Ordinary instructions for the computer. Exact and repeatable: it does the sums and checks the rules."],
+["Tool","Something an agent can use: our books (SQL), the ICAI rule book, the internet, share prices, a calculator."],
+["Voting","Three AIs answer the same question separately. If they all agree, the answer is trusted more."],
+["Reviewer","A second AI from a different company that re-checks doubtful answers."],
+["Human review queue","The list of items waiting for you, each with the reason it was stopped."],
+["Silent error","A wrong answer that nobody flagged. The most dangerous kind."],
+["False alarm","Flagging something as a problem when it is fine. It wastes your time."],
+["Trap","A legal item we planted that looks like a problem, to test whether the system raises false alarms."],
+["Free limit","Free AI services allow only so many questions per minute or day. When used up, a weaker backup model answers."],
+["Planted problem","An error we put in the test books on purpose, with a written answer key, so we can score each system fairly."],
+["Regression test","A saved check that replays a past mistake, so it can never come back unnoticed."]];
+$("gl").innerHTML=GL.map(g=>`<p><b>${g[0]}</b>: ${g[1]}</p>`).join("");
+}</script>
+</body></html>

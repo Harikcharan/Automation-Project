@@ -1,0 +1,18 @@
+Prakash Properties
+No.159,MainRoad,Bengaluru,Karnataka-566868 INVOICE
+GSTIN29PNYCG5147H2ZP TaxInvoice(Original for Recipient)
+Billed To Invoice#PP/386
+Sri Lakshmi Electricals InvoiceDate05/12/2025
+No.7,lndustrialArea,Bengaluru,Karnataka-564012 PlaceofSupplyKarnataka(29)
+GSTIN:29FTRPR1424S2ZH SupplierState Karnataka(29)
+State:Karnataka(Code29)
+# Item HSN Qty Rate Taxable GST% CGST SGST IGST Total
+1 Shop Rent 997212 1 25,000.00 25,000.00 18% 2,250.00 2,250.00 0.00 29,500.00
+Sub Total (Taxable) 25,000.00
+CGST 2,250.00
+SGST 2,250.00
+IGST 0.00
+Rounding 0.00
+Grand Total (INR) 29,500.00
+Inwords:RupeesTwentyNineThousandFiveHundredOnly
+Thankyouforyourbusiness.Thisisacomputer-generated invoice.

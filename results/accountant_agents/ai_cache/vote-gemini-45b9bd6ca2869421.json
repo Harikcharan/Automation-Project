@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Input CGST",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Input SGST",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Carriage Outward",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Purchases",
+   "itc": true,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"account\": \"Input CGST\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Input SGST\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Carriage Outward\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Purchases\",\n    \"itc\": true,\n    \"cash\": null\n  }\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.8,
+ "tokens": 2789
+}

@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 1,
+   "account": "GST Cash Ledger",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Printing & Stationery",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Kaveri Electro Traders",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\"item\": 0, \"account\": \"Sales\", \"itc\": null, \"cash\": false},\n  {\"item\": 1, \"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": null},\n  {\"item\": 2, \"account\": \"Printing & Stationery\", \"itc\": null, \"cash\": null},\n  {\"item\": 3, \"account\": \"Kaveri Electro Traders\", \"itc\": null, \"cash\": null}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.4,
+ "tokens": 2769
+}

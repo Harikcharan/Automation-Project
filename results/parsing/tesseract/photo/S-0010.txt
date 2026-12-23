@@ -1,0 +1,15 @@
+TAX INVOICE
+No. 7, Industrial Area, Bengaluru, Karnataka 564012
+GSTW: 29FTRPR1424S27H
+State: Karnataka (Code 29)
+[emto: lnvoice No: SLE25-26010
+Om Distributors Invoice Date: 30-May-2025
+No. 29, Industrial Area, Hubballi, Kamataka - 567123 Place of Supply: Kamataka (29)
+GSTIN: 29LYWFIB201Y1ZA
+{ State: Karnataka (Code 29)
+| Sno [ onscripton ot Goods Services [wewsac Tow [at [nae ame]
+[Taxable Vawe 05533]
+| Roundon ||
+Amount in words: Rupees Ten Thousand Six Hundred Eighty Five Only
+For Sei Lakshmi Electricals
+Authorised Signatory

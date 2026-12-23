@@ -1,0 +1,17 @@
+{
+ "data": [
+  {
+   "refs": "DN/25-26/008 (4403.0)",
+   "party": "Om Electricals",
+   "reason": "note_missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Our debit note dated 30-10-2025 for Rs. 4,403 is missing in their books. They must record it.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"refs\": \"DN/25-26/008 (4403.0)\",\n    \"party\": \"Om Electricals\",\n    \"reason\": \"note_missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Our debit note dated 30-10-2025 for Rs. 4,403 is missing in their books. They must record it.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 22.2,
+ "tokens": 1538
+}

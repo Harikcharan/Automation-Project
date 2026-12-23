@@ -1,0 +1,28 @@
+{
+ "data": [
+  {
+   "refs": "SLE/25-26/025 (amount difference: our books Rs 71580.0, their statement Rs 63347.0 against receipt)",
+   "party": "Om Distributors",
+   "reason": "amount_error_ours",
+   "who_corrects": "us",
+   "action": "Rectify receipt entry amount for invoice SLE/25-26/025 to match actual receipt of Rs 71580.0 (short-recorded by Rs 8233.0, equal to credit note CN/25-26/006).",
+   "entry": [
+    [
+     "Bank Charges",
+     8233.0,
+     0.0
+    ],
+    [
+     "Om Distributors",
+     0.0,
+     8233.0
+    ]
+   ],
+   "confidence": 0.95
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"refs\": \"SLE/25-26/025 (amount difference: our books Rs 71580.0, their statement Rs 63347.0 against receipt)\",\n    \"party\": \"Om Distributors\",\n    \"reason\": \"amount_error_ours\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Rectify receipt entry amount for invoice SLE/25-26/025 to match actual receipt of Rs 71580.0 (short-recorded by Rs 8233.0, equal to credit note CN/25-26/006).\",\n    \"entry\": [\n      [\"Bank Charges\", 8233.0, 0.0],\n      [\"Om Distributors\", 0.0, 8233.0]\n    ],\n    \"confidence\": 0.95\n  }\n]\n```",
+ "provider": "gemini",
+ "seconds": 1.7,
+ "tokens": 2336
+}

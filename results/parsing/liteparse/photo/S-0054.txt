@@ -1,0 +1,35 @@
+
+--- Page 1 ---
+TAX INVOICE
+
+
+
+
+
+Surya Enterprises                                                     Invoice
+                                                                          No:         SLE/25-26/054
+No. 36, 1st Cross, Hubball,Karnataka    -  569197                     Invoice Date:     23-Feb-2026
+GSTIN: 20GPXCMS5930H1ZR
+State:Kamataka (Code 29                                               Place of     Supply: Kamataka (29)
+1   Description of Goods     /   Services            HSN'SAC
+   LED    Tube    Light  20W                                              Rate (Rs.)        Amount (Rs.)
+   Copper   Wire 1.5     sq mm   90m                 94054900             250.16                        17,761.36
+   MCB     324 Single                                85444999             1377.37                         2754.74
+                         Pole                        85362010
+    Solar Lantern                                    85131010             244.73                        16,152.18
+    LED     Bulb Ww                                                       790.13                        11,061.82
+                                                     85395000  Taxable        109.93                    184055 |
+                                                                                  Value                 62,570.65
+                                                                 CGST @            2.5%                    276.55
+                                                                 SGST @ 2.5%                               276.55
+                                                                 CGST @          9%                      4,635.80
+                                                                 SGST @ 9%                               4,635.80
+                                                                 Round Off
+                                                                 Total
+Amount inwords: Rupes Seventy    Two Thousand     Three HundredNinety Five Only                         72,395.00
+
+
+                                                                      For Sri Lakshmi                   Electricals
+
+
+                                                                      Authorised Signatory

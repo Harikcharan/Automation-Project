@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 1,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 2,
+   "account": "Mahalakshmi Electric Stores",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  }
+ ],
+ "raw": "[{\"item\": 0, \"account\": \"Sales\", \"itc\": null, \"cash\": false}, {\"item\": 1, \"account\": \"Sales\", \"itc\": null, \"cash\": false}, {\"item\": 2, \"account\": \"Mahalakshmi Electric Stores\", \"itc\": null, \"cash\": null}, {\"item\": 3, \"account\": \"Sales\", \"itc\": null, \"cash\": false}]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 128.7,
+ "tokens": 3770
+}

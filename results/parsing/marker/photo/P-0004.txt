@@ -1,0 +1,49 @@
+## Surya Distributors
+
+No. 179, Nehru Street, Mangaluru, Karnataka - 567973
+
+GSTIN 29EFBFX8883B3ZB
+
+IN
+
+IC
+
+Tax Invoice (Original fo nt)
+
+Billed To
+
+Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN: 29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+Invoice # SD/158
+
+Invoice Date 10/04/2025
+
+Place of Supply Karnataka (29)
+
+Supplier State Karnataka (29)
+
+| # Item | HSN | Qty Rate | Taxable GST% | CGST | SGST | IGST | Total |
+|--------|-----|----------|--------------|------|------|------|-------|
+|--------|-----|----------|--------------|------|------|------|-------|
+
+| 1 | Ceiling Fan 1200mm        | 84145110 | 23 | 1,399.57 | 32,190.11 | 18%                 | 2,897.11 | 2,897.11 | 0.00 | 37,984.33 |
+|---|---------------------------|----------|----|----------|-----------|---------------------|----------|----------|------|-----------|
+|   | 2LED Tube Light 20W       | 94054900 | 76 | 201.67   | 15,326.92 | 18%                 | 1,379.42 | 1,379.42 | 0.00 | 18,085.76 |
+| 3 | Copper Wire 1.5 sq mm 90m | 85444999 | 23 | 1,075.23 | 24,730.29 | 18%                 | 2,225.73 | 2,225.73 | 0.00 | 29,181.75 |
+| 4 | MCB 32A Single Pole       | 85362010 | 99 | 112.96   | 11,183.04 | 18%                 | 1,006.47 | 1,006.47 | 0.00 | 13,195.98 |
+|   |                           |          |    |          |           | Sub Total (Taxable) |          |          |      | 83,430.36 |
+|   |                           |          |    |          |           | CGST                |          |          |      | 7,508.73  |
+|   |                           |          |    |          |           | SGST                |          |          |      | 7,508.73  |
+|   |                           |          |    |          |           | IGST                |          |          |      | 0.00      |
+|   |                           |          |    |          |           | Rounding            |          |          |      | 0.18      |
+|   |                           |          |    |          |           | Grand Total (INR)   |          |          |      | 98,448.00 |
+
+In words: Rupees Ninety Eight Thousand Four Hundred Forty Eight Only
+
+Thank you for your business. This is a computer-generated invoice.

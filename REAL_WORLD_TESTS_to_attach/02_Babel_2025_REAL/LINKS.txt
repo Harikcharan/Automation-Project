@@ -1,0 +1,7 @@
+Babel 2025 - REAL public ledger (2,339 transactions)
+
+CSV link (paste into the workspace):
+https://rest.opencollective.com/v2/babel/transactions.csv?dateFrom=2025-01-01&dateTo=2025-12-31T23:59:59&limit=10000
+
+Web page: https://opencollective.com/babel/transactions
+The same data as a file: attach_files/babel_transactions_2025.csv

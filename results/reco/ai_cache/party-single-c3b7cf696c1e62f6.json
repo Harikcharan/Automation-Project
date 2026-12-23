@@ -1,0 +1,28 @@
+{
+ "data": [
+  {
+   "refs": "RTGS CR-HDFC0001234-NATIONAL POWER SOLUT-SLE/25-26/034 (23733.0)",
+   "party": "National Power Solutions",
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the receipt/payment against invoice SLE/25-26/034 in our books",
+   "entry": [
+    [
+     "HDFC Bank Current A/c",
+     23733.0,
+     0.0
+    ],
+    [
+     "National Power Solutions",
+     0.0,
+     23733.0
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"refs\": \"RTGS CR-HDFC0001234-NATIONAL POWER SOLUT-SLE/25-26/034 (23733.0)\",\n    \"party\": \"National Power Solutions\",\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the receipt/payment against invoice SLE/25-26/034 in our books\",\n    \"entry\": [\n      [\"HDFC Bank Current A/c\", 23733.0, 0.0],\n      [\"National Power Solutions\", 0.0, 23733.0]\n    ],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 1.3,
+ "tokens": 1458
+}

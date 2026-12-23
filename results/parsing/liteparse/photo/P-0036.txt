@@ -1,0 +1,29 @@
+
+--- Page 1 ---
+Surya Distributors    INVOICE
+No. 179,
+GSTIN   20EFBFX88838
+
+
+
+Sri Lakshmi        Electricals                    Kamataka -564012
+No. 7,   Industrial     Area, Bengaluru,
+GSTIN:               20FTRPR142452ZH
+State:   Kamataka (Code           29
+
+           om                           HSN                 ary                                 81268     83268       1091738
+         MCB     32A Single Pole                            73     12674                        88566     88566        116119
+         Extension Board 4-Socket                           2     307.52                         4954     43954        5.76284
+         Modular Switch 6A                    85365090      119    41.04                                  464385     60,886.05
+         Copper Wire                          85444099      37    139455                       464385     114319     14988.46
+                                              24054900      64     198.47                      104309
+         LED Tube Light 20W
+                                                                                       Sub Total (Taxable)          88,276.85
+                                                                                                                     7,944.92
+                                                                                       SGST                           7944.92
+                                                                                       16ST                              0.00
+                                                                                       Rounding                          0.31
+                                                                                       Grand Total (INR)            104,167.00
+    words:          Rupees One     Lakh Four Thousand       One Hundred Sixty SevenOnly
+
+    Thank you for your business.     This is  a                 invoice.

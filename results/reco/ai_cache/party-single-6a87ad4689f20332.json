@@ -1,0 +1,17 @@
+{
+ "data": [
+  {
+   "refs": "VPH/421, amount 5774.0",
+   "party": "Quick Fix Services",
+   "reason": "missing_in_their_books",
+   "who_corrects": "them",
+   "action": "They should record our invoice VPH/421 for Rs. 5774.0 in their books.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"refs\": \"VPH/421, amount 5774.0\",\n    \"party\": \"Quick Fix Services\",\n    \"reason\": \"missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"They should record our invoice VPH/421 for Rs. 5774.0 in their books.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 1.4,
+ "tokens": 1261
+}

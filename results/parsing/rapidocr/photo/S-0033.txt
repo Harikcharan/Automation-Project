@@ -1,0 +1,30 @@
+TAXINVOICE
+SriLakshmi Electricals
+No.7,IndustrialArea,Bengaluru,Karnataka-564012 GSTIN:29FTRPR1424S2ZH
+State:Kanataka (Code 29)
+Bill To:
+Ganesh Agencies Invoice No:SLE/25-26/033
+No.62,TempleRoad,Bengaluru,Kamataka-561290 GSTIN:29TVZFR2060E3Z2 Invoice Date:27-Sep-2025
+State:Karnataka (Code 29) Place of Supply:Kamataka(29)
+S.No Description ofGoods/Services
+1 Solar Lantern HSN/SAC Qty Unit
+85131010 Rate(Rs.) Amount(Rs.)
+2 9 Nos 742.23
+ExtensionBoard4-Socket 85366990 6,680.07
+3 LEDBulb9W 20 Nos 354.48
+85395000 7,089.60
+4 188 Nos 101.96
+LEDTube Light20W 94054900 19,168.48
+8 Nos 317.31
+2.538.48
+TaxableValue 35,476.63
+CGST@2.5% 167.00
+SGST@2.5% 167.00
+CGST@9% 2,591.68
+SGST@9% 2,591.68
+Round Off
+0.01
+Total(Rs.)
+Amountin words:RupeesFortyThousandNine Hundred Ninety FourOnly 40,994.00
+For Sri Lakshmi Electricals
+AuthorisedSignatory

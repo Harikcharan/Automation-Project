@@ -1,0 +1,37 @@
+## Surya Distributors
+
+No. 179, Nehru Street, Mangaluru, Karnataka - 567973
+
+GSTIN 29EFBFX8883B3ZB
+
+Tax Invoice (Original for Recipient)
+
+Billed To
+
+Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN: 29FTRPR1424S2ZH
+
+Invoice # SD/194
+
+Invoice Date 16/05/2025 Place of Supply Karnataka (29) Supplier State Karnataka (29)
+
+State: Karnataka (Code 29)
+
+| # | Item                      | HSN      | Qty | Rate     | Taxable   | GST%                | CGST     | SGST     | IGST | Total     |
+|---|---------------------------|----------|-----|----------|-----------|---------------------|----------|----------|------|-----------|
+| 1 | LED Tube Light 20W        | 94054900 | 46  | 168.59   | 7,755.14  | 18%                 | 697.96   | 697.96   | 0.00 | 9,151.06  |
+| 2 | Copper Wire 1.5 sq mm 90m | 85444999 | 40  | 1,211.03 | 48,441.20 | 18%                 | 4,359.71 | 4,359.71 | 0.00 | 57,160.62 |
+| 3 | LED Bulb 9W               | 85395000 | 186 | 78.40    | 14,582.40 | 18%                 | 1,312.42 | 1,312.42 | 0.00 | 17,207.24 |
+|   |                           |          |     |          |           | Sub Total (Taxable) |          |          |      | 70,778.74 |
+|   |                           |          |     |          |           | CGST                |          |          |      | 6,370.09  |
+|   |                           |          |     |          |           | SGST                |          |          |      | 6,370.09  |
+|   |                           |          |     |          |           | IGST                |          |          |      | 0.00      |
+|   |                           |          |     |          |           | Rounding            |          |          |      | 0.08      |
+|   |                           |          |     |          |           | Grand Total (INR)   |          |          |      | 83,519.00 |
+
+In words: Rupees Eighty Three Thousand Five Hundred Nineteen Only
+
+Thank you for your business. This is a computer-generated invoice.

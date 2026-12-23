@@ -1,0 +1,26 @@
+
+--- Page 1 ---
+      TAX INVOICE
+
+  Sri Lakshmi Electricals  Kamataka 564012
+  No.7.  Industrial Area, Bengaluru,
+  GSTIN: 20FTRPR1424S2ZH
+  State: Kamataka (Code    29
+
+
+  |   Ramesh kumar
+  |   Bengaluru, Kamataka
+  |   GSTIN:   Unregistered
+      state: Kamataka   (Code 29
+  |
+[sno]|          Description of Goods
+     1          Modular Switch 6A
+     2      |   Extension Board 4-Socket
+
+
+
+
+
+
+
+      Amount in words: Rupees Seventeen Thousand FiveHundred SeventyEight Only

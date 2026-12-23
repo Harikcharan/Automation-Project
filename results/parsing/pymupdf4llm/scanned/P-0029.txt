@@ -1,0 +1,21 @@
+# TAX INVOICE\| 
+
+|Annap<br>es oe<br>oe<br>GSTIN<br>State: K|urna Caterers<br>: 29TYGCF2900N1Zy<br>arnataka (Code 29)\|||||||
+|---|---|---|---|---|---|---|
+|No. 91,<br>Bill To:\<br>Sri Lak<br>No. 7, I<br>GSTIN<br>State:|Nehru Street, Bengaluru, Karnataka - 566658<br>|<br>shmi Electricals<br>ndustrial Area, Bengaluru, Karnataka - 564012<br>: 29FTRPR1424S2ZH<br>Karnataka (Code 29)||‘Invo<br>Invo<br>Plac<br>|ice No: AC/<br>ice Date:<br>eofSuppl<br>|908\|<br>04-Sep-2025<br>y: Karnataka (<br>|29)<br>A R|
+|S.No|<sup>Description of Goods / Services</sup>|HSN/SAC|Qty<br>|Unit<br>|Rate (Rs.)<br>|mount (s.)<br><br>|
+|1|<br>Staff Tea and Snacks\||996331|1\||Month|1,983.|41<br>1,983.41]|
+||||Taxable|Value}||1,983.41,|
+||||CGST|@ 2.5%||49.59]|
+||||SGST @|2.5%\|||49.59\||
+||||<br>Round|<br>Off||0.41<br>|
+||||Total (Rs|.)\|||2,083.00|
+
+
+
+## Amount in words: Rupees Two Thousand Eighty Three Only 
+
+For Annapurna Caterers 
+
+Authorised Signatory] 
+

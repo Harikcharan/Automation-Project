@@ -1,0 +1,6 @@
+{
+ "raw": "[\n  {\"account\": \"Inventory on hand, 1st April, 20X1 - Foodstuffs\", \"group\": \"Changes in Inventories\"},\n  {\"account\": \"Inventory on hand, 1st April, 20X1 - Wines, Cigarettes, Cigars, etc.\", \"group\": \"Changes in Inventories\"},\n  {\"account\": \"Preliminary expenses written off\", \"group\": \"Other Expenses\"}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.3
+}

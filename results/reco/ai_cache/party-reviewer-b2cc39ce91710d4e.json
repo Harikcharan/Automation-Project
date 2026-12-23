@@ -1,0 +1,27 @@
+{
+ "data": [
+  {
+   "item": 3,
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the payment to National Power Solutions in our books.",
+   "entry": [
+    [
+     "National Power Solutions",
+     23733,
+     0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     0,
+     23733
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 3,\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the payment to National Power Solutions in our books.\",\n    \"entry\": [\n      [\"National Power Solutions\", 23733, 0],\n      [\"HDFC Bank Current A/c\", 0, 23733]\n    ],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "groq",
+ "seconds": 2.2,
+ "tokens": 1805
+}

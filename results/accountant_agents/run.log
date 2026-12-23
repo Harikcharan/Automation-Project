@@ -1,0 +1,140 @@
+124 documents (hard set). Finding similar past entries ...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  40%|████      | 80/199 [00:00<00:00, 741.85it/s]Loading weights:  78%|███████▊  | 155/199 [00:00<00:00, 467.35it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 555.34it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+SINGLE agent (Gemini 3.5 Flash-Lite alone, past examples, no code facts, no checks):
+  single: 4/124
+  single: 8/124
+  single: 12/124
+  single: 16/124
+  single: 20/124
+  single: 24/124
+  single: 28/124
+  single: 32/124
+  single: 36/124
+  single: 40/124
+  single: 44/124
+  single: 48/124
+  single: 52/124
+  single: 56/124
+  single: 60/124
+  single: 64/124
+  single: 68/124
+  single: 72/124
+  single: 76/124
+  single: 80/124
+  single: 84/124
+  single: 88/124
+  single: 92/124
+  single: 96/124
+  single: 100/124
+  single: 104/124
+  single: 108/124
+  single: 112/124
+  single: 116/124
+  single: 120/124
+  single: 124/124
+MULTI-agent team:
+  vote-gemini: 4/124
+  vote-gemini: 8/124
+  vote-gemini: 12/124
+  vote-gemini: 16/124
+  vote-gemini: 20/124
+  vote-gemini: 24/124
+  vote-gemini: 28/124
+  vote-gemini: 32/124
+  vote-gemini: 36/124
+  vote-gemini: 40/124
+  vote-gemini: 44/124
+  vote-gemini: 48/124
+  vote-gemini: 52/124
+  vote-gemini: 56/124
+  vote-gemini: 60/124
+  vote-gemini: 64/124
+  vote-gemini: 68/124
+  vote-gemini: 72/124
+  vote-gemini: 76/124
+  vote-gemini: 80/124
+  vote-gemini: 84/124
+  vote-gemini: 88/124
+  vote-gemini: 92/124
+  vote-gemini: 96/124
+  vote-gemini: 100/124
+  vote-gemini: 104/124
+  vote-gemini: 108/124
+  vote-gemini: 112/124
+  vote-gemini: 116/124
+  vote-gemini: 120/124
+  vote-gemini: 124/124
+  vote-gpt-oss: 4/124
+  vote-gpt-oss: 8/124
+  vote-gpt-oss: 12/124
+  vote-gpt-oss: 16/124
+  vote-gpt-oss: 20/124
+  vote-gpt-oss: 24/124
+  vote-gpt-oss: 28/124
+  vote-gpt-oss: 32/124
+  vote-gpt-oss: 36/124
+  vote-gpt-oss: 40/124
+  vote-gpt-oss: 44/124
+  vote-gpt-oss: 48/124
+  vote-gpt-oss: 52/124
+  vote-gpt-oss: 56/124
+  vote-gpt-oss: 60/124
+  vote-gpt-oss: 64/124
+  vote-gpt-oss: 68/124
+  vote-gpt-oss: 72/124
+  vote-gpt-oss: 76/124
+  vote-gpt-oss: 80/124
+  vote-gpt-oss: 84/124
+  vote-gpt-oss: 88/124
+  vote-gpt-oss: 92/124
+  vote-gpt-oss: 96/124
+  vote-gpt-oss: 100/124
+  vote-gpt-oss: 104/124
+  vote-gpt-oss: 108/124
+  vote-gpt-oss: 112/124
+  vote-gpt-oss: 116/124
+  vote-gpt-oss: 120/124
+  vote-gpt-oss: 124/124
+  vote-qwen: 4/124
+  vote-qwen: 8/124
+  vote-qwen: 12/124
+  vote-qwen: 16/124
+  vote-qwen: 20/124
+  vote-qwen: 24/124
+  vote-qwen: 28/124
+  vote-qwen: 32/124
+  vote-qwen: 36/124
+  vote-qwen: 40/124
+  vote-qwen: 44/124
+  vote-qwen: 48/124
+  vote-qwen: 52/124
+  vote-qwen: 56/124
+  vote-qwen: 60/124
+  vote-qwen: 64/124
+  vote-qwen: 68/124
+  vote-qwen: 72/124
+  vote-qwen: 76/124
+  vote-qwen: 80/124
+  vote-qwen: 84/124
+  vote-qwen: 88/124
+  (groq free limit: waiting 3 s)
+  vote-qwen: 92/124
+  vote-qwen: 96/124
+  vote-qwen: 100/124
+  vote-qwen: 104/124
+  vote-qwen: 108/124
+  vote-qwen: 112/124
+  vote-qwen: 116/124
+  vote-qwen: 120/124
+  vote-qwen: 124/124
+  reviewer: 4/11
+  reviewer: 8/11
+  reviewer: 11/11
+{"system": "single", "documents": 124, "entry_right": 123, "posted": 124, "posted_right": 123, "to_human": 0, "silent_errors": 1, "ai_calls": 0, "ai_seconds": 66.3, "tokens": 85059, "errors": 0}
+{"system": "multi", "documents": 124, "entry_right": 124, "posted": 124, "posted_right": 124, "to_human": 0, "silent_errors": 0, "ai_calls": 12, "ai_seconds": 1371.8, "tokens": 282560, "errors": 0}
+{"system": "majority vote 2 of 3 (old design)", "documents": 124, "entry_right": 124, "posted": 124, "posted_right": 124, "to_human": 0, "silent_errors": 0, "ai_calls": 0, "ai_seconds": 0, "tokens": 0, "errors": 0}
+{"system": "gemini alone + code facts", "documents": 124, "entry_right": 123, "posted": 124, "posted_right": 123, "to_human": 0, "silent_errors": 1, "ai_calls": 0, "ai_seconds": 0, "tokens": 0, "errors": 0}
+{"system": "gpt-oss alone + code facts", "documents": 124, "entry_right": 114, "posted": 124, "posted_right": 114, "to_human": 0, "silent_errors": 10, "ai_calls": 0, "ai_seconds": 0, "tokens": 0, "errors": 0}
+{"system": "qwen alone + code facts", "documents": 124, "entry_right": 121, "posted": 124, "posted_right": 121, "to_human": 0, "silent_errors": 3, "ai_calls": 0, "ai_seconds": 0, "tokens": 0, "errors": 0}
+-> D:\Empirical_Research\Automation Project\results\accountant_agents\results_hard.json

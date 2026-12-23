@@ -1,0 +1,26 @@
+Digital World Systems
+GSTIN33LABCW2442R1ZQ No.190,GandhiNagar,Chennai,TamilNadu-609038
+INVOICE
+Tax Invoice(Original for Recipient)
+Billed To
+Sri Lakshmi Electricals Invoice #DWS/696
+No.7,IndustrialArea,Bengaluru,Kamataka-564012 GSTIN:29FTRPR1424S2ZH Invoice Date21/03/2026
+State:Kamataka(Code 29) Place of Supply Kanataka (29)
+Supplier State Tamil Nadu (33)
+Item HSN
+Qty Rate Taxable GST%
+Laptopi516GB 84713010 CGST SGST IGST
+1 56,408.16 56.408.16 Total
+18% 0.00 0.00 10,153.47
+66.561.63
+Sub Total(Taxable) 56,408.16
+CGST
+0.00
+SGST
+0.00
+IGST
+10,153.47
+Rounding 0.37
+Grand Total(INR) 66,562.00
+Inwords:RupeesSixtySixThousandFive HundredSixtyTwoOnly
+Thankyouforyourbusiness.Thisisacomputer-generated invoice.

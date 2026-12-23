@@ -1,0 +1,26 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No 7 Industrial Area Bengaluru; Karnataka - 564012
+GSTIN: 29FtRPR1424S2ZH
+Stato: Karnataka (Code 29)
+Bill To:
+Classic Sales Corporation Invoice No: SLER2S-26 052
+No 54 Industrial Area Hubball ; Karnataka - 561169 Invoice Dale: 31-Jan-2026
+GSTIN: 2JONGCO6216/32y Piace 0i Supply: Karnataka (29)
+Stato: Karnataka (Code 29)
+5 No Description ot Goods Sarvices
+HSM SAC Oly Unlt Ralc (Aa )
+Modular Smlch 64 Amouni (As )
+85365090 95 Nos 80.49
+7,646 55
+Extension Board Socket 85366990
+Nos 280.48 11,219 20
+Taxable Value 18,865.75
+CGST @ 9% 697.92
+SGST @ 9% 1,697.92
+Round Olt 0. 41
+Total (Rs ) 22,262.00
+Amount In words: Rupees Twenty Two Thousand Tco Hundred Sixty Two
+Only
+For Sri Lakshmi Electricals
+Authorised Signatory

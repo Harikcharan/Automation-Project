@@ -1,0 +1,35 @@
+
+--- Page 1 ---
+       Sri     Lakshmi                           TAX INVOICE
+       No.      Electricals
+            7,     Industrial
+       GSTIN:      Area,Bengalury,               564012
+            29FTRPR1.                            -
+       State:     Kamataka (Code 29
+
+        Bill To:
+        Surya Enterprises                               Invoice No: SLE/25-26/087
+    |   No.     36, 1st Cross,     Kamataka  569197     Invoice
+        GSTIN.                               -          Place   Date: 14-Mar-2026
+        State:        (Code 29                                of Supply: Kamataka (29)
+
+
+                                                             HSN'SAC
+             |      Ceiling Fan 1200mm                      85362010              Amount (Rs.)
+             [   eo Tube Light                              84145110                                  2539.80
+                                                            94054900
+          |      Copper Wire    1.5 sq mm 9om               85444999                                 15,661.36
+                 LED Bulb sw                            85395000                                     49,571.64
+          |      Solar   Lantern                        85131010                                     16,012.98
+                                                                                                     13,041.16
+                                                                        Taxable         Value
+                                                                        CGST            @ 25%         1,06,256.38 |
+                                                                        SGST           @ 2.5%              326.03
+                                                                        CGST@ 9%                           326.03
+                                                                        SGST@          9%                8,389.37
+                                                                        Round Off                        8,389.37
+Amount                                                                  Total (Rs.)                  0.18
+          in words: Rupees    One     Lakh Twenty Three Thousand Six Hundred Eighty Seven    Only     1,23,687.00
+
+                                                                                      For Sri Lakshmi Electricals
+                                                                                             Authorised Signatory

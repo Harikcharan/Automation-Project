@@ -1,0 +1,35 @@
+
+--- Page 1 ---
+Surya Distributors ru, Karnataka     INVOICE
+    Tax Invoice (Original     for Recipient)
+
+
+
+                                                                                Invoice # SD/184
+                                                                                Invoice Date 14/05/2025
+No. 7, Industrial Area, Bengaluru, Karnataka-  564012                           Place of Supply Kamataka (29)
+GSTIN: 20FTRPR142452ZH                                                          Supplier State Karnataka (29)
+State: Kamataka (Code 29
+
+tem                                            ay    Rate     Taxable          GST%    CGST     SGST             Total
+LED Bulb 9W,                                   92                  6633.20      18%         59699      596.99     7,827.18
+Copper Wire 1.5 5G mm 90m                             1,102.80     36,392.40    18%        327532      327532     42,943.04
+MCB 32A Single Pole                                      18154     1,698.48     18%         15286       15286     2,004.20
+LED    TubeLight 20W.                                      292     10,087.76    18%         90340       90340     11,844.56
+
+                                                                                Sub Total (Taxable)              54,761.84
+
+                                                                               CGST                               4,928.57
+
+                                                                               SGST                               4,928.57
+
+                                                                               IGST                                   0.00
+
+                                                                                Rounding                              0.02
+                                                                                Grand Total (INR)                64,619.00
+
+
+In words: Rupees Sixty Four Thousand Six Hundred Nineteen Only
+
+
+Thank you for your business. This is a computer-generated invoice.

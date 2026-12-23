@@ -1,0 +1,6 @@
+{
+ "raw": "{\"kind\": \"chart_of_accounts\", \"mapping\": {\"account\": \"ledger_nm\", \"group\": \"under_grp\"}, \"positive_amount_means\": null}",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 2.3
+}

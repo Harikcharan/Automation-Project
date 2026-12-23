@@ -1,0 +1,30 @@
+TAX INVOICE
+
+‘Sri Lakshmi Electricals.
+
+‘No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN: 29FTRPR1424S2ZH
+
+‘State: Kamataka (Code 29)
+
+Bill To: Invoice No: SLE/25-26/058
+
+Royal Enterprises Invoice Date: 18-Mar-2026
+
+No. 41, Ring Road, Nagpur, Maharashtra - 419771 Place of Supply: Maharashtra (27)
+
+GSTIN: 27KPMFI9064A3Z3
+
+State: Maharashtra (Code 27)
+| SiNo | Description of Goods / Services [wswsac [ary | unit | Raters) | Amounts.) |
+FC
+[2 [com rontaonn ‘ews [5 | nee | aon | rae
+[+ | eno «Ss feswsson [er new [ears | ioxenoe|
+[= [wear swcnsa i sesso [a [mee [ oa [a |
+
+Taxable Value 62,941.77
+IGST @ 5% 337.92
+Amount in words: Rupees Seventy Three Thousand Three Hundred Ninety Three Only
+For Sri Lakshmi Electricals
+Authorised Signatory

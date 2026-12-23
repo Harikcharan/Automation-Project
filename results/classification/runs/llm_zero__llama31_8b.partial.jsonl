@@ -1,0 +1,536 @@
+{"id": "S-0001", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 126.9, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0001", "raw": "{\"account\": \"Capital\", \"itc\": null, \"cash\": null}", "seconds": 8.84, "account": "Capital", "itc": null, "cash": null, "valid": true}
+{"id": "B-0002", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.69, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0003", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.53, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0001", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.45, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0002", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.56, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0003", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 17.62, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0004", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 7.96, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "B-0005", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 6.73, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "P-0004", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 24.81, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0006", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.58, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "S-0002", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 18.51, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0003", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 18.71, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0007", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": true}", "seconds": 7.35, "account": "Cash", "itc": null, "cash": true, "valid": true}
+{"id": "B-0008", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 8.17, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0009", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.66, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0010", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.37, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "S-0004", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 26.16, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0005", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 22.16, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0011", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 7.89, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "P-0005", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.55, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0012", "raw": "{\"account\": \"Om Distributors\", \"itc\": null, \"cash\": null}", "seconds": 7.77, "account": "Om Distributors", "itc": null, "cash": null, "valid": true}
+{"id": "S-0006", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 23.37, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "P-0006", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 15.0, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0013", "raw": "{\"account\": \"Royal Enterprises\", \"itc\": null, \"cash\": null}", "seconds": 8.93, "account": "Royal Enterprises", "itc": null, "cash": null, "valid": true}
+{"id": "B-0014", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 8.12, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0015", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 6.89, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0016", "raw": "{\"account\": \"Output SGST\", \"itc\": null, \"cash\": false}", "seconds": 7.24, "account": "Output SGST", "itc": null, "cash": false, "valid": true}
+{"id": "B-0017", "raw": "{\"account\": \"Bharat Agencies\", \"itc\": null, \"cash\": null}", "seconds": 8.16, "account": "Bharat Agencies", "itc": null, "cash": null, "valid": true}
+{"id": "P-0007", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.0, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0008", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.06, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0009", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.29, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0018", "raw": "{\"account\": \"Kaveri Agencies\", \"itc\": null, \"cash\": false}", "seconds": 8.68, "account": "Kaveri Agencies", "itc": null, "cash": false, "valid": true}
+{"id": "B-0019", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.65, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0020", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.51, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0021", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": false}", "seconds": 7.13, "account": "Interest on Loan", "itc": null, "cash": false, "valid": true}
+{"id": "B-0022", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 6.41, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "S-0007", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 29.98, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0023", "raw": "{\"account\": \"Bharat Agencies\", \"itc\": null, \"cash\": null}", "seconds": 8.77, "account": "Bharat Agencies", "itc": null, "cash": null, "valid": true}
+{"id": "B-0024", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 9.28, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-020", "raw": "{\"account\": \"Postage & Courier\", \"itc\": null, \"cash\": true}", "seconds": 7.18, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "P-0010", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.56, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0025", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 8.24, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "P-0011", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 23.13, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0026", "raw": "{\"account\": \"Om Distributors\", \"itc\": null, \"cash\": false}", "seconds": 7.96, "account": "Om Distributors", "itc": null, "cash": false, "valid": true}
+{"id": "B-0027", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.49, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "P-0012", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 20.24, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0028", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": null}", "seconds": 7.77, "account": "Cash", "itc": null, "cash": null, "valid": true}
+{"id": "DN-25-26-009", "raw": "{\"account\": \"Purchase Returns\", \"itc\": null, \"cash\": null}", "seconds": 14.35, "account": "Purchase Returns", "itc": null, "cash": null, "valid": true}
+{"id": "B-0029", "raw": "{\"account\": \"Quick Fix Services\", \"itc\": null, \"cash\": false}", "seconds": 7.75, "account": "Quick Fix Services", "itc": null, "cash": false, "valid": true}
+{"id": "P-0013", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 20.32, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0030", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.68, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0031", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": null}", "seconds": 7.01, "account": "Interest on Loan", "itc": null, "cash": null, "valid": true}
+{"id": "B-0032", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.86, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "S-0008", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 22.71, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0009", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 20.19, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0033", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 9.39, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0034", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 6.87, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0035", "raw": "{\"account\": \"Vision Print House\", \"itc\": null, \"cash\": false}", "seconds": 8.83, "account": "Vision Print House", "itc": null, "cash": false, "valid": true}
+{"id": "B-0036", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 6.68, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0037", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 6.4, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0038", "raw": "{\"account\": \"Output SGST\", \"itc\": null, \"cash\": false}", "seconds": 6.53, "account": "Output SGST", "itc": null, "cash": false, "valid": true}
+{"id": "S-0010", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 14.43, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0011", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 16.39, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0039", "raw": "{\"account\": \"Royal Traders\", \"itc\": null, \"cash\": false}", "seconds": 8.8, "account": "Royal Traders", "itc": null, "cash": false, "valid": true}
+{"id": "B-0040", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 7.92, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "P-0014", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.64, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0041", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.26, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0042", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.18, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0043", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 7.92, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "B-0044", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": false}", "seconds": 7.12, "account": "Interest on Loan", "itc": null, "cash": false, "valid": true}
+{"id": "B-0045", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.44, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0015", "raw": "{\n  \"account\": \"Telephone & Internet\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.59, "account": "Telephone & Internet", "itc": true, "cash": null, "valid": true}
+{"id": "B-0046", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 8.5, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "B-0047", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 6.91, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0048", "raw": "{\"account\": \"Surya Distributors\", \"itc\": null, \"cash\": null}", "seconds": 7.81, "account": "Surya Distributors", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-007", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": true}", "seconds": 7.96, "account": "Electricity Charges", "itc": null, "cash": true, "valid": true}
+{"id": "B-0049", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.57, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0050", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 8.14, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "B-0051", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.38, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0052", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 10.33, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "B-0053", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 8.41, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "P-0016", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.79, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0054", "raw": "{\"account\": \"Om Distributors\", \"itc\": null, \"cash\": null}", "seconds": 8.96, "account": "Om Distributors", "itc": null, "cash": null, "valid": true}
+{"id": "B-0055", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.25, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "S-0012", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 13.66, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "P-0017", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 25.88, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0056", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": true}", "seconds": 6.94, "account": "Cash", "itc": null, "cash": true, "valid": true}
+{"id": "B-0057", "raw": "{\"account\": \"Royal Agencies\", \"itc\": null, \"cash\": null}", "seconds": 7.63, "account": "Royal Agencies", "itc": null, "cash": null, "valid": true}
+{"id": "B-0058", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 7.76, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "B-0059", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 7.78, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0060", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 8.29, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0061", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.69, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0062", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.95, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-005", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": true}", "seconds": 7.49, "account": "Electricity Charges", "itc": null, "cash": true, "valid": true}
+{"id": "P-0018", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.68, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "S-0013", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 20.45, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "P-0019", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 26.66, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0020", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.26, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0063", "raw": "{\"account\": \"Capital\", \"itc\": null, \"cash\": null}", "seconds": 7.92, "account": "Capital", "itc": null, "cash": null, "valid": true}
+{"id": "B-0064", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.23, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0021", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.51, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0065", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": false}", "seconds": 7.67, "account": "Interest on Loan", "itc": null, "cash": false, "valid": true}
+{"id": "B-0066", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.49, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0022", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.15, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0067", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.76, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-004", "raw": "{\"account\": \"Travelling Expenses\", \"itc\": null, \"cash\": true}", "seconds": 7.68, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "S-0014", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 14.78, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0068", "raw": "{\"account\": \"Mahalakshmi Electric Stores\", \"itc\": null, \"cash\": null}", "seconds": 8.78, "account": "Mahalakshmi Electric Stores", "itc": null, "cash": null, "valid": true}
+{"id": "B-0069", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 6.75, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "S-0015", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 29.04, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "PCV-25-26-012", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": true}", "seconds": 7.28, "account": "Electricity Charges", "itc": null, "cash": true, "valid": true}
+{"id": "B-0070", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 9.67, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "S-0016", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 28.91, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0071", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.92, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0072", "raw": "{\"account\": \"National Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 7.04, "account": "National Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0073", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 6.78, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0074", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": true}", "seconds": 7.68, "account": "GST Cash Ledger", "itc": null, "cash": true, "valid": true}
+{"id": "PCV-25-26-001", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": true}", "seconds": 7.63, "account": "Electricity Charges", "itc": null, "cash": true, "valid": true}
+{"id": "PCV-25-26-009", "raw": "{\"account\": \"Travelling Expenses\", \"itc\": null, \"cash\": true}", "seconds": 7.07, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "P-0023", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 16.5, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0075", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": null}", "seconds": 7.42, "account": "Cash", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-006", "raw": "{\"account\": \"Petty Cash\", \"itc\": null, \"cash\": true}", "seconds": 7.12, "account": "Petty Cash", "itc": null, "cash": true, "valid": false}
+{"id": "B-0076", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 9.29, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "S-0017", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 29.98, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0018", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 20.15, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0077", "raw": "{\"account\": \"Mahalakshmi Electric Stores\", \"itc\": null, \"cash\": null}", "seconds": 9.27, "account": "Mahalakshmi Electric Stores", "itc": null, "cash": null, "valid": true}
+{"id": "S-0019", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 13.77, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0078", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 9.82, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0079", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.07, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0080", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 6.83, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0081", "raw": "{\"account\": \"Output SGST\", \"itc\": null, \"cash\": false}", "seconds": 6.42, "account": "Output SGST", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-017", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": true}", "seconds": 8.09, "account": "Electricity Charges", "itc": null, "cash": true, "valid": true}
+{"id": "B-0082", "raw": "{\"account\": \"K S Rao & Associates\", \"itc\": null, \"cash\": false}", "seconds": 8.38, "account": "K S Rao & Associates", "itc": null, "cash": false, "valid": true}
+{"id": "P-0024", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 17.48, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0083", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 9.6, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "B-0084", "raw": "{\"account\": \"Royal Agencies\", \"itc\": null, \"cash\": false}", "seconds": 8.29, "account": "Royal Agencies", "itc": null, "cash": false, "valid": true}
+{"id": "B-0085", "raw": "{\"account\": \"Annapurna Caterers\", \"itc\": null, \"cash\": false}", "seconds": 7.97, "account": "Annapurna Caterers", "itc": null, "cash": false, "valid": true}
+{"id": "B-0086", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.81, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0087", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.8, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0025", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.79, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0026", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.24, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0088", "raw": "{\"account\": \"Interest Income\", \"itc\": null, \"cash\": true}", "seconds": 8.19, "account": "Interest Income", "itc": null, "cash": true, "valid": true}
+{"id": "B-0089", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.69, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0090", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.42, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "S-0020", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 29.46, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0021", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 19.39, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0022", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 25.07, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0023", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": true}", "seconds": 24.92, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0091", "raw": "{\"account\": \"Royal Enterprises\", \"itc\": null, \"cash\": false}", "seconds": 8.71, "account": "Royal Enterprises", "itc": null, "cash": false, "valid": true}
+{"id": "B-0092", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.14, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "S-0024", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 19.02, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0093", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": true}", "seconds": 7.02, "account": "Cash", "itc": null, "cash": true, "valid": true}
+{"id": "B-0094", "raw": "{\"account\": \"Ganesh Electric Stores\", \"itc\": null, \"cash\": false}", "seconds": 8.59, "account": "Ganesh Electric Stores", "itc": null, "cash": false, "valid": true}
+{"id": "B-0095", "raw": "{\"account\": \"Ganesh Agencies\", \"itc\": null, \"cash\": null}", "seconds": 6.84, "account": "Ganesh Agencies", "itc": null, "cash": null, "valid": true}
+{"id": "B-0096", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 7.12, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "B-0097", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.11, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "S-0025", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 20.78, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0026", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 15.34, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0098", "raw": "{\"account\": \"Om Distributors\", \"itc\": null, \"cash\": false}", "seconds": 8.42, "account": "Om Distributors", "itc": null, "cash": false, "valid": true}
+{"id": "P-0027", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 20.11, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "CN-25-26-006", "raw": "{\n  \"account\": \"Sales Returns\",\n  \"itc\": null,\n  \"cash\": false\n}", "seconds": 15.43, "account": "Sales Returns", "itc": null, "cash": false, "valid": true}
+{"id": "B-0099", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.71, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0100", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 6.65, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0101", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 6.62, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0102", "raw": "{\"account\": \"Output SGST\", \"itc\": null, \"cash\": false}", "seconds": 6.97, "account": "Output SGST", "itc": null, "cash": false, "valid": true}
+{"id": "B-0103", "raw": "{\"account\": \"Royal Agencies\", \"itc\": null, \"cash\": false}", "seconds": 7.35, "account": "Royal Agencies", "itc": null, "cash": false, "valid": true}
+{"id": "B-0104", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.16, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0105", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.98, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0028", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.02, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0106", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 9.1, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "DN-25-26-010", "raw": "{\"account\": \"Purchase Returns\", \"itc\": null, \"cash\": null}", "seconds": 15.02, "account": "Purchase Returns", "itc": null, "cash": null, "valid": true}
+{"id": "P-0029", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.21, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "S-0027", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 19.27, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0107", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 9.95, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0108", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 7.67, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "B-0109", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": false}", "seconds": 6.68, "account": "Interest on Loan", "itc": null, "cash": false, "valid": true}
+{"id": "B-0110", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.49, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0030", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.03, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "S-0028", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 16.6, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0111", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 8.54, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0112", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.03, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0113", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.82, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "PCV-25-26-003", "raw": "{\"account\": \"Rent\", \"itc\": null, \"cash\": true}", "seconds": 6.72, "account": "Rent", "itc": null, "cash": true, "valid": true}
+{"id": "B-0114", "raw": "{\"account\": \"Kaveri Agencies\", \"itc\": null, \"cash\": false}", "seconds": 8.43, "account": "Kaveri Agencies", "itc": null, "cash": false, "valid": true}
+{"id": "B-0115", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.64, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "S-0029", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 23.56, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0030", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 26.73, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0116", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 10.15, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0117", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": true}", "seconds": 7.19, "account": "GST Cash Ledger", "itc": null, "cash": true, "valid": true}
+{"id": "B-0118", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 6.81, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "S-0031", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 20.05, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "CN-25-26-005", "raw": "{\n  \"account\": \"Sales Returns\",\n  \"itc\": null,\n  \"cash\": false\n}", "seconds": 14.82, "account": "Sales Returns", "itc": null, "cash": false, "valid": true}
+{"id": "B-0119", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 8.78, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "B-0120", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.78, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "S-0032", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 20.11, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "P-0031", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 23.05, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0121", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": true}", "seconds": 7.1, "account": "Cash", "itc": null, "cash": true, "valid": true}
+{"id": "P-0032", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.89, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "S-0033", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 22.16, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0034", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 20.01, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0122", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 8.33, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0123", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 6.25, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0124", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 6.48, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0125", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.04, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-024", "raw": "{\"account\": \"Postage & Courier\", \"itc\": null, \"cash\": true}", "seconds": 7.25, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "P-0033", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.42, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0034", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.73, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0126", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.23, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0127", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 6.83, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0128", "raw": "{\"account\": \"Ganesh Agencies\", \"itc\": null, \"cash\": null}", "seconds": 7.58, "account": "Ganesh Agencies", "itc": null, "cash": null, "valid": true}
+{"id": "B-0129", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 8.99, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "B-0130", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.08, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0131", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.48, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0132", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 7.04, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "B-0133", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.01, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0134", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 8.28, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "P-0035", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.64, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0135", "raw": "{\"account\": \"Kaveri Agencies\", \"itc\": null, \"cash\": false}", "seconds": 8.58, "account": "Kaveri Agencies", "itc": null, "cash": false, "valid": true}
+{"id": "B-0136", "raw": "{\"account\": \"K S Rao & Associates\", \"itc\": null, \"cash\": false}", "seconds": 8.08, "account": "K S Rao & Associates", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-008", "raw": "{\"account\": \"Petty Cash\", \"itc\": null, \"cash\": true}", "seconds": 7.32, "account": "Petty Cash", "itc": null, "cash": true, "valid": false}
+{"id": "PCV-25-26-011", "raw": "{\"account\": \"Petty Cash\", \"itc\": null, \"cash\": true}", "seconds": 6.45, "account": "Petty Cash", "itc": null, "cash": true, "valid": false}
+{"id": "P-0036", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 26.05, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "S-0035", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 26.36, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0137", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.53, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0138", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.0, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "P-0037", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 23.35, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0038", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.24, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "S-0036", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 19.93, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0139", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 9.16, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0140", "raw": "{\"account\": \"Surya Distributors\", \"itc\": null, \"cash\": false}", "seconds": 9.07, "account": "Surya Distributors", "itc": null, "cash": false, "valid": true}
+{"id": "P-0039", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 22.53, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0141", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.73, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0142", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": false}", "seconds": 7.43, "account": "Drawings", "itc": null, "cash": false, "valid": true}
+{"id": "B-0143", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": true}", "seconds": 6.55, "account": "Cash", "itc": null, "cash": true, "valid": true}
+{"id": "P-0040", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.04, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "S-0037", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 28.06, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0038", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 16.66, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0144", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 7.93, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "B-0145", "raw": "{\"account\": \"Surya Enterprises\", \"itc\": null, \"cash\": false}", "seconds": 7.57, "account": "Surya Enterprises", "itc": null, "cash": false, "valid": true}
+{"id": "B-0146", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": false}", "seconds": 8.11, "account": "Drawings", "itc": null, "cash": false, "valid": true}
+{"id": "B-0147", "raw": "{\"account\": \"K S Rao & Associates\", \"itc\": null, \"cash\": false}", "seconds": 9.05, "account": "K S Rao & Associates", "itc": null, "cash": false, "valid": true}
+{"id": "S-0039", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 22.2, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0148", "raw": "{\"account\": \"Shree Agencies\", \"itc\": null, \"cash\": null}", "seconds": 8.59, "account": "Shree Agencies", "itc": null, "cash": null, "valid": true}
+{"id": "B-0149", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 6.61, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0150", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 6.49, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0151", "raw": "{\"account\": \"Output SGST\", \"itc\": null, \"cash\": false}", "seconds": 6.4, "account": "Output SGST", "itc": null, "cash": false, "valid": true}
+{"id": "DN-25-26-008", "raw": "{\"account\": \"Purchase Returns\", \"itc\": null, \"cash\": null}", "seconds": 14.64, "account": "Purchase Returns", "itc": null, "cash": null, "valid": true}
+{"id": "P-0041", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.55, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0152", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.31, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0153", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.19, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0042", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.47, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0043", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.18, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0154", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 8.53, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "B-0155", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.73, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0044", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.48, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0156", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": true}", "seconds": 8.58, "account": "GST Cash Ledger", "itc": null, "cash": true, "valid": true}
+{"id": "B-0157", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 7.66, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "B-0158", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 7.78, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "B-0159", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 8.17, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "S-0040", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 25.97, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0041", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 19.85, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0042", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 28.43, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0160", "raw": "{\"account\": \"K S Rao & Associates\", \"itc\": null, \"cash\": false}", "seconds": 8.86, "account": "K S Rao & Associates", "itc": null, "cash": false, "valid": true}
+{"id": "B-0161", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": true}", "seconds": 6.53, "account": "Cash", "itc": null, "cash": true, "valid": true}
+{"id": "B-0162", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 6.74, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0163", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.82, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0164", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.34, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0165", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.39, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "S-0043", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 20.12, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0166", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 9.4, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0044", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 22.82, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0167", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.37, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0168", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 6.73, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0169", "raw": "{\"account\": \"Output SGST\", \"itc\": null, \"cash\": false}", "seconds": 6.47, "account": "Output SGST", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-014", "raw": "{\"account\": \"Rent\", \"itc\": null, \"cash\": true}", "seconds": 6.9, "account": "Rent", "itc": null, "cash": true, "valid": true}
+{"id": "B-0170", "raw": "{\"account\": \"Annapurna Caterers\", \"itc\": null, \"cash\": false}", "seconds": 9.23, "account": "Annapurna Caterers", "itc": null, "cash": false, "valid": true}
+{"id": "B-0171", "raw": "{\"account\": \"Ganesh Agencies\", \"itc\": null, \"cash\": null}", "seconds": 7.86, "account": "Ganesh Agencies", "itc": null, "cash": null, "valid": true}
+{"id": "B-0172", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": false}", "seconds": 7.85, "account": "Drawings", "itc": null, "cash": false, "valid": true}
+{"id": "B-0173", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": false}", "seconds": 7.6, "account": "Drawings", "itc": null, "cash": false, "valid": true}
+{"id": "P-0045", "raw": "{\n  \"account\": \"Telephone & Internet\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.34, "account": "Telephone & Internet", "itc": true, "cash": null, "valid": true}
+{"id": "B-0174", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 8.86, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "CN-25-26-004", "raw": "{\"account\": \"Sales Returns\", \"itc\": null, \"cash\": true}", "seconds": 14.87, "account": "Sales Returns", "itc": null, "cash": true, "valid": true}
+{"id": "B-0175", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": false}", "seconds": 7.72, "account": "Interest on Loan", "itc": null, "cash": false, "valid": true}
+{"id": "B-0176", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.45, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0046", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.49, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0177", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 8.4, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-018", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": true}", "seconds": 7.31, "account": "Electricity Charges", "itc": null, "cash": true, "valid": true}
+{"id": "B-0178", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": false}", "seconds": 8.28, "account": "Drawings", "itc": null, "cash": false, "valid": true}
+{"id": "B-0179", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.02, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0180", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.87, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0181", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 9.2, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0182", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 8.17, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "B-0183", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.37, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "P-0047", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 21.28, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0048", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 19.86, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "S-0045", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 28.11, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0046", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 22.15, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0184", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": true}", "seconds": 7.24, "account": "Cash", "itc": null, "cash": true, "valid": true}
+{"id": "B-0185", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 8.9, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0186", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 7.85, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "P-0049", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.48, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0187", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 9.22, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "P-0050", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.62, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "S-0047", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 20.19, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "P-0051", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.01, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "PCV-25-26-023", "raw": "{\"account\": \"Postage & Courier\", \"itc\": null, \"cash\": true}", "seconds": 7.49, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "B-0188", "raw": "{\"account\": \"Ganesh Electric Stores\", \"itc\": null, \"cash\": false}", "seconds": 9.45, "account": "Ganesh Electric Stores", "itc": null, "cash": false, "valid": true}
+{"id": "B-0189", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 7.89, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0190", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 6.23, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0191", "raw": "{\"account\": \"Output CGST\", \"itc\": null, \"cash\": false}", "seconds": 6.42, "account": "Output CGST", "itc": null, "cash": false, "valid": true}
+{"id": "B-0192", "raw": "{\"account\": \"Output SGST\", \"itc\": null, \"cash\": false}", "seconds": 6.44, "account": "Output SGST", "itc": null, "cash": false, "valid": true}
+{"id": "S-0048", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 28.68, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "S-0049", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 16.7, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "P-0052", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 19.01, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0053", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.71, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0193", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 7.83, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "P-0054", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.61, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0055", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.63, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0194", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.21, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0195", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.52, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0196", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": false}", "seconds": 7.21, "account": "Interest on Loan", "itc": null, "cash": false, "valid": true}
+{"id": "B-0197", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.56, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0198", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.32, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-021", "raw": "{\"account\": \"Postage & Courier\", \"itc\": null, \"cash\": true}", "seconds": 7.13, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "B-0199", "raw": "{\"account\": \"Royal Traders\", \"itc\": null, \"cash\": null}", "seconds": 7.8, "account": "Royal Traders", "itc": null, "cash": null, "valid": true}
+{"id": "B-0200", "raw": "{\"account\": \"Kaveri Agencies\", \"itc\": null, \"cash\": false}", "seconds": 8.18, "account": "Kaveri Agencies", "itc": null, "cash": false, "valid": true}
+{"id": "B-0201", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.24, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "DN-25-26-007", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": null,\n  \"cash\": null\n}", "seconds": 14.97, "account": "Purchase Returns", "itc": null, "cash": null, "valid": true}
+{"id": "B-0202", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 9.32, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "CN-25-26-001", "raw": "{\n  \"account\": \"Sales Returns\",\n  \"itc\": null,\n  \"cash\": null\n}", "seconds": 14.76, "account": "Sales Returns", "itc": null, "cash": null, "valid": true}
+{"id": "B-0203", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.41, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "P-0056", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 17.56, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0204", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.62, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0205", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": null}", "seconds": 6.59, "account": "Cash", "itc": null, "cash": null, "valid": true}
+{"id": "B-0206", "raw": "{\"account\": \"Comfort Furniture Mart\", \"itc\": null, \"cash\": false}", "seconds": 7.94, "account": "Comfort Furniture Mart", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-016", "raw": "{\"account\": \"Travelling Expenses\", \"itc\": null, \"cash\": true}", "seconds": 7.73, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0207", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.58, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0208", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": true}", "seconds": 7.77, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": true, "valid": true}
+{"id": "S-0050", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 28.36, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0209", "raw": "{\"account\": \"K S Rao & Associates\", \"itc\": null, \"cash\": false}", "seconds": 8.74, "account": "K S Rao & Associates", "itc": null, "cash": false, "valid": true}
+{"id": "S-0051", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 22.01, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0210", "raw": "{\"account\": \"Vision Print House\", \"itc\": null, \"cash\": false}", "seconds": 8.42, "account": "Vision Print House", "itc": null, "cash": false, "valid": true}
+{"id": "B-0211", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 8.05, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0212", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 9.36, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "B-0213", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.7, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0214", "raw": "{\"account\": \"Royal Agencies\", \"itc\": null, \"cash\": false}", "seconds": 7.34, "account": "Royal Agencies", "itc": null, "cash": false, "valid": true}
+{"id": "B-0215", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.42, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0216", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 6.24, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0217", "raw": "{\"account\": \"Output SGST\", \"itc\": null, \"cash\": false}", "seconds": 7.7, "account": "Output SGST", "itc": null, "cash": false, "valid": true}
+{"id": "S-0052", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 20.09, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "P-0057", "raw": "{\n  \"account\": \"Telephone & Internet\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 15.26, "account": "Telephone & Internet", "itc": true, "cash": null, "valid": true}
+{"id": "B-0218", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.44, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0219", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.21, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0058", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.83, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "PCV-25-26-022", "raw": "{\"account\": \"Postage & Courier\", \"itc\": null, \"cash\": true}", "seconds": 7.19, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "B-0220", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": false}", "seconds": 7.65, "account": "Interest on Loan", "itc": null, "cash": false, "valid": true}
+{"id": "B-0221", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.21, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "S-0053", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 24.88, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "P-0059", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 17.26, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0222", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.54, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-015", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": true}", "seconds": 7.34, "account": "Electricity Charges", "itc": null, "cash": true, "valid": true}
+{"id": "B-0223", "raw": "{\"account\": \"Kaveri Agencies\", \"itc\": null, \"cash\": false}", "seconds": 8.71, "account": "Kaveri Agencies", "itc": null, "cash": false, "valid": true}
+{"id": "CN-25-26-002", "raw": "{\n  \"account\": \"Sales Returns\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 14.25, "account": "Sales Returns", "itc": null, "cash": true, "valid": true}
+{"id": "B-0224", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.5, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0225", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": true}", "seconds": 7.93, "account": "Cash", "itc": null, "cash": true, "valid": true}
+{"id": "B-0226", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.76, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0227", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.06, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0228", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.01, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0229", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 9.02, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "S-0054", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 25.77, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0230", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.76, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0231", "raw": "{\"account\": \"Output CGST\", \"itc\": null, \"cash\": false}", "seconds": 6.45, "account": "Output CGST", "itc": null, "cash": false, "valid": true}
+{"id": "B-0232", "raw": "{\"account\": \"Output SGST\", \"itc\": null, \"cash\": false}", "seconds": 6.47, "account": "Output SGST", "itc": null, "cash": false, "valid": true}
+{"id": "P-0060", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.52, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "PCV-25-26-010", "raw": "{\"account\": \"Postage & Courier\", \"itc\": null, \"cash\": true}", "seconds": 7.76, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "P-0061", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 16.78, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "P-0062", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.34, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "S-0055", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 25.14, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0233", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.3, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0234", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.49, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "B-0235", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": false}", "seconds": 5.58, "account": "Interest on Loan", "itc": null, "cash": false, "valid": true}
+{"id": "B-0236", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 5.44, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "P-0063", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 11.94, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0237", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 7.38, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "P-0064", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 19.7, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "S-0056", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 14.81, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0238", "raw": "{\"account\": \"Om Distributors\", \"itc\": null, \"cash\": false}", "seconds": 6.58, "account": "Om Distributors", "itc": null, "cash": false, "valid": true}
+{"id": "B-0239", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 5.96, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "S-0057", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 25.32, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0240", "raw": "{\"account\": \"Quick Fix Services\", \"itc\": null, \"cash\": false}", "seconds": 7.07, "account": "Quick Fix Services", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-013", "raw": "{\"account\": \"Travelling Expenses\", \"itc\": null, \"cash\": true}", "seconds": 6.96, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0241", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": true}", "seconds": 7.02, "account": "Cash", "itc": null, "cash": true, "valid": true}
+{"id": "S-0058", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 26.35, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0242", "raw": "{\"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": false}", "seconds": 8.74, "account": "Skyline Broadband Pvt Ltd", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-002", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": true}", "seconds": 6.78, "account": "Electricity Charges", "itc": null, "cash": true, "valid": true}
+{"id": "B-0243", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.16, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-019", "raw": "{\"account\": \"Travelling Expenses\", \"itc\": null, \"cash\": true}", "seconds": 7.32, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0244", "raw": "{\"account\": \"Prakash Properties\", \"itc\": null, \"cash\": false}", "seconds": 8.27, "account": "Prakash Properties", "itc": null, "cash": false, "valid": true}
+{"id": "P-0065", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.1, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0245", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 8.22, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "B-0246", "raw": "{\"account\": \"Om Distributors\", \"itc\": null, \"cash\": false}", "seconds": 8.77, "account": "Om Distributors", "itc": null, "cash": false, "valid": true}
+{"id": "S-0059", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 25.18, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0247", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": true}", "seconds": 8.23, "account": "GST Cash Ledger", "itc": null, "cash": true, "valid": true}
+{"id": "S-0060", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 28.33, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "P-0066", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.82, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "B-0248", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.31, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "B-0249", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 7.22, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0250", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 6.77, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "B-0251", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 6.49, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "B-0252", "raw": "{\"account\": \"Output SGST\", \"itc\": null, \"cash\": false}", "seconds": 6.34, "account": "Output SGST", "itc": null, "cash": false, "valid": true}
+{"id": "CN-25-26-003", "raw": "{\n  \"account\": \"Sales Returns\",\n  \"itc\": null,\n  \"cash\": false\n}", "seconds": 14.94, "account": "Sales Returns", "itc": null, "cash": false, "valid": true}
+{"id": "X-0053", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 8.92, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "X-0118", "raw": "{\"account\": \"Telephone & Internet\", \"itc\": null, \"cash\": true}", "seconds": 7.24, "account": "Telephone & Internet", "itc": null, "cash": true, "valid": true}
+{"id": "X-0023", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 16.87, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0103", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 8.29, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "X-0102", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 7.28, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "X-0094", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 6.7, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "X-0078", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": null}", "seconds": 6.92, "account": "Interest on Loan", "itc": null, "cash": null, "valid": true}
+{"id": "X-0117", "raw": "{\"account\": \"Telephone & Internet\", \"itc\": null, \"cash\": true}", "seconds": 7.82, "account": "Telephone & Internet", "itc": null, "cash": true, "valid": true}
+{"id": "X-0005", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.8, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0061", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 8.26, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "X-0033", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 17.89, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "X-0027", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 17.37, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0122", "raw": "{\"account\": \"Travelling Expenses\", \"itc\": null, \"cash\": true}", "seconds": 8.15, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "X-0069", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.66, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "X-0017", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.68, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0008", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.86, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0068", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.57, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "X-0034", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 16.36, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "X-0100", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 8.23, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "X-0056", "raw": "{\"account\": \"Colour Craft Signages\", \"itc\": null, \"cash\": null}", "seconds": 7.81, "account": "Colour Craft Signages", "itc": null, "cash": null, "valid": true}
+{"id": "X-0062", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.25, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "X-0110", "raw": "{\"account\": \"Rent\", \"itc\": null, \"cash\": true}", "seconds": 6.79, "account": "Rent", "itc": null, "cash": true, "valid": true}
+{"id": "X-0020", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 20.67, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0052", "raw": "{\"account\": \"Deccan Cables & Conduits\", \"itc\": null, \"cash\": false}", "seconds": 9.15, "account": "Deccan Cables & Conduits", "itc": null, "cash": false, "valid": true}
+{"id": "X-0109", "raw": "{\"account\": \"Staff Welfare\", \"itc\": null, \"cash\": true}", "seconds": 7.25, "account": "Staff Welfare", "itc": null, "cash": true, "valid": true}
+{"id": "X-0090", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.84, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "X-0058", "raw": "{\"account\": \"Hegde & Kamath LLP\", \"itc\": null, \"cash\": false}", "seconds": 8.45, "account": "Hegde & Kamath LLP", "itc": null, "cash": false, "valid": true}
+{"id": "X-0088", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.47, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "X-0084", "raw": "{\"account\": \"Capital\", \"itc\": null, \"cash\": null}", "seconds": 6.57, "account": "Capital", "itc": null, "cash": null, "valid": true}
+{"id": "X-0055", "raw": "{\"account\": \"K S Rao & Associates\", \"itc\": null, \"cash\": null}", "seconds": 8.74, "account": "K S Rao & Associates", "itc": null, "cash": null, "valid": true}
+{"id": "X-0114", "raw": "{\"account\": \"Postage & Courier\", \"itc\": null, \"cash\": true}", "seconds": 7.41, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "X-0097", "raw": "{\"account\": \"Output IGST\", \"itc\": null, \"cash\": false}", "seconds": 7.47, "account": "Output IGST", "itc": null, "cash": false, "valid": true}
+{"id": "X-0029", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 15.29, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "X-0013", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.06, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0042", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": true}", "seconds": 8.2, "account": "GST Cash Ledger", "itc": null, "cash": true, "valid": true}
+{"id": "X-0046", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": true}", "seconds": 8.81, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "X-0123", "raw": "{\"account\": \"Telephone & Internet\", \"itc\": null, \"cash\": true}", "seconds": 7.59, "account": "Telephone & Internet", "itc": null, "cash": true, "valid": true}
+{"id": "X-0105", "raw": "{\"account\": \"Capital\", \"itc\": null, \"cash\": null}", "seconds": 7.55, "account": "Capital", "itc": null, "cash": null, "valid": true}
+{"id": "X-0024", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.23, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0108", "raw": "{\"account\": \"Staff Welfare\", \"itc\": null, \"cash\": true}", "seconds": 7.58, "account": "Staff Welfare", "itc": null, "cash": true, "valid": true}
+{"id": "X-0044", "raw": "{\"account\": \"Mahalakshmi Power Solutions\", \"itc\": null, \"cash\": null}", "seconds": 8.37, "account": "Mahalakshmi Power Solutions", "itc": null, "cash": null, "valid": true}
+{"id": "X-0026", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 20.37, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0101", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 7.91, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "X-0018", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.21, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0028", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 18.47, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "X-0075", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 8.6, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "X-0116", "raw": "{\"account\": \"Telephone & Internet\", \"itc\": null, \"cash\": true}", "seconds": 7.48, "account": "Telephone & Internet", "itc": null, "cash": true, "valid": true}
+{"id": "X-0040", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 8.36, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0015", "raw": "{\n  \"account\": \"Staff Welfare\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 15.34, "account": "Staff Welfare", "itc": true, "cash": null, "valid": true}
+{"id": "X-0039", "raw": "{\"account\": \"Kaveri Electro Traders\", \"itc\": null, \"cash\": null}", "seconds": 8.76, "account": "Kaveri Electro Traders", "itc": null, "cash": null, "valid": true}
+{"id": "X-0070", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.21, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "X-0121", "raw": "{\"account\": \"Telephone & Internet\", \"itc\": null, \"cash\": true}", "seconds": 7.98, "account": "Telephone & Internet", "itc": null, "cash": true, "valid": true}
+{"id": "X-0091", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": null}", "seconds": 7.42, "account": "Cash", "itc": null, "cash": null, "valid": true}
+{"id": "X-0030", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 16.76, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "X-0011", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.64, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0050", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.89, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "X-0066", "raw": "{\"account\": \"Salaries\", \"itc\": null, \"cash\": false}", "seconds": 6.76, "account": "Salaries", "itc": null, "cash": false, "valid": true}
+{"id": "X-0083", "raw": "{\"account\": \"Capital\", \"itc\": null, \"cash\": null}", "seconds": 6.64, "account": "Capital", "itc": null, "cash": null, "valid": true}
+{"id": "X-0119", "raw": "{\"account\": \"Telephone & Internet\", \"itc\": null, \"cash\": true}", "seconds": 7.78, "account": "Telephone & Internet", "itc": null, "cash": true, "valid": true}
+{"id": "X-0057", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.77, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "X-0089", "raw": "{\"account\": \"Cash\", \"itc\": null, \"cash\": null}", "seconds": 6.58, "account": "Cash", "itc": null, "cash": null, "valid": true}
+{"id": "X-0104", "raw": "{\"account\": \"Capital\", \"itc\": null, \"cash\": null}", "seconds": 7.23, "account": "Capital", "itc": null, "cash": null, "valid": true}
+{"id": "X-0096", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.29, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "X-0124", "raw": "{\"account\": \"Travelling Expenses\", \"itc\": null, \"cash\": true}", "seconds": 7.74, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "X-0107", "raw": "{\"account\": \"Porter\", \"itc\": null, \"cash\": true}", "seconds": 6.33, "account": "Porter", "itc": null, "cash": true, "valid": false}
+{"id": "X-0072", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": false}", "seconds": 7.84, "account": "Interest on Loan", "itc": null, "cash": false, "valid": true}
+{"id": "X-0081", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.93, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "X-0021", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.66, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0077", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": null}", "seconds": 7.58, "account": "Interest on Loan", "itc": null, "cash": null, "valid": true}
+{"id": "X-0099", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 7.56, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "X-0045", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": true}", "seconds": 8.61, "account": "GST Cash Ledger", "itc": null, "cash": true, "valid": true}
+{"id": "X-0035", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 19.71, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "X-0063", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.83, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "X-0022", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 20.44, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0012", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.01, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0074", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 8.43, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "X-0115", "raw": "{\"account\": \"Postage & Courier\", \"itc\": null, \"cash\": true}", "seconds": 7.47, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "X-0095", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.4, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "X-0080", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.9, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "X-0054", "raw": "{\"account\": \"Shree Bhagya Estates\", \"itc\": null, \"cash\": false}", "seconds": 9.31, "account": "Shree Bhagya Estates", "itc": null, "cash": false, "valid": true}
+{"id": "X-0073", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": false}", "seconds": 7.32, "account": "Interest on Loan", "itc": null, "cash": false, "valid": true}
+{"id": "X-0043", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": true}", "seconds": 7.39, "account": "GST Cash Ledger", "itc": null, "cash": true, "valid": true}
+{"id": "X-0031", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 20.43, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "X-0085", "raw": "{\"account\": \"Capital\", \"itc\": null, \"cash\": null}", "seconds": 7.02, "account": "Capital", "itc": null, "cash": null, "valid": true}
+{"id": "X-0004", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.34, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0067", "raw": "{\"account\": \"Salaries\", \"itc\": null, \"cash\": false}", "seconds": 7.61, "account": "Salaries", "itc": null, "cash": false, "valid": true}
+{"id": "X-0048", "raw": "{\"account\": \"Kaveri Agencies\", \"itc\": null, \"cash\": null}", "seconds": 7.98, "account": "Kaveri Agencies", "itc": null, "cash": null, "valid": true}
+{"id": "X-0001", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.09, "account": "Rent", "itc": true, "cash": null, "valid": true}
+{"id": "X-0093", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.74, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "X-0079", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": null}", "seconds": 6.9, "account": "Interest on Loan", "itc": null, "cash": null, "valid": true}
+{"id": "X-0082", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 6.76, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "X-0014", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.1, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0098", "raw": "{\"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}", "seconds": 8.1, "account": "HDFC Term Loan", "itc": null, "cash": null, "valid": true}
+{"id": "X-0065", "raw": "{\"account\": \"Salaries\", \"itc\": null, \"cash\": false}", "seconds": 6.79, "account": "Salaries", "itc": null, "cash": false, "valid": true}
+{"id": "X-0071", "raw": "{\"account\": \"Interest on Loan\", \"itc\": null, \"cash\": false}", "seconds": 7.28, "account": "Interest on Loan", "itc": null, "cash": false, "valid": true}
+{"id": "X-0038", "raw": "{\"account\": \"Capital\", \"itc\": null, \"cash\": true}", "seconds": 6.98, "account": "Capital", "itc": null, "cash": true, "valid": true}
+{"id": "X-0112", "raw": "{\"account\": \"Rent\", \"itc\": null, \"cash\": true}", "seconds": 7.42, "account": "Rent", "itc": null, "cash": true, "valid": true}
+{"id": "X-0019", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 16.93, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0037", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 9.16, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0006", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.97, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0113", "raw": "{\"account\": \"Postage & Courier\", \"itc\": null, \"cash\": true}", "seconds": 7.5, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "X-0064", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 8.0, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "X-0051", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": true}", "seconds": 7.7, "account": "Drawings", "itc": null, "cash": true, "valid": true}
+{"id": "X-0060", "raw": "{\"account\": \"Volt Care Services\", \"itc\": null, \"cash\": null}", "seconds": 7.53, "account": "Volt Care Services", "itc": null, "cash": null, "valid": true}
+{"id": "X-0092", "raw": "{\"account\": \"Bank Charges\", \"itc\": null, \"cash\": null}", "seconds": 6.6, "account": "Bank Charges", "itc": null, "cash": null, "valid": true}
+{"id": "X-0036", "raw": "{\"account\": \"Nandi Krishna Enterprises\", \"itc\": null, \"cash\": false}", "seconds": 8.7, "account": "Nandi Krishna Enterprises", "itc": null, "cash": false, "valid": true}
+{"id": "X-0009", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 16.07, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0002", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 15.5, "account": "Rent", "itc": true, "cash": null, "valid": true}
+{"id": "X-0111", "raw": "{\"account\": \"Rent\", \"itc\": null, \"cash\": true}", "seconds": 7.46, "account": "Rent", "itc": null, "cash": true, "valid": true}
+{"id": "X-0049", "raw": "{\"account\": \"Kaveri Agencies\", \"itc\": null, \"cash\": null}", "seconds": 8.73, "account": "Kaveri Agencies", "itc": null, "cash": null, "valid": true}
+{"id": "X-0120", "raw": "{\"account\": \"Telephone & Internet\", \"itc\": null, \"cash\": true}", "seconds": 7.25, "account": "Telephone & Internet", "itc": null, "cash": true, "valid": true}
+{"id": "X-0010", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.19, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0047", "raw": "{\"account\": \"Capital\", \"itc\": null, \"cash\": true}", "seconds": 7.75, "account": "Capital", "itc": null, "cash": true, "valid": true}
+{"id": "X-0086", "raw": "{\"account\": \"Drawings\", \"itc\": null, \"cash\": null}", "seconds": 7.5, "account": "Drawings", "itc": null, "cash": null, "valid": true}
+{"id": "X-0032", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": null,\n  \"cash\": true\n}", "seconds": 13.77, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "X-0106", "raw": "{\"account\": \"Capital\", \"itc\": null, \"cash\": null}", "seconds": 7.57, "account": "Capital", "itc": null, "cash": null, "valid": true}
+{"id": "X-0016", "raw": "{\n  \"account\": \"Staff Welfare\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.13, "account": "Staff Welfare", "itc": true, "cash": null, "valid": true}
+{"id": "X-0059", "raw": "{\"account\": \"Hegde & Kamath LLP\", \"itc\": null, \"cash\": false}", "seconds": 8.93, "account": "Hegde & Kamath LLP", "itc": null, "cash": false, "valid": true}
+{"id": "X-0076", "raw": "{\"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": false}", "seconds": 7.56, "account": "GST Cash Ledger", "itc": null, "cash": false, "valid": true}
+{"id": "X-0003", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 14.48, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0007", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 13.29, "account": "Purchases", "itc": true, "cash": null, "valid": true}
+{"id": "X-0041", "raw": "{\"account\": \"Capital\", \"itc\": null, \"cash\": true}", "seconds": 7.45, "account": "Capital", "itc": null, "cash": true, "valid": true}
+{"id": "X-0087", "raw": "{\"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}", "seconds": 7.79, "account": "Electricity Charges", "itc": null, "cash": null, "valid": true}
+{"id": "X-0025", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": null\n}", "seconds": 20.25, "account": "Purchases", "itc": true, "cash": null, "valid": true}

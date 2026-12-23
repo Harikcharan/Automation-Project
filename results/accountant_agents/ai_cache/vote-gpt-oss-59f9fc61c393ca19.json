@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Carriage Outward",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Tirumala Power Systems",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Travelling Expenses",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Professional Fees",
+   "itc": true,
+   "cash": null
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"account\": \"Carriage Outward\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Tirumala Power Systems\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Travelling Expenses\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Professional Fees\",\n    \"itc\": true,\n    \"cash\": null\n  }\n]\n```",
+ "error": "",
+ "provider": "groq",
+ "seconds": 10.3,
+ "tokens": 2729
+}

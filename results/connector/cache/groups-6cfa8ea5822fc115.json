@@ -1,0 +1,6 @@
+{
+ "raw": "[\n  {\"account\": \"2,000 Debentures of Rs 100 each (6%)\", \"group\": \"Long-term Borrowings\"},\n  {\"account\": \"Billiard\", \"group\": \"Revenue from Operations\"},\n  {\"account\": \"Coal and Firewood\", \"group\": \"Other Expenses\"},\n  {\"account\": \"General Reserve\", \"group\": \"Owner's Capital\"},\n  {\"account\": \"Goodwill at cost\", \"group\": \"Property, Plant and Equipment\"},\n  {\"account\": \"Inventory on hand, 1st April, 20X1 - Foodstuffs\", \"group\": \"Inventories\"},\n  {\"account\": \"Inventory on hand, 1st April, 20X1 - Wines, Cigarettes, Cigars, etc.\", \"group\": \"Inventories\"},\n  {\"account\": \"Investments\", \"group\": \"Other Current Assets\"},\n  {\"account\": \"Laundry\", \"group\": \"Other Expenses\"},\n  {\"account\": \"Miscellaneous Receipts\", \"group\": \"Other Income\"},\n  {\"account\": \"Preliminary and formation expenses\", \"group\": \"Other Expenses\"},\n  {\"account\": \"Profit and Loss Account\", \"group\": \"Owner's Capital\"},\n  {\"account\": \"Sundry Expenses\", \"group\": \"Other Expenses\"},\n  {\"account\": \"Trade receivables\", \"group\": \"Trade Receivables\"}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.9
+}

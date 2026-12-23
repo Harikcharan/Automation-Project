@@ -1,0 +1,20 @@
+TAX INVOICE
+Electricals No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH State: Kamataka (Code 29)
+MCB 32A Single Pole
+Copper Wire 1.5 sq mm 90m
+Extension Board 4-Socket
+Modular Switch 6A
+Ceiling Fan 1200mm
+84145110
+‘Amount in words: Rupees Sixty Seven Thousand Eighty ‘One Only
+Taxable Value
+CGST @ 9%
+5,116.33
+SGST @ 9%
+5,116.33
+Round Off
+0.20
+Total (Rs.)
+67,081.00
+For Sri Lakshmi Electricals
+‘Authorised Signatory

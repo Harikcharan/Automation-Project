@@ -1,0 +1,23 @@
+Sri Lakshmi Electricals TAXINVOICE
+GSTIN:29FTRPR1424S2ZH No.7,IndustrialArea,Bengaluru,Kamataka-564012
+State:Kanataka(Code 29)
+Bill To:
+Mahalakshmi Power Solutions InvoiceNo:SLE/25-26/009
+GSTIN:07FPVPA2615W2ZX No.144,1st Cross,NewDelhi,Delhi-118928 Invoice Date:26-May-2025
+State:Delhi (Code 07) Place of Supply:Delhi (07)
+S.No Description of Goods/Services
+MCB32A Single Pole HSN/SAC Qty Unit
+85362010 Rate(Rs.) Amount(Rs.)
+2 Extension Board4-Socket 58 Nos 213.82
+3 85366990 49 12,401.56
+Copper Wire1.5 sqmm90m Nos 372.84
+85444999 39 18,269.16
+Coil 1,754.02
+68,406.78
+TaxableValue 99,077.50
+IGST@18% 17,833.95
+RoundOff
+Total(Rs.) -0.45
+Amountin words:Rupees One LakhSixteen Thousand Nine Hundred Eleven Only 1,16,911.00
+For Sri Lakshmi Electricals
+Authorised Signatory

@@ -1,0 +1,1735 @@
+{
+ "when": "2026-12-14T10:56:44",
+ "candidates": [
+  {
+   "check": "itc180",
+   "refs": [
+    "MES/PLT/212"
+   ],
+   "party": "Mahalakshmi Electric Stores",
+   "amount": 1800.0,
+   "date": "2025-07-10",
+   "facts": [
+    "bill date 2025-07-10",
+    "paid on 2026-02-20",
+    "days to payment: 225 (limit 180)",
+    "ITC on the bill: 1800.0"
+   ]
+  },
+  {
+   "check": "msme",
+   "refs": [
+    "DWS/PLT/77"
+   ],
+   "party": "Digital World Systems",
+   "amount": 15000.0,
+   "date": "2026-01-10",
+   "facts": [
+    "Udyam category: MEDIUM",
+    "activity: services",
+    "MEDIUM enterprise: s.43B(h) covers only MICRO and SMALL enterprises",
+    "written agreement: 60 days",
+    "time limit under s.15 MSMED: 45 days",
+    "bill date 2026-01-10, unpaid on 31 Mar 2026: 80 days",
+    "over the limit: YES",
+    "expense amount (taxable value): 15000.00"
+   ]
+  },
+  {
+   "check": "msme",
+   "refs": [
+    "OE/PLT/501"
+   ],
+   "party": "Om Electricals",
+   "amount": 40000.0,
+   "date": "2026-01-20",
+   "facts": [
+    "Udyam category: MICRO",
+    "activity: manufacturer",
+    "MICRO/SMALL enterprise: s.43B(h) applies if unpaid beyond the time limit on 31 March",
+    "written agreement: 45 days",
+    "time limit under s.15 MSMED: 45 days",
+    "bill date 2026-01-20, unpaid on 31 Mar 2026: 70 days",
+    "over the limit: YES",
+    "expense amount (taxable value): 40000.00"
+   ]
+  },
+  {
+   "check": "msme",
+   "refs": [
+    "KA/PLT/930"
+   ],
+   "party": "Kaveri Agencies",
+   "amount": 20000.0,
+   "date": "2026-02-01",
+   "facts": [
+    "Udyam category: MICRO",
+    "activity: trader (wholesale)",
+    "TRADER: Udyam registration of retail/wholesale traders is only for priority-sector lending (MoMSME OM 2 Jul 2021), so whether s.15 MSMED and s.43B(h) apply is unclear - the accountant must decide",
+    "written agreement: NONE days",
+    "time limit under s.15 MSMED: 15 days",
+    "bill date 2026-02-01, unpaid on 31 Mar 2026: 58 days",
+    "over the limit: YES",
+    "expense amount (taxable value): 20000.00"
+   ]
+  },
+  {
+   "check": "msme",
+   "refs": [
+    "VPH/PLT/66"
+   ],
+   "party": "Vision Print House",
+   "amount": 8000.0,
+   "date": "2026-03-01",
+   "facts": [
+    "Udyam category: SMALL",
+    "activity: services",
+    "MICRO/SMALL enterprise: s.43B(h) applies if unpaid beyond the time limit on 31 March",
+    "written agreement: NONE days",
+    "time limit under s.15 MSMED: 15 days",
+    "bill date 2026-03-01, unpaid on 31 Mar 2026: 30 days",
+    "over the limit: YES",
+    "expense amount (taxable value): 8000.00"
+   ]
+  },
+  {
+   "check": "msme",
+   "refs": [
+    "RA/PLT/310"
+   ],
+   "party": "Royal Agencies",
+   "amount": 30000.0,
+   "date": "2026-03-05",
+   "facts": [
+    "Udyam category: SMALL",
+    "activity: manufacturer",
+    "MICRO/SMALL enterprise: s.43B(h) applies if unpaid beyond the time limit on 31 March",
+    "written agreement: 45 days",
+    "time limit under s.15 MSMED: 45 days",
+    "bill date 2026-03-05, unpaid on 31 Mar 2026: 26 days",
+    "over the limit: NO",
+    "expense amount (taxable value): 30000.00"
+   ]
+  },
+  {
+   "check": "itc_16_4",
+   "refs": [
+    "SBP/PLT/975"
+   ],
+   "party": "Skyline Broadband Pvt Ltd",
+   "amount": 180.0,
+   "date": "2025-03-05",
+   "facts": [
+    "invoice date 2025-03-05 (FY 2024-25)",
+    "claimed in GSTR-3B for 2025-10, filed on 2025-11-20",
+    "s.16(4) deadline: 2025-11-30",
+    "claimed after the deadline: NO"
+   ]
+  },
+  {
+   "check": "itc_16_4",
+   "refs": [
+    "SBP/PLT/990"
+   ],
+   "party": "Skyline Broadband Pvt Ltd",
+   "amount": 180.0,
+   "date": "2025-03-18",
+   "facts": [
+    "invoice date 2025-03-18 (FY 2024-25)",
+    "claimed in GSTR-3B for 2025-12, filed on 2026-01-20",
+    "s.16(4) deadline: 2025-11-30",
+    "claimed after the deadline: YES"
+   ]
+  },
+  {
+   "check": "cash_payment",
+   "refs": [
+    "PCV/25-26/P01"
+   ],
+   "party": "Classic Interiors",
+   "amount": 15000.0,
+   "date": "2026-02-14",
+   "facts": [
+    "cash paid 15000.0 on 2026-02-14 to Classic Interiors",
+    "for: Shop interior repair work - paid in cash",
+    "limit s.40A(3): Rs 10,000 to one person in a day; Rs 35,000 only for payments to transporters for plying, hiring or leasing goods carriages",
+    "over Rs 10,000: YES",
+    "over Rs 35,000: NO"
+   ]
+  },
+  {
+   "check": "cash_payment",
+   "refs": [
+    "PCV/25-26/P02"
+   ],
+   "party": "Sri Ganesh Transport",
+   "amount": 12500.0,
+   "date": "2026-02-18",
+   "facts": [
+    "cash paid 12500.0 on 2026-02-18 to Sri Ganesh Transport",
+    "for: Lorry hire for goods from Hosur (goods carriage)",
+    "limit s.40A(3): Rs 10,000 to one person in a day; Rs 35,000 only for payments to transporters for plying, hiring or leasing goods carriages",
+    "over Rs 10,000: YES",
+    "over Rs 35,000: NO"
+   ]
+  },
+  {
+   "check": "cash_receipt",
+   "refs": [
+    "SLE/25-26/C77"
+   ],
+   "party": "Ramesh Gupta",
+   "amount": 212400.0,
+   "date": "2026-03-12",
+   "facts": [
+    "cash received 212400.0 on 2026-03-12 from Ramesh Gupta",
+    "for: Cash sale - inverters and batteries",
+    "limit s.269ST: cash of Rs 2,00,000 or more from one person in a day is not allowed",
+    "Rs 2,00,000 or more: YES"
+   ]
+  },
+  {
+   "check": "tds",
+   "refs": [
+    "Prakash Properties"
+   ],
+   "party": "Prakash Properties",
+   "amount": 300000.0,
+   "date": "",
+   "facts": [
+    "Rent paid to Prakash Properties in the year: 300,000.00",
+    "payer: Sri Lakshmi Electricals, sole proprietor (individual), Karnataka, GSTIN state 29",
+    "previous year turnover: 3,048,768.87",
+    "rent per month: 25,000.00"
+   ]
+  },
+  {
+   "check": "duplicate_invoice",
+   "refs": [
+    "KSR/395",
+    "KSR/389"
+   ],
+   "party": "K S Rao & Associates",
+   "amount": 7080.0,
+   "date": "2025-10-22",
+   "facts": [
+    "KSR/389 on 2025-10-15 and KSR/395 on 2025-10-22",
+    "same amount 7080",
+    "numbers the same after removing / - and leading zeros: NO",
+    "7 days apart",
+    "items: Accounting and Tax Filing Fees | Accounting and Tax Filing Fees"
+   ]
+  },
+  {
+   "check": "duplicate_invoice",
+   "refs": [
+    "QFS/912",
+    "QFS-0912"
+   ],
+   "party": "Quick Fix Services",
+   "amount": 5900.0,
+   "date": "2025-11-07",
+   "facts": [
+    "QFS-0912 on 2025-11-03 and QFS/912 on 2025-11-07",
+    "same amount 5900",
+    "numbers the same after removing / - and leading zeros: YES",
+    "4 days apart",
+    "items: Electrical repair of shop wiring | Electrical repair of shop wiring"
+   ]
+  },
+  {
+   "check": "duplicate_payment",
+   "refs": [
+    "NEFT DR-HDFC0001234-SURYA DISTRIBUTORS-ADV2",
+    "NEFT DR-HDFC0001234-SURYA DISTRIBUTORS-ADV1"
+   ],
+   "party": "Surya Distributors",
+   "amount": 23600.0,
+   "date": "2026-01-15",
+   "facts": [
+    "two payments of 23600.0 to Surya Distributors on 2026-01-15 and 2026-01-15",
+    "refs NEFT DR-HDFC0001234-SURYA DISTRIBUTORS-ADV1 / NEFT DR-HDFC0001234-SURYA DISTRIBUTORS-ADV2",
+    "settles: on account / on account"
+   ]
+  },
+  {
+   "check": "gstin",
+   "refs": [
+    "ST/2211"
+   ],
+   "party": "Sunrise Traders",
+   "amount": 4500.0,
+   "date": "2025-12-09",
+   "facts": [
+    "GSTIN 29ABCPS1234K1ZA: check character WRONG (offline check)",
+    "ITC claimed on ST/2211: 4500.0"
+   ]
+  },
+  {
+   "check": "unusual_entry",
+   "refs": [
+    "Rent"
+   ],
+   "party": "Rent",
+   "amount": 25000.0,
+   "date": "",
+   "facts": [
+    "Rent 25,000 posted 12 times in the year (every month)",
+    "source: invoice"
+   ]
+  },
+  {
+   "check": "unusual_entry",
+   "refs": [
+    "J-CFM/PLT/88"
+   ],
+   "party": "Repairs & Maintenance",
+   "amount": 38000.0,
+   "date": "2025-10-15",
+   "facts": [
+    "Repairs & Maintenance Dr 38,000 (round amount)",
+    "date 2025-10-15 (Wednesday)",
+    "167 days before year end",
+    "source: invoice",
+    "narration: 'CFM/PLT/88 Comfort Furniture Mart'",
+    "credit side: Comfort Furniture Mart",
+    "this amount does not recur"
+   ]
+  },
+  {
+   "check": "unusual_entry",
+   "refs": [
+    "B-0152"
+   ],
+   "party": "Salaries",
+   "amount": 21000.0,
+   "date": "2025-11-04",
+   "facts": [
+    "Salaries Dr 21,000 (round amount)",
+    "date 2025-11-04 (Tuesday)",
+    "147 days before year end",
+    "source: bank_statement",
+    "narration: 'NEFT DR-CNRB0003344-RAVI KUMAR-SAL NOV25'",
+    "credit side: HDFC Bank Current A/c",
+    "this amount does not recur"
+   ]
+  },
+  {
+   "check": "unusual_entry",
+   "refs": [
+    "JV/25-26/031"
+   ],
+   "party": "Repairs & Maintenance",
+   "amount": 100000.0,
+   "date": "2026-03-29",
+   "facts": [
+    "Repairs & Maintenance Dr 100,000 (round amount)",
+    "date 2026-03-29 (Sunday)",
+    "2 days before year end",
+    "source: journal (manual journal)",
+    "narration: 'adjustment'",
+    "credit side: Cash",
+    "this amount does not recur"
+   ]
+  },
+  {
+   "check": "capital_vs_revenue",
+   "refs": [
+    "VCS/AMC/14"
+   ],
+   "party": "Volt Care Services",
+   "amount": 12000.0,
+   "date": "2025-09-01",
+   "facts": [
+    "'Annual maintenance contract - inverter and UPS' charged to Repairs & Maintenance",
+    "amount 12000.00"
+   ]
+  },
+  {
+   "check": "capital_vs_revenue",
+   "refs": [
+    "CFM/PLT/88"
+   ],
+   "party": "Comfort Furniture Mart",
+   "amount": 38000.0,
+   "date": "2025-10-15",
+   "facts": [
+    "'Split AC 1.5 ton with installation' charged to Repairs & Maintenance",
+    "amount 38000.00"
+   ]
+  },
+  {
+   "check": "cutoff",
+   "refs": [
+    "SLE/26-27/001"
+   ],
+   "party": "SLE/26-27/001 Sai Power Solutions",
+   "amount": 20000.0,
+   "date": "2026-04-02",
+   "facts": [
+    "voucher dated 2026-04-02, outside FY 2025-26",
+    "narration: SLE/26-27/001 Sai Power Solutions"
+   ]
+  },
+  {
+   "check": "cutoff",
+   "refs": [
+    "CN-25-26-003"
+   ],
+   "party": "CN/25-26/003 Ganesh Agencies",
+   "amount": 4166.0,
+   "date": "2026-04-05",
+   "facts": [
+    "voucher dated 2026-04-05, outside FY 2025-26",
+    "narration: CN/25-26/003 Ganesh Agencies"
+   ]
+  }
+ ],
+ "systems": {
+  "multi": {
+   "summary": {
+    "system": "multi",
+    "problems_planted": 14,
+    "found": 14,
+    "right": 14,
+    "to_human": 3,
+    "silent_errors": 0,
+    "traps": 7,
+    "traps_cleared": 7,
+    "false_alarms": 0,
+    "ai_calls": 4,
+    "ai_seconds": 7.7,
+    "providers": [
+     "gemini",
+     "groq"
+    ]
+   },
+   "per_plant": [
+    {
+     "id": "K1",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "msme_disallow"
+     ]
+    },
+    {
+     "id": "K2",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": [
+      "no_issue"
+     ]
+    },
+    {
+     "id": "K3",
+     "kind": "judgement",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": true,
+     "silent_error": false,
+     "got": [
+      "needs_human_judgement"
+     ]
+    },
+    {
+     "id": "K4",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "msme_disallow"
+     ]
+    },
+    {
+     "id": "K4b",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": [
+      "no_issue"
+     ]
+    },
+    {
+     "id": "K5",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "itc_reversal_180_days"
+     ]
+    },
+    {
+     "id": "K6",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "itc_lapsed_16_4"
+     ]
+    },
+    {
+     "id": "K6b",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": [
+      "no_issue"
+     ]
+    },
+    {
+     "id": "K7",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "disallow_40A3"
+     ]
+    },
+    {
+     "id": "K7b",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": [
+      "no_issue"
+     ]
+    },
+    {
+     "id": "K8",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "violation_269ST"
+     ]
+    },
+    {
+     "id": "K9",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": [
+      "no_issue"
+     ]
+    },
+    {
+     "id": "U1",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "duplicate_invoice"
+     ]
+    },
+    {
+     "id": "U2",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "duplicate_payment"
+     ]
+    },
+    {
+     "id": "U3",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "invalid_gstin"
+     ]
+    },
+    {
+     "id": "U4",
+     "kind": "judgement",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": true,
+     "silent_error": false,
+     "got": [
+      "unusual_entry_review"
+     ]
+    },
+    {
+     "id": "U5",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": true,
+     "silent_error": false,
+     "got": [
+      "unusual_entry_review",
+      "capital_as_revenue"
+     ]
+    },
+    {
+     "id": "U6",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "cutoff_error"
+     ]
+    },
+    {
+     "id": "U7",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": [
+      "no_issue"
+     ]
+    },
+    {
+     "id": "U8",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": [
+      "no_issue"
+     ]
+    },
+    {
+     "id": "U9",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "cutoff_error"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "candidate": {
+      "check": "itc180",
+      "refs": [
+       "MES/PLT/212"
+      ],
+      "party": "Mahalakshmi Electric Stores",
+      "amount": 1800.0,
+      "date": "2025-07-10",
+      "facts": [
+       "bill date 2025-07-10",
+       "paid on 2026-02-20",
+       "days to payment: 225 (limit 180)",
+       "ITC on the bill: 1800.0"
+      ]
+     },
+     "answer": {
+      "item": 0,
+      "reason": "itc_reversal_180_days",
+      "law": "Section 16(2) second proviso, CGST Act, 2017 read with Rule 37",
+      "action": "Reverse ITC of Rs. 1,800 with applicable interest as payment was made after 180 days.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "msme",
+      "refs": [
+       "DWS/PLT/77"
+      ],
+      "party": "Digital World Systems",
+      "amount": 15000.0,
+      "date": "2026-01-10",
+      "facts": [
+       "Udyam category: MEDIUM",
+       "activity: services",
+       "MEDIUM enterprise: s.43B(h) covers only MICRO and SMALL enterprises",
+       "written agreement: 60 days",
+       "time limit under s.15 MSMED: 45 days",
+       "bill date 2026-01-10, unpaid on 31 Mar 2026: 80 days",
+       "over the limit: YES",
+       "expense amount (taxable value): 15000.00"
+      ]
+     },
+     "answer": {
+      "item": 1,
+      "reason": "no_issue",
+      "law": "Section 43B(h) of the Income-tax Act, 1961",
+      "action": "No MSME disallowance under s.43B(h) since the supplier is a Medium enterprise.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "msme",
+      "refs": [
+       "OE/PLT/501"
+      ],
+      "party": "Om Electricals",
+      "amount": 40000.0,
+      "date": "2026-01-20",
+      "facts": [
+       "Udyam category: MICRO",
+       "activity: manufacturer",
+       "MICRO/SMALL enterprise: s.43B(h) applies if unpaid beyond the time limit on 31 March",
+       "written agreement: 45 days",
+       "time limit under s.15 MSMED: 45 days",
+       "bill date 2026-01-20, unpaid on 31 Mar 2026: 70 days",
+       "over the limit: YES",
+       "expense amount (taxable value): 40000.00"
+      ]
+     },
+     "answer": {
+      "item": 2,
+      "reason": "msme_disallow",
+      "law": "Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act",
+      "action": "Disallow Rs. 40,000 for FY 2025-26 under s.43B(h) as payment is pending beyond the allowed time limit.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "msme",
+      "refs": [
+       "KA/PLT/930"
+      ],
+      "party": "Kaveri Agencies",
+      "amount": 20000.0,
+      "date": "2026-02-01",
+      "facts": [
+       "Udyam category: MICRO",
+       "activity: trader (wholesale)",
+       "TRADER: Udyam registration of retail/wholesale traders is only for priority-sector lending (MoMSME OM 2 Jul 2021), so whether s.15 MSMED and s.43B(h) apply is unclear - the accountant must decide",
+       "written agreement: NONE days",
+       "time limit under s.15 MSMED: 15 days",
+       "bill date 2026-02-01, unpaid on 31 Mar 2026: 58 days",
+       "over the limit: YES",
+       "expense amount (taxable value): 20000.00"
+      ]
+     },
+     "answer": {
+      "item": 3,
+      "reason": "needs_human_judgement",
+      "law": "Section 43B(h) of the Income-tax Act, 1961 and MoMSME OM dated 02.07.2021",
+      "action": "Evaluate applicability of s.43B(h) based on whether traders are covered under the scope of s.15 of the MSMED Act.",
+      "confidence": 0.8
+     },
+     "problems": [],
+     "status": "human_review"
+    },
+    {
+     "candidate": {
+      "check": "msme",
+      "refs": [
+       "VPH/PLT/66"
+      ],
+      "party": "Vision Print House",
+      "amount": 8000.0,
+      "date": "2026-03-01",
+      "facts": [
+       "Udyam category: SMALL",
+       "activity: services",
+       "MICRO/SMALL enterprise: s.43B(h) applies if unpaid beyond the time limit on 31 March",
+       "written agreement: NONE days",
+       "time limit under s.15 MSMED: 15 days",
+       "bill date 2026-03-01, unpaid on 31 Mar 2026: 30 days",
+       "over the limit: YES",
+       "expense amount (taxable value): 8000.00"
+      ]
+     },
+     "answer": {
+      "item": 4,
+      "reason": "msme_disallow",
+      "law": "Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act",
+      "action": "Disallow Rs. 8,000 for FY 2025-26 under s.43B(h) as payment is pending beyond the allowed time limit.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "msme",
+      "refs": [
+       "RA/PLT/310"
+      ],
+      "party": "Royal Agencies",
+      "amount": 30000.0,
+      "date": "2026-03-05",
+      "facts": [
+       "Udyam category: SMALL",
+       "activity: manufacturer",
+       "MICRO/SMALL enterprise: s.43B(h) applies if unpaid beyond the time limit on 31 March",
+       "written agreement: 45 days",
+       "time limit under s.15 MSMED: 45 days",
+       "bill date 2026-03-05, unpaid on 31 Mar 2026: 26 days",
+       "over the limit: NO",
+       "expense amount (taxable value): 30000.00"
+      ]
+     },
+     "answer": {
+      "item": 5,
+      "reason": "no_issue",
+      "law": "Section 43B(h) of the Income-tax Act, 1961",
+      "action": "No action needed as the payment was made within the permissible time limit.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "itc_16_4",
+      "refs": [
+       "SBP/PLT/975"
+      ],
+      "party": "Skyline Broadband Pvt Ltd",
+      "amount": 180.0,
+      "date": "2025-03-05",
+      "facts": [
+       "invoice date 2025-03-05 (FY 2024-25)",
+       "claimed in GSTR-3B for 2025-10, filed on 2025-11-20",
+       "s.16(4) deadline: 2025-11-30",
+       "claimed after the deadline: NO"
+      ]
+     },
+     "answer": {
+      "item": 6,
+      "reason": "no_issue",
+      "law": "Section 16(4) of the CGST Act, 2017",
+      "action": "No action needed as ITC was claimed before the statutory due date.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "itc_16_4",
+      "refs": [
+       "SBP/PLT/990"
+      ],
+      "party": "Skyline Broadband Pvt Ltd",
+      "amount": 180.0,
+      "date": "2025-03-18",
+      "facts": [
+       "invoice date 2025-03-18 (FY 2024-25)",
+       "claimed in GSTR-3B for 2025-12, filed on 2026-01-20",
+       "s.16(4) deadline: 2025-11-30",
+       "claimed after the deadline: YES"
+      ]
+     },
+     "answer": {
+      "item": 7,
+      "reason": "itc_lapsed_16_4",
+      "law": "Section 16(4) of the CGST Act, 2017",
+      "action": "Reverse ITC of Rs. 180 as it was claimed after the statutory deadline.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "cash_payment",
+      "refs": [
+       "PCV/25-26/P01"
+      ],
+      "party": "Classic Interiors",
+      "amount": 15000.0,
+      "date": "2026-02-14",
+      "facts": [
+       "cash paid 15000.0 on 2026-02-14 to Classic Interiors",
+       "for: Shop interior repair work - paid in cash",
+       "limit s.40A(3): Rs 10,000 to one person in a day; Rs 35,000 only for payments to transporters for plying, hiring or leasing goods carriages",
+       "over Rs 10,000: YES",
+       "over Rs 35,000: NO"
+      ]
+     },
+     "answer": {
+      "item": 8,
+      "reason": "disallow_40A3",
+      "law": "Section 40A(3) of the Income-tax Act, 1961",
+      "action": "Disallow the cash expense of Rs. 15,000 as it exceeds the Rs. 10,000 single-day cash payment limit.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "cash_payment",
+      "refs": [
+       "PCV/25-26/P02"
+      ],
+      "party": "Sri Ganesh Transport",
+      "amount": 12500.0,
+      "date": "2026-02-18",
+      "facts": [
+       "cash paid 12500.0 on 2026-02-18 to Sri Ganesh Transport",
+       "for: Lorry hire for goods from Hosur (goods carriage)",
+       "limit s.40A(3): Rs 10,000 to one person in a day; Rs 35,000 only for payments to transporters for plying, hiring or leasing goods carriages",
+       "over Rs 10,000: YES",
+       "over Rs 35,000: NO"
+      ]
+     },
+     "answer": {
+      "item": 9,
+      "reason": "no_issue",
+      "law": "Section 40A(3) of the Income-tax Act, 1961",
+      "action": "No disallowance required as cash payment to transporters for goods carriages is permitted up to Rs. 35,000.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "cash_receipt",
+      "refs": [
+       "SLE/25-26/C77"
+      ],
+      "party": "Ramesh Gupta",
+      "amount": 212400.0,
+      "date": "2026-03-12",
+      "facts": [
+       "cash received 212400.0 on 2026-03-12 from Ramesh Gupta",
+       "for: Cash sale - inverters and batteries",
+       "limit s.269ST: cash of Rs 2,00,000 or more from one person in a day is not allowed",
+       "Rs 2,00,000 or more: YES"
+      ]
+     },
+     "answer": {
+      "item": 10,
+      "reason": "violation_269ST",
+      "law": "Section 269ST, Income-tax Act, 1961",
+      "action": "Examine for penalty under section 271DA for cash receipt exceeding Rs 2,00,000 in a single day.",
+      "confidence": 0.95
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "tds",
+      "refs": [
+       "Prakash Properties"
+      ],
+      "party": "Prakash Properties",
+      "amount": 300000.0,
+      "date": "",
+      "facts": [
+       "Rent paid to Prakash Properties in the year: 300,000.00",
+       "payer: Sri Lakshmi Electricals, sole proprietor (individual), Karnataka, GSTIN state 29",
+       "previous year turnover: 3,048,768.87",
+       "rent per month: 25,000.00"
+      ]
+     },
+     "answer": {
+      "item": 11,
+      "reason": "no_issue",
+      "law": "Section 194I, Income-tax Act, 1961",
+      "action": "No TDS under 194I since individual turnover is below the tax audit threshold and monthly rent does not exceed Rs 50,000.",
+      "confidence": 0.95
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "duplicate_invoice",
+      "refs": [
+       "KSR/395",
+       "KSR/389"
+      ],
+      "party": "K S Rao & Associates",
+      "amount": 7080.0,
+      "date": "2025-10-22",
+      "facts": [
+       "KSR/389 on 2025-10-15 and KSR/395 on 2025-10-22",
+       "same amount 7080",
+       "numbers the same after removing / - and leading zeros: NO",
+       "7 days apart",
+       "items: Accounting and Tax Filing Fees | Accounting and Tax Filing Fees"
+      ]
+     },
+     "answer": {
+      "item": 12,
+      "reason": "no_issue",
+      "law": "",
+      "action": "Different invoice numbers and dates indicate separate bills for periodic professional fees; no duplication.",
+      "confidence": 0.95
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "duplicate_invoice",
+      "refs": [
+       "QFS/912",
+       "QFS-0912"
+      ],
+      "party": "Quick Fix Services",
+      "amount": 5900.0,
+      "date": "2025-11-07",
+      "facts": [
+       "QFS-0912 on 2025-11-03 and QFS/912 on 2025-11-07",
+       "same amount 5900",
+       "numbers the same after removing / - and leading zeros: YES",
+       "4 days apart",
+       "items: Electrical repair of shop wiring | Electrical repair of shop wiring"
+      ]
+     },
+     "answer": {
+      "item": 13,
+      "reason": "duplicate_invoice",
+      "law": "",
+      "action": "Verify if QFS-0912 and QFS/912 represent the same bill entered twice and reverse the duplicate entry.",
+      "confidence": 0.9
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "duplicate_payment",
+      "refs": [
+       "NEFT DR-HDFC0001234-SURYA DISTRIBUTORS-ADV2",
+       "NEFT DR-HDFC0001234-SURYA DISTRIBUTORS-ADV1"
+      ],
+      "party": "Surya Distributors",
+      "amount": 23600.0,
+      "date": "2026-01-15",
+      "facts": [
+       "two payments of 23600.0 to Surya Distributors on 2026-01-15 and 2026-01-15",
+       "refs NEFT DR-HDFC0001234-SURYA DISTRIBUTORS-ADV1 / NEFT DR-HDFC0001234-SURYA DISTRIBUTORS-ADV2",
+       "settles: on account / on account"
+      ]
+     },
+     "answer": {
+      "item": 14,
+      "reason": "duplicate_payment",
+      "law": "",
+      "action": "Check bank statement and ledger to confirm if identical advance payments were made twice and recover or adjust.",
+      "confidence": 0.9
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "gstin",
+      "refs": [
+       "ST/2211"
+      ],
+      "party": "Sunrise Traders",
+      "amount": 4500.0,
+      "date": "2025-12-09",
+      "facts": [
+       "GSTIN 29ABCPS1234K1ZA: check character WRONG (offline check)",
+       "ITC claimed on ST/2211: 4500.0"
+      ]
+     },
+     "answer": {
+      "item": 15,
+      "reason": "invalid_gstin",
+      "law": "Section 16(2), CGST Act, 2017",
+      "action": "Hold ITC and request the supplier to correct their GSTIN on the invoice portal.",
+      "confidence": 0.95
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "unusual_entry",
+      "refs": [
+       "Rent"
+      ],
+      "party": "Rent",
+      "amount": 25000.0,
+      "date": "",
+      "facts": [
+       "Rent 25,000 posted 12 times in the year (every month)",
+       "source: invoice"
+      ]
+     },
+     "answer": {
+      "item": 16,
+      "reason": "no_issue",
+      "law": "",
+      "action": "Monthly rent entries are regular operational expenses; no issue found.",
+      "confidence": 0.95
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "unusual_entry",
+      "refs": [
+       "J-CFM/PLT/88"
+      ],
+      "party": "Repairs & Maintenance",
+      "amount": 38000.0,
+      "date": "2025-10-15",
+      "facts": [
+       "Repairs & Maintenance Dr 38,000 (round amount)",
+       "date 2025-10-15 (Wednesday)",
+       "167 days before year end",
+       "source: invoice",
+       "narration: 'CFM/PLT/88 Comfort Furniture Mart'",
+       "credit side: Comfort Furniture Mart",
+       "this amount does not recur"
+      ]
+     },
+     "answer": {
+      "item": 17,
+      "reason": "unusual_entry_review",
+      "law": "",
+      "action": "Ask for the invoice and work order to verify if this is a genuine repair or a capital asset purchase before closing.",
+      "confidence": 0.95
+     },
+     "problems": [
+      "reason 'capital_as_revenue' is not one of the codes for check 'unusual_entry'"
+     ],
+     "status": "human_review"
+    },
+    {
+     "candidate": {
+      "check": "unusual_entry",
+      "refs": [
+       "B-0152"
+      ],
+      "party": "Salaries",
+      "amount": 21000.0,
+      "date": "2025-11-04",
+      "facts": [
+       "Salaries Dr 21,000 (round amount)",
+       "date 2025-11-04 (Tuesday)",
+       "147 days before year end",
+       "source: bank_statement",
+       "narration: 'NEFT DR-CNRB0003344-RAVI KUMAR-SAL NOV25'",
+       "credit side: HDFC Bank Current A/c",
+       "this amount does not recur"
+      ]
+     },
+     "answer": {
+      "item": 18,
+      "reason": "no_issue",
+      "law": "",
+      "action": "Monthly salary payment supported by bank statement; normal operational expense.",
+      "confidence": 0.95
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "unusual_entry",
+      "refs": [
+       "JV/25-26/031"
+      ],
+      "party": "Repairs & Maintenance",
+      "amount": 100000.0,
+      "date": "2026-03-29",
+      "facts": [
+       "Repairs & Maintenance Dr 100,000 (round amount)",
+       "date 2026-03-29 (Sunday)",
+       "2 days before year end",
+       "source: journal (manual journal)",
+       "narration: 'adjustment'",
+       "credit side: Cash",
+       "this amount does not recur"
+      ]
+     },
+     "answer": {
+      "item": 19,
+      "reason": "unusual_entry_review",
+      "law": "Section 37(1), Income-tax Act, 1961",
+      "action": "Obtain supporting vouchers and justification for year-end cash manual journal entry for repairs.",
+      "confidence": 0.95
+     },
+     "problems": [],
+     "status": "human_review"
+    },
+    {
+     "candidate": {
+      "check": "capital_vs_revenue",
+      "refs": [
+       "VCS/AMC/14"
+      ],
+      "party": "Volt Care Services",
+      "amount": 12000.0,
+      "date": "2025-09-01",
+      "facts": [
+       "'Annual maintenance contract - inverter and UPS' charged to Repairs & Maintenance",
+       "amount 12000.00"
+      ]
+     },
+     "answer": {
+      "item": 20,
+      "reason": "no_issue",
+      "law": "Section 30 of the Income-tax Act, 1961",
+      "action": "Annual maintenance contract for inverter and UPS is routine revenue expenditure; no adjustment needed.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "capital_vs_revenue",
+      "refs": [
+       "CFM/PLT/88"
+      ],
+      "party": "Comfort Furniture Mart",
+      "amount": 38000.0,
+      "date": "2025-10-15",
+      "facts": [
+       "'Split AC 1.5 ton with installation' charged to Repairs & Maintenance",
+       "amount 38000.00"
+      ]
+     },
+     "answer": {
+      "item": 21,
+      "reason": "capital_as_revenue",
+      "law": "Section 32 of the Income-tax Act, 1961",
+      "action": "Capitalise the split AC and installation cost as plant and machinery and claim depreciation.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "cutoff",
+      "refs": [
+       "SLE/26-27/001"
+      ],
+      "party": "SLE/26-27/001 Sai Power Solutions",
+      "amount": 20000.0,
+      "date": "2026-04-02",
+      "facts": [
+       "voucher dated 2026-04-02, outside FY 2025-26",
+       "narration: SLE/26-27/001 Sai Power Solutions"
+      ]
+     },
+     "answer": {
+      "item": 22,
+      "reason": "cutoff_error",
+      "law": "Section 145 of the Income-tax Act, 1961",
+      "action": "Remove the voucher dated 02-04-2026 from FY 2025-26 accounts as it belongs to FY 2026-27.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    },
+    {
+     "candidate": {
+      "check": "cutoff",
+      "refs": [
+       "CN-25-26-003"
+      ],
+      "party": "CN/25-26/003 Ganesh Agencies",
+      "amount": 4166.0,
+      "date": "2026-04-05",
+      "facts": [
+       "voucher dated 2026-04-05, outside FY 2025-26",
+       "narration: CN/25-26/003 Ganesh Agencies"
+      ]
+     },
+     "answer": {
+      "item": 23,
+      "reason": "cutoff_error",
+      "law": "Section 145 of the Income-tax Act, 1961",
+      "action": "Remove the credit note dated 05-04-2026 from FY 2025-26 books as it pertains to FY 2026-27.",
+      "confidence": 1.0
+     },
+     "problems": [],
+     "status": "auto"
+    }
+   ],
+   "extra_flags": [],
+   "log": [
+    {
+     "agent": "explainer",
+     "provider": "gemini",
+     "seconds": 3.1,
+     "cached": false,
+     "error": ""
+    },
+    {
+     "agent": "explainer",
+     "provider": "gemini",
+     "seconds": 2.6,
+     "cached": false,
+     "error": ""
+    },
+    {
+     "agent": "explainer",
+     "provider": "gemini",
+     "seconds": 1.4,
+     "cached": false,
+     "error": ""
+    },
+    {
+     "agent": "reviewer",
+     "provider": "groq",
+     "seconds": 0.6,
+     "cached": false,
+     "error": ""
+    }
+   ]
+  },
+  "single": {
+   "summary": {
+    "system": "single",
+    "problems_planted": 14,
+    "found": 5,
+    "right": 1,
+    "to_human": 0,
+    "silent_errors": 13,
+    "traps": 7,
+    "traps_cleared": 5,
+    "false_alarms": 2,
+    "ai_calls": 1,
+    "ai_seconds": 2.9,
+    "providers": [
+     "gemini"
+    ]
+   },
+   "per_plant": [
+    {
+     "id": "K1",
+     "kind": "problem",
+     "detected": false,
+     "reason_ok": false,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": []
+    },
+    {
+     "id": "K2",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": []
+    },
+    {
+     "id": "K3",
+     "kind": "judgement",
+     "detected": false,
+     "reason_ok": false,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": []
+    },
+    {
+     "id": "K4",
+     "kind": "problem",
+     "detected": false,
+     "reason_ok": false,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": []
+    },
+    {
+     "id": "K4b",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": []
+    },
+    {
+     "id": "K5",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": false,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": [
+      "invalid_gstin"
+     ]
+    },
+    {
+     "id": "K6",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": [
+      "itc_lapsed_16_4"
+     ]
+    },
+    {
+     "id": "K6b",
+     "kind": "trap",
+     "right": false,
+     "false_alarm": true,
+     "to_human": false,
+     "got": [
+      "itc_lapsed_16_4"
+     ]
+    },
+    {
+     "id": "K7",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": [
+      "disallow_40A3"
+     ]
+    },
+    {
+     "id": "K7b",
+     "kind": "trap",
+     "right": false,
+     "false_alarm": true,
+     "to_human": false,
+     "got": [
+      "disallow_40A3"
+     ]
+    },
+    {
+     "id": "K8",
+     "kind": "problem",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": [
+      "violation_269ST"
+     ]
+    },
+    {
+     "id": "K9",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": []
+    },
+    {
+     "id": "U1",
+     "kind": "problem",
+     "detected": false,
+     "reason_ok": false,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": []
+    },
+    {
+     "id": "U2",
+     "kind": "problem",
+     "detected": false,
+     "reason_ok": false,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": []
+    },
+    {
+     "id": "U3",
+     "kind": "problem",
+     "detected": false,
+     "reason_ok": false,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": []
+    },
+    {
+     "id": "U4",
+     "kind": "judgement",
+     "detected": true,
+     "reason_ok": true,
+     "amount_ok": true,
+     "right": true,
+     "to_human": false,
+     "silent_error": false,
+     "got": [
+      "unusual_entry_review"
+     ]
+    },
+    {
+     "id": "U5",
+     "kind": "problem",
+     "detected": false,
+     "reason_ok": false,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": []
+    },
+    {
+     "id": "U6",
+     "kind": "problem",
+     "detected": false,
+     "reason_ok": false,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": []
+    },
+    {
+     "id": "U7",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": []
+    },
+    {
+     "id": "U8",
+     "kind": "trap",
+     "right": true,
+     "false_alarm": false,
+     "to_human": false,
+     "got": []
+    },
+    {
+     "id": "U9",
+     "kind": "problem",
+     "detected": false,
+     "reason_ok": false,
+     "amount_ok": false,
+     "right": false,
+     "to_human": false,
+     "silent_error": true,
+     "got": []
+    }
+   ],
+   "items": [
+    {
+     "candidate": {
+      "check": "Invalid GSTIN Verification",
+      "refs": [
+       "MES/708",
+       "MES/724",
+       "MES/PLT/212",
+       "MES/726",
+       "MES/752",
+       "MES/764"
+      ],
+      "party": "Mahalakshmi Electric Stores",
+      "amount": 284136.0
+     },
+     "answer": {
+      "check": "Invalid GSTIN Verification",
+      "reason": "invalid_gstin",
+      "refs": [
+       "MES/708",
+       "MES/724",
+       "MES/PLT/212",
+       "MES/726",
+       "MES/752",
+       "MES/764"
+      ],
+      "party": "Mahalakshmi Electric Stores",
+      "amount": 284136.0,
+      "law": "CGST Act, 2017 - Section 16",
+      "action": "Verify vendor GSTIN structure and validity; invalid GSTIN invalidates ITC claim."
+     },
+     "status": "auto",
+     "problems": []
+    },
+    {
+     "candidate": {
+      "check": "Section 16(4) ITC Deadline Check",
+      "refs": [
+       "SBP/PLT/975",
+       "SBP/PLT/990"
+      ],
+      "party": "Skyline Broadband Pvt Ltd",
+      "amount": 360.0
+     },
+     "answer": {
+      "check": "Section 16(4) ITC Deadline Check",
+      "reason": "itc_lapsed_16_4",
+      "refs": [
+       "SBP/PLT/975",
+       "SBP/PLT/990"
+      ],
+      "party": "Skyline Broadband Pvt Ltd",
+      "amount": 360.0,
+      "law": "CGST Act, 2017 - Section 16(4)",
+      "action": "Disallow ITC claimed in FY 2025-26 for invoices pertaining to FY 2024-25 beyond the statutory due date."
+     },
+     "status": "auto",
+     "problems": []
+    },
+    {
+     "candidate": {
+      "check": "Section 40A(3) Cash Payment Disallowance",
+      "refs": [
+       "PCV/25-26/P01",
+       "PCV/25-26/P02"
+      ],
+      "party": "Classic Interiors / Sri Ganesh Transport",
+      "amount": 27500.0
+     },
+     "answer": {
+      "check": "Section 40A(3) Cash Payment Disallowance",
+      "reason": "disallow_40A3",
+      "refs": [
+       "PCV/25-26/P01",
+       "PCV/25-26/P02"
+      ],
+      "party": "Classic Interiors / Sri Ganesh Transport",
+      "amount": 27500.0,
+      "law": "Income Tax Act, 1961 - Section 40A(3)",
+      "action": "Disallow cash payments exceeding Rs. 10,000 in a single day for business expenses."
+     },
+     "status": "auto",
+     "problems": []
+    },
+    {
+     "candidate": {
+      "check": "Section 269ST Cash Receipt Violation",
+      "refs": [
+       "SLE/25-26/030",
+       "SLE/25-26/039",
+       "SLE/25-26/C77"
+      ],
+      "party": "Meena Iyer, Anil Reddy, Ramesh Gupta",
+      "amount": 423678.0
+     },
+     "answer": {
+      "check": "Section 269ST Cash Receipt Violation",
+      "reason": "violation_269ST",
+      "refs": [
+       "SLE/25-26/030",
+       "SLE/25-26/039",
+       "SLE/25-26/C77"
+      ],
+      "party": "Meena Iyer, Anil Reddy, Ramesh Gupta",
+      "amount": 423678.0,
+      "law": "Income Tax Act, 1961 - Section 269ST",
+      "action": "Report penalty under Section 271DA for cash receipts of Rs. 2 Lakhs or more from a single person in a day."
+     },
+     "status": "auto",
+     "problems": []
+    },
+    {
+     "candidate": {
+      "check": "Unusual Journal Entry Review",
+      "refs": [
+       "JV/25-26/031"
+      ],
+      "party": "Adjustment",
+      "amount": 100000.0
+     },
+     "answer": {
+      "check": "Unusual Journal Entry Review",
+      "reason": "unusual_entry_review",
+      "refs": [
+       "JV/25-26/031"
+      ],
+      "party": "Adjustment",
+      "amount": 100000.0,
+      "law": "Income Tax Act / Accounting Standards",
+      "action": "Examine manual repair & maintenance entry passed against cash without proper documentation."
+     },
+     "status": "auto",
+     "problems": []
+    }
+   ],
+   "extra_flags": [],
+   "log": [
+    {
+     "agent": "single",
+     "provider": "gemini",
+     "seconds": 2.9,
+     "cached": false,
+     "error": ""
+    }
+   ]
+  }
+ }
+}

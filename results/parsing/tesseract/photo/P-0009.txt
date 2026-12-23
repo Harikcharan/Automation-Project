@@ -1,0 +1,16 @@
+Skyline Broadband Pvt Ltd
+No. 118, Market Street, Hubbell, Karnataka - 961188 a INVOICE
+Billed To Invoice # SBP/263
+Sri Lakshmi Electricals: Invoice Date 0105/2025
+No. 7, industrial Area, Bengaluru, Kamataka 564012 Place of Supply Karnataka (29)
+GSTIN: 29F TRPR1424S2ZH ‘Supplier State Karnataka (29)
+Stato: Kamataka (Code 29)
+. tem HSN Qty Rate Taxable ast cGsT ‘sosT .ost ‘Total
+1 Broadband internet Charges 998422 1 103284 1,032.84 18% 92.96 92.96 0.00 1218.76
+Sub Total (Taxable) 1,032.84
+cGsT 92.96
+sGST 92.96
+\GsT 0.00
+Rounding 024
+Grand Total (INR) 1,219.00
+In words: Rupees ‘One Thousand Two: Hundred Nineteen Only

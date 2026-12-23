@@ -1,0 +1,22 @@
+TAX INVOICE
+Annapurna Caterers
+No.91,NehruStreet,Bengaluru,Karnataka-566658
+GSTIN:29TYGCF2900N1ZJ
+State:Karnataka(Code 29)
+Bill To: InvoiceNo:AC/908
+Sri Lakshmi Electricals InvoiceDate:04-Sep-2025
+No.7,IndustrialArea,Bengaluru,Karnataka-564012 PlaceofSupply:Karnataka(29)
+GSTIN:29FTRPR1424S2ZH
+State:Karnataka(Code29)
+HSN/SAC Qty Unit Rate (Rs.) Amount(Rs.)
+S.No Descriptionof Goods/Services
+996331 Month 1,983.41 1,983.41
+Staff Tea andSnacks
+TaxableValue 1,983.41
+CGST@2.5% 49.59
+SGST@2.5% 49.59
+Round Off 0.41
+Total(Rs.) 2,083.00
+Amount inwords:RupeesTwoThousand EightyThreeOnly
+ForAnnapurna Caterers
+AuthorisedSignatory

@@ -1,0 +1,25 @@
+
+--- Page 1 ---
+INVOICE
+Tax Invoice (Original for Recipient)
+
+
+                                                       Invoice # PP/234
+                                                       Invoice Date 02/04/2025
+       29FTRPR1424S2ZH                                 Place of Supply Kamataka (29)
+State: Kamataka (Code 29                               Supplier State Karnataka (29)
+
+      ftom                                             GST%        sGsT                  Total
+1     shop Rent                                        18%     225000      2250.00  000  29500.00
+
+                                                       Sub Total (Taxable)               25,000.00
+                                                       CGST                               2,250.00
+                                                       SGST                               2,250.00
+
+                                                                                              0.00
+                                                       Rounding                               0.00
+                                                       Grand Total (INR)                 29,500.00
+In words: Rupees Twenty Nine Thousand Five Hundred Only
+
+Thank you for your business. This is computer-generated
+          a        invoice.

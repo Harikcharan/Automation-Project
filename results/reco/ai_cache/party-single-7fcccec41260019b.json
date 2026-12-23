@@ -1,0 +1,28 @@
+{
+ "data": [
+  {
+   "refs": "PP/456, amount 29500.0",
+   "party": "Prakash Properties",
+   "reason": "duplicate_in_our_books",
+   "who_corrects": "us",
+   "action": "Reverse duplicate invoice entry for PP/456 in our books",
+   "entry": [
+    [
+     "Prakash Properties",
+     29500.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     29500.0
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"refs\": \"PP/456, amount 29500.0\",\n    \"party\": \"Prakash Properties\",\n    \"reason\": \"duplicate_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Reverse duplicate invoice entry for PP/456 in our books\",\n    \"entry\": [\n      [\"Prakash Properties\", 29500.0, 0.0],\n      [\"Sales\", 0.0, 29500.0]\n    ],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 22.4,
+ "tokens": 2730
+}

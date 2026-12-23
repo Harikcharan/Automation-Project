@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Staff Welfare",
+   "itc": false,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Kaveri Electro Traders",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Electricity Charges",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Travelling Expenses",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"account\": \"Staff Welfare\",\n    \"itc\": false,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Kaveri Electro Traders\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Electricity Charges\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Travelling Expenses\",\n    \"itc\": null,\n    \"cash\": null\n  }\n]\n```",
+ "error": "",
+ "provider": "groq",
+ "seconds": 3.9,
+ "tokens": 2871
+}

@@ -1,0 +1,20 @@
+Prakash Properties
+Na.159 Main Road, Bengaluru; Karnataka - 566868 INVOICE
+'GSTIN 29PNYCGSTATHZZP Tax Invoice (Original Ior Recipient)
+Billed To Invoice # PPI234
+Sri Lakshml Electricals Involce Date 02/04/2025
+No 7, Industrial Area , Bengaluru; Karnataka - 564012 Place of Supply Karnataka (29)
+GSTIN: 29FTRPR142AS2ZH Supplier State Karnataka (29)
+State: Karnataka (Code 29)
+Item HSN Oty Rate Taxable GSTe CGST
+SGST IGST Total
+Shop Rent 997212 25,000 00 25,000,00 1872 2,250,00 2.250 00 0,00
+29.500,00
+Sub Total (Taxable) 25,000.00
+CGST 2,250.00
+SGST 2,.250.00
+IGST 0.00
+Rounding 0.00
+Grand Total (INR) 29,500.00
+words: Rupees Twenty Nine Thousand Five Hundred Only
+Thank you tor your businoss. This Is compulor-generaled invoice:

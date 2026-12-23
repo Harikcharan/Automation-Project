@@ -1,0 +1,27 @@
+{
+ "data": [
+  {
+   "item": 3,
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the receipt of payment from National Power Solutions",
+   "entry": [
+    [
+     "Bank",
+     23733,
+     0
+    ],
+    [
+     "Sales",
+     0,
+     23733
+    ]
+   ],
+   "confidence": 0.9
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 3,\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the receipt of payment from National Power Solutions\",\n    \"entry\": [\n      [\"Bank\", 23733, 0],\n      [\"Sales\", 0, 23733]\n    ],\n    \"confidence\": 0.9\n  }\n]",
+ "provider": "groq",
+ "seconds": 3.2,
+ "tokens": 2645
+}

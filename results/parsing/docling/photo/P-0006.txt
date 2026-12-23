@@ -1,0 +1,35 @@
+## Quick Fix Services
+
+No. 241, Station Road, Bengaluru, Karnataka - 564333 GSTIN 29XTEFJ9909G3Z7 GSTIN 29XTEFJ9909G3Z7
+
+## Billed To Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN:29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+#
+
+Item HSN
+
+In words: Rupees Three Thousand Two Hundred Twenty One Only INVOICE
+
+Tax Invoice (Original for Recipient)
+
+Invoice # QFS/308
+
+Place of Supply Karnataka (29)
+
+Invoice Date 25/04/2025
+
+Supplier State Karnataka (29)
+
+| 1                 | Shop Electrical Repairs   | 998719            | Qty 1             | Rate Taxable 2,729.47 2,729.47   | GST% 18%                 | CGST 245.65       | SGST 245.65       | IGST 0.00         | Total 3,220.77   |
+|-------------------|---------------------------|-------------------|-------------------|----------------------------------|--------------------------|-------------------|-------------------|-------------------|------------------|
+|                   |                           |                   |                   |                                  | Sub Total (Taxable) CGST |                   |                   |                   | 2,729.47         |
+|                   |                           |                   |                   |                                  | SGST                     |                   |                   |                   | 245.65           |
+|                   |                           |                   |                   |                                  | IGST                     |                   |                   |                   | 245.65           |
+|                   |                           |                   |                   |                                  | Rounding                 |                   |                   |                   | 0.00 0.23        |
+| Grand Total (INR) | Grand Total (INR)         | Grand Total (INR) | Grand Total (INR) | Grand Total (INR)                | Grand Total (INR)        | Grand Total (INR) | Grand Total (INR) | Grand Total (INR) | 3,221.00         |
+
+Thank you for your business. This is a computer-generated invoice.

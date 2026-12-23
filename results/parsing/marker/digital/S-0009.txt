@@ -1,0 +1,35 @@
+Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN: 29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+Bill To:
+
+Mahalakshmi Power Solutions
+
+No. 144, 1st Cross, New Delhi, Delhi - 118928
+
+Invoice No: SLE/25-26/009 Invoice Date: 26-May-2025 Place of Supply: Delhi (07)
+
+GSTIN: 07FPVPA2615W2ZX
+
+State: Delhi (Code 07)
+
+| S.No | Description of Goods / Services | HSN/SAC  | Qty Unit      |      | Rate (Rs.) | Amount (Rs.) |
+|------|---------------------------------|----------|---------------|------|------------|--------------|
+| 1    | MCB 32A Single Pole             | 85362010 | 58            | Nos  | 213.82     | 12,401.56    |
+| 2    | Extension Board 4-Socket        | 85366990 | 49            | Nos  | 372.84     | 18,269.16    |
+| 3    | Copper Wire 1.5 sq mm 90m       | 85444999 | 39            | Coil | 1,754.02   | 68,406.78    |
+|      |                                 |          | Taxable Value |      |            | 99,077.50    |
+|      |                                 |          | IGST @ 18%    |      |            | 17,833.95    |
+|      |                                 |          | Round Off     |      |            | -0.45        |
+|      |                                 |          | Total (Rs.)   |      |            | 1,16,911.00  |
+
+Amount in words: Rupees One Lakh Sixteen Thousand Nine Hundred Eleven Only
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory

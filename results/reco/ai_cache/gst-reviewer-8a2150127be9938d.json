@@ -1,0 +1,16 @@
+{
+ "data": [
+  {
+   "item": 6,
+   "reason": "not_in_our_books",
+   "who_corrects": "none",
+   "action": "Supplier unknown and GSTIN invalid; do not record invoice or claim ITC.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 6,\n    \"reason\": \"not_in_our_books\",\n    \"who_corrects\": \"none\",\n    \"action\": \"Supplier unknown and GSTIN invalid; do not record invoice or claim ITC.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "groq",
+ "seconds": 2.3,
+ "tokens": 1485
+}

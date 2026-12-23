@@ -1,0 +1,17 @@
+{
+ "data": [
+  {
+   "refs": "MES/764, 28900.0",
+   "party": "Mahalakshmi Electric Stores",
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "Payment made on 30-03-2026 recorded by us but realized/reflected in their books after 31-03-2026. Timing difference; no entry required.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"refs\": \"MES/764, 28900.0\",\n    \"party\": \"Mahalakshmi Electric Stores\",\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"Payment made on 30-03-2026 recorded by us but realized/reflected in their books after 31-03-2026. Timing difference; no entry required.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 1.4,
+ "tokens": 1689
+}

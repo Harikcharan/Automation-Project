@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "HDFC Term Loan",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Prakash Properties",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Professional Fees",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Kaveri Agencies",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[{\"item\": 0, \"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null}, {\"item\": 1, \"account\": \"Prakash Properties\", \"itc\": null, \"cash\": null}, {\"item\": 2, \"account\": \"Professional Fees\", \"itc\": true, \"cash\": null}, {\"item\": 3, \"account\": \"Kaveri Agencies\", \"itc\": null, \"cash\": null}]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 5.4,
+ "tokens": 4071
+}

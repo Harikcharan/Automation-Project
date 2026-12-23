@@ -1,0 +1,28 @@
+{
+ "data": [
+  {
+   "refs": "VPH/421",
+   "party": "Vision Print House",
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the missing purchase invoice VPH/421 in our books.",
+   "entry": [
+    [
+     "Printing & Stationery",
+     5774.0,
+     0.0
+    ],
+    [
+     "Vision Print House",
+     0.0,
+     5774.0
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"refs\": \"VPH/421\",\n    \"party\": \"Vision Print House\",\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the missing purchase invoice VPH/421 in our books.\",\n    \"entry\": [\n      [\"Printing & Stationery\", 5774.0, 0.0],\n      [\"Vision Print House\", 0.0, 5774.0]\n    ],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 1.8,
+ "tokens": 1390
+}

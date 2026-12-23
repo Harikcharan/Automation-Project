@@ -1,0 +1,37 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No Industria? Area, Bengaluru; Karnataka - 564012
+GSTIN: 29FTRPR1424SZZH
+State: Karnataka (Code 29)
+BilI To:
+Om Distributors Invoice No: SLE25-26 017
+Cs,29 Indusirial Area Hubballi; Karnataka - 567123 GSTIN: 29LYWFI82OTYIZA Place of Invoice Date: 23-Jul-2025
+State: Karnataka (Code 29) Supply: Karnataka (29)
+S No Description ot Goods
+Services HSN SAC
+Ceiling Fan 1200mm Oty Unit Rate (Rs:)
+84145110 Amount (Rs:)
+Nos 2,385.91
+Copper Wire 1,5 sq mm 90m 85444999 42,946.38
+LED Tube Light 20w Coil 1,546.01 46,380.30
+94054900 Nos
+MCB 324 Single Pole 246 84 19.747.20
+85362010 Nos
+Solar  Lantern 243.07 8,750.52
+85131010 Nos
+Extension Board 647.62 1,942.86
+Socket 85366990
+30 Nos 321.46
+9,643.80
+Taxable Value 1,29,411.06
+CGST @ 2.59 48.57
+SGST @ 2.5% 48.57
+CGST @ 9% 11,472.14
+SGST @ 9% 11,472.14
+Round Off
+~0.48
+Total (Rs:) 4,52,452.00
+Amount In words: Rupees 5 One Lakh Filty Two
+Thousand Four Hundred Filty Two Only
+For Sri Lakshmi Electricals
+Authorised Signalory

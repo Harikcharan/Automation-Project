@@ -1,0 +1,20 @@
+TAX INVOICE
+Sri Lakshmi Electricals:
+No. 7, industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+‘State: Karnataka (Code 29)
+Bill To: Invoice No: SLE/25-26/006
+Royal Traders Invoice Date: 23-Apr-2025
+No. 25, Market Street, Thiruvananthapuram, Kerala - 685635 Place of Supply: Kerala (32)
+GSTIN: 32GBLCD6201C3Z0
+‘State: Kerala (Code 32)
+[ S.No | Description of Goods / Services [Hswsac [ty | Unit | Rater) | Amount Rs) |
+i
+[2 [eae wen [esucow [0] col irere| ease
+[+ wes on sae Poe Fess [co nme | meer vaaman
+Taxable Value 1,44,113.47
+IGST @ 18% 25,940.42
+Total (Rs.) 1,70,054.00
+Amount in words: Rupees One Lakh Seventy Thousand Fifty Four Only
+For Sri Lakshmi Electricals
+Authorised Signatory

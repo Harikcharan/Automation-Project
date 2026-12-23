@@ -1,0 +1,34 @@
+TAXINVOICE
+Sri Lakshmi Electricals
+No.7,IndustrialArea,Bengaluru,Karnataka-564012 GSTIN:29FTRPR1424S2ZH
+State:Kanataka(Code 29)
+Bill To:
+Ganesh Agencies InvoiceNo:SLE/25-26/042
+No.62,TempleRoad,Bengaluru,Karnataka-561290 GSTIN:29TVZFR2060E3Z2 Invoice Date:10-Nov-2025
+State:Karnataka（Code 29) PlaceofSupply:Karnataka(29)
+S.No DescriptionofGoods/Services
+HSN/SAC Qty Unit Rate (Rs.)
+CopperWire1.5 sqmm90m 85444999 Amount(Rs.)
+2 17 Coil 1,556.81
+SolarLantern 85131010 26,465.77
+3 22 Nos 553.29
+MCB32ASinglePole 85362010 12,172.38
+4 64 Nos 250.12
+LEDTubeLight20W 94054900 16,007.68
+5 74 Nos 235.80
+ModularSwitch6A 85365090 17,449.20
+6 246 Nos 87.54
+ExtensionBoard4-Socket 85366990 21,534.84
+39 Nos 330.86
+12,903.54
+TaxableValue 1,06,533.41
+CGST@2.5% 304.31
+SGST@2.5% 304.31
+CGST@9% 8,492.50
+SGST@9% 8,492.50
+RoundOff
+-0.03
+Total(Rs.) 1,24,127.00
+Amount inwords:RupeesOneLakhTwentyFourThousandOne HundredTwentySeven Only
+ForSri Lakshmi Electricals
+Authorised Signatory

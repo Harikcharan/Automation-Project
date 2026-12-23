@@ -1,0 +1,25 @@
+TAXINVOICE
+Sri LakshmiElectricals
+No.7,IndustrialArea,Bengaluru,Karnataka-564012
+GSTIN:29FTRPR1424S2ZH
+State:Karnataka(Code29)
+Bill To: InvoiceNo:SLE/25-26/060
+Royal Traders InvoiceDate:29-Mar-2026
+No.25,MarketStreet,Thiruvananthapuram,Kerala-685635 Place of Supply:Kerala(32)
+GSTIN:32GBLCD6201C3Z0
+State:Kerala(Code32)
+S.No Descriptionof Goods/Services HSN/SAC Qty Unit Rate (Rs.) Amount(Rs.)
+1 CopperWire1.5sqmm90m 85444999 24 Coil 1,490.24 35,765.76
+2 SolarLantern 85131010 11 Nos 821.89 9,040.79
+3 ExtensionBoard4-Socket 85366990 38 Nos 381.36 14,491.68
+4 ModularSwitch6A 85365090 46 Nos 52.00 2,392.00
+5 CeilingFan1200mm 84145110 25 Nos 2,236.95 55,923.75
+6 LEDBulb9W 85395000 182 Nos 87.86 15,990.52
+TaxableValue 1,33,604.50
+IGST @ 5% 452.04
+IGST@18% 22,421.47
+RoundOff -0.01
+Total (Rs.) 1,56,478.00
+Amount inwords:RupeesOneLakhFiftySixThousandFourHundredSeventyEight Only
+ForSri Lakshmi Electricals
+AuthorisedSignatory

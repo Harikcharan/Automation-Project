@@ -1,0 +1,23 @@
+17,761.36
+2,754.74
+85362010
+16,152.18
+85131010
+11,061.82
+85395000
+14,840.55
+| Taxable Value
+62,570.65
+CGST @ 2.5%
+276.55
+SGST @ 2.5%
+276.55
+CGST@ 9%
+4,635.80
+SGST@ 9%
+4,635.80
+Round Off
+0.35
+Total (Rs.)
+72.385.00 |
+‘Amount in words: Rupees Seventy Two Thousand ‘Three Hundred Ninety Five Only

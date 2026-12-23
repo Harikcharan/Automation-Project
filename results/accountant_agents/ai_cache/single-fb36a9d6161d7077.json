@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Mahalakshmi Electric Stores",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Electricity Charges",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 3,
+   "account": "Carriage Outward",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"account\": \"Mahalakshmi Electric Stores\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Electricity Charges\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Sales\",\n    \"itc\": null,\n    \"cash\": false\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Carriage Outward\",\n    \"itc\": null,\n    \"cash\": null\n  }\n]\n```",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 2.6,
+ "tokens": 3044
+}

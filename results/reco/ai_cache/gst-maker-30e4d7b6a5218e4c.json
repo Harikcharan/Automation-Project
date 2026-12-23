@@ -1,0 +1,127 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "reason": "taxable_value_mismatch",
+   "who_corrects": "them",
+   "action": "Supplier has reported a different taxable value in GSTR-2B; supplier must amend.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 1,
+   "reason": "duplicate_in_our_books",
+   "who_corrects": "us",
+   "action": "Reverse the duplicate purchase entry in our books.",
+   "entry": [
+    [
+     "Rent",
+     0.0,
+     25000.0
+    ],
+    [
+     "Input CGST",
+     0.0,
+     2250.0
+    ],
+    [
+     "Input SGST",
+     0.0,
+     2250.0
+    ],
+    [
+     "Prakash Properties",
+     29500.0,
+     0.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "item": 2,
+   "reason": "supplier_not_filed",
+   "who_corrects": "them",
+   "action": "Invoice is in our purchase register but missing in GSTR-2B; hold ITC and follow up.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 3,
+   "reason": "tax_head_mismatch",
+   "who_corrects": "them",
+   "action": "Supplier reported IGST instead of CGST+SGST for an intra-state transaction; supplier must amend.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 4,
+   "reason": "not_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the missing genuine purchase and claim ITC.",
+   "entry": [
+    [
+     "Purchases",
+     10000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     900.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     900.0,
+     0.0
+    ],
+    [
+     "Kaveri Agencies",
+     0.0,
+     11800.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "item": 5,
+   "reason": "not_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the credit note from supplier to reduce ITC and accounts payable.",
+   "entry": [
+    [
+     "Royal Agencies",
+     2360.0,
+     0.0
+    ],
+    [
+     "Purchase Returns",
+     0.0,
+     2000.0
+    ],
+    [
+     "Input CGST",
+     0.0,
+     180.0
+    ],
+    [
+     "Input SGST",
+     0.0,
+     180.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "item": 6,
+   "reason": "not_in_our_books",
+   "who_corrects": "none",
+   "action": "Unknown supplier with wrong GSTIN; do not record and do not claim ITC.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"reason\": \"taxable_value_mismatch\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Supplier has reported a different taxable value in GSTR-2B; supplier must amend.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 1,\n    \"reason\": \"duplicate_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Reverse the duplicate purchase entry in our books.\",\n    \"entry\": [\n      [\"Rent\", 0.0, 25000.0],\n      [\"Input CGST\", 0.0, 2250.0],\n      [\"Input SGST\", 0.0, 2250.0],\n      [\"Prakash Properties\", 29500.0, 0.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 2,\n    \"reason\": \"supplier_not_filed\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Invoice is in our purchase register but missing in GSTR-2B; hold ITC and follow up.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 3,\n    \"reason\": \"tax_head_mismatch\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Supplier reported IGST instead of CGST+SGST for an intra-state transaction; supplier must amend.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 4,\n    \"reason\": \"not_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the missing genuine purchase and claim ITC.\",\n    \"entry\": [\n      [\"Purchases\", 10000.0, 0.0],\n      [\"Input CGST\", 900.0, 0.0],\n      [\"Input SGST\", 900.0, 0.0],\n      [\"Kaveri Agencies\", 0.0, 11800.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 5,\n    \"reason\": \"not_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the credit note from supplier to reduce ITC and accounts payable.\",\n    \"entry\": [\n      [\"Royal Agencies\", 2360.0, 0.0],\n      [\"Purchase Returns\", 0.0, 2000.0],\n      [\"Input CGST\", 0.0, 180.0],\n      [\"Input SGST\", 0.0, 180.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 6,\n    \"reason\": \"not_in_our_books\",\n    \"who_corrects\": \"none\",\n    \"action\": \"Unknown supplier with wrong GSTIN; do not record and do not claim ITC.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  }\n]\n```",
+ "provider": "gemini",
+ "seconds": 3.3,
+ "tokens": 2945
+}

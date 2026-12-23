@@ -1,0 +1,26 @@
+
+--- Page 1 ---
+        Surya Distributors
+
+                                                                             Tax      INVOICE
+                                                                             Invoice (Original        for Recipient)
+        Billed To
+        Sri Lakshmi                                                      Invoice #
+    No.  7. Industrial Area, Bengaluru, Kamataka                         Invoice     SD/335
+    GSTIN: 20FTRPR1424522H                          - 564012                 Date 30/03/2026
+    State:                                                               Place of SupplyKamataka (29)
+Kamataka (Code     29                                                    Supplier State Karnataka (29)
+
+    LET
+    1    Modular     Switch 6A    HSN               Qy  Rate    Taxable  OST%    CcGST
+            85365090                                239     720 1128080   8%      sast                Total
+                                                                             101527     101527            13,311.34
+
+                                                                         Sub Total (Taxable)         11,280.80
+                                                                         cast                         1,015.27
+                                                                         SGST                         1,015.27
+                                                                         1GST
+                                                                                                          0.00
+                                                                         Rounding                         0.34
+    In  words: Rupees Thirteen    Thousand ThreeHundred Eleven  Only     Grand Total (INR)           13,311.00
+    Thankyou for your  business.  Thiss a               invoice

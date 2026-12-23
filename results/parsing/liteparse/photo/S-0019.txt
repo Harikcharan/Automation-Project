@@ -1,0 +1,34 @@
+
+--- Page 1 ---
+    TAX INVOICE
+
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 20FTRPR1424S2ZH
+
+
+
+                                                                           Invoice No: SLE/25-26/019
+No. 40,    Market Street, Mysuru, Kamataka    -                            Invoice Date: 26-Jul-2025
+GSTIN:     20YXXCT5310P1ZF            562646                               Place of Supply: Kamataka (29)
+State: Kamataka (Code 29
+
+           of     Goods /
+           Description
+                                  Services                                      unit     |  Rate(Rs)
+1          Copper Wire 1.5 sq mm  90m                                          Coil        1,458.61
+                                                      Taxable              Value                         8, 751,66
+                                                      CGST                      @ 9%                        787.65  |
+                                                                                                                    |
+                                                      SGST @ 9%                                             787.65
+                                                      Round Off                                               0.04  |
+Amount in words: Rupes     Ten Thousand Three Hundred Twenty Seven Only                                   10327.00  |
+
+
+
+
+                                                                           For Sri Lakshmi Electricals
+
+
+
+                                                                           Authorised Signatory

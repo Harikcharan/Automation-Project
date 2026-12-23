@@ -1,0 +1,32 @@
+TAX INVOICE
+Sri Lakshmi Electricals Karnataka - 564012
+No.7 , Industrial Area, Bengaluru;
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka Code 29 SLEJ25-26/024
+Invoice No:
+Bill To: Invoice Date: 15-Aug-2025
+Arjun Patel Place 0f Supply: Karnataka (29)
+Bengaluru; Karnataka
+GSTIN: Unregistered
+State: Karnalaka (Code 29) Rate (Rs.) Amount (Rs:)
+HSNISAC aty Unit
+Goods Services 296.44 22,529.44
+S.No Description ot 94054900 76 Nos
+LED Tube Light ZOW 758.64 15,172.80
+85131010 20 Nos
+92.90 15,607.20
+Solar Lantern 85395000 168 Nos
+LED Bulb 9W 53,309.44
+Taxable Value 379.32
+CGST @ 2.5%
+379.32
+SGST @ 2.5%
+3,432.30
+CGST @ 9% 3,432.30
+SGST @ 9% 0.32
+Round Off 60,933.00
+Total (Rs:)
+in words: Rupees Sixty Thousand Nine Hundred Thirty Three Only
+Amount
+For Sri Lakshmi Electricals
+Authorised Signatory

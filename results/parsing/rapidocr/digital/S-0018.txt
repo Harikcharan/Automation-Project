@@ -1,0 +1,21 @@
+TAX INVOICE
+Sri LakshmiElectricals
+No.7,IndustrialArea,Bengaluru,Karnataka-564012
+GSTIN:29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Bill To: InvoiceNo:SLE/25-26/018
+Royal Enterprises InvoiceDate:24-Jul-2025
+No.41,RingRoad,Nagpur,Maharashtra-419771 Place of Supply: Maharashtra (27)
+GSTIN:27KPMFI9064A3Z3
+State:Maharashtra (Code 27)
+S.No Description of Goods/Services HSN/SAC Qty Unit Rate (Rs.) Amount (Rs.)
+1 LED Bulb 9W 85395000 56 Nos 102.06 5,715.36
+2 Copper Wire 1.5 sq mm 90m 85444999 23 Coil 1,709.02 39,307.46
+3 CeilingFan1200mm 84145110 11 Nos 1,915.68 21,072.48
+TaxableValue 66,095.30
+IGST @ 18% 11,897.15
+Round Off -0.45
+Total (Rs.) 77,992.00
+Amount in words:Rupees Seventy Seven Thousand Nine Hundred Ninety Two Only
+ForSri Lakshmi Electricals
+AuthorisedSignatory

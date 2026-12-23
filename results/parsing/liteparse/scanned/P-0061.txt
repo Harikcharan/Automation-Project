@@ -1,0 +1,26 @@
+
+--- Page 1 ---
+Om Electricals                                                                    INVOICE
+No. 238, 1st Cross, Bengaluru, Karnataka - 562724    Tax Invoice (Original for Recipient)
+GSTIN 29MFKPB2697M1ZI
+
+
+                                                                                         Invoice # OE/436
+Billed To                                                                                Invoice Date 02/03/2026
+Sri Lakshmi   Electricals                                   564012                       Place of Supply Karnataka (29)
+No. 7, Industrial Area, Bengaluru,         Karnataka   -                                 Supplier State Karnataka (29)
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29
+#     Item                                 HSN              Qty    Rate Taxable         GST%    CGST     sGST     1GST      Total
+1                                          05444999          10      1.13858 1139590    18%     102563    102563        0.00    13,447.16
+2     LED BubOW                            85395000          54        72.05  389070     18%    350.16       350.16     0.00    4591.02
+                                                                                        Sub Total (Taxable)             15,286.60
+                                                                                        CGST                             1,375.79
+                                                                                        SGST                             1,375.79
+                                                                                        IGST                                 0.00
+                                                                                        Rounding                            -0.18
+                                                                                        Grand Total (INR)                   18,038.00
+
+     In words: Rupees Eighteen Thousand Thirty Eight Only
+
+     Thank you for your business. This is  acomputer-generated invoice.

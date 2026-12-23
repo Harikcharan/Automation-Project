@@ -1,0 +1,28 @@
+# TAX INVOICE, 
+
+Sri Lakshmi Electricals No. 7, Industrial Area, Bengaluru, Karnataka - 564012] GSTIN: 29FTRPR1424S22H State: Karnataka (Code 29) 
+
+Bill To: Invoice No: SLE/25-26/016 Rahul Jain Invoice Date: 12-Jul-2025, Bengaluru, Karnataka Place of Supply: Karnataka (29) GSTIN: Unregistered State: Karnataka (Code 29)\| 
+
+|S.No|Description|HSN/SAC\||Qty \||Unit \||Rate (Rs.),|Amount (Rs.) \||
+|---|---|---|---|---|---|---|
+|7|of Goods / Services,<br>Copper Wire 1.5 sq mm 90m,|85444999|<br>3\||Coil\||1,506.24\||<br>4,518.72|
+|2|LED Bulb|85395000|119]|Nos\||108.15|12,869.85|
+|3|9w \|<br>Modular Switch 6A|85365090|55\||Nos.|67.77|3,727.35|
+|4|Ceiling|84145110,|11|Nos \||“1,662.02\||18,282.22|
+|5|Fan 1200mm \|<br>Extension|85366990,|28|Nos|419.80\||11,754.40\||
+|6\||<br>Board 4-Socket \|<br>MCB 32A Single|85362010,||Nos\|||3,660.30|
+||Pole,||Taxable|Value||54,812.84|
+||||CGST|||4,933.16|
+||||@ 9%<br>SGST|||4,933.16|
+||||@ 9% \|<br>Round<br>|<br>Off<br>||0.16|
+||||<br>Total (Rs|<br>.)\|||64,679.00|
+
+
+
+Amount in words: Rupees Sixty Four Thousand Six Hundred Seventy Nine Only 
+
+For Sri Lakshmi Electricals 
+
+Authorised Signatory 
+

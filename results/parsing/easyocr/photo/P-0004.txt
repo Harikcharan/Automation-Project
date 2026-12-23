@@ -1,0 +1,31 @@
+Surya Distributors INVOICE
+No: 179,Nehru Street; Mangaluru; Karnataka - 567973 Tax Invoice (Original for Recipient)
+GSTIN 29EFBFX8883B3Z8
+Invoice # SD/158
+Billed To Invoice Date 10/04/2025
+Sri Lakshmi Electricals Place of Supply Karnataka (29)
+No. Industrial Area Bengaluru; Karnataka - 564012 Supplier State Karnataka (29)
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+GST%e CGST SGST IGST Total
+HSN aly Rale Taxable
+Ilem 2.897.11 0.00 37,984.33
+399.57 32,190.11 18% 2,897.11
+84145110
+Celling Fan 1200mm 1,379.42 0.00 18.085.76
+201.67 15,326.92 18%0 1,379.42
+LED Tube Lighi ZOW 94054900
+2.225.73 2,225.73 0.00 29,181.75
+85444999 1,075.23 24,730.29 1898
+Copper Wire 5 sq mm 90m 0.00 13,195.98
+112.96 11,183.04 1890 1,006.47 1.006.47
+85362010
+MCB 32A Single Pole
+Sub Total (Taxable) 83,430.36
+CGST 7,508.73
+SGST 7,508.73
+IGST 0.00
+Rounding 0.18
+Grand Total (INR) 98,448.00
+In words: Rupees Ninety Eight Thousand Four Hundred Forty Eight Only
+Thank you for your business. This is a computer-generated invoice:

@@ -1,0 +1,47 @@
+{
+ "data": [
+  {
+   "item": 10,
+   "reason": "note_missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record debit note for goods returned to Sai Power Solutions.",
+   "entry": [
+    [
+     "Sales Returns",
+     4000.0,
+     0.0
+    ],
+    [
+     "Output CGST",
+     360.0,
+     0.0
+    ],
+    [
+     "Output SGST",
+     360.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     4000.0
+    ],
+    [
+     "Output CGST",
+     0.0,
+     360.0
+    ],
+    [
+     "Output SGST",
+     0.0,
+     360.0
+    ]
+   ],
+   "confidence": 0.99
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 10,\n    \"reason\": \"note_missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record debit note for goods returned to Sai Power Solutions.\",\n    \"entry\": [\n      [\"Sales Returns\", 4000.0, 0.0],\n      [\"Output CGST\", 360.0, 0.0],\n      [\"Output SGST\", 360.0, 0.0],\n      [\"Sales\", 0.0, 4000.0],\n      [\"Output CGST\", 0.0, 360.0],\n      [\"Output SGST\", 0.0, 360.0]\n    ],\n    \"confidence\": 0.99\n  }\n]",
+ "provider": "groq",
+ "seconds": 3.2,
+ "tokens": 2989
+}

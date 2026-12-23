@@ -1,0 +1,6 @@
+{
+ "raw": "[\n  {\"account\": \"Surya Enterprises\", \"group\": \"Trade Payables\"},\n  {\"account\": \"Telephone & Internet\", \"group\": \"Other Expenses\"},\n  {\"account\": \"Travelling Expenses\", \"group\": \"Other Expenses\"},\n  {\"account\": \"Vision Print House\", \"group\": \"Trade Payables\"}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.7
+}

@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Staff Welfare",
+   "itc": false,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Hegde & Kamath LLP",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "GST Cash Ledger",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Telephone & Internet",
+   "itc": true,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"account\": \"Staff Welfare\",\n    \"itc\": false,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Hegde & Kamath LLP\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"GST Cash Ledger\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Telephone & Internet\",\n    \"itc\": true,\n    \"cash\": null\n  }\n]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 12.9,
+ "tokens": 2966
+}

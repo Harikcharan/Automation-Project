@@ -1,0 +1,36 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No 7. Industrial Area _
+GSTIN: '29FTRPR1424S2ZH Bengaluru; Karnataka 564012
+Stale Karnataka  (Code 291
+BIII To:
+Bharat Agencies Invoice No: SLE25-26/004"
+No,183, Industrial Area; Kolkata; West GSTIN: Bengal - 706537 Invoice Date: 20-Apr-2025
+Stale: " I9OLNCD4O6IHIZD Place of Supply: West Bengal (19)
+West Bengal { (Code 19)
+S.No Description ol Goods
+Services HSN SAC
+Oty Unit
+Modular Switch 64 } 85365090 Rate (Rs:) Amount (Rs:)
+121 Nos
+LED Bulb 9W 51.63 6.247.23
+85395000 Nos
+LED Tube Light Z0w 93.57 964.97
+94054900 Nos
+Ceiling Fan 1200mm 281.13 18.273.45
+84145110 Nos
+Solar E Lantern 1,719.19 42.979.75
+85131010 Nos
+860.15 12,042.10
+Taxable Value
+81,507.50
+IGST @ 5%
+602.11
+IGST @ 18% 12,503.77
+Round Off
+-0.38
+Total (Rs:)
+Amount in words: Rupees Ninety E Four 94,613.00
+Thousand Six Hundred Thirteen Only
+For Sri Lakshmi Electricals
+Authorised Signatory

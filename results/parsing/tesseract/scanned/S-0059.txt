@@ -1,0 +1,22 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Bill To: Invoice No: SLE/25-26/059
+Ganesh Agencies Invoice Date: 26-Mar-2026
+No. 62, Temple Road, Bengaluru, Karnataka - 561290 Place of Supply: Karnataka (29)
+GSTIN: 29TVZFR2060E3Z2
+State: Karnataka (Code 29)
+No | Bescon of Goods / Services Pwswsac [ay | Unk | Rata) | Amounts) |
+a eC
+Taxable Value 43,805.29
+CGST @ 2.5% 186.66
+SGST @ 2.5% 186.66
+CGST @ 9% 3,270.48
+SGST @ 9% 3,270.48
+FRonon |
+Total (Rs.)
+Amount in words: Rupees Fifty Thousand Seven Hundred Twenty Only
+For Sri Lakshmi Electricals
+Authorised Signatory

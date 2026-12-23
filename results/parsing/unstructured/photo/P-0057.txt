@@ -1,0 +1,21 @@
+Skyline Broadband Pvt Ltd
+Billed To
+Sri Lakshmi Electricals
+No. 7, Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH
+State: Kamataka (Code 29)
+HSN Qty Rate Taxable
+1 998422 Broadband Internet Charges 1,017.49
+words: Rupees One Thousand Two Hundred One Only
+Thank you for your business. This is a
+INVOICE
+Invoice # SBP/439 Invoice Date 01/02/2026
+Place of Supply Karnataka (29) State Karnataka (29)
+GST% 18% 91.57 91.57 0.00
+CGST Total (Taxable)
+SGST
+Rounding
+1,200.63 Total
+1,017.49 91.57 91.57
+0.00 0.37
+Grand Total (INR)
+1,201.00

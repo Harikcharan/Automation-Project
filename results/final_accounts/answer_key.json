@@ -1,0 +1,673 @@
+{
+ "net_sales": 3652963.42,
+ "gross_profit": 1120536.95,
+ "net_profit": 223722.99,
+ "closing_stock": 280928.23,
+ "depreciation": 17228.410000000003,
+ "capital_closing": 2294881.69,
+ "total_assets": 3067808.29,
+ "adjusted_tb": [
+  {
+   "account": "Sai Power Solutions",
+   "group": "Trade Receivables",
+   "debit": 60756.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Sales",
+   "group": "Revenue from Operations",
+   "debit": 0.0,
+   "credit": 3675435.02
+  },
+  {
+   "account": "Round Off",
+   "group": "Other Expenses",
+   "debit": 5.1,
+   "credit": 0.0
+  },
+  {
+   "account": "HDFC Bank Current A/c",
+   "group": "Cash and Cash Equivalents",
+   "debit": 1931868.04,
+   "credit": 0.0
+  },
+  {
+   "account": "Capital",
+   "group": "Owner's Capital",
+   "debit": 0.0,
+   "credit": 2288296.2
+  },
+  {
+   "account": "Salaries",
+   "group": "Employee Benefits Expense",
+   "debit": 377000.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Rent",
+   "group": "Other Expenses",
+   "debit": 300000.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Telephone & Internet",
+   "group": "Other Expenses",
+   "debit": 14958.28,
+   "credit": 0.0
+  },
+  {
+   "account": "Purchases",
+   "group": "Purchases of Stock-in-Trade",
+   "debit": 1070003.69,
+   "credit": 0.0
+  },
+  {
+   "account": "Electricity Charges",
+   "group": "Other Expenses",
+   "debit": 34265.34,
+   "credit": 0.0
+  },
+  {
+   "account": "Surya Distributors",
+   "group": "Trade Payables",
+   "debit": 0.0,
+   "credit": 13311.0
+  },
+  {
+   "account": "Cash",
+   "group": "Cash and Cash Equivalents",
+   "debit": 271367.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Drawings",
+   "group": "Owner's Capital",
+   "debit": 217137.5,
+   "credit": 0.0
+  },
+  {
+   "account": "Royal Enterprises",
+   "group": "Trade Receivables",
+   "debit": 73393.0,
+   "credit": 0.0
+  },
+  {
+   "account": "HDFC Term Loan",
+   "group": "Long-term Borrowings",
+   "debit": 0.0,
+   "credit": 401000.0
+  },
+  {
+   "account": "Advertisement",
+   "group": "Other Expenses",
+   "debit": 22466.94,
+   "credit": 0.0
+  },
+  {
+   "account": "Royal Traders",
+   "group": "Trade Receivables",
+   "debit": 150000.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Repairs & Maintenance",
+   "group": "Other Expenses",
+   "debit": 5516.97,
+   "credit": 0.0
+  },
+  {
+   "account": "Bank Charges",
+   "group": "Finance Costs",
+   "debit": 1186.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Interest on Loan",
+   "group": "Finance Costs",
+   "debit": 47302.5,
+   "credit": 0.0
+  },
+  {
+   "account": "Postage & Courier",
+   "group": "Other Expenses",
+   "debit": 1269.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Staff Welfare",
+   "group": "Employee Benefits Expense",
+   "debit": 11310.31,
+   "credit": 0.0
+  },
+  {
+   "account": "Purchase Returns",
+   "group": "Purchases of Stock-in-Trade",
+   "debit": 0.0,
+   "credit": 33812.84
+  },
+  {
+   "account": "Insurance",
+   "group": "Other Expenses",
+   "debit": 5951.3,
+   "credit": 0.0
+  },
+  {
+   "account": "Carriage Outward",
+   "group": "Other Expenses",
+   "debit": 3006.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Interest Income",
+   "group": "Other Income",
+   "debit": 0.0,
+   "credit": 7079.31
+  },
+  {
+   "account": "Professional Fees",
+   "group": "Other Expenses",
+   "debit": 24000.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Travelling Expenses",
+   "group": "Other Expenses",
+   "debit": 3580.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Printing & Stationery",
+   "group": "Other Expenses",
+   "debit": 4198.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Ganesh Agencies",
+   "group": "Trade Receivables",
+   "debit": 50720.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Sales Returns",
+   "group": "Revenue from Operations",
+   "debit": 22471.6,
+   "credit": 0.0
+  },
+  {
+   "account": "Surya Enterprises",
+   "group": "Trade Receivables",
+   "debit": 123687.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Furniture & Fixtures",
+   "group": "Property, Plant and Equipment",
+   "debit": 57095.86,
+   "credit": 0.0
+  },
+  {
+   "account": "Computers",
+   "group": "Property, Plant and Equipment",
+   "debit": 75974.02,
+   "credit": 0.0
+  },
+  {
+   "account": "Digital World Systems",
+   "group": "Trade Payables",
+   "debit": 0.0,
+   "credit": 66562.0
+  },
+  {
+   "account": "Outstanding Salaries",
+   "group": "Other Current Liabilities",
+   "debit": 0.0,
+   "credit": 32000.0
+  },
+  {
+   "account": "Outstanding Expenses",
+   "group": "Other Current Liabilities",
+   "debit": 0.0,
+   "credit": 17384.6
+  },
+  {
+   "account": "Interest Accrued on Loan",
+   "group": "Other Current Liabilities",
+   "debit": 0.0,
+   "credit": 3508.75
+  },
+  {
+   "account": "Prepaid Expenses",
+   "group": "Other Current Assets",
+   "debit": 1190.26,
+   "credit": 0.0
+  },
+  {
+   "account": "Audit Fees",
+   "group": "Other Expenses",
+   "debit": 15000.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Opening Stock",
+   "group": "Changes in Inventories",
+   "debit": 1777163.85,
+   "credit": 0.0
+  },
+  {
+   "account": "Closing Stock (Trading)",
+   "group": "Changes in Inventories",
+   "debit": 0.0,
+   "credit": 280928.23
+  },
+  {
+   "account": "Closing Stock",
+   "group": "Inventories",
+   "debit": 280928.23,
+   "credit": 0.0
+  },
+  {
+   "account": "Depreciation",
+   "group": "Depreciation and Amortisation Expense",
+   "debit": 17228.41,
+   "credit": 0.0
+  },
+  {
+   "account": "Bad Debts",
+   "group": "Other Expenses",
+   "debit": 6478.0,
+   "credit": 0.0
+  },
+  {
+   "account": "Provision for Doubtful Debts",
+   "group": "Trade Receivables",
+   "debit": 0.0,
+   "credit": 9171.12
+  },
+  {
+   "account": "Provision for Doubtful Debts (P&L)",
+   "group": "Other Expenses",
+   "debit": 9171.12,
+   "credit": 0.0
+  },
+  {
+   "account": "GST Payable",
+   "group": "Other Current Liabilities",
+   "debit": 0.0,
+   "credit": 239160.25
+  }
+ ],
+ "schedule_iii_bs": [
+  [
+   "I. EQUITY AND LIABILITIES",
+   null,
+   null
+  ],
+  [
+   "(1) Owner's funds",
+   null,
+   null
+  ],
+  [
+   "    Owner's capital account",
+   1,
+   2294881.69
+  ],
+  [
+   "(2) Non-current liabilities",
+   null,
+   null
+  ],
+  [
+   "    Long-term borrowings",
+   2,
+   293000.0
+  ],
+  [
+   "(3) Current liabilities",
+   null,
+   null
+  ],
+  [
+   "    Short-term borrowings (current maturities of long-term debt)",
+   2,
+   108000.0
+  ],
+  [
+   "    Trade payables - total outstanding dues of micro and small enterprises",
+   3,
+   0.0
+  ],
+  [
+   "    Trade payables - total outstanding dues of others",
+   3,
+   79873.0
+  ],
+  [
+   "    Other current liabilities",
+   4,
+   292053.6
+  ],
+  [
+   "    Short-term provisions",
+   null,
+   0.0
+  ],
+  [
+   "TOTAL",
+   null,
+   3067808.29
+  ],
+  [
+   "II. ASSETS",
+   null,
+   null
+  ],
+  [
+   "(1) Non-current assets",
+   null,
+   null
+  ],
+  [
+   "    Property, plant and equipment",
+   5,
+   133069.88
+  ],
+  [
+   "(2) Current assets",
+   null,
+   null
+  ],
+  [
+   "    Inventories",
+   6,
+   280928.23
+  ],
+  [
+   "    Trade receivables",
+   7,
+   449384.88
+  ],
+  [
+   "    Cash and cash equivalents",
+   8,
+   2203235.04
+  ],
+  [
+   "    Short-term loans and advances",
+   null,
+   0.0
+  ],
+  [
+   "    Other current assets",
+   9,
+   1190.26
+  ],
+  [
+   "TOTAL",
+   null,
+   3067808.29
+  ]
+ ],
+ "schedule_iii_pl": [
+  [
+   "I. Revenue from operations",
+   10,
+   3652963.42
+  ],
+  [
+   "II. Other income",
+   11,
+   7079.31
+  ],
+  [
+   "III. Total income (I + II)",
+   null,
+   3660042.73
+  ],
+  [
+   "IV. Expenses:",
+   null,
+   null
+  ],
+  [
+   "    Purchases of stock-in-trade",
+   12,
+   1036190.85
+  ],
+  [
+   "    Changes in inventories of stock-in-trade",
+   13,
+   1496235.62
+  ],
+  [
+   "    Employee benefits expense",
+   14,
+   388310.31
+  ],
+  [
+   "    Finance costs",
+   15,
+   48488.5
+  ],
+  [
+   "    Depreciation and amortisation expense",
+   5,
+   17228.41
+  ],
+  [
+   "    Other expenses",
+   16,
+   449866.05
+  ],
+  [
+   "    Total expenses",
+   null,
+   3436319.74
+  ],
+  [
+   "V. Profit before tax (III - IV)",
+   null,
+   223722.99
+  ],
+  [
+   "VI. Tax expense (proprietor: taxed in owner's personal return)",
+   null,
+   0.0
+  ],
+  [
+   "VII. Profit for the year",
+   null,
+   223722.99
+  ]
+ ],
+ "cash_flow": [
+  [
+   "A. Cash flow from operating activities",
+   null
+  ],
+  [
+   "Net profit before tax",
+   223722.99
+  ],
+  [
+   "Adjustments for:",
+   null
+  ],
+  [
+   "  Depreciation",
+   17228.41
+  ],
+  [
+   "  Interest expense (finance cost)",
+   47302.5
+  ],
+  [
+   "  Interest income",
+   -7079.31
+  ],
+  [
+   "  Goods withdrawn by owner (non-cash, already in profit)",
+   -7137.5
+  ],
+  [
+   "Operating profit before working capital changes",
+   274037.09
+  ],
+  [
+   "  (Increase)/decrease in Sai Power Solutions",
+   -60756.0
+  ],
+  [
+   "  Increase/(decrease) in Surya Distributors",
+   13311.0
+  ],
+  [
+   "  (Increase)/decrease in Royal Enterprises",
+   -73393.0
+  ],
+  [
+   "  (Increase)/decrease in Royal Traders",
+   -150000.0
+  ],
+  [
+   "  (Increase)/decrease in Ganesh Agencies",
+   -50720.0
+  ],
+  [
+   "  (Increase)/decrease in Surya Enterprises",
+   -123687.0
+  ],
+  [
+   "  Increase/(decrease) in Digital World Systems",
+   66562.0
+  ],
+  [
+   "  Increase/(decrease) in Outstanding Expenses",
+   13451.42
+  ],
+  [
+   "  (Increase)/decrease in Prepaid Expenses",
+   -1190.26
+  ],
+  [
+   "  (Increase)/decrease in inventories",
+   1496235.62
+  ],
+  [
+   "  (Increase)/decrease in Provision for Doubtful Debts",
+   9171.12
+  ],
+  [
+   "  Increase/(decrease) in GST Payable",
+   228154.01
+  ],
+  [
+   "Net cash from operating activities (A)",
+   1641176.0
+  ],
+  [
+   "B. Cash flow from investing activities",
+   null
+  ],
+  [
+   "  Purchase of property, plant and equipment",
+   -97226.52
+  ],
+  [
+   "  Interest received",
+   7079.31
+  ],
+  [
+   "Net cash used in investing activities (B)",
+   -90147.21
+  ],
+  [
+   "C. Cash flow from financing activities",
+   null
+  ],
+  [
+   "  Capital introduced",
+   200000.0
+  ],
+  [
+   "  Drawings in cash",
+   -210000.0
+  ],
+  [
+   "  Net proceeds from / (repayment of) borrowings",
+   401000.0
+  ],
+  [
+   "  Interest paid",
+   -43793.75
+  ],
+  [
+   "Net cash from financing activities (C)",
+   347206.25
+  ],
+  [
+   "Net increase / (decrease) in cash and cash equivalents (A + B + C)",
+   1898235.04
+  ],
+  [
+   "Cash and cash equivalents at the beginning of the year",
+   305000.0
+  ],
+  [
+   "Cash and cash equivalents at the end of the year",
+   2203235.04
+  ]
+ ],
+ "checks": [
+  {
+   "check": "unadjusted trial balance agrees",
+   "pass": true,
+   "detail": "Dr \u20b971,47,990.25 = Cr \u20b971,47,990.25"
+  },
+  {
+   "check": "adjusted trial balance agrees",
+   "pass": true,
+   "detail": "Dr \u20b970,67,649.32 = Cr \u20b970,67,649.32"
+  },
+  {
+   "check": "post-closing trial balance agrees",
+   "pass": true,
+   "detail": "Dr \u20b930,76,979.41 = Cr \u20b930,76,979.41"
+  },
+  {
+   "check": "Balance sheet balances (proprietor format)",
+   "pass": true,
+   "detail": "Assets \u20b930,67,808.29 vs Liabilities \u20b930,67,808.29"
+  },
+  {
+   "check": "Balance sheet balances (Schedule III)",
+   "pass": true,
+   "detail": "Assets \u20b930,67,808.29 vs Equity & liabilities \u20b930,67,808.29"
+  },
+  {
+   "check": "Profit is the same in both formats",
+   "pass": true,
+   "detail": "\u20b92,23,722.99 vs \u20b92,23,722.99"
+  },
+  {
+   "check": "All nominal accounts closed",
+   "pass": true,
+   "detail": "0 income/expense accounts still open"
+  },
+  {
+   "check": "Closing capital = balance-sheet capital",
+   "pass": true,
+   "detail": "\u20b922,94,881.69 vs \u20b922,94,881.69"
+  },
+  {
+   "check": "Cash flow ends at balance-sheet cash",
+   "pass": true,
+   "detail": "\u20b922,03,235.04 vs \u20b922,03,235.04"
+  },
+  {
+   "check": "No negative cash, bank or stock",
+   "pass": true,
+   "detail": "none"
+  }
+ ]
+}

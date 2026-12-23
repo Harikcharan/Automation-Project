@@ -1,0 +1,20 @@
+TAX INVOICE
+Sti Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424527H
+State: Karnataka (Code 29)
+Bill To: National Power Solutions
+No. 181, Main Road, Mysuru, Karnataka - 560750 GSTIN: 29FHOCH1654M27q
+State: Karnataka (Code 29)
+Invoice No: SLE/25-26/012 Invoice Date: 21-Jun-2025 Place of Supply: Kamataka (29)
+Description of Goods / Services HSNsac
+Qty | Unit | Rate (Rs) Amount (Rs.)
+85362010
+MCB 32A Single Pole
+53 Nos 192.74 10,215.22
+Amount in words: Rupees Twelve Thousand Fifty Four Only
+10,215.20 | 919.37 919.37
+0.04
+12,054.00
+Taxable Value CGST @ 9% SGST @ 9% Round Off [Total (Rs.)
+For Sri Lakshmi Electricals
+Authorised Signatory

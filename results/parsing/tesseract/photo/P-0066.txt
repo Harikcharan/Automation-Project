@@ -1,0 +1,19 @@
+Surya Distributors
+No. 179, Neh Steet, Mangaluru, Kamataka- 567078 vce onl VOICE
+GSTIN 29EFBFX888383ZB Tax Invoice (Original for Recipient)
+Billed To Invoice # S0/335
+Sri Lakshmi Electricals. Invoice Date 30/03/2026
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 Place of Supply Kamataka (29)
+GSTIN: 29FTRPR1424S27H Supplier State Karnataka (29)
+State: Karnataka (Code 29)
+* lem ‘HSN Qty = Rate Taxable GST% CGsT SGsT iGsT Total
+ae ee 0) 4120020. tex soisz7 —toiee7 000 13,311.34
+Sub Total (Taxable) 11,280.80
+cGsT 1,015.27
+SGsT 1,015.27
+I@sT 0.00
+Rounding -0.34
+OS
+Grand Total (INR) 13,311.00
+In words: Rupees Thirteen Thousand Three Hundred Eleven Only
+‘Thank you for your business. This ‘'S @ computer-generated invoice.

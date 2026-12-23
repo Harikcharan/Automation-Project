@@ -1,0 +1,17 @@
+{
+ "data": [
+  {
+   "refs": "NEFT/RT/310326, 25960.0",
+   "party": "Royal Traders",
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "Payment made by customer on 31-03-2026 recorded in their books but realized/recorded in our books in the next financial year. This is a timing difference in transit.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"refs\": \"NEFT/RT/310326, 25960.0\",\n    \"party\": \"Royal Traders\",\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"Payment made by customer on 31-03-2026 recorded in their books but realized/recorded in our books in the next financial year. This is a timing difference in transit.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  }\n]\n```",
+ "provider": "gemini",
+ "seconds": 1.6,
+ "tokens": 1796
+}

@@ -1,0 +1,28 @@
+# TAX INVOICE 
+
+Sri Lakshmi Electricals No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN:29FTRPR1424S2ZH State: Karnataka (Code 29) 
+
+|Bill T<br>Sai P<br>No. 2,<br>GSTIN<br>State:|o:<br>ower Solutions<br>Main Road, Mysuru, Karnataka - 560964<br>: 29BAIFQ3899I3ZB<br>Karnataka (Code 29)||Inv<br>Inv<br>Plac|oice No: S<br>oice Date:<br>e of Supp|LE/25-26/001<br>01-Apr-2025<br>ly: Karnataka (29)||
+|---|---|---|---|---|---|---|
+|S.No|Descrition of Goods / Services||||||
+|1<br>2|p<br>Copper Wire 1.5 sq mm 90m<br>|HSN/SAC<br>85444999<br>|Qty<br>21|Unit<br>Coil|Rate (Rs.)<br>1,648.52|Amount (Rs.)<br>34,618.92|
+||Ceiling Fan 1200mm<br>|84145110<br>|4|Nos|2,333.77|9,335.08|
+|3<br>4|Solar Lantern<br>l|85131010<br>|10|Nos|727.49|7,274.90|
+|5|LED Bub 9W<br>|85395000<br>|180|Nos|99.29|17,872.20|
+||Extension Board 4-Socket<br>|85366990|27|Nos|398.53|10,760.31|
+|6|Modular Switch 6A|85365090|85|SON|53.63|4,558.55|
+||||Taxable<br>CGST @|Value<br>2.5%||84,419.96<br>181.87|
+||||SGST @<br>|2.5%<br>||181.87|
+||||CGST @<br>|9%<br>||6,943.06|
+||||SGST @|9%||6,943.06|
+||||Round O<br>|ff<br>||0.18|
+||||Total (Rs<br>|.)||98,670.00|
+
+
+
+## Amount in words: Rupees Ninety Eight Thousand Six Hundred Seventy Only 
+
+For Sri Lakshmi Electricals 
+
+Authorised Signatory 
+

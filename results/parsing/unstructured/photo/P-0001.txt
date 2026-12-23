@@ -1,0 +1,8 @@
+Prakash Properties
+INVOICE
+Invoice # PP/234 Invoice Date 02/04/2025
+Place of Supply Karnataka (29) Supplier State Karnataka (29)
+GST% cost sest ist Total 18% 2,250.00 2,250.00 0.00 29,500.00
+Sub Total (Taxable) 25,000.00 cast 2,250.00 SGST 2,250.00 IGsT 0.00 Rounding 0.00 Grand Total (INR) 29,500.00
+In words: Rupees Twenty Nine Thousand Five Hundred Only
+‘Thank you for your business. This is a computer-generated invoice.

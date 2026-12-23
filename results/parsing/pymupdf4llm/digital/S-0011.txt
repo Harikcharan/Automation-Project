@@ -1,0 +1,25 @@
+# **TAX INVOICE** 
+
+## **Sri Lakshmi Electricals** 
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH State: Karnataka (Code 29) 
+
+|**Bill To**<br>**Om Di**<br>No. 29<br>GSTIN<br>State:|**:**<br>**stributors**<br>, Industrial Area, Hubballi, Karnataka - 567123<br>: 29LYWFI8201Y1ZA<br>Karnataka (Code 29)||Inv<br>Inv<br>Pla|oice No:**SL**<br>oice Date:<br>ce of Supp|**E/25-26/011**<br>30-May-2025<br>ly: Karnataka (29)||
+|---|---|---|---|---|---|---|
+|**S.No**|**Description of Goods / Services**|**HSN/SAC**|**Qty**|**Unit**|**Rate (Rs.)**|**Amount (Rs.)**|
+|1|LED Bulb 9W|85395000|161|Nos|104.75|16,864.75|
+|2|Copper Wire 1.5 sq mm 90m|85444999|2|Coil|1,387.78|2,775.56|
+||||Taxable|Value||19,640.31|
+||||CGST|@ 9%||1,767.63|
+||||SGST|@ 9%||1,767.63|
+||||Round|Off||0.43|
+||||**Total (R**|**s.)**||**23,176.00**|
+
+
+
+**Amount in words:** Rupees Twenty Three Thousand One Hundred Seventy Six Only 
+
+For **Sri Lakshmi Electricals** 
+
+Authorised Signatory 
+

@@ -1,0 +1,43 @@
+
+--- Page 1 ---
+Sri Lakshmi Electricals
+No. 7,
+GSTIN:   Industrial Area,     Bengaluru,      564012
+         29FTRPR142452ZH      -
+State:               (Code      29
+                      Kamataka
+
+Bill To:
+Rahul Jain
+Bengaluru, Karnataka
+GSTIN: Unregistered
+‘State:                   (Code 29
+                     Karnataka
+
+                        of    Goods /
+         Description
+                                   Services.                        ‘Amount (Rs.)
+         Copper Wire    1.5 sq    mm 90m            85444999                       4518.72
+         LED Bulb       SW                          85395000                     12,869.85
+         Modular Switch     6A                      85365090                       3727.35
+             Fan            1200mm
+         Ceiling                                    84145110                     18,282.22
+             Board                4-Socket
+         Extension                                  85366990                     11,754.40
+         MCB 32A            Single
+                              Pole                                                3,660.30
+
+                                                                Taxable Value    54,812.84
+                                                                CGST @ 9%        4,933.16
+                                                                SGST @ 9%        4,933.16
+                                                                Round Off        -0.16
+                                                                Total (Rs.)      64,679.00
+
+Amount in words: Rupees Sixty Four Thousand Six Hundred Seventy Nine Only
+
+
+
+                                                                For Sri Lakshmi Electricals
+
+
+                                                                Authorised Signatory

@@ -1,0 +1,45 @@
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S22H
+State: Karnataka (Code 29)
+TAX INVOICE
+Bill To:
+Sai Power Solutions
+No. 2, Main Road, Mysuru, Karnataka - 560964 GSTIN: 29BAIFQ3899132B
+State: Kamataka (Code 29)
+Invoice No: SLE/25-26/001 Invoice Date: 01-Apr-2025 Place of Supply: Kamataka (29)
+S.No | Description of Goods / Services
+HSN/SAC
+Amount (Rs.)
+1 Copper Wire 1.5 sq mm 90m
+85444999
+34,618.92
+Ceiling Fan 1200mm
+84145110
+9,335.08
+Solar Lantern
+85131010
+7,274.90
+LED Bulb ow
+85395000
+17,872.20
+Extension Board 4-Socket
+85366990
+10,760.31
+Modular Switch 6A,
+85365090
+Nos
+4,558.55
+Taxable Value
+84,419.96
+CGST @ 2.5%
+181.87
+SGST @ 2.5%
+CGST @ 9%
+ew 6,943.06
+SGST @ 9%
+6,943.06
+Round Off
+0.18
+[ Total (Rs.)
+98,670.00
+‘Amount in words: Rupees Ninety Eight Thousand Six Hundred Seventy Only

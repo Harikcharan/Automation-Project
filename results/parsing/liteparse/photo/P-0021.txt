@@ -1,0 +1,33 @@
+
+--- Page 1 ---
+Skyline Broadband Pvt  Ltd
+INVOICE
+
+Invoice#
+SBP/308
+Date
+Invoice
+04/07/2025
+Place of  Supply  (29)
+Kamataka
+State  (29)
+Supplier
+Karnataka
+
+Oty  Rate  Taxable  GST% CGST
+1  131684  131684   18%  1852  nese  000
+
+Sub Total (Taxable)
+
+cast
+
+SGST
+IGST
+
+Rounding
+Grand Total (INR)
+
+In words:  Rupees One Thousand  Five Hundred Fifty Four Only
+
+Thank you for your business. This is  invoice.
+a  computer-generated

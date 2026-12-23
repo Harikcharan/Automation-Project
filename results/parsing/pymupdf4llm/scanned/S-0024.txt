@@ -1,0 +1,25 @@
+# TAX INVOICE} 
+
+|Sri Lak<br>No. 7,<br>GSTIN<br>State:|shmi Electricals\|<br>Industrial Area, Bengaluru, Karnataka - 564012<br>: 29FTRPR1424S2ZH<br>Karnataka (Code 29)||||||
+|---|---|---|---|---|---|---|
+|Bill T<br>Arjun<br>Bengal<br>GSTIN<br>State:|o:<br>Patel<br>uru, Karnataka \|<br>: Unregistered<br>Karnataka (Code 29)||Invoi<br>Invo<br>Plac<br>|ce No: SLE<br>ice Date:<br>e of Suppl<br>|/25-26/024\|<br>15-Aug-2025)<br>y: Karnataka (29)\|<br>||
+|S.No]|<sup>Description of Goods / Services</sup>|HSN/SAC<br>|Qty<br>|Unit<br>|Rate (Rs.) \|<br>|Amount (Rs.)<br>|
+|1]|<br>LED Tube Light 20W\||94054900)|76|Nos|296.44<br>|22,529.44|
+|2|<br>Solar Lantern|85131010]|20|Nos\||758.64\||15,172.80<br>|
+|3]|LED Bulb 9W}|85395000|168|Nos]|92.90|15,607.20|
+||||Taxable|Value||53,309.44|
+||||CGST|@ 2.5%||379.32|
+||||SGST @|2.5%\|||379.32|
+||||CGST @|9%\|||3,432.30\||
+||||<br>SGST|<br>@ 9%||3,432.30]|
+||||Round O|ff\|||0.32|
+||||Total (Rs|.)\|||60,933.00|
+
+
+
+## Amount in words: Rupees Sixty Thousand Nine Hundred Thirty Three Only 
+
+For Sri Lakshmi Electricals 
+
+Authorised Signatory] 
+

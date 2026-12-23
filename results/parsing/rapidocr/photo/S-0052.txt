@@ -1,0 +1,23 @@
+TAXINVOICE
+Sri Lakshmi Electricals
+No.7,IndustrialArea,Bengaluru,Kanataka-564012 GSTIN:29FTRPR1424S2ZH
+State:Karnataka（Code 29)
+Bill To:
+Classic Sales Corporation InvoiceNo:SLE/25-26/052
+No.54,IndustrialArea,Hubball,Karnataka-561169 InvoiceDate:31-Jan-2026
+GSTIN:29QNGCO621613ZY Place ofSupply:Kamataka(29)
+State:Karnataka(Code 29)
+S.No Description of Goods/Services HSN/SAC
+Qty Unit Rate (Rs.) Amount(Rs.)
+Modular Switch 6A 85365090 95 Nos
+2 80.49 7,646.55
+Extension Board4-Socket 85366990 40 Nos 280.48
+11,219.20
+TaxableValue 18,865.75
+CGST@9% 1,697.92
+SGST@9% 1,697.92
+RoundOff 0.41
+Total(Rs.) 22,262.00
+Amount inwords:RupeesTwentyTwo Thousand Two HundredSixty Two Only
+For Sri Lakshmi Electricals
+Authorised Signatory

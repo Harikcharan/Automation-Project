@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Telephone & Internet",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Professional Fees",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Mahalakshmi Power Solutions",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"account\": \"Telephone & Internet\",\n    \"itc\": true,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Professional Fees\",\n    \"itc\": true,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Mahalakshmi Power Solutions\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Sales\",\n    \"itc\": null,\n    \"cash\": false\n  }\n]\n```",
+ "error": "",
+ "provider": "groq",
+ "seconds": 22.8,
+ "tokens": 3150
+}

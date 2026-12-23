@@ -1,0 +1,21 @@
+# TAX INVOICE 
+
+|Sri Lak<br>No. 7,<br>GSTIN<br>State:<br>Bill To:<br>Mahal<br>No. 14<br>GSTIN<br>State:|shmi Electricals\|<br>Industrial Area, Bengaluru, Karnataka - 564012<br>: 29FTRPR1424S2ZH<br>Karnataka (Code 29)<br>\|<br>akshmi Power Solutions<br>4, 1st Cross, New Delhi, Delhi - 118928<br>: 07FPVPA2615W2ZX\|<br>Delhi (Code 07)\|||Invo<br>Invoi<br>Plac<br>|ice No: SL<br>ce Date: 2<br>e of Supply<br>|E/25-26/009<br>6-May-2025]<br>: Delhi (07)\|<br>||
+|---|---|---|---|---|---|---|
+|S.No\||Description of Goods / Services\||HSN/SAC\||Qty\||Unit|Rate (Rs.)<br>|Amount (Rs.)\|<br>|
+|1|<br>MCB 32A Single Pole|85362010]|58\||Nos|213.82|12,401.56]|
+|2\||Extension Board 4-Socket \||85366990]|49}|Nos|372.84|18,269.16|
+|3]|<br>Copper Wire 1.5 sq mm 90m|85444999|39|Coil|1,754.02|68,406.78|
+||||Taxable|Value}||99,077.50|
+||||IGST @|18%\|||17,833.95|
+||||Round|Off||-0.45\||
+||||Total (Rs.|)\|||1,16,911.00]|
+
+
+
+Amount in words: Rupees One Lakh Sixteen Thousand Nine Hundred Eleven Only 
+
+For Sri Lakshmi Electricals\| 
+
+Authorised Signatory 
+

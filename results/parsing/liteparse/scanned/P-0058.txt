@@ -1,0 +1,26 @@
+
+--- Page 1 ---
+     Prakash Properties
+     No.  159,    Main Road, Bengaluru, Karnataka -    566868                             INVOICE
+GSTIN     29PNYCG5147H2ZP                                                                 Tax     Invoice (Original for      Recipient)
+
+Billed To
+Sri Lakshmi                                                                           Invoice # PP/456
+              Electricals                                                             Invoice
+No. 7,    Industrial                                                                      Date 04/02/2026
+GSTIN:                   Area, Bengaluru, Karnataka  - 564012                         Place of    Supply Karnataka (29)
+          29FTRPR1424S2ZH                                                             Supplier State
+State: Karnataka     (Code 29                                                             Karnataka (29)
+
+#         Item        HSN                              Qty  Rate     Taxable         GST%     CGST     sGsT  1GST            Total
+1         ShopRent        997212                       1        25,000.00  25,000.00  18%    225000        2,250.00    0.00   29,500.00
+
+                                                                                      Sub Total (Taxable)                    25,000.00
+                                                                                      CGST                                    2,250.00
+                                                                                      SGST                                    2,250.00
+                                                                                      IGST                                        0.00
+                                                                                      Rounding                                    0.00
+                                                                                      Grand Total (INR)                      29,500.00
+   In words: Rupees Twenty Nine     Thousand Five      Hundred Only
+
+Thank     you for your business. This is a computer-generated invoice.

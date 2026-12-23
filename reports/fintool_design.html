@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance Tool Design — Connect, Continue, Close</title>
+<style>
+:root{--ink:#1d2430;--navy:#12324f;--mute:#55616f;--line:#c3ccd6;--g:#2f7a3b;--gbg:#eef7ee;--a:#b5741a;--abg:#fbf4e8;--r:#a33a3a;--rbg:#fbeeee;--v:#4a4fa3;--vbg:#eeeffa;--bg:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e6edf7;--navy:#8cc4ff;--mute:#9aabc2;--line:#2c3c5a;--gbg:#123222;--abg:#33270f;--rbg:#361616;--vbg:#1d1f3d;--bg:#0d1526;color-scheme:dark}}
+@page{size:A4;margin:14mm}
+body{font-family:"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);margin:0;font-size:14px;line-height:1.5}
+.w{max-width:1050px;margin:0 auto;padding:22px max(16px,env(safe-area-inset-left)) 40px max(16px,env(safe-area-inset-right))}
+h1{color:var(--navy);margin:0;font-size:26px}
+.sub{color:var(--mute);margin:4px 0 16px}
+h2{color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:3px;margin:26px 0 10px;font-size:19px}
+h3{color:var(--navy);margin:16px 0 6px;font-size:15.5px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:6px 0 12px}
+th,td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+th{background:color-mix(in srgb,var(--navy) 12%,transparent);color:var(--navy)}
+.ok{background:var(--gbg);color:var(--g);font-weight:700;white-space:nowrap}
+.part{background:var(--abg);color:var(--a);font-weight:700;white-space:nowrap}
+.miss{background:var(--rbg);color:var(--r);font-weight:700;white-space:nowrap}
+.box{border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:6px;padding:9px 12px;margin:10px 0}
+.box.v{border-left-color:var(--v);background:var(--vbg)} .box.g{border-left-color:var(--g);background:var(--gbg)} .box.a{border-left-color:var(--a);background:var(--abg)}
+.tw{overflow-x:auto}
+code{font-family:Consolas,monospace;font-size:12.5px}
+ul,ol{margin:4px 0 8px 20px;padding:0}
+</style></head><body><div class="w">
+
+<h1>Finance Tool Design — Connect, Continue, Close</h1>
+<div class="sub">Study brief and build plan · 12 December 2026 · turns the research prototype into a full accounting-cycle tool that connects to any data source, continues from wherever the user stopped, and produces every statement.</div>
+
+<div class="box g"><b>The idea in one line:</b> connect to the user's data (ERP, database, link or files) → AI understands what it is and how far the accounting has reached → the tool finishes the remaining steps of the accounting cycle → journal, ledgers, trial balance, adjustments, Trading/P&amp;L or Schedule III statements, balance sheet, cash flow and notes — all checked by code.</div>
+
+<h2>1. The full accounting cycle — and what we have today</h2>
+<p>The steps an accountant follows from documents to the balance sheet (Indian practice, ICAI). Our books database today covers steps 1–5 only.</p>
+<div class="tw"><table>
+<tr><th>#</th><th>Step</th><th>What happens</th><th>Who does it in the tool</th><th>Today</th></tr>
+<tr><td>1</td><td>Source documents</td><td>Invoices, bank statements, vouchers, credit/debit notes, payroll, asset bills</td><td>Connectors + S1 reader (Marker)</td><td class="ok">Built (files)</td></tr>
+<tr><td>2</td><td>Journal / subsidiary books</td><td>Each transaction recorded as Dr/Cr (purchase book, sales book, cash book, journal proper)</td><td>S2: rules + AI with past examples</td><td class="ok">Built</td></tr>
+<tr><td>3</td><td>Ledger posting</td><td>Journal lines grouped into each account</td><td>Code</td><td class="ok">Built</td></tr>
+<tr><td>4</td><td>Balancing ledgers</td><td>Closing balance of each account (Dr or Cr)</td><td>Code</td><td class="part">Partly (no opening balances)</td></tr>
+<tr><td>5</td><td>Unadjusted trial balance</td><td>List of all balances; total Dr = total Cr</td><td>Code</td><td class="ok">Built (view)</td></tr>
+<tr><td>6</td><td>Reconciliations</td><td>Bank reconciliation statement; GST books vs GSTR-2B / GSTR-1 / 3B; debtor &amp; creditor confirmations</td><td>Code matches; AI explains differences</td><td class="miss">Missing</td></tr>
+<tr><td>7</td><td>Rectification of errors</td><td>Find and correct wrong postings; clear suspense account</td><td>AI finds suspects; accountant approves; code posts</td><td class="miss">Missing</td></tr>
+<tr><td>8</td><td>Year-end adjustments</td><td>Closing stock (AS 2) · depreciation (AS 10, Schedule II) · outstanding expenses · prepaid expenses · accrued income · income received in advance · bad debts &amp; provision for doubtful debts · GST set-off · TDS · provision for tax · interest on capital/drawings (partnerships)</td><td>AI proposes from documents and notes; code computes amounts; accountant approves</td><td class="miss">Missing</td></tr>
+<tr><td>9</td><td>Adjusted trial balance</td><td>Trial balance after adjustments</td><td>Code</td><td class="miss">Missing</td></tr>
+<tr><td>10</td><td>Closing entries</td><td>Nominal accounts closed to Trading / P&amp;L; profit transferred to capital or reserves</td><td>Code</td><td class="miss">Missing</td></tr>
+<tr><td>11</td><td>Financial statements</td><td><b>Sole proprietor / partnership:</b> Trading A/c, P&amp;L A/c, Balance Sheet (ICAI format). <b>Company:</b> Schedule III Div I (AS) or Div II (Ind AS) — Balance Sheet, Statement of P&amp;L, Statement of Changes in Equity (Ind AS)</td><td>AI maps ledgers to heads; code fills the numbers</td><td class="miss">Missing (= S5)</td></tr>
+<tr><td>12</td><td>Cash flow statement</td><td>Indirect method (AS 3 / Ind AS 7)</td><td>Code</td><td class="miss">Missing</td></tr>
+<tr><td>13</td><td>Notes &amp; schedules</td><td>Accounting policies, fixed-asset schedule, receivables ageing, related parties, contingent liabilities</td><td>Generative AI drafts text; code builds tables</td><td class="miss">Missing</td></tr>
+<tr><td>14</td><td>Verification</td><td>TB agrees, BS balances, profit links to capital, reconciliations clear, prior-year comparatives</td><td>Code checks; AI explains failures</td><td class="miss">Missing (= S6)</td></tr>
+<tr><td>15</td><td>Post-closing TB &amp; carry forward</td><td>Opening balances for next year</td><td>Code</td><td class="miss">Missing</td></tr>
+</table></div>
+
+<h2>2. Connect to anything — the connector layer</h2>
+<p>The user should not download or upload anything. The tool reads <b>directly</b> from where the data already lives, always <b>read-only</b>.</p>
+<div class="tw"><table>
+<tr><th>Source type</th><th>Examples</th><th>How we connect (free)</th><th>Can we test it for free?</th></tr>
+<tr><td>Files &amp; folders</td><td>PDF, scans, photos, Excel, CSV, JSON, XML</td><td>Watched folder; Marker for PDFs; pandas for tables</td><td>Yes</td></tr>
+<tr><td>Links</td><td>Google Sheets / OneDrive / any file URL</td><td>Download the shared export link (CSV/XLSX)</td><td>Yes</td></tr>
+<tr><td>Databases</td><td>SQLite, MySQL, PostgreSQL, SQL Server, Oracle</td><td>SQLAlchemy, read-only user</td><td>Yes (SQLite, PostgreSQL)</td></tr>
+<tr><td>Tally Prime / ERP 9</td><td>Most common in Indian SMEs</td><td>Tally XML interface on port 9000, or Tally XML/Excel export</td><td>Yes — Tally has a free Educational mode; export files work without Tally</td></tr>
+<tr><td>Open-source ERPs</td><td>ERPNext, Odoo</td><td>REST / JSON-RPC API</td><td>Yes (public demo or local install)</td></tr>
+<tr><td>Cloud accounting</td><td>Zoho Books, QuickBooks, SAP Business One</td><td>REST APIs with the user's OAuth login</td><td>Partly — free trial / sandbox accounts</td></tr>
+<tr><td>E-mail &amp; cloud drives</td><td>Invoices received by e-mail, Google Drive, OneDrive</td><td>IMAP / Drive API</td><td>Yes</td></tr>
+</table></div>
+<p>Every connector delivers the same thing: <b>raw tables + raw documents</b>. One common format after that means the rest of the tool never cares where data came from.</p>
+
+<h2>3. Understand and continue — AI schema mapping and stage detection</h2>
+<p>Every company's data looks different: column names, layouts and how far the work has gone. Two AI jobs solve this:</p>
+<ol>
+<li><b>Schema mapping</b> — the AI reads the column names and a few sample rows (e.g. <code>Vch Dt, Particulars, Dr Amt, Cr Amt</code>) and maps them to our standard fields (<code>date, account, debit, credit, narration</code>). Code then checks the mapping (dates parse, debits = credits per voucher). If unsure, it asks the user once and remembers.</li>
+<li><b>Stage detection</b> — decides what the data is and where the cycle stopped:
+<table>
+<tr><th>The user has…</th><th>The tool continues from…</th></tr>
+<tr><td>Only documents</td><td>Step 1 — read, then journal</td></tr>
+<tr><td>A day book / journal table</td><td>Step 3 — ledgers</td></tr>
+<tr><td>Ledger balances</td><td>Step 5 — trial balance</td></tr>
+<tr><td>A trial balance (maybe half-adjusted)</td><td>Step 6–8 — reconciliations and adjustments still missing</td></tr>
+<tr><td>Draft statements</td><td>Step 14 — verify, reformat to Schedule III, add notes</td></tr>
+<tr><td>A mix (TB till September + invoices after)</td><td>Merges both, continues from the latest complete point</td></tr>
+</table></li>
+<li><b>Entity detection</b> — sole proprietor, partnership or company (from capital accounts, partner names, share capital) decides the format: Trading &amp; P&amp;L + Balance Sheet, or Schedule III.</li>
+</ol>
+
+<h2>4. Where the LLM (generative AI) works, and where code works</h2>
+<div class="tw"><table>
+<tr><th>Generative AI (LLM) — reading, judging, writing</th><th>Code — every number</th></tr>
+<tr><td><ul>
+<li>Map unknown column names and ledger names</li><li>Detect stage and entity type</li><li>Classify transactions into Dr/Cr (S2)</li>
+<li>Propose year-end adjustments from documents (e.g. "insurance ₹12,000 paid 1 Oct for 12 months → ₹6,000 prepaid")</li>
+<li>Map ledgers to Schedule III / Trading / P&amp;L heads</li><li>Draft notes to accounts, accounting policies, management commentary</li>
+<li>Explain reconciliation differences and failed checks</li><li>Answer any question in chat (Finance Assistant)</li></ul></td>
+<td><ul>
+<li>Posting journal → ledger</li><li>Balances, trial balance totals</li><li>Depreciation, closing stock, provision amounts</li>
+<li>Closing entries, profit transfer</li><li>Statement totals and sub-totals</li><li>Cash flow statement</li><li>All verification checks</li></ul></td></tr>
+</table></div>
+<div class="box a"><b>Rule we keep:</b> the AI decides <i>what</i> should happen; code decides <i>how much</i>. An LLM never adds up money. This is what makes the output trustworthy — and it is also a research question (S5 compares this against "LLM alone").</div>
+
+<h2>5. Why chunking, embedding and vector storage — and where they are</h2>
+<p>They are in the system already (the S3 rule book), but the architecture diagram did not show them clearly. In the new design they get their own lane with <b>two</b> libraries:</p>
+<ol>
+<li><b>Rule library</b> (built): ICAI study material, Schedule III, accounting standards, notes learned from RBI/SEBI/Income Tax → parse (PyMuPDF) → chunk (by structure) → embed (E5) → FAISS vector store → hybrid search + re-ranker. Used to apply the right rule and cite it.</li>
+<li><b>Company document library</b> (new): long documents the user connects — lease agreements, loan sanction letters, insurance policies, board minutes, contracts. Same pipeline. Used to find facts for adjustments ("lease rent escalates 5% yearly", "loan interest 9.5%").</li>
+</ol>
+<div class="box v"><b>Why not for transactions?</b> Vector search returns the "top 5 most similar" passages — perfect for finding a rule, wrong for accounts, which need <i>every</i> transaction and <i>exact</i> amounts. Transactions therefore go to the SQL books; long text goes to the vector store. Each kind of data gets the store that suits it.</div>
+
+<h2>6. What this changes in the research</h2>
+<table>
+<tr><th>Step</th><th>Change</th></tr>
+<tr><td><b>S0 Connect &amp; map (new benchmark)</b></td><td>Compare ways to map unknown tables to our schema: fuzzy text matching, embedding similarity, small local LLM, large free LLM. Score: fields mapped correctly, stage detected correctly.</td></tr>
+<tr><td><b>S5 Statements (wider)</b></td><td>Four methods (code / LLM alone / LLM + code / LLM + ICAI) tested from <b>every starting stage</b> (documents, journal, ledger, TB) and for <b>each entity type</b> format, including year-end adjustments.</td></tr>
+<tr><td><b>S6 Verification</b></td><td>Checks vs no checks, now including reconciliations and adjustment checks.</td></tr>
+<tr><td>Test data</td><td>Extend the synthetic business with opening balances, fixed-asset register, closing stock, prepaid/outstanding items, loan schedule, a partnership and a company version, and "half-done" versions of the books in different layouts (Tally-style export, another ERP's column names, an Excel TB).</td></tr>
+</table>
+
+<h2>7. Build plan (fits the February deadline)</h2>
+<table>
+<tr><th>Week</th><th>Build</th></tr>
+<tr><td>1 (Dec 13–19)</td><td>Accounting-cycle engine in code: opening balances, ledgers, TB, adjustments, adjusted TB, closing entries, Trading/P&amp;L/BS, Schedule III, cash flow; answer-key test data with adjustments</td></tr>
+<tr><td>2 (Dec 20–26)</td><td>Connectors (files, folder, link, SQL, Tally XML, ERPNext/Odoo API); AI schema mapping + stage detection; S0 benchmark</td></tr>
+<tr><td>3–4 (Dec 27–Jan 9)</td><td>S5 benchmark (4 methods × starting stages × entity types); AI adjustments and notes; company-document RAG</td></tr>
+<tr><td>5 (Jan 10–16)</td><td>S6 verification benchmark; reconciliations</td></tr>
+<tr><td>6 (Jan 17–23)</td><td>End-to-end app: connect → continue → statements in the Finance Assistant screen</td></tr>
+<tr><td>7–9 (Jan 24–Feb 13)</td><td>Paper writing, dashboards, final checks</td></tr>
+</table>
+
+<h2>8. Study brief for you (before we build)</h2>
+<ul>
+<li>Revise in ICAI Foundation/Intermediate accounts: <b>rectification of errors, bank reconciliation, final accounts with adjustments</b> (sole proprietor), <b>partnership final accounts</b>, <b>Schedule III Division I</b>.</li>
+<li>Look at how <b>Tally Prime</b> exports Day Book and Trial Balance (Gateway of Tally → Display → Day Book → Export).</li>
+<li>Think about: which adjustments are most common in the SMEs you know? Which ERP do they use most?</li>
+</ul>
+</div></body></html>

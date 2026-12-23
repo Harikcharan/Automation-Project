@@ -1,0 +1,25 @@
+Om Electricals
+No. 238, 1st Cross, Bengaluru, Karnataka - 562724
+GSTIN 29MFKPB2697M1ZI
+INVOICE
+Tax Invoice (Original for Recipient)
+Billed To
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Invoice # OE/436
+Invoice Date 02/03/2026
+Place of Supply Karnataka (29)
+Supplier State Karnataka (29)
+# Item HSN Qty Rate Taxable GST% CGST SGST IGST Total
+1 Copper Wire 1.5 sq mm 90m 85444999 10 1,139.59 11,395.90 18% 1,025.63 1,025.63 0.00 13,447.16
+2 LED Bulb 9W 85395000 54 72.05 3,890.70 18% 350.16 350.16 0.00 4,591.02
+Sub Total (Taxable) 15,286.60
+CGST 1,375.79
+SGST 1,375.79
+IGST 0.00
+Rounding -0.18
+Grand Total (INR) 18,038.00
+In words: Rupees Eighteen Thousand Thirty Eight Only
+Thank you for your business. This is a computer-generated invoice.

@@ -1,0 +1,23 @@
+
+--- Page 1 ---
+       Digital World     Systems
+       No.     190, Gandhi   Nagar,      Cher
+       GSTIN                    LABCW2442R12Q                                     INVOICE
+
+        Billed To
+        Sri Lakshmi       Electricals
+        No. 7.    Industrial Area, Bengaluru,      -
+        GSTIN:        Kamataka                      564012
+        State:    Kamataka (Code   29
+
+     5        HSN                                  oy     Rate      Taxable
+Laptop 1668                                         1        56.408.16        18%      000  000  10,153.47
+
+                                                                              Sub Total   (T:
+                                                                                  CGST    axable)         56,408.16
+                                                                              SGST                        0.00
+                                                                              IGST                        0.00
+                                                                                                          10,153.47
+                                                                              Rounding                    0.37
+    In  words:    RupeesSixty     Six Thousand FiveHundred Sixty    TwoOnly   Grand Total (INR)      66,562.00
+    Thank   you or your business.     Thisis     a computer-generated invoice.

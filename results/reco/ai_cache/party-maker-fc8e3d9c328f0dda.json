@@ -1,0 +1,24 @@
+{
+ "data": [
+  {
+   "item": 12,
+   "reason": "amount_error_theirs",
+   "who_corrects": "them",
+   "action": "Notify the customer Surya Enterprises to correct the invoice amount in their books from 123,678 to 123,687.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 13,
+   "reason": "posted_to_wrong_party",
+   "who_corrects": "us",
+   "action": "Transfer the invoice VPH/421 erroneously posted under Quick Fix Services to the correct supplier account Vision Print House.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 12,\n    \"reason\": \"amount_error_theirs\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Notify the customer Surya Enterprises to correct the invoice amount in their books from 123,678 to 123,687.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 13,\n    \"reason\": \"posted_to_wrong_party\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Transfer the invoice VPH/421 erroneously posted under Quick Fix Services to the correct supplier account Vision Print House.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 1.6,
+ "tokens": 1473
+}

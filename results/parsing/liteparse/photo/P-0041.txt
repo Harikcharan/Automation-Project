@@ -1,0 +1,25 @@
+
+--- Page 1 ---
+Skyline Broadband pyt
+No. 118, Man  Hubball, Ltd
+GSTIN 291        Karnataka -
+
+
+      Billed To
+  Sri Lakshmi
+  No.7.     Electricals
+          Industrial  Area,                Karnataka                 Invoice    # SBP/372
+  GSTIN:                                    -     564012             Invoice    Date 03/11/2025
+  State:  Kamataka    (Code 26                                       Place   of   Supply Kamataka
+                                                                     Supplier     State      (2g)
+                                                                                      Karnataka (29)
+   #   item                             HSN.     Qty     Rate
+       Broadband              Charges   998422      1.40575
+
+                                                                     Sub Total  (Taxable)
+                                                                     CGST
+                                                                     SGST
+                                                                      IGST
+                                                                      Rounding
+In words: Rupes One          Thousand  six Hundred Fifty NineOnly     Grand Total (INR)
+Thank you for  your business.  Thiis   computer-generatedinvoice,

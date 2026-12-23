@@ -1,0 +1,26 @@
+## **Quick Fix Services** 
+
+No. 241, Station Road, Bengaluru, Karnataka - 564333 GSTIN 29XTEFJ9909G3Z7 
+
+# **INVOICE** 
+
+Tax Invoice (Original for Recipient) 
+
+**Billed To Invoice #** QFS/318 **Sri Lakshmi Electricals Invoice Date** 26/02/2026 No. 7, Industrial Area, Bengaluru, Karnataka - 564012 **Place of Supply** Karnataka (29) GSTIN: 29FTRPR1424S2ZH **Supplier State** Karnataka (29) State: Karnataka (Code 29) 
+
+|**#**<br>**Item**|**HSN**|**Qty**|**Rate**|**Taxable**|**GST%**<br>**CGST**|**SGST**|**IGST**|**Total**|
+|---|---|---|---|---|---|---|---|---|
+|1<br>Shop Electrical Repairs|998719|1|2,787.50|2,787.50|18%<br>250.88|250.88|0.00|3,289.26|
+||||||Sub Total (Taxa|ble)||2,787.50|
+||||||CGST|||250.88|
+||||||SGST|||250.88|
+||||||IGST|||0.00|
+||||||Rounding|||-0.26|
+||||||**Grand Total (IN**|**R)**||**3,289.00**|
+
+
+
+In words: Rupees Three Thousand Two Hundred Eighty Nine Only 
+
+Thank you for your business. This is a computer-generated invoice. 
+

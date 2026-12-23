@@ -1,0 +1,129 @@
+{
+ "data": [
+  {
+   "refs": "PP/456, 2026-02-04, 29500.00",
+   "party": "Prakash Properties",
+   "reason": "duplicate_in_our_books",
+   "who_corrects": "us",
+   "action": "Reverse duplicate purchase entry recorded in our purchase register",
+   "entry": [
+    [
+     "Prakash Properties",
+     29500.0,
+     0.0
+    ],
+    [
+     "Purchases",
+     0.0,
+     25000.0
+    ],
+    [
+     "Input CGST",
+     0.0,
+     2250.0
+    ],
+    [
+     "Input SGST",
+     0.0,
+     2250.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "refs": "KA/889, 2026-03-24, 11800.0",
+   "party": "Kaveri Agencies",
+   "reason": "not_in_our_books",
+   "who_corrects": "us",
+   "action": "Record genuine missed invoice from GSTR-2B in our purchase register",
+   "entry": [
+    [
+     "Purchases",
+     10000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     900.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     900.0,
+     0.0
+    ],
+    [
+     "Kaveri Agencies",
+     0.0,
+     11800.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "refs": "STC/1180, 2026-02-11, 49560.0",
+   "party": "Sunrise Trading Co",
+   "reason": "not_in_our_books",
+   "who_corrects": "us",
+   "action": "Verify unknown supplier invoice; if fake or wrong GSTIN, do not record; if genuine, record it.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "refs": "RA/CN/014, 2026-03-15, 2360.0",
+   "party": "Royal Agencies",
+   "reason": "not_in_our_books",
+   "who_corrects": "us",
+   "action": "Record credit note from GSTR-2B in our books and reduce ITC / ledger balance",
+   "entry": [
+    [
+     "Royal Agencies",
+     2360.0,
+     0.0
+    ],
+    [
+     "Purchase Returns",
+     0.0,
+     2000.0
+    ],
+    [
+     "Input IGST",
+     0.0,
+     180.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "refs": "SBP/439, 2026-02-01, 1201.0",
+   "party": "Skyline Broadband Pvt Ltd",
+   "reason": "taxable_value_mismatch",
+   "who_corrects": "them",
+   "action": "Supplier reported different taxable value in GSTR-2B (our books: 1017.49, GSTR-2B: 1467.49). Supplier must amend.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "refs": "KSR/395, 2025-10-24, 7080.0",
+   "party": "K S Rao & Associates",
+   "reason": "taxable_value_mismatch",
+   "who_corrects": "them",
+   "action": "Invoice date mismatch between our books (2025-10-22) and GSTR-2B (2025-10-24). Supplier must amend.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "refs": "OE/436, 2026-03-02, 18038.0",
+   "party": "Om Electricals",
+   "reason": "tax_head_mismatch",
+   "who_corrects": "them",
+   "action": "Supplier reported IGST instead of CGST+SGST. Supplier must amend.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"refs\": \"PP/456, 2026-02-04, 29500.00\",\n    \"party\": \"Prakash Properties\",\n    \"reason\": \"duplicate_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Reverse duplicate purchase entry recorded in our purchase register\",\n    \"entry\": [\n      [\"Prakash Properties\", 29500.00, 0.00],\n      [\"Purchases\", 0.00, 25000.00],\n      [\"Input CGST\", 0.00, 2250.00],\n      [\"Input SGST\", 0.00, 2250.00]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"refs\": \"KA/889, 2026-03-24, 11800.0\",\n    \"party\": \"Kaveri Agencies\",\n    \"reason\": \"not_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record genuine missed invoice from GSTR-2B in our purchase register\",\n    \"entry\": [\n      [\"Purchases\", 10000.00, 0.00],\n      [\"Input CGST\", 900.00, 0.00],\n      [\"Input SGST\", 900.00, 0.00],\n      [\"Kaveri Agencies\", 0.00, 11800.00]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"refs\": \"STC/1180, 2026-02-11, 49560.0\",\n    \"party\": \"Sunrise Trading Co\",\n    \"reason\": \"not_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Verify unknown supplier invoice; if fake or wrong GSTIN, do not record; if genuine, record it.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"refs\": \"RA/CN/014, 2026-03-15, 2360.0\",\n    \"party\": \"Royal Agencies\",\n    \"reason\": \"not_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record credit note from GSTR-2B in our books and reduce ITC / ledger balance\",\n    \"entry\": [\n      [\"Royal Agencies\", 2360.00, 0.00],\n      [\"Purchase Returns\", 0.00, 2000.00],\n      [\"Input IGST\", 0.00, 180.00]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"refs\": \"SBP/439, 2026-02-01, 1201.0\",\n    \"party\": \"Skyline Broadband Pvt Ltd\",\n    \"reason\": \"taxable_value_mismatch\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Supplier reported different taxable value in GSTR-2B (our books: 1017.49, GSTR-2B: 1467.49). Supplier must amend.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"refs\": \"KSR/395, 2025-10-24, 7080.0\",\n    \"party\": \"K S Rao & Associates\",\n    \"reason\": \"taxable_value_mismatch\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Invoice date mismatch between our books (2025-10-22) and GSTR-2B (2025-10-24). Supplier must amend.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"refs\": \"OE/436, 2026-03-02, 18038.0\",\n    \"party\": \"Om Electricals\",\n    \"reason\": \"tax_head_mismatch\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Supplier reported IGST instead of CGST+SGST. Supplier must amend.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  }\n]\n```",
+ "provider": "gemini",
+ "seconds": 3.2,
+ "tokens": 12334
+}

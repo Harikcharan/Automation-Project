@@ -1,0 +1,153 @@
+Surya Distributors
+No. 179, Nehru Street, Mangaluru, Karnataka - 567973
+GSTIN 29EFBFX8883B3ZB
+
+Billed To
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+
+INVOICE
+Tax Invoice (Original for Recipient)
+
+Invoice # SD/184
+Invoice Date 14/05/2025
+Place of Supply Karnataka (29)
+Supplier State Karnataka (29)
+
+HSN
+
+Qty
+
+Rate
+
+Taxable
+
+GST% CGST
+
+SGST
+
+IGST
+
+Total
+
+#
+
+1
+
+2
+
+3
+
+4
+
+Item
+
+LED Bulb 9W
+
+85395000
+
+Copper Wire 1.5 sq mm 90m 85444999
+
+MCB 32A Single Pole
+
+LED Tube Light 20W
+
+85362010
+
+94054900
+
+92
+
+33
+
+12
+
+48
+
+72.10
+
+6,633.20
+
+18%
+
+596.99
+
+596.99
+
+1,102.80
+
+36,392.40
+
+18%
+
+3,275.32
+
+3,275.32
+
+141.54
+
+1,698.48
+
+18%
+
+152.86
+
+152.86
+
+209.12
+
+10,037.76
+
+18%
+
+903.40
+
+903.40
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+7,827.18
+
+42,943.04
+
+2,004.20
+
+11,844.56
+
+Sub Total (Taxable)
+
+CGST
+
+SGST
+
+IGST
+
+Rounding
+
+54,761.84
+
+4,928.57
+
+4,928.57
+
+0.00
+
+0.02
+
+Grand Total (INR)
+
+64,619.00
+
+In words: Rupees Sixty Four Thousand Six Hundred Nineteen Only
+
+Thank you for your business. This is a computer-generated invoice.
+
+

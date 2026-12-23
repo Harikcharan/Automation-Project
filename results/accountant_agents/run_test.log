@@ -1,0 +1,485 @@
+298 documents (test set). Finding similar past entries ...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  75%|███████▌  | 150/199 [00:00<00:00, 1435.69it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1881.21it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+SINGLE agent (Gemini 3.5 Flash-Lite alone, past examples, no code facts, no checks):
+  single: 4/298
+  single: 8/298
+  single: 12/298
+  single: 16/298
+  single: 20/298
+  single: 24/298
+  single: 28/298
+  single: 32/298
+  single: 36/298
+  single: 40/298
+  single: 44/298
+  single: 48/298
+  single: 52/298
+  single: 56/298
+  single: 60/298
+  single: 64/298
+  single: 68/298
+  single: 72/298
+  single: 76/298
+  single: 80/298
+  single: 84/298
+  single: 88/298
+  single: 92/298
+  single: 96/298
+  single: 100/298
+  single: 104/298
+  single: 108/298
+  single: 112/298
+  single: 116/298
+  single: 120/298
+  single: 124/298
+  single: 128/298
+  single: 132/298
+  single: 136/298
+  single: 140/298
+  single: 144/298
+  single: 148/298
+  single: 152/298
+  single: 156/298
+  single: 160/298
+  single: 164/298
+  single: 168/298
+  single: 172/298
+  single: 176/298
+  single: 180/298
+  single: 184/298
+  single: 188/298
+  single: 192/298
+  single: 196/298
+  single: 200/298
+  single: 204/298
+  single: 208/298
+  single: 212/298
+  single: 216/298
+  single: 220/298
+  single: 224/298
+  single: 228/298
+  single: 232/298
+  single: 236/298
+  single: 240/298
+  single: 244/298
+  single: 248/298
+  single: 252/298
+  single: 256/298
+  single: 260/298
+  single: 264/298
+  single: 268/298
+  single: 272/298
+  single: 276/298
+  single: 280/298
+  single: 284/298
+  single: 288/298
+  single: 292/298
+  single: 296/298
+  single: 298/298
+MULTI-agent team:
+  vote-gemini: 4/298
+  vote-gemini: 8/298
+  vote-gemini: 12/298
+  vote-gemini: 16/298
+  vote-gemini: 20/298
+  vote-gemini: 24/298
+  vote-gemini: 28/298
+  vote-gemini: 32/298
+  vote-gemini: 36/298
+  vote-gemini: 40/298
+  vote-gemini: 44/298
+  vote-gemini: 48/298
+  vote-gemini: 52/298
+  vote-gemini: 56/298
+  vote-gemini: 60/298
+  vote-gemini: 64/298
+  vote-gemini: 68/298
+  vote-gemini: 72/298
+  vote-gemini: 76/298
+  vote-gemini: 80/298
+  vote-gemini: 84/298
+  vote-gemini: 88/298
+  vote-gemini: 92/298
+  vote-gemini: 96/298
+  vote-gemini: 100/298
+  vote-gemini: 104/298
+  vote-gemini: 108/298
+  vote-gemini: 112/298
+  vote-gemini: 116/298
+  vote-gemini: 120/298
+  vote-gemini: 124/298
+  vote-gemini: 128/298
+  vote-gemini: 132/298
+  vote-gemini: 136/298
+  vote-gemini: 140/298
+  vote-gemini: 144/298
+  vote-gemini: 148/298
+  vote-gemini: 152/298
+  vote-gemini: 156/298
+  vote-gemini: 160/298
+  vote-gemini: 164/298
+  vote-gemini: 168/298
+  vote-gemini: 172/298
+  vote-gemini: 176/298
+  vote-gemini: 180/298
+  vote-gemini: 184/298
+  vote-gemini: 188/298
+  vote-gemini: 192/298
+  vote-gemini: 196/298
+  vote-gemini: 200/298
+  vote-gemini: 204/298
+  vote-gemini: 208/298
+  vote-gemini: 212/298
+  vote-gemini: 216/298
+  vote-gemini: 220/298
+  vote-gemini: 224/298
+  vote-gemini: 228/298
+  vote-gemini: 232/298
+  vote-gemini: 236/298
+  vote-gemini: 240/298
+  vote-gemini: 244/298
+  vote-gemini: 248/298
+  vote-gemini: 252/298
+  vote-gemini: 256/298
+  vote-gemini: 260/298
+  vote-gemini: 264/298
+  vote-gemini: 268/298
+  vote-gemini: 272/298
+  vote-gemini: 276/298
+  vote-gemini: 280/298
+  vote-gemini: 284/298
+  vote-gemini: 288/298
+  vote-gemini: 292/298
+  vote-gemini: 296/298
+  vote-gemini: 298/298
+  vote-gpt-oss: 4/298
+  vote-gpt-oss: 8/298
+  (groq free limit: waiting 5 s)
+  vote-gpt-oss: 12/298
+  (groq free limit: waiting 24 s)
+  (groq free limit: waiting 14 s)
+  vote-gpt-oss: 16/298
+  (groq free limit: waiting 23 s)
+  vote-gpt-oss: 20/298
+  (groq free limit: waiting 19 s)
+  vote-gpt-oss: 24/298
+  (groq free limit: waiting 18 s)
+  vote-gpt-oss: 28/298
+  (groq free limit: waiting 22 s)
+  vote-gpt-oss: 32/298
+  (groq free limit: waiting 10 s)
+  vote-gpt-oss: 36/298
+  (groq free limit: waiting 22 s)
+  vote-gpt-oss: 40/298
+  (groq free limit: waiting 14 s)
+  vote-gpt-oss: 44/298
+  (groq free limit: waiting 21 s)
+  vote-gpt-oss: 48/298
+  (groq free limit: waiting 10 s)
+  vote-gpt-oss: 52/298
+  (groq free limit: waiting 18 s)
+  vote-gpt-oss: 56/298
+  (groq free limit: waiting 19 s)
+  vote-gpt-oss: 60/298
+  (groq free limit: waiting 20 s)
+  vote-gpt-oss: 64/298
+  (groq free limit: waiting 11 s)
+  vote-gpt-oss: 68/298
+  (groq free limit: waiting 21 s)
+  vote-gpt-oss: 72/298
+  (groq free limit: waiting 17 s)
+  vote-gpt-oss: 76/298
+  (groq free limit: waiting 22 s)
+  vote-gpt-oss: 80/298
+  (groq free limit: waiting 21 s)
+  vote-gpt-oss: 84/298
+  (groq free limit: waiting 21 s)
+  vote-gpt-oss: 88/298
+  (groq free limit: waiting 22 s)
+  vote-gpt-oss: 92/298
+  (groq free limit: waiting 7 s)
+  vote-gpt-oss: 96/298
+  (groq free limit: waiting 25 s)
+  vote-gpt-oss: 100/298
+  (groq free limit: waiting 18 s)
+  vote-gpt-oss: 104/298
+  (groq free limit: waiting 10 s)
+  vote-gpt-oss: 108/298
+  (groq free limit: waiting 20 s)
+  vote-gpt-oss: 112/298
+  (groq free limit: waiting 28 s)
+  vote-gpt-oss: 116/298
+  (groq free limit: waiting 11 s)
+  vote-gpt-oss: 120/298
+  (groq free limit: waiting 19 s)
+  vote-gpt-oss: 124/298
+  (groq free limit: waiting 21 s)
+  vote-gpt-oss: 128/298
+  (groq free limit: waiting 19 s)
+  vote-gpt-oss: 132/298
+  (groq free limit: waiting 22 s)
+  vote-gpt-oss: 136/298
+  (groq free limit: waiting 11 s)
+  vote-gpt-oss: 140/298
+  (groq free limit: waiting 8 s)
+  vote-gpt-oss: 144/298
+  (groq free limit: waiting 21 s)
+  vote-gpt-oss: 148/298
+  (groq free limit: waiting 11 s)
+  vote-gpt-oss: 152/298
+  (groq free limit: waiting 12 s)
+  vote-gpt-oss: 156/298
+  (groq free limit: waiting 20 s)
+  vote-gpt-oss: 160/298
+  (groq free limit: waiting 18 s)
+  vote-gpt-oss: 164/298
+  (groq free limit: waiting 11 s)
+  vote-gpt-oss: 168/298
+  (groq free limit: waiting 25 s)
+  vote-gpt-oss: 172/298
+  (groq free limit: waiting 14 s)
+  vote-gpt-oss: 176/298
+  (groq free limit: waiting 24 s)
+  vote-gpt-oss: 180/298
+  (groq free limit: waiting 19 s)
+  vote-gpt-oss: 184/298
+  (groq free limit: waiting 22 s)
+  vote-gpt-oss: 188/298
+  (groq free limit: waiting 10 s)
+  vote-gpt-oss: 192/298
+  (groq free limit: waiting 23 s)
+  vote-gpt-oss: 196/298
+  (groq free limit: waiting 9 s)
+  vote-gpt-oss: 200/298
+  (groq free limit: waiting 18 s)
+  vote-gpt-oss: 204/298
+  (groq free limit: waiting 20 s)
+  vote-gpt-oss: 208/298
+  (groq free limit: waiting 11 s)
+  vote-gpt-oss: 212/298
+  (groq free limit: waiting 15 s)
+  vote-gpt-oss: 216/298
+  (groq free limit: waiting 22 s)
+  vote-gpt-oss: 220/298
+  (groq free limit: waiting 11 s)
+  vote-gpt-oss: 224/298
+  (groq free limit: waiting 23 s)
+  vote-gpt-oss: 228/298
+  (groq free limit: waiting 18 s)
+  vote-gpt-oss: 232/298
+  (groq free limit: waiting 20 s)
+  vote-gpt-oss: 236/298
+  (groq free limit: waiting 10 s)
+  vote-gpt-oss: 240/298
+  (groq free limit: waiting 23 s)
+  vote-gpt-oss: 244/298
+  (groq free limit: waiting 18 s)
+  vote-gpt-oss: 248/298
+  (groq free limit: waiting 11 s)
+  vote-gpt-oss: 252/298
+  (groq free limit: waiting 12 s)
+  vote-gpt-oss: 256/298
+  (groq free limit: waiting 8 s)
+  vote-gpt-oss: 260/298
+  (groq free limit: waiting 9 s)
+  vote-gpt-oss: 264/298
+  (groq free limit: waiting 11 s)
+  vote-gpt-oss: 268/298
+  (groq free limit: waiting 14 s)
+  vote-gpt-oss: 272/298
+  (groq free limit: waiting 9 s)
+  vote-gpt-oss: 276/298
+  (groq free limit: waiting 13 s)
+  vote-gpt-oss: 280/298
+  (groq free limit: waiting 11 s)
+  vote-gpt-oss: 284/298
+  (groq free limit: waiting 9 s)
+  vote-gpt-oss: 288/298
+  (groq free limit: waiting 15 s)
+  vote-gpt-oss: 292/298
+  (groq free limit: waiting 8 s)
+  vote-gpt-oss: 296/298
+  (groq free limit: waiting 6 s)
+  vote-gpt-oss: 298/298
+  vote-qwen: 4/298
+  vote-qwen: 8/298
+  (groq free limit: waiting 19 s)
+  vote-qwen: 12/298
+  (groq free limit: waiting 27 s)
+  vote-qwen: 16/298
+  (groq free limit: waiting 26 s)
+  vote-qwen: 20/298
+  (groq free limit: waiting 22 s)
+  vote-qwen: 24/298
+  (groq free limit: waiting 22 s)
+  vote-qwen: 28/298
+  (groq free limit: waiting 26 s)
+  vote-qwen: 32/298
+  (groq free limit: waiting 25 s)
+  vote-qwen: 36/298
+  (groq free limit: waiting 25 s)
+  vote-qwen: 40/298
+  (groq free limit: waiting 29 s)
+  vote-qwen: 44/298
+  (groq free limit: waiting 25 s)
+  vote-qwen: 48/298
+  (groq free limit: waiting 25 s)
+  vote-qwen: 52/298
+  (groq free limit: waiting 22 s)
+  vote-qwen: 56/298
+  (groq free limit: waiting 22 s)
+  vote-qwen: 60/298
+  (groq free limit: waiting 22 s)
+  vote-qwen: 64/298
+  (groq free limit: waiting 24 s)
+  vote-qwen: 68/298
+  (groq free limit: waiting 25 s)
+  vote-qwen: 72/298
+  (groq free limit: waiting 19 s)
+  vote-qwen: 76/298
+  (groq free limit: waiting 25 s)
+  vote-qwen: 80/298
+  (groq free limit: waiting 16 s)
+  vote-qwen: 84/298
+  (groq free limit: waiting 24 s)
+  vote-qwen: 88/298
+  (groq free limit: waiting 16 s)
+  vote-qwen: 92/298
+  (groq free limit: waiting 9 s)
+  vote-qwen: 96/298
+  (groq free limit: waiting 29 s)
+  (groq free limit: waiting 28 s)
+  (groq free limit: waiting 27 s)
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 20 s)
+  vote-qwen: 100/298
+  (groq free limit: waiting 22 s)
+  vote-qwen: 104/298
+  (groq free limit: waiting 22 s)
+  (groq free limit: waiting 22 s)
+  vote-qwen: 108/298
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 2 s)
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 8 s)
+  vote-qwen: 112/298
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 24 s)
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 8 s)
+  (groq free limit: waiting 20 s)
+  vote-qwen: 116/298
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 4 s)
+  (groq free limit: waiting 20 s)
+  vote-qwen: 120/298
+  (groq free limit: waiting 20 s)
+  vote-qwen: 124/298
+  vote-qwen: 128/298
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 11 s)
+  vote-qwen: 132/298
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 5 s)
+  vote-qwen: 136/298
+  (groq free limit: waiting 14 s)
+  vote-qwen: 140/298
+  (groq free limit: waiting 20 s)
+  vote-qwen: 144/298
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 5 s)
+  vote-qwen: 148/298
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 20 s)
+  (groq free limit: waiting 20 s)
+  vote-qwen: 152/298
+  (groq free limit: waiting 19 s)
+  (groq qwen/qwen3.8-27b: free limit, unavailable for 13 min -> trying the next provider)
+  (groq qwen/qwen3.8-27b: free limit, unavailable for 1 min -> trying the next provider)
+  (groq free limit: waiting 5 s)
+  vote-qwen: 156/298
+  (groq qwen/qwen3.8-27b: free limit, unavailable for 22 min -> trying the next provider)
+  vote-qwen: 160/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 164/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 168/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 172/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 176/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 180/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 184/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 188/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 192/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 196/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 200/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 204/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 208/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 212/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 216/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 220/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 224/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 228/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 232/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 236/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 240/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 244/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 248/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 252/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 256/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 260/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 264/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 268/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 272/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 276/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 280/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 284/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 288/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 292/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 296/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  vote-qwen: 298/298  (DailyLimit: acc_qwen: free limit reached on every provider, try again in 22 min)
+  (gemini gemini-3.5-flash: free limit, unavailable for 60 min -> trying the next provider)
+  reviewer: 4/144
+  reviewer: 8/144
+  reviewer: 12/144
+  reviewer: 16/144
+  reviewer: 20/144
+  (gemini gemini-3-flash-preview: free limit, unavailable for 60 min -> trying the next provider)
+  reviewer: 24/144
+  reviewer: 28/144
+  reviewer: 32/144
+  reviewer: 36/144
+  reviewer: 40/144
+  reviewer: 44/144
+  reviewer: 48/144
+  reviewer: 52/144
+  reviewer: 56/144
+  reviewer: 60/144
+  reviewer: 64/144
+  reviewer: 68/144
+  reviewer: 72/144
+  reviewer: 76/144
+  reviewer: 80/144
+  reviewer: 84/144
+  reviewer: 88/144
+  reviewer: 92/144
+  reviewer: 96/144
+  reviewer: 100/144
+  reviewer: 104/144
+  reviewer: 108/144
+  reviewer: 112/144
+  reviewer: 116/144
+  reviewer: 120/144
+  reviewer: 124/144
+  reviewer: 128/144
+  reviewer: 132/144
+  reviewer: 136/144
+  reviewer: 140/144
+  reviewer: 144/144
+{"system": "single", "documents": 298, "entry_right": 298, "posted": 298, "posted_right": 298, "to_human": 0, "silent_errors": 0, "ai_calls": 75, "ai_seconds": 478.2, "tokens": 220031, "errors": 0}
+{"system": "multi", "documents": 298, "entry_right": 298, "posted": 298, "posted_right": 298, "to_human": 0, "silent_errors": 0, "ai_calls": 261, "ai_seconds": 4648.6, "tokens": 694327, "errors": 36}
+{"system": "majority vote 2 of 3 (old design)", "documents": 298, "entry_right": 298, "posted": 298, "posted_right": 298, "to_human": 0, "silent_errors": 0, "ai_calls": 0, "ai_seconds": 0, "tokens": 0, "errors": 0}
+{"system": "gemini alone + code facts", "documents": 298, "entry_right": 298, "posted": 298, "posted_right": 298, "to_human": 0, "silent_errors": 0, "ai_calls": 0, "ai_seconds": 0, "tokens": 0, "errors": 0}
+{"system": "gpt-oss alone + code facts", "documents": 298, "entry_right": 297, "posted": 298, "posted_right": 297, "to_human": 0, "silent_errors": 1, "ai_calls": 0, "ai_seconds": 0, "tokens": 0, "errors": 0}
+{"system": "qwen alone + code facts", "documents": 298, "entry_right": 155, "posted": 298, "posted_right": 155, "to_human": 0, "silent_errors": 143, "ai_calls": 0, "ai_seconds": 0, "tokens": 0, "errors": 0}
+-> D:\Empirical_Research\Automation Project\results\accountant_agents\results_test.json

@@ -1,0 +1,39 @@
+Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN: 29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+Bill To:
+
+Royal Enterprises
+
+No. 41, Ring Road, Nagpur, Maharashtra - 419771
+
+Invoice No: SLE/25-26/058 Invoice Date: 18-Mar-2026 Place of Supply: Maharashtra (27)
+
+GSTIN: 27KPMFI9064A3Z3
+
+State: Maharashtra (Code 27)
+
+| S.No | Description of Goods / Services | HSN/SAC  | Qty Unit      |     | Rate (Rs.) | Amount (Rs.) |
+|------|---------------------------------|----------|---------------|-----|------------|--------------|
+| 1    | LED Bulb 9W                     | 85395000 | 157           | Nos | 102.76     | 16,133.32    |
+| 2    | Ceiling Fan 1200mm              | 84145110 | 5             | Nos | 2,273.90   | 11,369.50    |
+| 3    | MCB 32A Single Pole             | 85362010 | 33            | Nos | 244.73     | 8,076.09     |
+| 4    | Extension Board 4-Socket        | 85366990 | 24            | Nos | 423.71     | 10,169.04    |
+| 5    | Modular Switch 6A               | 85365090 | 208           | Nos | 50.17      | 10,435.36    |
+| 6    | Solar Lantern                   | 85131010 | 9             | Nos | 750.94     | 6,758.46     |
+|      |                                 |          | Taxable Value |     |            | 62,941.77    |
+|      |                                 |          | IGST @ 5%     |     |            | 337.92       |
+|      |                                 |          | IGST @ 18%    |     |            | 10,113.00    |
+|      |                                 |          | Round Off     |     |            | 0.31         |
+|      |                                 |          | Total (Rs.)   |     |            | 73,393.00    |
+
+Amount in words: Rupees Seventy Three Thousand Three Hundred Ninety Three Only
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory

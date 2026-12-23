@@ -1,0 +1,20 @@
+SkylineBroadbandPvt Ltd
+No.118,MarketStreet,Hubballi,Karnataka-561188 INVOICE
+GSTIN29LZZFC8808G3ZX Tax Invoice(Original for Recipient)
+BilledTo Invoice #SBP/439
+Sri Lakshmi Electricals InvoiceDate01/02/2026
+No.7,IndustrialArea,Bengaluru,Karnataka-564012 Place of Supply Karnataka (29)
+GSTIN:29FTRPR1424S2ZH SupplierStateKarnataka(29)
+State:Karnataka(Code29)
+# Item HSN Qty Rate Taxable GST% CGST SGST IGST
+Total
+1 998422 1 1,017.49 1,017.49
+BroadbandInternetCharges 18% 91.57 91.57 0.00 1,200.63
+Sub Total (Taxable) 1,017.49
+CGST 91.57
+SGST 91.57
+IGST 0.00
+Rounding 0.37
+Grand Total (INR) 1,201.00
+Inwords:RupeesOneThousand TwoHundred OneOnly
+Thankyou foryourbusiness.Thisisa computer-generatedinvoice.

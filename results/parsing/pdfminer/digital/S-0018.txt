@@ -1,0 +1,96 @@
+TAX INVOICE
+
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+
+Bill To:
+Royal Enterprises
+No. 41, Ring Road, Nagpur, Maharashtra - 419771
+GSTIN: 27KPMFI9064A3Z3
+State: Maharashtra (Code 27)
+
+Invoice No: SLE/25-26/018
+Invoice Date: 24-Jul-2025
+Place of Supply: Maharashtra (27)
+
+S.No
+
+Description of Goods / Services
+
+HSN/SAC
+
+Qty
+
+Unit
+
+Rate (Rs.)
+
+Amount (Rs.)
+
+1
+
+2
+
+3
+
+LED Bulb 9W
+
+Copper Wire 1.5 sq mm 90m
+
+Ceiling Fan 1200mm
+
+85395000
+
+85444999
+
+84145110
+
+56
+
+23
+
+11
+
+Nos
+
+Coil
+
+Nos
+
+102.06
+
+1,709.02
+
+1,915.68
+
+Taxable Value
+
+IGST @ 18%
+
+Round Off
+
+Total (Rs.)
+
+Amount in words: Rupees Seventy Seven Thousand Nine Hundred Ninety Two Only
+
+5,715.36
+
+39,307.46
+
+21,072.48
+
+66,095.30
+
+11,897.15
+
+-0.45
+
+77,992.00
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory
+
+

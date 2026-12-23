@@ -1,0 +1,17 @@
+Prakash Properties
+F INVOICE
+Billed To Invoice # PP/368
+Sri Lakshmi Electricals Invoice Date 01/10/2025
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 Place of Supply Karnataka (29)
+GSTIN: 29FTRPR1424S2ZH Supplier State Karnataka (29)
+State: Karnataka (Code 29)
+tem HSN ty Rate quate © GST cast = scsT_|— GST Total
+1 Shop Rent 997212 + 25,000.00 25,000.00 18% 2,250.00 2,250.00 0.00 29,500.00
+‘Sub Total (Taxable) 25,000.00
+cGsT 2,250.00
+SGST 2,250.00
+IGST 0.00
+Rounding 0.00
+Grand Total (INR) 29,500.00
+Jn words: Rupees Twenty Nine Thousand Five Hundred Only
+“Thank you for your business. This is a computer-generated invoice,

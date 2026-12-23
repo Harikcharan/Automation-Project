@@ -1,0 +1,29 @@
+
+--- Page 1 ---
+    TAX INVOICE
+
+Sri Lakshmi Electricals    -564012
+No. 7, Industrial Area, Bengaluru, Kamataka
+GSTIN:     20FTRPR142452ZH
+State: Kamataka (Code 29
+                                                                       Invoice No:   SLE/25-26/053
+Bill To:                                                               Invoice Date:  05-Feb-2026
+Anil Reddy                                                                 Place of Supply: Kamataka (29)
+Bengaluru, Kamataka
+GSTIN:     Unregistered
+State: Kamataka (Code 29    WoNsAC             | Gy                     |    Une          |    Rate(Rs)    [mom ee
+                                                                  |                       |        161.49       3,391 29
+                                                     85362010                     Nos
+                                                    “85366990     |              “Nos |                         6,461.70
+                                           85395000    _          |     7                 |     2               1.66194
+                                                                  1
+
+                                                     85131010           4   I                                   10,277.82
+
+                                                                  [cast @         25%
+                                                                       sasT@25%                ||                  12218
+                                                                       SGST @ 9%                                 1221.48
+                                                                       Round Off                                    0.27
+                                                                       Total(Rs.)                   26,807.00
+
+Amount in words:    Rupees Twenty Six Thousand Eight Hundred Seven Only

@@ -1,0 +1,15 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH
+State: Kamataka (Code 29)
+Bill To: Invoice No: SLE/25-26/022 Ganesh Agencies Invoice Date: 12-Aug-2025
+No. 62, Temple Road, Bengaluru, Kamataka - 561290 Place of Supply: Karnataka (29) GSTIN: 29TVZFR2060E3Z2
+‘State: Kamataka (Code 29)
+Description of Goods / Services Hswsac [ty | Unit | Rate(Rs) | Amount (Rs)
+MCB 32A Single Pole | esa62010 st 177.94 9,074.94 LED Bulb 93W 85395000 13 109.78 1,427.14 LED Tube Light 20W ‘94054900 21 247.43 5,196.03 2,175.69 4,351.38
+Ceiling Fan 1200mm 84145110
+3 ‘| Modular Switch 6A 85365090 84 [ Nos 73.70 6,190.80
+Taxable Value 26,240.29 CGST @ 9% 2,361.61 SGST @ 9% 2,361.61 Round Off 0.49 Total (Rs.) 30,964.00
+Amount in words: Rupees Thirty Thousand Nine Hundred Sixty Four Only
+For Sri Lakshmi Electricals
+Authorised Signatory

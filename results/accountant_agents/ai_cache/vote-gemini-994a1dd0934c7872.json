@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Sree Durga Constructions",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Purchases",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "HDFC Term Loan",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Repairs & Maintenance",
+   "itc": true,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\"item\": 0, \"account\": \"Sree Durga Constructions\", \"itc\": null, \"cash\": null},\n  {\"item\": 1, \"account\": \"Purchases\", \"itc\": true, \"cash\": null},\n  {\"item\": 2, \"account\": \"HDFC Term Loan\", \"itc\": null, \"cash\": null},\n  {\"item\": 3, \"account\": \"Repairs & Maintenance\", \"itc\": true, \"cash\": null}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.2,
+ "tokens": 3152
+}

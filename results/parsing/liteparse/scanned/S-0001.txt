@@ -1,0 +1,39 @@
+
+--- Page 1 ---
+             TAX INVOICE
+     Sri Lakshmi Electricals
+     No. 7, IndustrialArea, Bengaluru, Karnataka - 564012
+ GSTIN:  29FTRPR1424S2ZH
+ State: Karnataka     (Code 29
+
+ Bill To:
+ Sai Power Solutions                                                     Invoice No: SLE/25-26/001
+ No. 2, Main Road, Mysuru, Karnataka - 560964                            Invoice Date: 01-Apr-2025
+ GSTIN:  29BAIFQ38991328                                                 Place of Supply: Karnataka (29)
+ State: Karnataka     (Code 29
+
+       |                    Description
+ S.No        of Goods /        Services
+ 1       Copper Wire 1.5  sq mm                          HSN/SAC   Qty       Unit     Rate (Rs.)     Amount (Rs.)
+2            90m                                         85444999       21        Coil    1,648.52      34,618.92
+3        Ceiling Fan 1200mm                              84145110        4        Nos     233377         9,335.08
+4        Solar Lantern                                   85131010       10        Nos     727.49         7,274.90
+5        LED Bulb SW                                     85395000      180        Nos     99.29         17,872.20
+6        Extension Board 4-Socket                        85366990       27        Nos     398.53        10,760.31
+         Modular Switch 6A                               85365090       85        Nos     53.63         4,558.55
+                                                                   Taxable Value                        84,419.96
+                                                                           @     2.5%
+                                                                   CGST                                 181.87
+                                                                   SGST @ 2.5%                          181.87
+                                                                   CGST @ 9%                             6,943.06
+                                                                   SGST @ 9%                             6,943.06
+                                                                   Round Off                                 0.18
+ Amount  in words: Rupees Ninety   Eight Thousand Six Hundred      Total (Rs.)                          98,670.00
+                                                             Seventy Only
+
+
+
+                                                                                          For Sri Lakshmi Electricals
+
+
+                                                                                          Authorised Signatory

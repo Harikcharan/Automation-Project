@@ -1,0 +1,29 @@
+
+--- Page 1 ---
+TAX INVOICE
+
+
+
+No. 144,  1st Cross,   Dein,               Invoice No: SLE/25.26/009
+GSTIN:            New                      Invoice Date: 26-May. 2025
+State:        (Code                        Place  of Supply:
+              07                                  (07)
+
+                                                  Amount (Rs.)
+                                                                     12,401.56
+
+                                                                     18,269.16
+
+                                                                     68,406.78
+                                  |  Taxable  Value                  99,077.50
+                                | GST @       18%      I
+                                |    Round orf                       17,833.95
+                                |    Total(Rs,                       0.45
+                                                  1,16,911.00
+
+
+
+
+                                              For Sri Lakshmi        Electricals
+
+                                              Authorised             Signatory

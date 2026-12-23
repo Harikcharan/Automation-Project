@@ -1,0 +1,82 @@
+{
+ "P-01": {
+  "account": "Sales",
+  "itc": null,
+  "cash": false,
+  "valid": true,
+  "raw": "{\"account\": \"Sales\", \"cash\": false, \"itc\": null}",
+  "seconds": 194.8
+ },
+ "S-01": {
+  "account": "Sales",
+  "itc": null,
+  "cash": false,
+  "valid": true,
+  "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}",
+  "seconds": 92.6
+ },
+ "P-02": {
+  "account": "Purchases",
+  "itc": true,
+  "cash": null,
+  "valid": true,
+  "raw": "{\"account\": \"Purchases\", \"itc\": true, \"cash\": null}",
+  "seconds": 103.8
+ },
+ "S-02": {
+  "account": "Sales",
+  "itc": null,
+  "cash": false,
+  "valid": true,
+  "raw": "{\"account\": \"Sales\", \"cash\": false, \"itc\": null}",
+  "seconds": 99.1
+ },
+ "P-03": {
+  "account": "Computers",
+  "itc": true,
+  "cash": null,
+  "valid": true,
+  "raw": "{\"account\": \"Computers\", \"itc\": true, \"cash\": null}",
+  "seconds": 66.2
+ },
+ "S-03": {
+  "account": "Sales",
+  "itc": null,
+  "cash": true,
+  "valid": true,
+  "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": true}",
+  "seconds": 63.5
+ },
+ "P-04": {
+  "account": "Rent",
+  "itc": true,
+  "cash": null,
+  "valid": true,
+  "raw": "{\"account\": \"Rent\", \"itc\": true, \"cash\": null}",
+  "seconds": 63.2
+ },
+ "P-05": {
+  "account": "Sales",
+  "itc": null,
+  "cash": false,
+  "valid": true,
+  "raw": "{\"account\": \"Sales\", \"cash\": false, \"itc\": null}",
+  "seconds": 81.1
+ },
+ "S-04": {
+  "account": "Sales",
+  "itc": null,
+  "cash": false,
+  "valid": true,
+  "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}",
+  "seconds": 80.1
+ },
+ "CN-01": {
+  "account": "Sales Returns",
+  "itc": null,
+  "cash": false,
+  "valid": true,
+  "raw": "{\"account\": \"Sales Returns\", \"cash\": false, \"itc\": null}",
+  "seconds": 69.3
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "raw": "[\n  {\"account\": \"LED Bulb 9W (HSN 85395000)\", \"group\": \"Inventories\"},\n  {\"account\": \"LED Tube Light 20W (HSN 94054900)\", \"group\": \"Inventories\"}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.3
+}

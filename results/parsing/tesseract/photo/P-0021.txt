@@ -1,0 +1,27 @@
+Skyline Broadband Pvt Ltd
+fb dactea Mtaciartende INVOICE
+
+Billed To Invoice # SBP/308
+
+‘Sri Lakshmi Electricals Invoice Date 04/07/2025
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 Place of Supply Karnataka (29)
+
+GSTIN: 29FTRPR1424S2Z7H ‘Supplier State Karnataka (29)
+
+State: Karnataka (Code 29)
+
+hem ‘HSN: (Qty = Rate ‘Taxable GST% cCGST ‘SGST iGsT ‘Total
+
+‘Broadband Internet Charges 998422 1 1,316.84 1,316.84 18% 118.52 1918.52 0.00 1,553.88
+Sub Total (Taxable) 1,316.84
+CGST 118.52
+SGST 118.52
+IGST 0.00
+Rounding 0.12
+a en
+Grand Total (INR) 1,554.00
+
+In words: Rupees One Thousand Five Hundred Fifty Four Only
+
+‘Thank you for your business. This is a computer-generated invoice.

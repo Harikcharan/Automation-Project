@@ -1,0 +1,9 @@
+INVOICE ‘Tax Invoice (Original for Recipient)
+Invoice # PP/422
+Invoice Date 0201 2026
+Place of Supply Karnataka (29) Supplier State Karnataka (29)
+GsT™ cast sast Total 18% — 2250.00 2.250.00 0 29,500.00
+Sub Total (Taxable) 25,000.00 CGST 2,250.00 SGST 2,250.00 IGST 0.00
+Rounding 0.00 Grand Total (INR) 29,500.00
+tn words: Rupees Twenty Nine Thousand Five Hundred Only
+Thank you for your business. This is a computor generated invoice.

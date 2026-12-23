@@ -1,0 +1,24 @@
+TAXINVOICE
+Royal Agencies
+No.49,NehruStreet,Kochi,Kerala-687350
+GSTIN:32KHGFC7260Z3ZW
+State:Kerala(Code32)
+InvoiceNo:RA/192
+BillTo: InvoiceDate:31-Jul-2025
+Sri Lakshmi Electricals Place of Supply:Karnataka(29)
+No.7,IndustrialArea,Bengaluru,Karnataka-564012
+GSTIN:29FTRPR1424S2ZH
+State:Karnataka(Code29)
+HSN/SAC Qty Unit Rate(Rs.) Amount(Rs.)
+S.No Description of Goods/Services
+84145110 15 Nos 1,278.40 19,176.00
+1 CeilingFan1200mm
+85365090 206 Nos 50.29 10,359.74
+2 ModularSwitch6A
+TaxableValue 29,535.74
+IGST@18% 5,316.43
+Round Off -0.17
+Total (Rs.) 34,852.00
+Amount inwords:RupeesThirtyFourThousand Eight HundredFifty Two Only
+For Royal Agencies
+AuthorisedSignatory

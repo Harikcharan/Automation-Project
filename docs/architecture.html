@@ -1,0 +1,588 @@
+<title>Agentic Accounting Architecture</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: poster grid like the user's RAG diagram — numbered layer panels in flow order, then explainer sections below. */
+:root{
+  --bg:#f3f5f4; --surface:#ffffff; --ink:#15201d; --muted:#55625e; --line:#d5dcd9;
+  --band:#123d33; --band-ink:#eaf4f0; --band-soft:#9fc9b9;
+  --c1:#2f6fb0; --c2:#6a4fb3; --c3:#1f8a5b; --c4:#4b3a9a; --c5:#127f86;
+  --c6:#c2413b; --c7:#1a8aa8; --c8:#7d3f98; --c9:#b7791f; --c10:#4a5a66;
+  --new:#1f8a5b; --chg:#b7791f; --reuse:#5b6b78;
+  --f-display:"Archivo","Segoe UI",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1514; --surface:#171f1d; --ink:#e4ece9; --muted:#9aa9a4; --line:#2c3835;
+  --band:#0b2a23; --band-ink:#e4f2ec; --band-soft:#7fb8a4;
+  --c1:#6aa6e6; --c2:#a68ae8; --c3:#4cc28d; --c4:#9584e6; --c5:#3fbcc3;
+  --c6:#ee7a73; --c7:#55c0dd; --c8:#c58be0; --c9:#e2a849; --c10:#97a8b5;
+  --new:#4cc28d; --chg:#e2a849; --reuse:#97a8b5; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1514; --surface:#171f1d; --ink:#e4ece9; --muted:#9aa9a4; --line:#2c3835;
+  --band:#0b2a23; --band-ink:#e4f2ec; --band-soft:#7fb8a4;
+  --c1:#6aa6e6; --c2:#a68ae8; --c3:#4cc28d; --c4:#9584e6; --c5:#3fbcc3;
+  --c6:#ee7a73; --c7:#55c0dd; --c8:#c58be0; --c9:#e2a849; --c10:#97a8b5;
+  --new:#4cc28d; --chg:#e2a849; --reuse:#97a8b5; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
+.wrap{max-width:1480px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0}
+.mono{font-family:var(--f-mono)}
+
+/* header band */
+.hero{background:var(--band);color:var(--band-ink);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:26px}
+.hero .wrap{padding-block:0;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
+.hero h1{font-size:clamp(26px,3.4vw,40px);font-weight:800;letter-spacing:-.01em}
+.hero p{margin:6px 0 0;color:var(--band-soft);max-width:70ch}
+.verbs{display:flex;flex-wrap:wrap;gap:6px 0;font-family:var(--f-display);font-weight:500}
+.verbs span{padding:0 14px;border-left:1px solid var(--band-soft)}
+.verbs span:first-child{border-left:0;padding-left:0}
+
+/* legend */
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:18px 0 14px;color:var(--muted);font-size:13px}
+.chip{display:inline-block;font-family:var(--f-mono);font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;padding:1px 7px;border-radius:4px;border:1px solid currentColor;white-space:nowrap}
+.chip.new{color:var(--new)} .chip.chg{color:var(--chg)} .chip.reuse{color:var(--reuse)}
+.step{display:inline-block;font-family:var(--f-mono);font-size:11px;font-weight:500;padding:1px 6px;border-radius:4px;background:var(--ink);color:var(--bg);white-space:nowrap}
+
+/* poster grid */
+.row{display:grid;gap:14px;margin-bottom:14px}
+.row.top{grid-template-columns:repeat(5,minmax(0,1fr))}
+.row.mid{grid-template-columns:2.1fr 1fr 1.3fr}
+.row.low{grid-template-columns:1.25fr 1fr}
+@media (max-width:1250px){.row.top{grid-template-columns:repeat(3,minmax(0,1fr))}.row.mid{grid-template-columns:1fr 1fr}.row.mid .flowpanel{grid-column:1/-1}}
+@media (max-width:860px){.row.top,.row.mid,.row.low{grid-template-columns:minmax(0,1fr)}}
+
+.panel{--h:var(--c1);background:color-mix(in srgb,var(--h) 6%,var(--surface));border:1.5px solid color-mix(in srgb,var(--h) 45%,var(--line));border-radius:10px;min-width:0;display:flex;flex-direction:column}
+.ph{display:flex;align-items:center;gap:10px;padding:10px 12px;background:color-mix(in srgb,var(--h) 16%,var(--surface));border-bottom:1.5px solid color-mix(in srgb,var(--h) 35%,var(--line));border-radius:8px 8px 0 0}
+.num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--h);color:var(--surface);display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:15px}
+.ph h2{font-size:16px;font-weight:700;color:var(--h);line-height:1.2}
+.ph .sub{display:block;font-family:var(--f-body);font-weight:400;font-size:12px;color:var(--muted)}
+.pb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:9px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:8px 10px}
+.box h3{font-size:13.5px;font-weight:700;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;margin-bottom:3px}
+.box ul{margin:0;padding-left:17px;font-size:13px;color:var(--muted)}
+.box li{margin:1px 0}
+.box p{margin:0;font-size:13px;color:var(--muted)}
+.tools{margin-top:5px;font-family:var(--f-mono);font-size:11.5px;color:var(--h)}
+.note{font-size:12px;color:var(--muted);border-top:1px dashed var(--line);padding-top:7px}
+.p1{--h:var(--c1)} .p2{--h:var(--c2)} .p3{--h:var(--c3)} .p4{--h:var(--c4)} .p5{--h:var(--c5)}
+.p6{--h:var(--c6)} .p7{--h:var(--c7)} .p8{--h:var(--c8)} .p9{--h:var(--c9)} .p10{--h:var(--c10)}
+.skills{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:6px 9px;font-size:12.5px}
+.skill b{font-size:13px;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
+.skill span{color:var(--muted)}
+
+/* execution flow */
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px}
+.fs{flex:1 1 118px;min-width:0;background:var(--surface);border:1.5px solid color-mix(in srgb,var(--h) 50%,var(--line));border-radius:7px;padding:7px 9px;font-size:12.5px;color:var(--muted)}
+.fs b{display:block;color:var(--h);font-family:var(--f-display);font-size:13.5px;margin-bottom:2px}
+.arrow{align-self:center;color:var(--h);font-weight:700}
+.decide{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center;margin-top:10px}
+.diamond{width:92px;height:92px;transform:rotate(45deg);border:2px solid var(--h);background:var(--surface);display:grid;place-items:center;margin:14px}
+.diamond span{transform:rotate(-45deg);font-family:var(--f-display);font-weight:700;font-size:12px;text-align:center;color:var(--h);line-height:1.15}
+.paths{display:grid;gap:6px;font-size:13px}
+.paths div{background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:6px 9px}
+.paths .yes b{color:var(--new)} .paths .no b{color:var(--c6)}
+
+.formula{background:var(--band);color:var(--band-ink);border-radius:10px;padding:14px 16px;text-align:center;font-family:var(--f-display);font-weight:700;font-size:clamp(15px,1.6vw,19px)}
+.formula em{font-style:normal;color:var(--band-soft)}
+
+/* explainer sections */
+.sec{margin-top:40px}
+.sec>h2{font-size:24px;font-weight:800;margin-bottom:4px}
+.sec>p.lead{color:var(--muted);margin:0 0 16px;max-width:75ch}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:860px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.card h3{font-size:16px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px}
+.card ol,.card ul{margin:0;padding-left:20px}
+.card li{margin:4px 0}
+.card li b{color:var(--ink)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:640px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--f-display);font-size:13px;color:var(--muted);font-weight:700;background:color-mix(in srgb,var(--band) 6%,var(--surface))}
+tr:last-child td{border-bottom:0}
+td .mono{font-size:13px}
+.chat{display:grid;gap:8px}
+.msg{border-radius:10px;padding:10px 12px;font-size:14px;max-width:62ch}
+.msg.user{background:color-mix(in srgb,var(--c4) 12%,var(--surface));justify-self:end;border:1px solid color-mix(in srgb,var(--c4) 30%,var(--line))}
+.msg.ai{background:var(--surface);border:1px solid var(--line)}
+.msg small{display:block;font-family:var(--f-mono);font-size:11px;color:var(--muted);margin-bottom:3px;text-transform:uppercase;letter-spacing:.05em}
+.msg ul{margin:4px 0 0;padding-left:18px;color:var(--muted)}
+.trace{display:grid;gap:6px;counter-reset:t}
+.trace div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;font-size:13.5px;color:var(--muted)}
+.trace div::before{counter-increment:t;content:counter(t);width:24px;height:24px;border-radius:50%;background:var(--band);color:var(--band-ink);display:grid;place-items:center;font-size:12px;font-weight:600}
+.trace b{color:var(--ink)}
+:focus-visible{outline:2px solid var(--c1);outline-offset:2px}
+
+/* evaluation matrix */
+.evgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:980px){.evgrid{grid-template-columns:minmax(0,1fr)}}
+.ev{--h:var(--c1);background:var(--surface);border:1.5px solid color-mix(in srgb,var(--h) 40%,var(--line));border-radius:10px;min-width:0;display:flex;flex-direction:column}
+.ev header{padding:12px 14px;background:color-mix(in srgb,var(--h) 12%,var(--surface));border-radius:8px 8px 0 0;border-bottom:1px solid color-mix(in srgb,var(--h) 30%,var(--line))}
+.ev header h3{font-size:17px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:var(--h)}
+.ev header p{margin:4px 0 0;font-size:13.5px;color:var(--muted)}
+.ev .body{padding:10px 14px 14px;display:flex;flex-direction:column;gap:10px}
+.sub-h{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:2px 0 4px}
+.cands{display:grid;gap:5px}
+.cand{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;font-size:13.5px;align-items:start}
+.cand .l{width:24px;height:24px;border-radius:6px;background:color-mix(in srgb,var(--h) 18%,var(--surface));color:var(--h);display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:12px}
+.cand b{color:var(--ink)}
+.cand span{color:var(--muted)}
+.cand .t{display:block;font-family:var(--f-mono);font-size:11.5px;color:var(--h)}
+.kv{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 10px;font-size:13px;border-top:1px dashed var(--line);padding-top:8px}
+.kv dt{color:var(--muted);font-family:var(--f-mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;padding-top:2px}
+.kv dd{margin:0;color:var(--ink)}
+.subgroup{border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.subgroup .sub-h{color:var(--h)}
+.howto{counter-reset:h;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:980px){.howto{grid-template-columns:minmax(0,1fr)}}
+.howto .card h3::before{counter-increment:h;content:counter(h) " · ";color:var(--c9)}
+.tbd{color:var(--muted);font-style:italic}
+</style>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Agentic Accounting Automation</h1>
+      <p>From raw business documents to verified P&amp;L and Balance Sheet, automatically, using free tools. The AI reads, decides and explains. Code does every calculation.</p>
+    </div>
+    <div class="verbs"><span>Upload</span><span>Ask</span><span>Automate</span><span>Verify</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="legend">
+    <span><span class="chip new">New</span> not in your RAG design</span>
+    <span><span class="chip chg">Changed</span> reused but reshaped</span>
+    <span><span class="chip reuse">Reused</span> carried over as is</span>
+    <span><span class="step">S1</span>–<span class="step">S6</span> your six research steps (tools compared here)</span>
+  </div>
+
+  <!-- ROW 1 -->
+  <div class="row top">
+    <section class="panel p1">
+      <div class="ph"><span class="num">1</span><h2>Data Sources<span class="sub">what comes in</span></h2></div>
+      <div class="pb">
+        <div class="box"><h3>Business documents <span class="chip chg">Changed</span></h3>
+          <ul><li>Sales &amp; purchase invoices (PDF, photo)</li><li>Credit / debit notes</li><li>Bank statements (PDF, CSV)</li><li>Receipts, payment vouchers</li><li>Payroll summary</li></ul></div>
+        <div class="box"><h3>Ready-made records <span class="chip new">New</span></h3>
+          <ul><li>Journal / ledger (Excel, CSV)</li><li>Trial balance + adjustments</li><li>Last year's balance sheet (opening balances)</li></ul></div>
+        <div class="box"><h3>Business profile <span class="chip new">New</span></h3>
+          <ul><li>Entity type: proprietor / partnership / company</li><li>GSTIN, state, financial year</li><li>Chart of accounts (optional)</li></ul></div>
+        <div class="box"><h3>Knowledge sources <span class="chip chg">Changed</span></h3>
+          <ul><li>ICAI study material (472 PDFs, downloaded)</li><li>Schedule III, Companies Act</li><li>GST Acts &amp; Rules, Accounting Standards</li></ul></div>
+        <p class="note">Arrives by: a watched folder, an upload in chat, later a Google Drive or data-warehouse connector.</p>
+      </div>
+    </section>
+
+    <section class="panel p2">
+      <div class="ph"><span class="num">2</span><h2>Intake &amp; Processing<span class="sub">turn files into clean data</span></h2></div>
+      <div class="pb">
+        <div class="box"><h3>Intake watcher <span class="chip reuse">Reused</span></h3>
+          <p>Notices new files. Gives each a fingerprint (hash) so the same file is never booked twice.</p></div>
+        <div class="box"><h3>Document sorter <span class="chip new">New</span></h3>
+          <p>Sales invoice, purchase invoice, bank statement or trial balance? Uses our own GSTIN to tell a sale from a purchase.</p></div>
+        <div class="box"><h3>Field extraction <span class="step">S1</span></h3>
+          <p>Invoice no., date, party, GSTIN, items, taxable value, CGST / SGST / IGST, total. OCR for scans.</p>
+          <div class="tools">PyMuPDF · Docling · Tesseract · vision AI</div></div>
+        <div class="box"><h3>Data checks <span class="chip chg">Changed</span></h3>
+          <ul><li>Lines add up to the total</li><li>Tax = rate × taxable value</li><li>GSTIN format, date inside the period</li><li>Duplicate: same party + number + amount</li></ul></div>
+        <div class="box"><h3>Confidence score <span class="chip new">New</span></h3>
+          <p>Each field gets a score. Low score goes to the review desk.</p></div>
+      </div>
+    </section>
+
+    <section class="panel p3">
+      <div class="ph"><span class="num">3</span><h2>Knowledge &amp; Books<span class="sub">what the system knows and records</span></h2></div>
+      <div class="pb">
+        <div class="box"><h3>Rule book <span class="step">S3</span> <span class="chip reuse">Reused</span></h3>
+          <p>ICAI chapters, Schedule III and GST rules cut into chunks, labelled by course, paper, chapter and entity type. Searched by meaning.</p>
+          <div class="tools">ChromaDB · free embedding model</div></div>
+        <div class="box"><h3>Worked examples <span class="chip new">New</span></h3>
+          <p>Solved ICAI cases shown to the AI as "do it like this".</p></div>
+        <div class="box"><h3>The Books <span class="chip chg">Changed</span></h3>
+          <p>Accounts, parties, journal entries and lines, periods. Every entry must have Dr = Cr. Closed periods are locked.</p>
+          <div class="tools">SQLite</div></div>
+        <div class="box"><h3>Master data <span class="chip new">New</span></h3>
+          <p>Chart of accounts mapped to Schedule III lines and the proprietor / partnership formats. Customer and vendor list with state.</p></div>
+        <div class="box"><h3>Document store <span class="chip reuse">Reused</span></h3>
+          <p>Original files with page links. Every entry points back to its invoice.</p></div>
+        <p class="note">Dropped from the RAG design for now: knowledge graph, SEC / XBRL store, market data and news.</p>
+      </div>
+    </section>
+
+    <section class="panel p4">
+      <div class="ph"><span class="num">4</span><h2>Agentic Layer<span class="sub">the Manager</span></h2></div>
+      <div class="pb">
+        <div class="box"><h3>Two ways to start <span class="chip new">New</span></h3>
+          <ul><li><b>Chat:</b> "Prepare the P&amp;L for FY 2025-26"</li><li><b>Event:</b> a new file arrived, or the period ended</li></ul></div>
+        <div class="box"><h3>Manager (orchestrator) <span class="step">S4</span> <span class="chip chg">Changed</span></h3>
+          <ul><li>Understand the request</li><li>Identify entity and period</li><li>Readiness check: is any data missing?</li><li>Make a plan, choose skills</li><li>Run and monitor</li><li>Verify, then retry or ask the user</li></ul></div>
+        <div class="box"><h3>Research comparison</h3>
+          <p>Fixed workflow vs free-thinking agent. Free model A vs free model B.</p>
+          <div class="tools">LangGraph or plain Python<br>Ollama (local) · Gemini / Groq free tier</div></div>
+      </div>
+    </section>
+
+    <section class="panel p5">
+      <div class="ph"><span class="num">5</span><h2>Skills<span class="sub">specialists the Manager calls</span></h2></div>
+      <div class="pb skills">
+        <div class="skill"><b>Document Reader <span class="step">S1</span></b><span>Files to clean fields</span></div>
+        <div class="skill"><b>Accountant <span class="step">S2</span></b><span>Picks Dr / Cr accounts: rules, similarity or AI</span></div>
+        <div class="skill"><b>Rule Book Search <span class="step">S3</span></b><span>Finds the ICAI / law rule that applies</span></div>
+        <div class="skill"><b>Ledger Keeper <span class="chip new">New</span></b><span>Posts entries. Code only, no AI</span></div>
+        <div class="skill"><b>Bank Matcher <span class="chip new">New</span></b><span>Matches receipts and payments to invoices</span></div>
+        <div class="skill"><b>Adjustments <span class="chip new">New</span></b><span>Depreciation, closing stock, outstanding / prepaid, provisions, GST set-off</span></div>
+        <div class="skill"><b>Statement Builder <span class="step">S5</span></b><span>TB, P&amp;L, BS in 3 formats</span></div>
+        <div class="skill"><b>Checker <span class="step">S6</span></b><span>All accounting checks</span></div>
+        <div class="skill"><b>Analyst <span class="chip new">Later</span></b><span>Ratios, cash flow, M&amp;A</span></div>
+        <div class="skill"><b>Exporter <span class="chip reuse">Reused</span></b><span>Excel and PDF</span></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ROW 2 -->
+  <div class="row mid">
+    <section class="panel p6 flowpanel">
+      <div class="ph"><span class="num">6</span><h2>Execution Flow<span class="sub">what happens for every request or new file</span></h2></div>
+      <div class="pb">
+        <div class="flow">
+          <div class="fs"><b>1. Receive</b>Chat request or new file</div><span class="arrow" aria-hidden="true">→</span>
+          <div class="fs"><b>2. Understand</b>What is asked? Which entity and period?</div><span class="arrow" aria-hidden="true">→</span>
+          <div class="fs"><b>3. Readiness</b>Data missing? Ask the user. Never guess</div><span class="arrow" aria-hidden="true">→</span>
+          <div class="fs"><b>4. Plan</b>Which skills, in what order</div><span class="arrow" aria-hidden="true">→</span>
+          <div class="fs"><b>5. Execute</b>Read → classify → post → adjust</div><span class="arrow" aria-hidden="true">→</span>
+          <div class="fs"><b>6. Verify <span class="step">S6</span></b>Dr = Cr · TB tallies · BS tallies · GST reconciles</div>
+        </div>
+        <div class="decide">
+          <div class="diamond"><span>All checks<br>pass?</span></div>
+          <div class="paths">
+            <div class="yes"><b>Yes →</b> 7. Build the statements and reply to the user.</div>
+            <div class="no"><b>No →</b> find the failing entries, fix and re-check (up to 2 tries).</div>
+            <div class="no"><b>Still failing →</b> send to the <b>review desk</b>: a human approves or corrects, then the flow continues.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel p7">
+      <div class="ph"><span class="num">7</span><h2>AI Explanation<span class="sub">the "ChatGPT-like" voice</span></h2></div>
+      <div class="pb">
+        <div class="box"><ul>
+          <li>Explains the statements in plain English</li>
+          <li>Lists assumptions and missing information</li>
+          <li>Links each number to its invoice or rule chapter</li>
+          <li>Separates facts (from the books) from opinion (analysis)</li>
+        </ul></div>
+        <div class="box"><h3>Golden rule <span class="chip chg">Changed</span></h3>
+          <p>The AI never creates or changes a number. Every figure comes from the Books, calculated by code.</p></div>
+      </div>
+    </section>
+
+    <section class="panel p8">
+      <div class="ph"><span class="num">8</span><h2>Output<span class="sub">what the user gets</span></h2></div>
+      <div class="pb">
+        <div class="box"><h3>Financial statements</h3><p>P&amp;L and Balance Sheet in the right format (Schedule III, proprietor or partnership), plus trial balance.</p></div>
+        <div class="box"><h3>The books</h3><p>Journal register and ledgers.</p></div>
+        <div class="box"><h3>Check report <span class="chip new">New</span></h3><p>Every check with pass or fail.</p></div>
+        <div class="box"><h3>Review list <span class="chip new">New</span></h3><p>Items waiting for human approval.</p></div>
+        <div class="box"><h3>Chat answer + download</h3><p>Summary with sources. Excel and PDF.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ROW 3 -->
+  <div class="row low">
+    <section class="panel p9">
+      <div class="ph"><span class="num">9</span><h2>Evaluation Lab<span class="sub">the Scorecard: where your research results come from</span></h2></div>
+      <div class="pb">
+        <div class="box"><h3>Correct answers ("gold") <span class="chip new">New</span></h3>
+          <p>ICAI solved cases, plus synthetic businesses where we know every correct entry because we created them.</p></div>
+        <div class="box"><h3>Fair tests</h3>
+          <p>Each step runs with 2–3 tool options on the same cases. The other steps get the correct input, so one step's errors do not blame another. A full end-to-end run then shows how errors spread.</p></div>
+        <div class="box"><h3>Scores and statistics</h3>
+          <p>Field accuracy · F1 · Recall@k · task completion · line-item accuracy · check pass rate. Wilcoxon and McNemar tests (SciPy).</p></div>
+        <div class="box"><h3>Result</h3>
+          <p>A "best tool per step" table, separately for the balance sheet and the P&amp;L. This answers H1, H2 and H3. Tools named on this poster are candidates. See the evaluation matrix below.</p></div>
+      </div>
+    </section>
+
+    <section class="panel p10">
+      <div class="ph"><span class="num">10</span><h2>Safety &amp; Control<span class="sub">across all layers</span></h2></div>
+      <div class="pb">
+        <div class="box"><h3>Human approval <span class="chip new">New</span></h3><p>Unclear items wait for a person.</p></div>
+        <div class="box"><h3>Audit trail <span class="chip reuse">Reused</span></h3><p>Who or what made each entry, when, and from which document.</p></div>
+        <div class="box"><h3>Period lock <span class="chip new">New</span></h3><p>Closed months cannot be changed silently.</p></div>
+        <div class="box"><h3>Privacy</h3><p>Real client data stays on the laptop through the local model.</p></div>
+        <div class="box"><h3>Injection guard <span class="chip reuse">Reused</span></h3><p>Text written inside an invoice is treated as data, never as an instruction.</p></div>
+        <div class="box"><h3>Run log</h3><p>Model, prompt and settings saved for every run, so results can be repeated.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="formula">Source documents <em>+</em> Agentic AI <em>+</em> Code-checked accounting <em>=</em> Trusted financial statements</div>
+
+  <!-- EVALUATION MATRIX -->
+  <section class="sec" id="evaluation">
+    <h2>Evaluation matrix: what we compare at every step</h2>
+    <p class="lead">At each step there are several ways to do the job. We test every candidate on the same cases, score it against the correct answer, and keep the winner. All candidates are free. Letters A, B, C… are the options being compared.</p>
+
+    <div class="evgrid">
+      <!-- S1 -->
+      <article class="ev" style="--h:var(--c2)">
+        <header><h3><span class="step">S1</span> Parsing: reading the document</h3>
+          <p>Which method turns an invoice PDF or photo into correct fields most often?</p></header>
+        <div class="body">
+          <div class="cands">
+            <div class="cand"><span class="l">A</span><div><b>Plain text + rules.</b> <span>Pull the text out, find fields with patterns. Fast, but fails on scans.</span><span class="t">PyMuPDF + regex</span></div></div>
+            <div class="cand"><span class="l">B</span><div><b>Layout-aware parser + AI.</b> <span>Understands tables and layout, then an AI maps the fields.</span><span class="t">Docling + free LLM</span></div></div>
+            <div class="cand"><span class="l">C</span><div><b>OCR + AI.</b> <span>Turns the image into text, then an AI maps the fields.</span><span class="t">Tesseract + free LLM</span></div></div>
+            <div class="cand"><span class="l">D</span><div><b>Vision AI.</b> <span>The AI looks at the page image directly.</span><span class="t">Qwen2.5-VL (local) · Gemini free tier</span></div></div>
+          </div>
+          <dl class="kv">
+            <dt>Measured by</dt><dd>Field accuracy (each field right or wrong, amounts within ₹1). Whole-invoice accuracy. Seconds per page.</dd>
+            <dt>Test data</dt><dd>About 300 synthetic invoices at three quality levels: clean digital PDF, scanned, phone photo.</dd>
+            <dt>Shows</dt><dd>Whether the best parser changes with document quality.</dd>
+          </dl>
+        </div>
+      </article>
+
+      <!-- S2 -->
+      <article class="ev" style="--h:var(--c5)">
+        <header><h3><span class="step">S2</span> Classification: choosing Dr and Cr</h3>
+          <p>Which method picks the right debit and credit accounts most often?</p></header>
+        <div class="body">
+          <div class="cands">
+            <div class="cand"><span class="l">A</span><div><b>Fixed rules.</b> <span>If-then rules written by an accountant (vendor or keyword → account).</span><span class="t">Python rules table</span></div></div>
+            <div class="cand"><span class="l">B</span><div><b>Similarity search.</b> <span>Finds the account whose description is closest in meaning.</span><span class="t">embedding model + ChromaDB</span></div></div>
+            <div class="cand"><span class="l">C</span><div><b>Classic machine learning.</b> <span>A small model trained on labelled past transactions.</span><span class="t">scikit-learn (TF-IDF + logistic regression)</span></div></div>
+            <div class="cand"><span class="l">D</span><div><b>AI, no help.</b> <span>The AI decides from the invoice alone.</span><span class="t">free LLM A, free LLM B</span></div></div>
+            <div class="cand"><span class="l">E</span><div><b>AI + rule book + examples.</b> <span>The AI also gets the matching ICAI rules and solved examples.</span><span class="t">free LLM + RAG + few-shot</span></div></div>
+          </div>
+          <dl class="kv">
+            <dt>Measured by</dt><dd>Accuracy (both Dr and Cr right). Macro-F1 (fair across rare accounts). Capital-vs-revenue mistakes counted separately.</dd>
+            <dt>Test data</dt><dd>About 1,000 labelled transactions from synthetic businesses and ICAI cases.</dd>
+            <dt>Shows</dt><dd>H1 and H2. Balance-sheet accounts and P&amp;L accounts are scored separately.</dd>
+          </dl>
+        </div>
+      </article>
+
+      <!-- S3 -->
+      <article class="ev" style="--h:var(--c3)">
+        <header><h3><span class="step">S3</span> Rule book: finding the right rule</h3>
+          <p>Which way of cutting, encoding and searching the ICAI material finds the right paragraph?</p></header>
+        <div class="body">
+          <div class="subgroup"><div class="sub-h">3a · Chunking (how we cut the text)</div>
+            <div class="cands">
+              <div class="cand"><span class="l">A</span><div><b>Fixed size.</b> <span>Equal pieces of about 500 words with overlap.</span></div></div>
+              <div class="cand"><span class="l">B</span><div><b>Paragraph-aware.</b> <span>Cuts at paragraph and sentence breaks.</span></div></div>
+              <div class="cand"><span class="l">C</span><div><b>Structure-aware.</b> <span>Cuts by ICAI chapter and heading, keeps tables and illustrations whole.</span></div></div>
+              <div class="cand"><span class="l">D</span><div><b>Semantic.</b> <span>Cuts where the topic changes.</span></div></div>
+            </div></div>
+          <div class="subgroup"><div class="sub-h">3b · Embedding model (how meaning is turned into numbers)</div>
+            <div class="cands">
+              <div class="cand"><span class="l">A</span><div><b>Small and fast.</b><span class="t">all-MiniLM-L6-v2</span></div></div>
+              <div class="cand"><span class="l">B</span><div><b>Strong general model.</b><span class="t">BAAI bge-base-en-v1.5</span></div></div>
+              <div class="cand"><span class="l">C</span><div><b>Search-tuned model.</b><span class="t">intfloat e5-base-v2 · nomic-embed-text</span></div></div>
+            </div></div>
+          <div class="subgroup"><div class="sub-h">3c · Search method</div>
+            <div class="cands">
+              <div class="cand"><span class="l">A</span><div><b>Meaning search only</b> <span>(vector).</span></div></div>
+              <div class="cand"><span class="l">B</span><div><b>Keyword search only</b> <span>(BM25, like a search engine).</span></div></div>
+              <div class="cand"><span class="l">C</span><div><b>Hybrid.</b> <span>Both together.</span></div></div>
+              <div class="cand"><span class="l">D</span><div><b>Hybrid + re-ranker + filters.</b> <span>A second model re-orders results; filter by topic and entity type.</span><span class="t">bge-reranker</span></div></div>
+            </div></div>
+          <dl class="kv">
+            <dt>Measured by</dt><dd>Recall@3 and Recall@5 (is the right paragraph in the top 3 or 5?). MRR (how high it ranks).</dd>
+            <dt>Test data</dt><dd>About 100 accounting questions, each linked to its correct ICAI paragraph.</dd>
+            <dt>Design</dt><dd>3a × 3b tested as a grid (4 × 3 = 12 combinations). The best pair then tests 3c. It all runs locally and costs ₹0.</dd>
+          </dl>
+        </div>
+      </article>
+
+      <!-- S4 -->
+      <article class="ev" style="--h:var(--c4)">
+        <header><h3><span class="step">S4</span> Agent: how the work is organised</h3>
+          <p>Does an AI that decides its own steps beat a fixed sequence?</p></header>
+        <div class="body">
+          <div class="cands">
+            <div class="cand"><span class="l">A</span><div><b>Fixed workflow.</b> <span>Steps always run in the same order. Code decides.</span><span class="t">plain Python / LangGraph</span></div></div>
+            <div class="cand"><span class="l">B</span><div><b>Single agent (ReAct).</b> <span>The AI thinks, picks a tool, looks at the result, and repeats.</span><span class="t">LangGraph</span></div></div>
+            <div class="cand"><span class="l">C</span><div><b>Plan-then-execute.</b> <span>The AI writes the full plan first, then code runs it.</span><span class="t">LangGraph</span></div></div>
+          </div>
+          <div class="subgroup"><div class="sub-h">× AI brain (each run with both)</div>
+            <div class="cands">
+              <div class="cand"><span class="l">1</span><div><b>Local model on the laptop.</b><span class="t">Llama 3.1 8B or Qwen2.5 7B via Ollama</span></div></div>
+              <div class="cand"><span class="l">2</span><div><b>Larger free cloud model.</b><span class="t">Gemini Flash (free tier) or Llama 70B on Groq (free tier)</span></div></div>
+            </div></div>
+          <dl class="kv">
+            <dt>Measured by</dt><dd>Task completion (correct final statement). Correct tool calls (right tool, right order, right input). Asked-for-missing-data rate. Steps and time taken.</dd>
+            <dt>Test data</dt><dd>About 40 tasks, from easy ("prepare the TB") to hard, including trap tasks where data is missing on purpose.</dd>
+          </dl>
+        </div>
+      </article>
+
+      <!-- S5 -->
+      <article class="ev" style="--h:var(--c1)">
+        <header><h3><span class="step">S5</span> Statement generation</h3>
+          <p>Who should build the P&amp;L and balance sheet: code, AI, or both?</p></header>
+        <div class="body">
+          <div class="cands">
+            <div class="cand"><span class="l">A</span><div><b>Plain code.</b> <span>A mapping table sends each ledger to its statement line, and code adds up.</span><span class="t">pandas</span></div></div>
+            <div class="cand"><span class="l">B</span><div><b>AI writes the statement.</b> <span>The AI reads the TB and writes the table itself.</span><span class="t">free LLM</span></div></div>
+            <div class="cand"><span class="l">C</span><div><b>AI maps, code calculates.</b> <span>The AI decides which line each ledger goes to, and code does the sums.</span><span class="t">free LLM + pandas</span></div></div>
+          </div>
+          <dl class="kv">
+            <dt>Measured by</dt><dd>Line-item accuracy (each amount within ₹1). Completeness (no line missing). Format follows Schedule III or the proprietor / partnership format. Totals tally.</dd>
+            <dt>Test data</dt><dd>30+ ICAI solved final-accounts cases across the three entity types.</dd>
+            <dt>Shows</dt><dd>H2. P&amp;L and balance sheet are scored separately.</dd>
+          </dl>
+        </div>
+      </article>
+
+      <!-- S6 -->
+      <article class="ev" style="--h:var(--c6)">
+        <header><h3><span class="step">S6</span> Verification: do checks reduce errors?</h3>
+          <p>How many errors reach the final statements with and without checks?</p></header>
+        <div class="body">
+          <div class="cands">
+            <div class="cand"><span class="l">A</span><div><b>No checks.</b> <span>The baseline.</span></div></div>
+            <div class="cand"><span class="l">B</span><div><b>Basic checks.</b> <span>Dr = Cr, TB tallies, BS tallies.</span></div></div>
+            <div class="cand"><span class="l">C</span><div><b>Full accounting checks.</b> <span>Basic + GST payable = output − input, bank = statement, debtors ledger = control account, duplicates, odd signs.</span></div></div>
+            <div class="cand"><span class="l">D</span><div><b>Full checks + self-correction.</b> <span>The agent fixes what failed and re-checks before a human sees it.</span></div></div>
+          </div>
+          <dl class="kv">
+            <dt>Method</dt><dd><b>Error planting:</b> we deliberately insert known mistakes (wrong account, duplicate invoice, missing GST, swapped digits) and count how many each option catches.</dd>
+            <dt>Measured by</dt><dd>Errors left in final statements. Detection rate (planted errors caught). False alarms.</dd>
+            <dt>Shows</dt><dd>H3.</dd>
+          </dl>
+        </div>
+      </article>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h3>Optional extra steps (fixed in version 1, evaluated later if time allows)</h3>
+      <p><b>Document sorting:</b> rules vs AI. <b>Duplicate detection:</b> exact match vs fuzzy match. <b>Bank matching:</b> exact amount vs amount + date window vs AI.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>How the winner is chosen</h2>
+    <p class="lead">The same fair procedure at every step, so the results can be trusted and repeated.</p>
+    <div class="howto">
+      <div class="card"><h3>Correct answers first</h3><p>Every test case has a known correct answer (gold). Synthetic businesses give us this for free, because we created them.</p></div>
+      <div class="card"><h3>Practice set and exam set</h3><p>Prompts and settings are tuned on a practice set. Final scores come only from a separate exam set the tools never saw.</p></div>
+      <div class="card"><h3>One step at a time</h3><p>While testing one step, every other step gets the correct input, so each step is judged only on its own work.</p></div>
+      <div class="card"><h3>Same cases, paired tests</h3><p>All candidates run on identical cases. Wilcoxon compares scores, McNemar compares right/wrong. Holm correction is applied because many tests are run.</p></div>
+      <div class="card"><h3>Tie-break rule</h3><p>If two candidates are not significantly different, the faster, simpler or local one wins. That is practical advice builders can use.</p></div>
+      <div class="card"><h3>Full run at the end</h3><p>The winners are joined into one pipeline and compared against a simple baseline, to show how errors spread from step to step.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>The final result: a builder's guide</h2>
+    <p class="lead">This is the table your paper delivers. The experiments fill it in.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Step</th><th>Best for P&amp;L</th><th>Best for Balance Sheet</th><th>Score</th><th>Why (evidence)</th></tr></thead>
+      <tbody>
+        <tr><td><span class="step">S1</span> Parsing</td><td class="tbd">from experiments</td><td class="tbd">from experiments</td><td class="tbd">field accuracy</td><td class="tbd">p-value, effect size</td></tr>
+        <tr><td><span class="step">S2</span> Classification</td><td class="tbd">from experiments</td><td class="tbd">from experiments</td><td class="tbd">accuracy, F1</td><td class="tbd">p-value, effect size</td></tr>
+        <tr><td><span class="step">S3</span> Rule book</td><td class="tbd">from experiments</td><td class="tbd">from experiments</td><td class="tbd">Recall@5</td><td class="tbd">p-value, effect size</td></tr>
+        <tr><td><span class="step">S4</span> Agent</td><td class="tbd">from experiments</td><td class="tbd">from experiments</td><td class="tbd">task completion</td><td class="tbd">p-value, effect size</td></tr>
+        <tr><td><span class="step">S5</span> Statements</td><td class="tbd">from experiments</td><td class="tbd">from experiments</td><td class="tbd">line-item accuracy</td><td class="tbd">p-value, effect size</td></tr>
+        <tr><td><span class="step">S6</span> Verification</td><td class="tbd">from experiments</td><td class="tbd">from experiments</td><td class="tbd">errors remaining</td><td class="tbd">p-value, effect size</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- EXPLAINERS -->
+  <section class="sec">
+    <h2>Two modes, one system</h2>
+    <p class="lead">Both modes use the same skills and the same Books. That shared core is what makes this agentic automation and not just a chatbot.</p>
+    <div class="grid2">
+      <div class="card"><h3>Automatic mode</h3>
+        <p>The user connects a folder. When an invoice lands, the system reads it, books it and updates the ledger with nobody asking. At period end it runs the adjustments and prepares the statements.</p></div>
+      <div class="card"><h3>Chat mode</h3>
+        <p>The user types a request, for example "Prepare my balance sheet as of 31 March". The books are already up to date, so the answer is fast, and every number can be traced.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>The system starts where the user's data starts</h2>
+    <p class="lead">The Manager looks at what was sent and skips the steps that are already done.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>The user sends</th><th>The system starts at</th><th>Typical example</th></tr></thead>
+      <tbody>
+        <tr><td>Raw invoices + bank statements</td><td>Reader → Accountant → Ledger → Adjustments → Statements</td><td>A small trader's PDF invoices for the year</td></tr>
+        <tr><td>A journal or ledger (Excel / CSV)</td><td>Ledger → Adjustments → Statements</td><td>An export from Tally or Excel books</td></tr>
+        <tr><td>A trial balance + adjustments</td><td>Adjustments → Statements</td><td>An ICAI final-accounts question</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="sec">
+    <h2>Example: "Here is my data. Prepare the P&amp;L."</h2>
+    <p class="lead">What the user sees, and what happens behind the screen.</p>
+    <div class="grid2">
+      <div class="card chat" aria-label="Example chat">
+        <div class="msg user"><small>User</small>Uploaded 120 invoices, 1 bank statement and last year's balance sheet. Please prepare the P&amp;L for FY 2025-26.</div>
+        <div class="msg ai"><small>System</small>I sorted your files: 84 sales invoices, 36 purchase invoices, 1 bank statement, 1 balance sheet. Before I continue, I need:
+          <ul><li>Closing stock value on 31 March 2026</li><li>Depreciation rates for your fixed assets</li></ul></div>
+        <div class="msg user"><small>User</small>Closing stock ₹4,20,000. Use 15% on machinery, 10% on furniture.</div>
+        <div class="msg ai"><small>System</small>Done. Net profit is ₹6,48,300. All 7 checks passed. 3 entries need your approval (listed below). Download: P&amp;L.xlsx · Journal.xlsx · Check report</div>
+      </div>
+      <div class="card"><h3>Behind the screen</h3>
+        <div class="trace">
+          <div><span><b>Document Reader</b> sorts and reads all 122 files. Data checks catch 2 duplicate invoices.</span></div>
+          <div><span><b>Manager</b> runs the readiness check and finds closing stock and depreciation missing, so it asks.</span></div>
+          <div><span><b>Accountant</b> proposes journal entries. Rule Book Search confirms a laptop purchase is a fixed asset, not an expense.</span></div>
+          <div><span><b>Bank Matcher</b> links receipts and payments to invoices, which clears the debtors and creditors.</span></div>
+          <div><span><b>Ledger Keeper</b> posts everything. <b>Checker</b> confirms Dr = Cr.</span></div>
+          <div><span><b>Adjustments</b> books depreciation, closing stock and the GST set-off.</span></div>
+          <div><span><b>Statement Builder</b> creates the P&amp;L. <b>Checker</b> re-verifies the totals.</span></div>
+          <div><span><b>AI Explanation</b> writes the summary and lists the assumptions.</span></div>
+        </div>
+        <p style="font-size:12px;margin-top:10px">Figures in this example are illustrative.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Free tool stack</h2>
+    <p class="lead">Total cost: ₹0. Real client data uses the local model, so it never leaves the laptop.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Part</th><th>Free tool</th><th>In simple words</th></tr></thead>
+      <tbody>
+        <tr><td>Chat screen</td><td class="mono">Streamlit</td><td>Turns Python into a web page with a chat box</td></tr>
+        <tr><td>AI brain</td><td class="mono">Ollama · Gemini free tier · Groq free tier</td><td>Free AI models: on your laptop, or online with daily limits</td></tr>
+        <tr><td>Manager</td><td class="mono">LangGraph or plain Python</td><td>Builds the plan-act-check loop</td></tr>
+        <tr><td>Document Reader</td><td class="mono">PyMuPDF · Docling · Tesseract</td><td>Read PDFs and scanned images</td></tr>
+        <tr><td>Rule book</td><td class="mono">ChromaDB + free embedding model</td><td>Searches the ICAI material by meaning</td></tr>
+        <tr><td>The Books</td><td class="mono">SQLite</td><td>A free database stored as a single file</td></tr>
+        <tr><td>Calculations</td><td class="mono">pandas</td><td>Excel-like tables in code</td></tr>
+        <tr><td>Excel output</td><td class="mono">openpyxl</td><td>Creates .xlsx files</td></tr>
+        <tr><td>Statistics</td><td class="mono">SciPy</td><td>Wilcoxon and McNemar tests</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="sec">
+    <h2>Build order</h2>
+    <p class="lead">Each phase works on its own before the next begins. Phases 1–5 are enough for the research paper. Phase 6 grows the product.</p>
+    <div class="grid3">
+      <div class="card"><h3>1 · Books + Statements</h3><p>An ICAI trial balance goes in, and the correct P&amp;L and BS come out. No AI yet. This is the reliable base.</p></div>
+      <div class="card"><h3>2 · Rule book</h3><p>Load ICAI material, Schedule III and GST rules into ChromaDB.</p></div>
+      <div class="card"><h3>3 · Reader + Accountant</h3><p>Invoices and bank statements become journal entries, tested on synthetic businesses.</p></div>
+      <div class="card"><h3>4 · Manager + Chat</h3><p>The agent and the ChatGPT-like screen.</p></div>
+      <div class="card"><h3>5 · Evaluation Lab</h3><p>Compare tools at every step and run the statistics. This is your paper.</p></div>
+      <div class="card"><h3>6 · New skills</h3><p>Cash flow, ratios, M&amp;A, added one by one like apps.</p></div>
+    </div>
+  </section>
+</main>

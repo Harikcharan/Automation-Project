@@ -1,0 +1,20 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No. 7, industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Kamataka (Code 29)
+Bill To: Invoice No: SLE/25-26/028
+Shree Agencies Invoice Date: 08-Sep-2025
+No. 207, Market Street, Kochi, Kerala - 686572 Place of Supply: Kerala (32)
+GSTIN: 32BXOPW5155G3Z0
+State: Kerala (Code 32)
+No | Description of Goods / Services [wswsac [ay | unt | rate ms) | Amount (a)
+[| LED Te Lon 2007 [srosasco [26 | toe] aanzs | __770078
+Taxable Value
+IGST @ 18%
+[Rowaon | 0.20
+Total (Rs: | __30,440.0 | |
+‘Amount in words: Rupees Thirty Thousand Four Hundred Forty Only
+For Sri Lakshmi Electricals:
+Authorised Signatory,
+i

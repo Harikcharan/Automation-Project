@@ -1,0 +1,28 @@
+
+--- Page 1 ---
+Surya Distributors     567973    INVOICE
+No. 179, Nehru Street, Mangaluru, Karnataka -    Tax Invoice (Original for Recipient)
+GSTIN 29EFBFX8883B3ZB
+
+
+Billed To                                                                        Invoice # SD/194
+Sri Lakshmi Electricals                                                          Invoice Date 16/05/2025
+No.  7, Industrial Area, Bengaluru, Karnataka -  564012                          Place of Supply Karnataka (29)
+GSTIN:                                                                           Supplier State Karnataka (29)
+State: Karnataka (Code 29
+
+#                HSN                             Qty  Rate     Taxable           GST%    CGST     sGST     1GST        Total
+1     LED    Tube Light 20W      94054900       46            168.59    7.75514  18%     697.96      697.96    0.00    9,151.06
+2                                85444999       40          1,211.03    4844120  18%     4,359.71  4,859.71    0.00    57,160.62
+3     LED                        85395000        186           78.40    1458240  18%     131242      131242    0.00    17,207.24
+
+                                                                                 Sub Total (Taxable)                   70,778.74
+                                                                                 CGST                                   6,370.09
+                                                                                 SGST                                   6,370.09
+                                                                                 IGST                                       0.00
+                                                                                 Rounding                                   0.08
+                                                                                 Grand Total (INR)                     83,519.00
+
+In words:    Rupees Eighty Three Thousand Five Hundred Nineteen     Only
+
+Thank   you  foryour business. This is a computer-generated invoice.

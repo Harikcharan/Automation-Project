@@ -1,0 +1,25 @@
+﻿
+======================================================================
+ tesseract
+======================================================================
+
+[tesseract] parsing 92 invoices x 3 versions = 276 documents
+  270/276 documents
+  276/276 documents
+
+[tesseract] field accuracy (share of invoice fields read correctly):
+   digital   94.8%   fully-correct invoices: 60/92   avg 5.723 s/doc
+   scanned   88.0%   fully-correct invoices: 40/92   avg 346.478 s/doc
+   photo     56.8%   fully-correct invoices: 6/92   avg 6.925 s/doc
+   all       79.8%   fully-correct invoices: 106/276   avg 119.709 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\tesseract
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ rapidocr
+======================================================================
+
+======================================================================
+ unstructured
+======================================================================

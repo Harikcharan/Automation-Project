@@ -1,0 +1,31 @@
+
+--- Page 1 ---
+   TAX INVOICE
+
+
+    Sri  Lakshmi Electricals
+    No.   7,   Industrial Area, Bengaluru, Karnataka -564012
+    GSTIN:    29FTRPR1424S2ZH
+    State:     Kamataka (Code   29
+
+   [
+    Bill To:
+    Shree Agencies                  -    686572
+    No.  207,  Market Street,   Kochi, Kerala
+    GSTIN:    32BXOPWS155G320
+    State:     Kerala (Code 32
+
+[smo |             of Goods /                                         ay | unit
+              Description           Services
+    1         LED Tube Light 20W                                                Nos
+              LED Bulb SW                                             162      Nos.
+
+                                                                      Taxable Value
+
+                                                                      IGST @ 18%
+
+                                                                      Round Off
+
+                                                                      Total (Rs.)
+
+    Amount in words: Rupees Thirty Thousand Four Hundred    Forty Only

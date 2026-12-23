@@ -1,0 +1,15 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S22H
+‘State: Karnataka (Code 29)
+Bill To:
+Surya Enterprises
+No. 36, 1st Cross, Hubballi, Kamataka - 569197 GSTIN: 29GPXCM5930H1ZR
+‘State: Karnataka (Code 29)
+[ SINo | Description of Goods / Services | Hswsac Extension Board 4-Socket | 85366990 13,114.18
+| Copper Wan 1.5 pana Son | 85444999
+Ceiling Fan 1200mm | 84145110
+LED Tube Light 20W | 94054900
+| MCB 32A Single Pole a | 85362010
+12,192.94 0.05
+Amount in words: Rupees One Lakh Fifty Nine Thousand Eight Hundred Sixty Three Only

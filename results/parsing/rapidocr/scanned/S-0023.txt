@@ -1,0 +1,31 @@
+TAXINVOICE
+Sri Lakshmi Electricals
+No.7,IndustrialArea,Bengaluru,Karnataka-564012
+GSTIN:29FTRPR1424S2ZH
+State:Karnataka(Code29)
+InvoiceNo:SLE/25-26/023
+Bill To: InvoiceDate:14-Aug-2025
+Ramesh Kumar Place of Supply:Karnataka(29)
+Bengaluru,Karnataka
+GSTIN:Unregistered
+State:Karnataka(Code29)
+HSN/SAC Qty Unit Rate (Rs.) Amount(Rs.)
+S.No Descriptionof Goods/Services 7,183.40
+85362010 28 Nos 256.55
+1 MCB32A Single Pole 30,149.16
+85444999 17 Coil 1,773.48
+2 CopperWire1.5sq mm90m 9,580.48
+85366990 32 Nos 299.39
+3 ExtensionBoard4-Socket 3,340.59
+85365090 53 Nos 63.03
+4 ModularSwitch6A 6,594.51
+84145110 3 Nos 2,198.17
+5 CeilingFan1200mm
+TaxableValue 56,848.14
+CGST@9% 5,116.33
+SGST @9% 5,116.33
+Round Off 0.20
+Total (Rs.) 67,081.00
+Amount inwords:RupeesSixtySevenThousandEighty OneOnly
+For Sri Lakshmi Electricals
+AuthorisedSignatory

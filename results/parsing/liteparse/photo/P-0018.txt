@@ -1,0 +1,29 @@
+
+--- Page 1 ---
+Prakash Properties                                                                                INVOICE
+
+GSTIN
+
+                                                                  Invoice#
+                                                                             PP/296
+                                                                      Date       01/07/2025
+Billed To                                                         Invoice
+Sri Lakshmi  Electricals      -                                      Place of Supply Kamataka (29)
+                                          Kamataka
+                                            564012    Supplier
+No. 7, Industrial Area, Bengaluru,                      State                     Karnataka (29)
+GSTIN: 20FTRPR1424S2ZH
+State: Kamataka (Code 29
+                                                                  GST%     CGST    SGST              Total
+     tem                                                          18%      225000  225000         000
+1
+                                                                  Sub  Total (Taxable)               25,000.00
+                                                                  cesT                               2,250.00
+                                                                  SGST                               2,250.00
+                                                                  1GST                                    0.00
+                                                                  Rounding                                0.00
+                                                                  Grand Total (INR)                  29,500.00
+
+ In words:   Rupees Twenty Nine     Thousand Five Hundred Only
+
+ Thank you for your business. This is acomputer-generated invoice.

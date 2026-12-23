@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Drawings",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 2,
+   "account": "HDFC Term Loan",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Advertisement",
+   "itc": true,
+   "cash": null
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"account\": \"Drawings\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Sales\",\n    \"itc\": null,\n    \"cash\": false\n  },\n  {\n    \"item\": 2,\n    \"account\": \"HDFC Term Loan\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Advertisement\",\n    \"itc\": true,\n    \"cash\": null\n  }\n]\n```",
+ "error": "",
+ "provider": "groq",
+ "seconds": 39.9,
+ "tokens": 3145
+}

@@ -1,0 +1,23 @@
+TAX INVOICE
+Sri Lakshmi Electricals 564012
+No. 7, Industrial Area , Bengaluru; Karnataka
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka Code 291
+Invoice No: SLE25-26/014
+Bill To: Invoice Date: 07-Jul-2025
+Mahalakshmi Power Solutions 118928 Place of Supply: Delhi (07)
+No. 144, Ist Cross, New Delhi, Delhi
+GSTIN: O7FPVPA2615WZZX
+State: Delhi (Code 07)
+Unit Rale (Rs:) Amount (Rs-)
+Services HSNSAC Oty
+S.No Description of Goods Coil 1,727.65 22,459.45
+85444999
+Copper Wire 1.5 sq mm 90m
+Taxable Value 22,459.45
+IGST @ 18% 4,042.70
+Round Off -0.15
+Total (Rs:) 26,502.00
+Amount in words: Rupees Twenty Six Thousand Five Hundred Two Only
+For Sri Lakshmi Electricals
+Authorised Signatory

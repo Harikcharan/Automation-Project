@@ -1,0 +1,40 @@
+## Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+State: Karnataka (Code 29)
+
+GSTIN:29FTRPR1424S2ZH
+
+Bill To:
+
+Om Distributors
+
+GSTIN:29LYWFI8201Y1ZA
+
+No. 29, Industrial Area, Hubballi, Karnataka - 567123
+
+State: Karnataka (Code 29)
+
+## TAX INVOICE
+
+Invoice No: SLE/25-26/010
+
+Place of Supply: Karnataka (29)
+
+Invoice Date: 30-May-2025
+
+|   S.No | Description of Goods / Services   |   HSN/SAC | Qty           | Unit          |   Rate (Rs.) |   Amount (Rs.) |
+|--------|-----------------------------------|-----------|---------------|---------------|--------------|----------------|
+|      1 | Extension Board 4-Socket          |  85366990 | 23            | SON           |       393.71 |       9,055.33 |
+|        |                                   |           | Taxable Value | Taxable Value |              |       9,055.33 |
+|        |                                   |           | CGST @ 9%     | CGST @ 9%     |              |         814.98 |
+|        |                                   |           | SGST @ 9%     | SGST @ 9%     |              |         814.98 |
+|        |                                   |           | Round Off     | Round Off     |              |          -0.29 |
+|        |                                   |           | Total (Rs.)   | Total (Rs.)   |              |      10,685.00 |
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory
+
+Amount in words: Rupees Ten Thousand Six Hundred Eighty Five Only

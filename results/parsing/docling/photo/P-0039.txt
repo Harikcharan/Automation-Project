@@ -1,0 +1,32 @@
+## Mahalakshmi Electric Stores
+
+No. 15, Nehru Street, Lucknow, Uttar Pradesh - 221312 GSTIN: 09BBWFM1964S1ZX
+
+GST BILL
+
+Bill No: MES/726
+
+M/s Sri Lakshmi Electricals, No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+Party GSTIN: 29FTRPR1424S2ZH
+
+Dated: 2025-10-18
+
+State Code: 29
+
+|                                    | Qty     | Rate - 133.34   |   Amount (Rs) - 3200.16 |
+|------------------------------------|---------|-----------------|-------------------------|
+| Particulars                        | 24 Nos  |                 |                         |
+| MCB 32A Single Pole (HSN 85362010) | 19 Nos  | 1681.35         |                31945.65 |
+| Ceiling Fan 1200mm (HSN 84145110)  | 199 Nos | 39.31           |                 7822.69 |
+| Modular Switch 6A (HSN 85365090)   |         | 574.62          |                12067.02 |
+| Solar Lantern (HSN 85131010)       | 21 Nos  |                 |                55035.52 |
+|                                    |         | Total           |                  603.35 |
+|                                    |         | Add: IGST 5%    |                 7734.33 |
+|                                    |         | Add: IGST 18%   |                   -0.20 |
+|                                    |         | Less/Add: R/O   |                         |
+|                                    |         | Grand Total     |                63373.00 |
+
+Rupees Sixty Three Thousand Three Hundred Seventy Three Only
+
+Receiver's Signature for Mahalakshmi Electric Stores

@@ -1,0 +1,1487 @@
+{
+ "summary": {
+  "s1_fields": [
+   90,
+   90
+  ],
+  "s1_items": [
+   10,
+   10
+  ],
+  "s2_decisions": [
+   10,
+   10
+  ],
+  "s2_entries": [
+   10,
+   10
+  ],
+  "final": [
+   34,
+   34
+  ],
+  "checks_ai": [
+   10,
+   10
+  ],
+  "checks_key": [
+   10,
+   10
+  ],
+  "marker_seconds": 125.9,
+  "s2_seconds": 717.8,
+  "guard_fixed": 0,
+  "guard_blocked": 0,
+  "total_seconds": 2.2
+ },
+ "s1": [
+  {
+   "doc": "P-01",
+   "field": "date",
+   "ai": "2025-04-10",
+   "key": "2025-04-10",
+   "ok": true
+  },
+  {
+   "doc": "P-01",
+   "field": "number",
+   "ai": "OE/412",
+   "key": "OE/412",
+   "ok": true
+  },
+  {
+   "doc": "P-01",
+   "field": "seller_gstin",
+   "ai": "29CLVFD3657U3ZB",
+   "key": "29CLVFD3657U3ZB",
+   "ok": true
+  },
+  {
+   "doc": "P-01",
+   "field": "buyer_gstin",
+   "ai": "29QBNPL9548B3ZQ",
+   "key": "29QBNPL9548B3ZQ",
+   "ok": true
+  },
+  {
+   "doc": "P-01",
+   "field": "taxable",
+   "ai": "43000.00",
+   "key": "43000.00",
+   "ok": true
+  },
+  {
+   "doc": "P-01",
+   "field": "cgst",
+   "ai": "3870.00",
+   "key": "3870.00",
+   "ok": true
+  },
+  {
+   "doc": "P-01",
+   "field": "sgst",
+   "ai": "3870.00",
+   "key": "3870.00",
+   "ok": true
+  },
+  {
+   "doc": "P-01",
+   "field": "igst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "P-01",
+   "field": "total",
+   "ai": "50740.00",
+   "key": "50740",
+   "ok": true
+  },
+  {
+   "doc": "P-01",
+   "field": "item lines",
+   "ai": "Ceiling Fan 1200mm 20 x 1500; LED Bulb 9W 200 x 65",
+   "key": "Ceiling Fan 1200mm 20 x 1500; LED Bulb 9W 200 x 65",
+   "ok": true
+  },
+  {
+   "doc": "S-01",
+   "field": "date",
+   "ai": "2025-04-20",
+   "key": "2025-04-20",
+   "ok": true
+  },
+  {
+   "doc": "S-01",
+   "field": "number",
+   "ai": "SGT/25-26/001",
+   "key": "SGT/25-26/001",
+   "ok": true
+  },
+  {
+   "doc": "S-01",
+   "field": "seller_gstin",
+   "ai": "29QBNPL9548B3ZQ",
+   "key": "29QBNPL9548B3ZQ",
+   "ok": true
+  },
+  {
+   "doc": "S-01",
+   "field": "buyer_gstin",
+   "ai": "29PBNPF5604E2ZB",
+   "key": "29PBNPF5604E2ZB",
+   "ok": true
+  },
+  {
+   "doc": "S-01",
+   "field": "taxable",
+   "ai": "30000.00",
+   "key": "30000.00",
+   "ok": true
+  },
+  {
+   "doc": "S-01",
+   "field": "cgst",
+   "ai": "2700.00",
+   "key": "2700.00",
+   "ok": true
+  },
+  {
+   "doc": "S-01",
+   "field": "sgst",
+   "ai": "2700.00",
+   "key": "2700.00",
+   "ok": true
+  },
+  {
+   "doc": "S-01",
+   "field": "igst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "S-01",
+   "field": "total",
+   "ai": "35400.00",
+   "key": "35400",
+   "ok": true
+  },
+  {
+   "doc": "S-01",
+   "field": "item lines",
+   "ai": "Ceiling Fan 1200mm 15 x 2000",
+   "key": "Ceiling Fan 1200mm 15 x 2000",
+   "ok": true
+  },
+  {
+   "doc": "P-02",
+   "field": "date",
+   "ai": "2025-06-05",
+   "key": "2025-06-05",
+   "ok": true
+  },
+  {
+   "doc": "P-02",
+   "field": "number",
+   "ai": "WCPL/2291",
+   "key": "WCPL/2291",
+   "ok": true
+  },
+  {
+   "doc": "P-02",
+   "field": "seller_gstin",
+   "ai": "27BWHFE8858D3ZT",
+   "key": "27BWHFE8858D3ZT",
+   "ok": true
+  },
+  {
+   "doc": "P-02",
+   "field": "buyer_gstin",
+   "ai": "29QBNPL9548B3ZQ",
+   "key": "29QBNPL9548B3ZQ",
+   "ok": true
+  },
+  {
+   "doc": "P-02",
+   "field": "taxable",
+   "ai": "12000.00",
+   "key": "12000.00",
+   "ok": true
+  },
+  {
+   "doc": "P-02",
+   "field": "cgst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "P-02",
+   "field": "sgst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "P-02",
+   "field": "igst",
+   "ai": "2160.00",
+   "key": "2160.00",
+   "ok": true
+  },
+  {
+   "doc": "P-02",
+   "field": "total",
+   "ai": "14160.00",
+   "key": "14160",
+   "ok": true
+  },
+  {
+   "doc": "P-02",
+   "field": "item lines",
+   "ai": "Copper Wire 1.5 sq mm 90m 10 x 1200",
+   "key": "Copper Wire 1.5 sq mm 90m 10 x 1200",
+   "ok": true
+  },
+  {
+   "doc": "S-02",
+   "field": "date",
+   "ai": "2025-07-15",
+   "key": "2025-07-15",
+   "ok": true
+  },
+  {
+   "doc": "S-02",
+   "field": "number",
+   "ai": "SGT/25-26/002",
+   "key": "SGT/25-26/002",
+   "ok": true
+  },
+  {
+   "doc": "S-02",
+   "field": "seller_gstin",
+   "ai": "29QBNPL9548B3ZQ",
+   "key": "29QBNPL9548B3ZQ",
+   "ok": true
+  },
+  {
+   "doc": "S-02",
+   "field": "buyer_gstin",
+   "ai": "33IJMPZ7474C1ZI",
+   "key": "33IJMPZ7474C1ZI",
+   "ok": true
+  },
+  {
+   "doc": "S-02",
+   "field": "taxable",
+   "ai": "12800.00",
+   "key": "12800.00",
+   "ok": true
+  },
+  {
+   "doc": "S-02",
+   "field": "cgst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "S-02",
+   "field": "sgst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "S-02",
+   "field": "igst",
+   "ai": "2304.00",
+   "key": "2304.00",
+   "ok": true
+  },
+  {
+   "doc": "S-02",
+   "field": "total",
+   "ai": "15104.00",
+   "key": "15104",
+   "ok": true
+  },
+  {
+   "doc": "S-02",
+   "field": "item lines",
+   "ai": "Copper Wire 1.5 sq mm 90m 8 x 1600",
+   "key": "Copper Wire 1.5 sq mm 90m 8 x 1600",
+   "ok": true
+  },
+  {
+   "doc": "P-03",
+   "field": "date",
+   "ai": "2025-08-01",
+   "key": "2025-08-01",
+   "ok": true
+  },
+  {
+   "doc": "P-03",
+   "field": "number",
+   "ai": "DWS/1187",
+   "key": "DWS/1187",
+   "ok": true
+  },
+  {
+   "doc": "P-03",
+   "field": "seller_gstin",
+   "ai": "29ECSCS0976T1ZQ",
+   "key": "29ECSCS0976T1ZQ",
+   "ok": true
+  },
+  {
+   "doc": "P-03",
+   "field": "buyer_gstin",
+   "ai": "29QBNPL9548B3ZQ",
+   "key": "29QBNPL9548B3ZQ",
+   "ok": true
+  },
+  {
+   "doc": "P-03",
+   "field": "taxable",
+   "ai": "50000.00",
+   "key": "50000.00",
+   "ok": true
+  },
+  {
+   "doc": "P-03",
+   "field": "cgst",
+   "ai": "4500.00",
+   "key": "4500.00",
+   "ok": true
+  },
+  {
+   "doc": "P-03",
+   "field": "sgst",
+   "ai": "4500.00",
+   "key": "4500.00",
+   "ok": true
+  },
+  {
+   "doc": "P-03",
+   "field": "igst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "P-03",
+   "field": "total",
+   "ai": "59000.00",
+   "key": "59000",
+   "ok": true
+  },
+  {
+   "doc": "P-03",
+   "field": "item lines",
+   "ai": "Laptop i5 16GB 1 x 50000",
+   "key": "Laptop i5 16GB 1 x 50000",
+   "ok": true
+  },
+  {
+   "doc": "S-03",
+   "field": "date",
+   "ai": "2025-09-10",
+   "key": "2025-09-10",
+   "ok": true
+  },
+  {
+   "doc": "S-03",
+   "field": "number",
+   "ai": "SGT/25-26/003",
+   "key": "SGT/25-26/003",
+   "ok": true
+  },
+  {
+   "doc": "S-03",
+   "field": "seller_gstin",
+   "ai": "29QBNPL9548B3ZQ",
+   "key": "29QBNPL9548B3ZQ",
+   "ok": true
+  },
+  {
+   "doc": "S-03",
+   "field": "buyer_gstin",
+   "ai": null,
+   "key": null,
+   "ok": true
+  },
+  {
+   "doc": "S-03",
+   "field": "taxable",
+   "ai": "12000.00",
+   "key": "12000.00",
+   "ok": true
+  },
+  {
+   "doc": "S-03",
+   "field": "cgst",
+   "ai": "1080.00",
+   "key": "1080.00",
+   "ok": true
+  },
+  {
+   "doc": "S-03",
+   "field": "sgst",
+   "ai": "1080.00",
+   "key": "1080.00",
+   "ok": true
+  },
+  {
+   "doc": "S-03",
+   "field": "igst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "S-03",
+   "field": "total",
+   "ai": "14160.00",
+   "key": "14160",
+   "ok": true
+  },
+  {
+   "doc": "S-03",
+   "field": "item lines",
+   "ai": "LED Bulb 9W 120 x 100",
+   "key": "LED Bulb 9W 120 x 100",
+   "ok": true
+  },
+  {
+   "doc": "P-04",
+   "field": "date",
+   "ai": "2025-10-01",
+   "key": "2025-10-01",
+   "ok": true
+  },
+  {
+   "doc": "P-04",
+   "field": "number",
+   "ai": "PP/RENT/07",
+   "key": "PP/RENT/07",
+   "ok": true
+  },
+  {
+   "doc": "P-04",
+   "field": "seller_gstin",
+   "ai": "29YJGCF3999C3Z0",
+   "key": "29YJGCF3999C3Z0",
+   "ok": true
+  },
+  {
+   "doc": "P-04",
+   "field": "buyer_gstin",
+   "ai": "29QBNPL9548B3ZQ",
+   "key": "29QBNPL9548B3ZQ",
+   "ok": true
+  },
+  {
+   "doc": "P-04",
+   "field": "taxable",
+   "ai": "120000.00",
+   "key": "120000.00",
+   "ok": true
+  },
+  {
+   "doc": "P-04",
+   "field": "cgst",
+   "ai": "10800.00",
+   "key": "10800.00",
+   "ok": true
+  },
+  {
+   "doc": "P-04",
+   "field": "sgst",
+   "ai": "10800.00",
+   "key": "10800.00",
+   "ok": true
+  },
+  {
+   "doc": "P-04",
+   "field": "igst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "P-04",
+   "field": "total",
+   "ai": "141600.00",
+   "key": "141600",
+   "ok": true
+  },
+  {
+   "doc": "P-04",
+   "field": "item lines",
+   "ai": "Shop Rent 12 x 10000",
+   "key": "Shop Rent 12 x 10000",
+   "ok": true
+  },
+  {
+   "doc": "P-05",
+   "field": "date",
+   "ai": "2025-12-12",
+   "key": "2025-12-12",
+   "ok": true
+  },
+  {
+   "doc": "P-05",
+   "field": "number",
+   "ai": "OE/598",
+   "key": "OE/598",
+   "ok": true
+  },
+  {
+   "doc": "P-05",
+   "field": "seller_gstin",
+   "ai": "29CLVFD3657U3ZB",
+   "key": "29CLVFD3657U3ZB",
+   "ok": true
+  },
+  {
+   "doc": "P-05",
+   "field": "buyer_gstin",
+   "ai": "29QBNPL9548B3ZQ",
+   "key": "29QBNPL9548B3ZQ",
+   "ok": true
+  },
+  {
+   "doc": "P-05",
+   "field": "taxable",
+   "ai": "7000.00",
+   "key": "7000.00",
+   "ok": true
+  },
+  {
+   "doc": "P-05",
+   "field": "cgst",
+   "ai": "630.00",
+   "key": "630.00",
+   "ok": true
+  },
+  {
+   "doc": "P-05",
+   "field": "sgst",
+   "ai": "630.00",
+   "key": "630.00",
+   "ok": true
+  },
+  {
+   "doc": "P-05",
+   "field": "igst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "P-05",
+   "field": "total",
+   "ai": "8260.00",
+   "key": "8260",
+   "ok": true
+  },
+  {
+   "doc": "P-05",
+   "field": "item lines",
+   "ai": "MCB 32A Single Pole 50 x 140",
+   "key": "MCB 32A Single Pole 50 x 140",
+   "ok": true
+  },
+  {
+   "doc": "S-04",
+   "field": "date",
+   "ai": "2026-01-20",
+   "key": "2026-01-20",
+   "ok": true
+  },
+  {
+   "doc": "S-04",
+   "field": "number",
+   "ai": "SGT/25-26/004",
+   "key": "SGT/25-26/004",
+   "ok": true
+  },
+  {
+   "doc": "S-04",
+   "field": "seller_gstin",
+   "ai": "29QBNPL9548B3ZQ",
+   "key": "29QBNPL9548B3ZQ",
+   "ok": true
+  },
+  {
+   "doc": "S-04",
+   "field": "buyer_gstin",
+   "ai": "29PBNPF5604E2ZB",
+   "key": "29PBNPF5604E2ZB",
+   "ok": true
+  },
+  {
+   "doc": "S-04",
+   "field": "taxable",
+   "ai": "18000.00",
+   "key": "18000.00",
+   "ok": true
+  },
+  {
+   "doc": "S-04",
+   "field": "cgst",
+   "ai": "1620.00",
+   "key": "1620.00",
+   "ok": true
+  },
+  {
+   "doc": "S-04",
+   "field": "sgst",
+   "ai": "1620.00",
+   "key": "1620.00",
+   "ok": true
+  },
+  {
+   "doc": "S-04",
+   "field": "igst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "S-04",
+   "field": "total",
+   "ai": "21240.00",
+   "key": "21240",
+   "ok": true
+  },
+  {
+   "doc": "S-04",
+   "field": "item lines",
+   "ai": "Ceiling Fan 1200mm 5 x 2000; MCB 32A Single Pole 40 x 200",
+   "key": "Ceiling Fan 1200mm 5 x 2000; MCB 32A Single Pole 40 x 200",
+   "ok": true
+  },
+  {
+   "doc": "CN-01",
+   "field": "date",
+   "ai": "2026-02-05",
+   "key": "2026-02-05",
+   "ok": true
+  },
+  {
+   "doc": "CN-01",
+   "field": "number",
+   "ai": "SGT/CN/001",
+   "key": "SGT/CN/001",
+   "ok": true
+  },
+  {
+   "doc": "CN-01",
+   "field": "seller_gstin",
+   "ai": "29QBNPL9548B3ZQ",
+   "key": "29QBNPL9548B3ZQ",
+   "ok": true
+  },
+  {
+   "doc": "CN-01",
+   "field": "buyer_gstin",
+   "ai": "29PBNPF5604E2ZB",
+   "key": "29PBNPF5604E2ZB",
+   "ok": true
+  },
+  {
+   "doc": "CN-01",
+   "field": "taxable",
+   "ai": "2000.00",
+   "key": "2000.00",
+   "ok": true
+  },
+  {
+   "doc": "CN-01",
+   "field": "cgst",
+   "ai": "180.00",
+   "key": "180.00",
+   "ok": true
+  },
+  {
+   "doc": "CN-01",
+   "field": "sgst",
+   "ai": "180.00",
+   "key": "180.00",
+   "ok": true
+  },
+  {
+   "doc": "CN-01",
+   "field": "igst",
+   "ai": "0.00",
+   "key": "0.00",
+   "ok": true
+  },
+  {
+   "doc": "CN-01",
+   "field": "total",
+   "ai": "2360.00",
+   "key": "2360",
+   "ok": true
+  },
+  {
+   "doc": "CN-01",
+   "field": "item lines",
+   "ai": "Ceiling Fan 1200mm 1 x 2000",
+   "key": "Ceiling Fan 1200mm 1 x 2000",
+   "ok": true
+  }
+ ],
+ "s2": [
+  {
+   "doc": "P-01",
+   "ai_decision": "Purchases | itc=True | cash=None",
+   "key_decision": "Purchases | itc=True | cash=None",
+   "decision_ok": true,
+   "entry_ok": true,
+   "ai_entry": [
+    [
+     "Purchases",
+     43000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     3870.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     3870.0,
+     0.0
+    ],
+    [
+     "Om Electricals",
+     0.0,
+     50740.0
+    ]
+   ],
+   "key_entry": [
+    [
+     "Purchases",
+     43000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     3870.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     3870.0,
+     0.0
+    ],
+    [
+     "Om Electricals",
+     0.0,
+     50740.0
+    ]
+   ],
+   "seconds": 96.5,
+   "guard": "ok",
+   "tries": [
+    "Purchases"
+   ]
+  },
+  {
+   "doc": "S-01",
+   "ai_decision": "Sales | itc=None | cash=False",
+   "key_decision": "Sales | itc=None | cash=False",
+   "decision_ok": true,
+   "entry_ok": true,
+   "ai_entry": [
+    [
+     "Royal Traders",
+     35400.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     30000.0
+    ],
+    [
+     "Output CGST",
+     0.0,
+     2700.0
+    ],
+    [
+     "Output SGST",
+     0.0,
+     2700.0
+    ]
+   ],
+   "key_entry": [
+    [
+     "Royal Traders",
+     35400.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     30000.0
+    ],
+    [
+     "Output CGST",
+     0.0,
+     2700.0
+    ],
+    [
+     "Output SGST",
+     0.0,
+     2700.0
+    ]
+   ],
+   "seconds": 89.4,
+   "guard": "ok",
+   "tries": [
+    "Sales"
+   ]
+  },
+  {
+   "doc": "P-02",
+   "ai_decision": "Purchases | itc=True | cash=None",
+   "key_decision": "Purchases | itc=True | cash=None",
+   "decision_ok": true,
+   "entry_ok": true,
+   "ai_entry": [
+    [
+     "Purchases",
+     12000.0,
+     0.0
+    ],
+    [
+     "Input IGST",
+     2160.0,
+     0.0
+    ],
+    [
+     "Western Cables Pvt Ltd",
+     0.0,
+     14160.0
+    ]
+   ],
+   "key_entry": [
+    [
+     "Purchases",
+     12000.0,
+     0.0
+    ],
+    [
+     "Input IGST",
+     2160.0,
+     0.0
+    ],
+    [
+     "Western Cables Pvt Ltd",
+     0.0,
+     14160.0
+    ]
+   ],
+   "seconds": 87.6,
+   "guard": "ok",
+   "tries": [
+    "Purchases"
+   ]
+  },
+  {
+   "doc": "S-02",
+   "ai_decision": "Sales | itc=None | cash=False",
+   "key_decision": "Sales | itc=None | cash=False",
+   "decision_ok": true,
+   "entry_ok": true,
+   "ai_entry": [
+    [
+     "Chennai Power House",
+     15104.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     12800.0
+    ],
+    [
+     "Output IGST",
+     0.0,
+     2304.0
+    ]
+   ],
+   "key_entry": [
+    [
+     "Chennai Power House",
+     15104.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     12800.0
+    ],
+    [
+     "Output IGST",
+     0.0,
+     2304.0
+    ]
+   ],
+   "seconds": 61.1,
+   "guard": "ok",
+   "tries": [
+    "Sales"
+   ]
+  },
+  {
+   "doc": "P-03",
+   "ai_decision": "Computers | itc=True | cash=None",
+   "key_decision": "Computers | itc=True | cash=None",
+   "decision_ok": true,
+   "entry_ok": true,
+   "ai_entry": [
+    [
+     "Computers",
+     50000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     4500.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     4500.0,
+     0.0
+    ],
+    [
+     "Digital World Systems",
+     0.0,
+     59000.0
+    ]
+   ],
+   "key_entry": [
+    [
+     "Computers",
+     50000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     4500.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     4500.0,
+     0.0
+    ],
+    [
+     "Digital World Systems",
+     0.0,
+     59000.0
+    ]
+   ],
+   "seconds": 68.1,
+   "guard": "ok",
+   "tries": [
+    "Computers"
+   ]
+  },
+  {
+   "doc": "S-03",
+   "ai_decision": "Sales | itc=None | cash=True",
+   "key_decision": "Sales | itc=None | cash=True",
+   "decision_ok": true,
+   "entry_ok": true,
+   "ai_entry": [
+    [
+     "Cash",
+     14160.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     12000.0
+    ],
+    [
+     "Output CGST",
+     0.0,
+     1080.0
+    ],
+    [
+     "Output SGST",
+     0.0,
+     1080.0
+    ]
+   ],
+   "key_entry": [
+    [
+     "Cash",
+     14160.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     12000.0
+    ],
+    [
+     "Output CGST",
+     0.0,
+     1080.0
+    ],
+    [
+     "Output SGST",
+     0.0,
+     1080.0
+    ]
+   ],
+   "seconds": 49.3,
+   "guard": "ok",
+   "tries": [
+    "Sales"
+   ]
+  },
+  {
+   "doc": "P-04",
+   "ai_decision": "Rent | itc=True | cash=None",
+   "key_decision": "Rent | itc=True | cash=None",
+   "decision_ok": true,
+   "entry_ok": true,
+   "ai_entry": [
+    [
+     "Rent",
+     120000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     10800.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     10800.0,
+     0.0
+    ],
+    [
+     "Prakash Properties",
+     0.0,
+     141600.0
+    ]
+   ],
+   "key_entry": [
+    [
+     "Rent",
+     120000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     10800.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     10800.0,
+     0.0
+    ],
+    [
+     "Prakash Properties",
+     0.0,
+     141600.0
+    ]
+   ],
+   "seconds": 64.7,
+   "guard": "ok",
+   "tries": [
+    "Rent"
+   ]
+  },
+  {
+   "doc": "P-05",
+   "ai_decision": "Purchases | itc=True | cash=None",
+   "key_decision": "Purchases | itc=True | cash=None",
+   "decision_ok": true,
+   "entry_ok": true,
+   "ai_entry": [
+    [
+     "Purchases",
+     7000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     630.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     630.0,
+     0.0
+    ],
+    [
+     "Om Electricals",
+     0.0,
+     8260.0
+    ]
+   ],
+   "key_entry": [
+    [
+     "Purchases",
+     7000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     630.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     630.0,
+     0.0
+    ],
+    [
+     "Om Electricals",
+     0.0,
+     8260.0
+    ]
+   ],
+   "seconds": 73.1,
+   "guard": "ok",
+   "tries": [
+    "Purchases"
+   ]
+  },
+  {
+   "doc": "S-04",
+   "ai_decision": "Sales | itc=None | cash=False",
+   "key_decision": "Sales | itc=None | cash=False",
+   "decision_ok": true,
+   "entry_ok": true,
+   "ai_entry": [
+    [
+     "Royal Traders",
+     21240.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     18000.0
+    ],
+    [
+     "Output CGST",
+     0.0,
+     1620.0
+    ],
+    [
+     "Output SGST",
+     0.0,
+     1620.0
+    ]
+   ],
+   "key_entry": [
+    [
+     "Royal Traders",
+     21240.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     18000.0
+    ],
+    [
+     "Output CGST",
+     0.0,
+     1620.0
+    ],
+    [
+     "Output SGST",
+     0.0,
+     1620.0
+    ]
+   ],
+   "seconds": 66.5,
+   "guard": "ok",
+   "tries": [
+    "Sales"
+   ]
+  },
+  {
+   "doc": "CN-01",
+   "ai_decision": "Sales Returns | itc=None | cash=False",
+   "key_decision": "Sales Returns | itc=None | cash=False",
+   "decision_ok": true,
+   "entry_ok": true,
+   "ai_entry": [
+    [
+     "Sales Returns",
+     2000.0,
+     0.0
+    ],
+    [
+     "Output CGST",
+     180.0,
+     0.0
+    ],
+    [
+     "Output SGST",
+     180.0,
+     0.0
+    ],
+    [
+     "Royal Traders",
+     0.0,
+     2360.0
+    ]
+   ],
+   "key_entry": [
+    [
+     "Sales Returns",
+     2000.0,
+     0.0
+    ],
+    [
+     "Output CGST",
+     180.0,
+     0.0
+    ],
+    [
+     "Output SGST",
+     180.0,
+     0.0
+    ],
+    [
+     "Royal Traders",
+     0.0,
+     2360.0
+    ]
+   ],
+   "seconds": 61.5,
+   "guard": "ok",
+   "tries": [
+    "Sales Returns"
+   ]
+  }
+ ],
+ "final": [
+  {
+   "item": "Net sales",
+   "ai": 70800.0,
+   "key": 70800.0,
+   "ok": true
+  },
+  {
+   "item": "Closing stock",
+   "ai": 35504.77,
+   "key": 35504.77,
+   "ok": true
+  },
+  {
+   "item": "Gross profit",
+   "ai": 19238.11,
+   "key": 19238.11,
+   "ok": true
+  },
+  {
+   "item": "Depreciation",
+   "ai": 13333.33,
+   "key": 13333.33,
+   "ok": true
+  },
+  {
+   "item": "Prepaid rent",
+   "ai": 60000.0,
+   "key": 60000.0,
+   "ok": true
+  },
+  {
+   "item": "Provision for doubtful debts",
+   "ai": 3469.2,
+   "key": 3469.2,
+   "ok": true
+  },
+  {
+   "item": "Net profit",
+   "ai": -67564.42,
+   "key": -67564.42,
+   "ok": true
+  },
+  {
+   "item": "Closing capital",
+   "ai": 127502.24,
+   "key": 127502.24,
+   "ok": true
+  },
+  {
+   "item": "Balance sheet total",
+   "ai": 411262.24,
+   "key": 411262.24,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Sales",
+   "ai": -72800.0,
+   "key": -72800.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Sales Returns",
+   "ai": 2000.0,
+   "key": 2000.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Purchases",
+   "ai": 59066.66,
+   "key": 59066.66,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Rent",
+   "ai": 60000.0,
+   "key": 60000.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Audit Fees",
+   "ai": 10000.0,
+   "key": 10000.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Computers",
+   "ai": 36666.67,
+   "key": 36666.67,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Cash",
+   "ai": 34160.0,
+   "key": 34160.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Bank A/c",
+   "ai": 150000.0,
+   "key": 150000.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Capital",
+   "ai": -198000.0,
+   "key": -198000.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Drawings",
+   "ai": 2933.34,
+   "key": 2933.34,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Outstanding Expenses",
+   "ai": -10000.0,
+   "key": -10000.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Prepaid Expenses",
+   "ai": 60000.0,
+   "key": 60000.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Om Electricals",
+   "ai": -59000.0,
+   "key": -59000.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Royal Traders",
+   "ai": 54280.0,
+   "key": 54280.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Western Cables Pvt Ltd",
+   "ai": -14160.0,
+   "key": -14160.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Chennai Power House",
+   "ai": 15104.0,
+   "key": 15104.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Digital World Systems",
+   "ai": -59000.0,
+   "key": -59000.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Prakash Properties",
+   "ai": -141600.0,
+   "key": -141600.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Opening Stock",
+   "ai": 28000.0,
+   "key": 28000.0,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Closing Stock (Trading)",
+   "ai": -35504.77,
+   "key": -35504.77,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Closing Stock",
+   "ai": 35504.77,
+   "key": 35504.77,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Depreciation",
+   "ai": 13333.33,
+   "key": 13333.33,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Provision for Doubtful Debts",
+   "ai": -3469.2,
+   "key": -3469.2,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: Provision for Doubtful Debts (P&L)",
+   "ai": 3469.2,
+   "key": 3469.2,
+   "ok": true
+  },
+  {
+   "item": "Adjusted TB: GST Input Credit c/f",
+   "ai": 29016.0,
+   "key": 29016.0,
+   "ok": true
+  }
+ ]
+}

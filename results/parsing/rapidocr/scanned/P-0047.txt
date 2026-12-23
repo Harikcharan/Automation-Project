@@ -1,0 +1,18 @@
+MahalakshmiElectricStores
+No.15,NehruStreet,Lucknow,UttarPradesh-221312
+GSTIN:09BBWFM1964S1ZX
+GSTBILL
+BillNo:MES/752 Dated:2025-12-16
+M/sSriLakshmiElectricals,No.7IndustrialArea,Bengaluru,Karnataka-564012
+PartyGSTIN:29FTRPR1424S2ZH StateCode:29
+Particulars Qty Rate Amount(Rs)
+ModularSwitch6A(HSN85365090) 54Nos 44.07 2379.78
+LED TubeLight20W(HSN94054900) 43Nos 199.82 8592.26
+CopperWire1.5sqmm90m(HSN85444999) 38Coil 1069.66 40647.08
+Total 51619.12
+Add:IGST18% 9291.44
+Less/Add:R/O 0.44
+Grand Total 60911.00
+RupeesSixtyThousandNineHundredElevenOnly
+Receiver'sSignature
+forMahalakshmiElectricStores

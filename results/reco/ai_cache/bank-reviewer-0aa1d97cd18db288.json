@@ -1,0 +1,27 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "reason": "amount_error_in_books",
+   "who_corrects": "us",
+   "action": "Adjust the cheque amount to match the bank statement.",
+   "entry": [
+    [
+     "Surya Distributors",
+     27.0,
+     0.0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     0.0,
+     27.0
+    ]
+   ],
+   "confidence": 0.98
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"reason\": \"amount_error_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Adjust the cheque amount to match the bank statement.\",\n    \"entry\": [\n      [\"Surya Distributors\", 27.0, 0.0],\n      [\"HDFC Bank Current A/c\", 0.0, 27.0]\n    ],\n    \"confidence\": 0.98\n  }\n]\n```",
+ "provider": "groq",
+ "seconds": 2.5,
+ "tokens": 2362
+}

@@ -1,0 +1,50 @@
+{
+ "data": [
+  {
+   "item": 12,
+   "reason": "amount_error_theirs",
+   "who_corrects": "them",
+   "action": "Their purchase entry has a typing error (9 rs transposition); they must correct it.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 13,
+   "reason": "posted_to_wrong_party",
+   "who_corrects": "us",
+   "action": "Transfer the supplier bill VPH/421 from Quick Fix Services to Vision Print House.",
+   "entry": [
+    [
+     "Printing & Stationery",
+     4893.22,
+     0.0
+    ],
+    [
+     "Input CGST",
+     440.39,
+     0.0
+    ],
+    [
+     "Input SGST",
+     440.39,
+     0.0
+    ],
+    [
+     "Quick Fix Services",
+     0.0,
+     5774.0
+    ],
+    [
+     "Vision Print House",
+     5774.0,
+     0.0
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 12,\n    \"reason\": \"amount_error_theirs\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Their purchase entry has a typing error (9 rs transposition); they must correct it.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 13,\n    \"reason\": \"posted_to_wrong_party\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Transfer the supplier bill VPH/421 from Quick Fix Services to Vision Print House.\",\n    \"entry\": [\n      [\"Printing & Stationery\", 4893.22, 0.0],\n      [\"Input CGST\", 440.39, 0.0],\n      [\"Input SGST\", 440.39, 0.0],\n      [\"Quick Fix Services\", 0.0, 5774.0],\n      [\"Vision Print House\", 5774.0, 0.0]\n    ],\n    \"confidence\": 1.0\n  }\n]\n```",
+ "provider": "gemini",
+ "seconds": 1.8,
+ "tokens": 1506
+}

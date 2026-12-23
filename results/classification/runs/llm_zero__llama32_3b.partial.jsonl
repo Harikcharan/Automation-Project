@@ -1,0 +1,536 @@
+{"id": "S-0001", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 30.96, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0001", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.2, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0002", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.15, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0003", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.13, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "P-0001", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.62, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0002", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.5, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0003", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.48, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0004", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.09, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0005", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.72, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0004", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 7.8, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0006", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.04, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0002", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 5.31, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0003", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 5.85, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0007", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.91, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0008", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.75, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0009", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.96, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0010", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.0, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0004", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": null}", "seconds": 8.22, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": null, "valid": false}
+{"id": "S-0005", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.76, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0011", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.87, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0005", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.55, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0012", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.02, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0006", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 7.1, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "P-0006", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.49, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0013", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.18, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0014", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.81, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0015", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.59, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0016", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.59, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0017", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.97, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0007", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.64, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0008", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.39, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0009", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.41, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0018", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.18, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0019", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.19, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0020", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.04, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0021", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.79, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0022", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.7, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0007", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 8.92, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0023", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.25, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0024", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.2, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-020", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": true}", "seconds": 2.47, "account": "Expense account", "itc": null, "cash": true, "valid": false}
+{"id": "P-0010", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.51, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0025", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.95, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0011", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 7.47, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0026", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.05, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0027", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.8, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0012", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.83, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0028", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.92, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "DN-25-26-009", "raw": "{\"account\": \"Purchase Returns\", \"itc\": null, \"cash\": null}", "seconds": 4.76, "account": "Purchase Returns", "itc": null, "cash": null, "valid": true}
+{"id": "B-0029", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.08, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "P-0013", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.6, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0030", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.11, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0031", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.83, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0032", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.96, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0008", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 7.24, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0009", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.05, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0033", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.24, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0034", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.85, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0035", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.25, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0036", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.84, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0037", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.65, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0038", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.62, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0010", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 4.16, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0011", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 4.98, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0039", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.26, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0040", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 2.89, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "P-0014", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.55, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0041", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.22, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0042", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.08, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0043", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.15, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0044", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.16, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0045", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.08, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0015", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.16, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0046", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.23, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0047", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.99, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0048", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.15, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-007", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.34, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0049", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.61, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0050", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.53, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0051", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.06, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0052", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.53, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0053", "raw": "{\"account\": \"Trade Payables\", \"itc\": null, \"cash\": false}", "seconds": 2.85, "account": "Trade Payables", "itc": null, "cash": false, "valid": false}
+{"id": "P-0016", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": false, \"cash\": null}", "seconds": 4.91, "account": "Purchases for goods bought for resale", "itc": false, "cash": null, "valid": false}
+{"id": "B-0054", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.1, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0055", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.8, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0012", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 4.33, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "P-0017", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 9.22, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0056", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.96, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0057", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.14, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0058", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.79, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0059", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.85, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0060", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.74, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0061", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.63, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0062", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.66, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-005", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.57, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "P-0018", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.53, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "S-0013", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.11, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "P-0019", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 8.4, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0020", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.49, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0063", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.22, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0064", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.1, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "P-0021", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.56, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0065", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.99, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0066", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.72, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0022", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.56, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0067", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.06, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-004", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.59, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "S-0014", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 4.41, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0068", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.1, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0069", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.8, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0015", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": false}", "seconds": 9.3, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": false, "valid": false}
+{"id": "PCV-25-26-012", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.53, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0070", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.19, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "S-0016", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 8.78, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0071", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.07, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0072", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.81, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0073", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.73, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0074", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.89, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-001", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.52, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "PCV-25-26-009", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.34, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "P-0023", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.45, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0075", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.85, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-006", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.48, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0076", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.27, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0017", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 9.04, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0018", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.08, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0077", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.29, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "S-0019", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 4.27, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0078", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.21, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0079", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.71, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0080", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.63, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0081", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.62, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-017", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.55, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0082", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.11, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "P-0024", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": false, \"cash\": null}", "seconds": 5.56, "account": "Purchases for goods bought for resale", "itc": false, "cash": null, "valid": false}
+{"id": "B-0083", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.02, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0084", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.27, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0085", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 2.96, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0086", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.14, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0087", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.07, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0025", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.57, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0026", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.47, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0088", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.94, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0089", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.7, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0090", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.01, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "S-0020", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 9.12, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0021", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.04, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0022", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 7.76, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0023", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": true}", "seconds": 7.9, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0091", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.28, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0092", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.74, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0024", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.03, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0093", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.9, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0094", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.06, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0095", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.71, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0096", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 2.85, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0097", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.83, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0025", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.2, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0026", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 4.79, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0098", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.03, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0027", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.79, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "CN-25-26-006", "raw": "{\"account\": \"Sales Returns\", \"itc\": null, \"cash\": null}", "seconds": 5.53, "account": "Sales Returns", "itc": null, "cash": null, "valid": true}
+{"id": "B-0099", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.46, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0100", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.14, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0101", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.07, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0102", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.17, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0103", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.46, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0104", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.85, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0105", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.89, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0028", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.07, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0106", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.81, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "DN-25-26-010", "raw": "{\"account\": \"Purchase Returns\", \"itc\": null, \"cash\": null}", "seconds": 6.04, "account": "Purchase Returns", "itc": null, "cash": null, "valid": true}
+{"id": "P-0029", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.93, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "S-0027", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 8.13, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0107", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.91, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0108", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.48, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0109", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.41, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0110", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.73, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0030", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.38, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "S-0028", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.93, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0111", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.9, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0112", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.06, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0113", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.04, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-003", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.38, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0114", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 4.13, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0115", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.08, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0029", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 10.71, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0030", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 11.34, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0116", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.69, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0117", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.17, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0118", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.12, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0031", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": null}", "seconds": 9.87, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": null, "valid": false}
+{"id": "CN-25-26-005", "raw": "{\"account\": \"Sales Returns\", \"itc\": null, \"cash\": null}", "seconds": 7.02, "account": "Sales Returns", "itc": null, "cash": null, "valid": true}
+{"id": "B-0119", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 5.03, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0120", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.89, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0032", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 9.93, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "P-0031", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 11.63, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0121", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.36, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0032", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.83, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "S-0033", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 10.32, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0034", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 7.6, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0122", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.98, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0123", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.65, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0124", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.63, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0125", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.62, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-024", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": true}", "seconds": 2.41, "account": "Expense account", "itc": null, "cash": true, "valid": false}
+{"id": "P-0033", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.52, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0034", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.45, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0126", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.28, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0127", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.86, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0128", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.95, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0129", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.14, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0130", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.27, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0131", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.06, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0132", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.68, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0133", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.66, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0134", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.2, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "P-0035", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.49, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0135", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.01, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0136", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.97, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-008", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.49, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "PCV-25-26-011", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.21, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "P-0036", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 8.31, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "S-0035", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": false}", "seconds": 8.24, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": false, "valid": false}
+{"id": "B-0137", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.92, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0138", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 2.89, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "P-0037", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 7.4, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0038", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.41, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "S-0036", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 5.92, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0139", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.2, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0140", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.24, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0039", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 7.34, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0141", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.0, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0142", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 2.91, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0143", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.81, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0040", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.56, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "S-0037", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": null}", "seconds": 8.37, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": null, "valid": false}
+{"id": "S-0038", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 4.77, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0144", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.07, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0145", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.9, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0146", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.22, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0147", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.16, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0039", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": true}", "seconds": 6.87, "account": "Sales", "itc": null, "cash": true, "valid": true}
+{"id": "B-0148", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.01, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0149", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.73, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0150", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.58, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0151", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.61, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "DN-25-26-008", "raw": "{\"account\": \"Purchase Returns\", \"itc\": null, \"cash\": null}", "seconds": 4.47, "account": "Purchase Returns", "itc": null, "cash": null, "valid": true}
+{"id": "P-0041", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.45, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0152", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.16, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0153", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.07, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0042", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.4, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0043", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.39, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0154", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.94, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0155", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.67, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0044", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.49, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0156", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.0, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0157", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.83, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0158", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.91, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0159", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.06, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "S-0040", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": false}", "seconds": 8.29, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": false, "valid": false}
+{"id": "S-0041", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 5.99, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0042", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 8.92, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0160", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.21, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0161", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.77, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0162", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.73, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0163", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.03, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0164", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.83, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0165", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.01, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0043", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.25, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0166", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.22, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0044", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.97, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0167", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.95, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0168", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.6, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0169", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.6, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-014", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.52, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0170", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.07, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0171", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.07, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0172", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.14, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0173", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.05, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0045", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.5, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0174", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.18, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "CN-25-26-004", "raw": "{\"account\": \"Sales Returns\", \"itc\": null, \"cash\": null}", "seconds": 4.52, "account": "Sales Returns", "itc": null, "cash": null, "valid": true}
+{"id": "B-0175", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.93, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0176", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.7, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0046", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.51, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0177", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.07, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-018", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.5, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0178", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.24, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0179", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.89, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0180", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.82, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0181", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.24, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0182", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.89, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0183", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.76, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0047", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.35, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0048", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.37, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "S-0045", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 8.67, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "S-0046", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.8, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0184", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.08, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0185", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.04, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0186", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.32, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "P-0049", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.91, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0187", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.28, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0050", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.04, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "S-0047", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": false}", "seconds": 6.82, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": false, "valid": false}
+{"id": "P-0051", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.06, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "PCV-25-26-023", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": true}", "seconds": 2.71, "account": "Expense account", "itc": null, "cash": true, "valid": false}
+{"id": "B-0188", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.53, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0189", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.01, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0190", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.79, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0191", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.7, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0192", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.7, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0048", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": null}", "seconds": 9.35, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": null, "valid": false}
+{"id": "S-0049", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 5.04, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "P-0052", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": false, \"cash\": null}", "seconds": 6.34, "account": "Purchases for goods bought for resale", "itc": false, "cash": null, "valid": false}
+{"id": "P-0053", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.42, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0193", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.06, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "P-0054", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.54, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0055", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.36, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0194", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.19, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0195", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.08, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0196", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.72, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0197", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.71, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0198", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.03, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-021", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.43, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0199", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.09, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0200", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.98, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0201", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.01, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "DN-25-26-007", "raw": "{\"account\": \"Purchase Returns\", \"itc\": null, \"cash\": null}", "seconds": 4.83, "account": "Purchase Returns", "itc": null, "cash": null, "valid": true}
+{"id": "B-0202", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.56, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "CN-25-26-001", "raw": "{\"account\": \"Sales Returns\", \"itc\": null, \"cash\": null}", "seconds": 5.54, "account": "Sales Returns", "itc": null, "cash": null, "valid": true}
+{"id": "B-0203", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.1, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0056", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.78, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0204", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.28, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0205", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.88, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0206", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.05, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-016", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.7, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0207", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.09, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0208", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.75, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0050", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 8.93, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0209", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.25, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0051", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.8, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0210", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.01, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0211", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 2.89, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0212", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.2, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0213", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.97, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0214", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.33, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0215", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.97, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0216", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.91, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0217", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.91, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0052", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 5.78, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "P-0057", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.93, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0218", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.41, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0219", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.33, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0058", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.04, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "PCV-25-26-022", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": true}", "seconds": 2.67, "account": "Expense account", "itc": null, "cash": true, "valid": false}
+{"id": "B-0220", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.19, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0221", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.89, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0053", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 9.01, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "P-0059", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": false, \"cash\": null}", "seconds": 6.13, "account": "Purchases for goods bought for resale", "itc": false, "cash": null, "valid": false}
+{"id": "B-0222", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.17, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-015", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.77, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0223", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.29, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "CN-25-26-002", "raw": "{\"account\": \"Sales Returns\", \"itc\": null, \"cash\": null}", "seconds": 4.72, "account": "Sales Returns", "itc": null, "cash": null, "valid": true}
+{"id": "B-0224", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.21, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0225", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.94, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0226", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.58, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0227", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.36, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0228", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.35, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0229", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.9, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0054", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": false}", "seconds": 10.26, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": false, "valid": false}
+{"id": "B-0230", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.38, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0231", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.16, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0232", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.18, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0060", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.5, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "PCV-25-26-010", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.01, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "P-0061", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.76, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "P-0062", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.49, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "S-0055", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": false}", "seconds": 10.47, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": false, "valid": false}
+{"id": "B-0233", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.92, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0234", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.98, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0235", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.21, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0236", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 5.39, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0063", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 7.33, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0237", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.82, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0064", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 12.96, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "S-0056", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 11.97, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0238", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 6.11, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0239", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 5.52, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0057", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 11.76, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0240", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.29, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-013", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.73, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0241", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.08, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0058", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 8.85, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "B-0242", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.32, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-002", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.65, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0243", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.08, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "PCV-25-26-019", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.73, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "B-0244", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.18, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "P-0065", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.84, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0245", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.25, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0246", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.42, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0059", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": false}", "seconds": 8.94, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": false, "valid": false}
+{"id": "B-0247", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.23, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "S-0060", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 9.58, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "P-0066", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.94, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "B-0248", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.3, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0249", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.12, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0250", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.8, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0251", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.78, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "B-0252", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.78, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "CN-25-26-003", "raw": "{\"account\": \"Sales Returns\", \"itc\": null, \"cash\": null}", "seconds": 4.96, "account": "Sales Returns", "itc": null, "cash": null, "valid": true}
+{"id": "X-0053", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.26, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "X-0118", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.67, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0023", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.04, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0103", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.56, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0102", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.44, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0094", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.38, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0078", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.33, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0117", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.15, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0005", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.81, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0061", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.87, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0033", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 6.84, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "X-0027", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 7.01, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0122", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.11, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0069", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.69, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0017", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 5.76, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0008", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.77, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0068", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 6.42, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0034", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 9.31, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "X-0100", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.43, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0056", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.27, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0062", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.23, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "X-0110", "raw": "{\"account\": \"Rent\", \"itc\": null, \"cash\": false}", "seconds": 2.61, "account": "Rent", "itc": null, "cash": false, "valid": true}
+{"id": "X-0020", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.99, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0052", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.27, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0109", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.76, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0090", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.17, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0058", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.41, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0088", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.31, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0084", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.93, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0055", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 3.37, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "X-0114", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.72, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0097", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.14, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0029", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 4.46, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "X-0013", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": false, \"cash\": null}", "seconds": 4.92, "account": "Purchases for goods bought for resale", "itc": false, "cash": null, "valid": false}
+{"id": "X-0042", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.26, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0046", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.39, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0123", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.16, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0105", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.69, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0024", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.03, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0108", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.18, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0044", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.76, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0026", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 8.46, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0101", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.63, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0018", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.17, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0028", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 7.26, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "X-0075", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.19, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0116", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.78, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0040", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.54, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0015", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.46, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0039", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.21, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0070", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.25, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0121", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.54, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0091", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.12, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0030", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 7.35, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "X-0011", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": false, \"cash\": null}", "seconds": 6.57, "account": "Purchases for goods bought for resale", "itc": false, "cash": null, "valid": false}
+{"id": "X-0050", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.44, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0066", "raw": "{\"account\": \"Salaries\", \"itc\": null, \"cash\": null}", "seconds": 3.59, "account": "Salaries", "itc": null, "cash": null, "valid": true}
+{"id": "X-0083", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.1, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0119", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.69, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0057", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.3, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0089", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.11, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0104", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.56, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0096", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.03, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0124", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.93, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0107", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 3.4, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0072", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.37, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0081", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.5, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0021", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": false, \"cash\": null}", "seconds": 7.21, "account": "Purchases for goods bought for resale", "itc": false, "cash": null, "valid": false}
+{"id": "X-0077", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.5, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0099", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.75, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0045", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 5.03, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0035", "raw": "{\"account\": \"Sales  (Revenue from Operations)\", \"itc\": null, \"cash\": false}", "seconds": 10.6, "account": "Sales  (Revenue from Operations)", "itc": null, "cash": false, "valid": false}
+{"id": "X-0063", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 5.01, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "X-0022", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 10.49, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0012", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 7.26, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0074", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 5.26, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0115", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 4.35, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0095", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.6, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0080", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.61, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0054", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 5.54, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0073", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.98, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0043", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.71, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0031", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 8.88, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "X-0085", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.71, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0004", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.32, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0067", "raw": "{\"account\": \"Staff Welfare\", \"itc\": null, \"cash\": null}", "seconds": 3.72, "account": "Staff Welfare", "itc": null, "cash": null, "valid": true}
+{"id": "X-0048", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.56, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0001", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.78, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0093", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.97, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0079", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.91, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0082", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.9, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0014", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 7.02, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0098", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 5.27, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0065", "raw": "{\"account\": \"Staff Welfare\", \"itc\": null, \"cash\": null}", "seconds": 4.06, "account": "Staff Welfare", "itc": null, "cash": null, "valid": true}
+{"id": "X-0071", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.32, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0038", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 4.26, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0112", "raw": "{\"account\": \"Rent\", \"itc\": null, \"cash\": false}", "seconds": 3.49, "account": "Rent", "itc": null, "cash": false, "valid": true}
+{"id": "X-0019", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 7.0, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0037", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.96, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0006", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.43, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0113", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.54, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0064", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": false}", "seconds": 2.98, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "X-0051", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.01, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0060", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.95, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0092", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.76, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0036", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.19, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0009", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.77, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0002", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.48, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0111", "raw": "{\"account\": \"Rent\", \"itc\": null, \"cash\": false}", "seconds": 2.46, "account": "Rent", "itc": null, "cash": false, "valid": true}
+{"id": "X-0049", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.01, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0120", "raw": "{\"account\": \"Expense account\", \"itc\": null, \"cash\": false}", "seconds": 2.53, "account": "Expense account", "itc": null, "cash": false, "valid": false}
+{"id": "X-0010", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.59, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0047", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.94, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0086", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.12, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0032", "raw": "{\"account\": \"Sales\", \"itc\": null, \"cash\": false}", "seconds": 4.1, "account": "Sales", "itc": null, "cash": false, "valid": true}
+{"id": "X-0106", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.05, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0016", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.5, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0059", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.01, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0076", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.1, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0003", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.53, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0007", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 4.39, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}
+{"id": "X-0041", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 2.84, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0087", "raw": "{\"account\": \"HDFC Bank Current A/c\", \"itc\": null, \"cash\": null}", "seconds": 3.04, "account": "HDFC Bank Current A/c", "itc": null, "cash": null, "valid": true}
+{"id": "X-0025", "raw": "{\"account\": \"Purchases for goods bought for resale\", \"itc\": true, \"cash\": null}", "seconds": 6.37, "account": "Purchases for goods bought for resale", "itc": true, "cash": null, "valid": false}

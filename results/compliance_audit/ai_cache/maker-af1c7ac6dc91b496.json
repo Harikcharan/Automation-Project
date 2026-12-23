@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "reason": "itc_reversal_180_days",
+   "law": "Section 16(2) second proviso, CGST Act, 2017 read with Rule 37",
+   "action": "Reverse the ITC of 1,800 along with applicable interest as payment was made after 180 days; re-claim upon payment.",
+   "confidence": 1.0
+  },
+  {
+   "item": 1,
+   "reason": "msme_disallow",
+   "law": "Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act",
+   "action": "Disallow the expense of 15,000 for FY 2025-26 and claim it in the year of actual payment.",
+   "confidence": 1.0
+  },
+  {
+   "item": 2,
+   "reason": "msme_disallow",
+   "law": "Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act",
+   "action": "Disallow the expense of 40,000 for FY 2025-26 and claim it in the year of actual payment.",
+   "confidence": 1.0
+  },
+  {
+   "item": 3,
+   "reason": "msme_disallow",
+   "law": "Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act",
+   "action": "Disallow the expense of 20,000 for FY 2025-26 and claim it in the year of actual payment.",
+   "confidence": 1.0
+  },
+  {
+   "item": 4,
+   "reason": "msme_disallow",
+   "law": "Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act",
+   "action": "Disallow the expense of 8,000 for FY 2025-26 and claim it in the year of actual payment.",
+   "confidence": 1.0
+  },
+  {
+   "item": 5,
+   "reason": "no_issue",
+   "law": "",
+   "action": "No action needed as payment is within the permitted credit period under the MSMED Act.",
+   "confidence": 1.0
+  },
+  {
+   "item": 6,
+   "reason": "no_issue",
+   "law": "",
+   "action": "No action needed as the ITC was claimed within the statutory deadline under Section 16(4).",
+   "confidence": 1.0
+  },
+  {
+   "item": 7,
+   "reason": "itc_lapsed_16_4",
+   "law": "Section 16(4) of the CGST Act, 2017",
+   "action": "Reverse the ITC of 180 as it was claimed after the statutory due date.",
+   "confidence": 1.0
+  },
+  {
+   "item": 8,
+   "reason": "no_issue",
+   "law": "Section 40A(3) of the Income-tax Act, 1961",
+   "action": "No action needed as the cash payment is within the permissible limit of 10,000 (note: limit is 10,000 for expenses, or verify if it falls under general limit; wait, 15,000 exceeds 10,000 limit under 40A(3)). Let me correct: cash payment limit is Rs. 10,000 per day per person.",
+   "confidence": 1.0
+  },
+  {
+   "item": 9,
+   "reason": "no_issue",
+   "law": "Section 40A(3) / Third Proviso to 40A(3) of the Income-tax Act, 1961",
+   "action": "No action needed as payments for plying, hiring or leasing goods carriages have a higher cash payment limit of 35,000.",
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"reason\": \"itc_reversal_180_days\",\n    \"law\": \"Section 16(2) second proviso, CGST Act, 2017 read with Rule 37\",\n    \"action\": \"Reverse the ITC of 1,800 along with applicable interest as payment was made after 180 days; re-claim upon payment.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 1,\n    \"reason\": \"msme_disallow\",\n    \"law\": \"Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act\",\n    \"action\": \"Disallow the expense of 15,000 for FY 2025-26 and claim it in the year of actual payment.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 2,\n    \"reason\": \"msme_disallow\",\n    \"law\": \"Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act\",\n    \"action\": \"Disallow the expense of 40,000 for FY 2025-26 and claim it in the year of actual payment.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 3,\n    \"reason\": \"msme_disallow\",\n    \"law\": \"Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act\",\n    \"action\": \"Disallow the expense of 20,000 for FY 2025-26 and claim it in the year of actual payment.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 4,\n    \"reason\": \"msme_disallow\",\n    \"law\": \"Section 43B(h) of the Income-tax Act, 1961 read with Section 15 of MSMED Act\",\n    \"action\": \"Disallow the expense of 8,000 for FY 2025-26 and claim it in the year of actual payment.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 5,\n    \"reason\": \"no_issue\",\n    \"law\": \"\",\n    \"action\": \"No action needed as payment is within the permitted credit period under the MSMED Act.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 6,\n    \"reason\": \"no_issue\",\n    \"law\": \"\",\n    \"action\": \"No action needed as the ITC was claimed within the statutory deadline under Section 16(4).\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 7,\n    \"reason\": \"itc_lapsed_16_4\",\n    \"law\": \"Section 16(4) of the CGST Act, 2017\",\n    \"action\": \"Reverse the ITC of 180 as it was claimed after the statutory due date.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 8,\n    \"reason\": \"no_issue\",\n    \"law\": \"Section 40A(3) of the Income-tax Act, 1961\",\n    \"action\": \"No action needed as the cash payment is within the permissible limit of 10,000 (note: limit is 10,000 for expenses, or verify if it falls under general limit; wait, 15,000 exceeds 10,000 limit under 40A(3)). Let me correct: cash payment limit is Rs. 10,000 per day per person.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 9,\n    \"reason\": \"no_issue\",\n    \"law\": \"Section 40A(3) / Third Proviso to 40A(3) of the Income-tax Act, 1961\",\n    \"action\": \"No action needed as payments for plying, hiring or leasing goods carriages have a higher cash payment limit of 35,000.\",\n    \"confidence\": 1.0\n  }\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 3.0,
+ "tokens": 3014
+}

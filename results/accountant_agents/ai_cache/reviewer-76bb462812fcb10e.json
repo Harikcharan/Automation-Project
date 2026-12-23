@@ -1,0 +1,27 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Insurance",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Furniture & Fixtures",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Advertisement",
+   "itc": true,
+   "cash": null
+  }
+ ],
+ "raw": "```json\n[\n  {\"item\": 0, \"account\": \"Insurance\", \"itc\": null, \"cash\": null},\n  {\"item\": 1, \"account\": \"Furniture & Fixtures\", \"itc\": true, \"cash\": null},\n  {\"item\": 2, \"account\": \"Advertisement\", \"itc\": true, \"cash\": null}\n]\n```",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 24.2,
+ "tokens": 3008
+}

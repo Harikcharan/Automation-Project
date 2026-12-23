@@ -1,0 +1,18 @@
+|Quick Fix Services<br>No. 241,<br>Station Road, Bengaluru, Karna<br>GSTIN 29XTEFJ9909G3Z7|taka - 5643|33||||Tax Invoice (Or|IN<br>iginal|VOICE<br>for Recipient)|
+|---|---|---|---|---|---|---|---|---|
+|Billed To<br>Sri Lakshmi Electricals]<br>No. 7, Industrial Area, Bengalur<br>GSTIN: 29FTRPR1424S2ZH<br>State: Karnataka (Code 29)\||u, Karnatak|a - 5640|12||Invoice # QFS/3<br>Invoice Date 25/<br>Place of Supply K<br>Supplier State K|08<br>04/2025]<br>arnataka (29)\|<br>arnataka (29)|||
+|Item|HSN|aty||Taxable|GST%\| CGST|SGST<br>1Gs|T|Total|
+|1<br>Shop Electrical Repairs\||998719}|1|2,729.47\||2,729.47,|18%<br>245.65|245.65|0.00|3,220.77|
+||||||Sub Total (Taxabl|e)\|||2,729.47]|
+||||||CGST|||245.65|
+||||||SGST\||||245.65]|
+||||||IGST|||0.00]|
+||||||Rounding|||0.23|
+||||||Grand Total (INR|)\|||3,221.00|
+
+
+
+In words: Rupees Three Thousand Two Hundred Twenty One Only) 
+
+Thank you for your business. This is a computer-generated invoice.\| 
+

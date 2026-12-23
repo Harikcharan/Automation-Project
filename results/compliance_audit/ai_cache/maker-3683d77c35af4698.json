@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "item": 10,
+   "reason": "violation_269ST",
+   "law": "Section 269ST, Income-tax Act, 1961",
+   "action": "Examine for penalty under section 271DA for cash receipt exceeding Rs 2,00,000 in a single day.",
+   "confidence": 0.95
+  },
+  {
+   "item": 11,
+   "reason": "no_issue",
+   "law": "Section 194I, Income-tax Act, 1961",
+   "action": "No TDS under 194I since individual turnover is below the tax audit threshold and monthly rent does not exceed Rs 50,000.",
+   "confidence": 0.95
+  },
+  {
+   "item": 12,
+   "reason": "no_issue",
+   "law": "",
+   "action": "Different invoice numbers and dates indicate separate bills for periodic professional fees; no duplication.",
+   "confidence": 0.95
+  },
+  {
+   "item": 13,
+   "reason": "duplicate_invoice",
+   "law": "",
+   "action": "Verify if QFS-0912 and QFS/912 represent the same bill entered twice and reverse the duplicate entry.",
+   "confidence": 0.9
+  },
+  {
+   "item": 14,
+   "reason": "duplicate_payment",
+   "law": "",
+   "action": "Check bank statement and ledger to confirm if identical advance payments were made twice and recover or adjust.",
+   "confidence": 0.9
+  },
+  {
+   "item": 15,
+   "reason": "invalid_gstin",
+   "law": "Section 16(2), CGST Act, 2017",
+   "action": "Hold ITC and request the supplier to correct their GSTIN on the invoice portal.",
+   "confidence": 0.95
+  },
+  {
+   "item": 16,
+   "reason": "no_issue",
+   "law": "",
+   "action": "Monthly rent entries are regular operational expenses; no issue found.",
+   "confidence": 0.95
+  },
+  {
+   "item": 17,
+   "reason": "capital_as_revenue",
+   "law": "Section 37(1), Income-tax Act, 1961",
+   "action": "Review invoice from Comfort Furniture Mart; furniture purchase should be capitalised instead of charged to repairs.",
+   "confidence": 0.9
+  },
+  {
+   "item": 18,
+   "reason": "no_issue",
+   "law": "",
+   "action": "Monthly salary payment supported by bank statement; normal operational expense.",
+   "confidence": 0.95
+  },
+  {
+   "item": 19,
+   "reason": "unusual_entry_review",
+   "law": "Section 37(1), Income-tax Act, 1961",
+   "action": "Obtain supporting vouchers and justification for year-end cash manual journal entry for repairs.",
+   "confidence": 0.95
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 10,\n    \"reason\": \"violation_269ST\",\n    \"law\": \"Section 269ST, Income-tax Act, 1961\",\n    \"action\": \"Examine for penalty under section 271DA for cash receipt exceeding Rs 2,00,000 in a single day.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 11,\n    \"reason\": \"no_issue\",\n    \"law\": \"Section 194I, Income-tax Act, 1961\",\n    \"action\": \"No TDS under 194I since individual turnover is below the tax audit threshold and monthly rent does not exceed Rs 50,000.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 12,\n    \"reason\": \"no_issue\",\n    \"law\": \"\",\n    \"action\": \"Different invoice numbers and dates indicate separate bills for periodic professional fees; no duplication.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 13,\n    \"reason\": \"duplicate_invoice\",\n    \"law\": \"\",\n    \"action\": \"Verify if QFS-0912 and QFS/912 represent the same bill entered twice and reverse the duplicate entry.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"item\": 14,\n    \"reason\": \"duplicate_payment\",\n    \"law\": \"\",\n    \"action\": \"Check bank statement and ledger to confirm if identical advance payments were made twice and recover or adjust.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"item\": 15,\n    \"reason\": \"invalid_gstin\",\n    \"law\": \"Section 16(2), CGST Act, 2017\",\n    \"action\": \"Hold ITC and request the supplier to correct their GSTIN on the invoice portal.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 16,\n    \"reason\": \"no_issue\",\n    \"law\": \"\",\n    \"action\": \"Monthly rent entries are regular operational expenses; no issue found.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 17,\n    \"reason\": \"capital_as_revenue\",\n    \"law\": \"Section 37(1), Income-tax Act, 1961\",\n    \"action\": \"Review invoice from Comfort Furniture Mart; furniture purchase should be capitalised instead of charged to repairs.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"item\": 18,\n    \"reason\": \"no_issue\",\n    \"law\": \"\",\n    \"action\": \"Monthly salary payment supported by bank statement; normal operational expense.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 19,\n    \"reason\": \"unusual_entry_review\",\n    \"law\": \"Section 37(1), Income-tax Act, 1961\",\n    \"action\": \"Obtain supporting vouchers and justification for year-end cash manual journal entry for repairs.\",\n    \"confidence\": 0.95\n  }\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 2.6,
+ "tokens": 2746
+}

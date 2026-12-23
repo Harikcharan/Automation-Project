@@ -1,0 +1,213 @@
+{
+ "7d8484d1ce1f": {
+  "mapping": {
+   "account": "NAME",
+   "group": "PARENT",
+   "opening": "OPENINGBALANCE"
+  },
+  "kind": "chart_of_accounts",
+  "positive": "debit",
+  "table": "01_tally_daybook.xml:LEDGER",
+  "saved": "2026-12-16T21:51:46"
+ },
+ "2a48141c1784": {
+  "mapping": {
+   "date": "DATE",
+   "voucher": "VOUCHERNUMBER",
+   "vtype": "VOUCHERTYPENAME",
+   "account": "LEDGERNAME",
+   "drcr": "ISDEEMEDPOSITIVE",
+   "amount": "AMOUNT",
+   "narration": "NARRATION"
+  },
+  "kind": "journal",
+  "positive": "debit",
+  "table": "01_tally_daybook.xml:VOUCHER",
+  "saved": "2026-12-16T21:51:46"
+ },
+ "ff9f4e46ea3d": {
+  "mapping": {
+   "date": "Journal Date",
+   "voucher": "Journal Number",
+   "account": "Account",
+   "debit": "Debit",
+   "credit": "Credit",
+   "narration": "Notes"
+  },
+  "kind": "journal",
+  "positive": "debit",
+  "table": "02_zoho_journal.csv",
+  "saved": "2026-12-16T21:51:47"
+ },
+ "4eca8231ad24": {
+  "mapping": {
+   "date": "Date",
+   "voucher": "Journal Entry",
+   "account": "Account",
+   "debit": "Debit",
+   "credit": "Credit",
+   "narration": "Label",
+   "party": "Partner"
+  },
+  "kind": "journal",
+  "positive": "debit",
+  "table": "03_odoo_journal_items.xlsx:Journal Items",
+  "saved": "2026-12-16T21:51:48"
+ },
+ "f5b39f79b5b2": {
+  "mapping": {
+   "date": "posting_date",
+   "voucher": "voucher_no",
+   "vtype": "voucher_type",
+   "account": "account",
+   "debit": "debit",
+   "credit": "credit",
+   "narration": "remarks",
+   "cancelled": "is_cancelled"
+  },
+  "kind": "journal",
+  "positive": "debit",
+  "table": "04_erpnext_gl.json:data",
+  "saved": "2026-12-16T21:51:49"
+ },
+ "94200516f505": {
+  "mapping": {
+   "account": "__section",
+   "date": "Date",
+   "voucher": "Vch No.",
+   "vtype": "Vch Type",
+   "debit": "Debit (Rs)",
+   "credit": "Credit (Rs)",
+   "balance": "Balance",
+   "narration": "Particulars"
+  },
+  "kind": "ledger",
+  "positive": "debit",
+  "table": "05_busy_ledger.xlsx:Ledger",
+  "saved": "2026-12-16T21:51:50"
+ },
+ "46472e1ecf6e": {
+  "mapping": {
+   "group": "__heading",
+   "account": "Particulars",
+   "debit": "Debit",
+   "credit": "Credit"
+  },
+  "kind": "trial_balance",
+  "positive": "debit",
+  "table": "06_trial_balance.xlsx:TB",
+  "saved": "2026-12-16T21:51:50"
+ },
+ "0cdde7f1c44a": {
+  "mapping": {
+   "date": "Date",
+   "voucher": "Voucher No",
+   "vtype": "Voucher Type",
+   "account": "Ledger",
+   "drcr": "Dr/Cr",
+   "amount": "Amount",
+   "narration": "Narration"
+  },
+  "kind": "journal",
+  "positive": "debit",
+  "table": "07_amount_drcr.csv",
+  "saved": "2026-12-16T21:51:51"
+ },
+ "db32c4e0037e": {
+  "mapping": {
+   "account": "ledger",
+   "amount": "amt",
+   "date": "dt",
+   "voucher": "ref"
+  },
+  "kind": "journal",
+  "positive": "debit",
+  "table": "08_signed_amount.txt",
+  "saved": "2026-12-16T21:51:51"
+ },
+ "d052e5fd95e9": {
+  "mapping": {
+   "debit": "dr_amt",
+   "credit": "cr_amt",
+   "date": "txn_dt",
+   "voucher": "doc_ref",
+   "account": "ledger_nm"
+  },
+  "kind": "journal",
+  "positive": "debit",
+  "table": "09_accounts.sqlite:gl_lines",
+  "saved": "2026-12-16T21:51:52"
+ },
+ "5f952b3a094a": {
+  "mapping": {
+   "account": "ledger_nm",
+   "group": "under_grp"
+  },
+  "kind": "chart_of_accounts",
+  "positive": "debit",
+  "table": "09_accounts.sqlite:ledger_master",
+  "saved": "2026-12-16T21:51:52"
+ },
+ "9c30f1aa76ff": {
+  "mapping": {
+   "date": "Date",
+   "withdrawal": "Withdrawal Amt.",
+   "deposit": "Deposit Amt.",
+   "balance": "Closing Balance",
+   "narration": "Narration",
+   "voucher": "Chq./Ref.No."
+  },
+  "kind": "bank_statement",
+  "positive": "debit",
+  "table": "10_hdfc_bank.csv",
+  "saved": "2026-12-16T21:51:53"
+ },
+ "88572c7603bd": {
+  "mapping": {
+   "date": "दिनांक",
+   "voucher": "वाउचर संख्या",
+   "account": "खाते का नाम",
+   "debit": "नामे",
+   "credit": "जमा",
+   "narration": "विवरण"
+  },
+  "kind": "journal",
+  "positive": "debit",
+  "table": "11_hindi_journal.csv",
+  "saved": "2026-12-16T21:51:53"
+ },
+ "91272142b3b6": {
+  "mapping": {
+   "account": "Name",
+   "amount": "Interest on drawings (amount)"
+  },
+  "kind": "trial_balance",
+  "positive": "debit",
+  "table": "03_partnership_weak_able_lazy.xlsx:Partners",
+  "saved": "2026-12-17T22:02:21"
+ },
+ "a63539fb0996": {
+  "mapping": {
+   "account": "Account",
+   "debit": "Debit",
+   "credit": "Credit",
+   "group": "Group"
+  },
+  "kind": "trial_balance",
+  "positive": "debit",
+  "table": "05_company_international_hotels.xlsx:Trial balance",
+  "saved": "2026-12-17T22:02:21"
+ },
+ "87d5201cfb99": {
+  "mapping": {
+   "group": "__heading",
+   "account": "Price Level",
+   "drcr": "Price Level",
+   "narration": "Price Level"
+  },
+  "kind": "chart_of_accounts",
+  "positive": "debit",
+  "table": "Sales Voucher in Default Template with GST_ E-way and E-invoice details.xlsx:Accounting Voucher (Read Me)",
+  "saved": "2026-12-18T11:56:45"
+ }
+}

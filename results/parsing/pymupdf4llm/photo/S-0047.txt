@@ -1,0 +1,23 @@
+# TAX INVOICE 
+
+|Sri Lak<br>Re ION<br>RStT<br>GSTIN<br>State:|shmi Electricals<br>: 29FTRPR1424S2ZH<br>Karataka||||||
+|---|---|---|---|---|---|---|
+|a at<br>No. 7, Ind<br>(Code<br>Bill T<br>n<br>ee<br>ne<br>GSTIN<br>State:|ustrial Area, Bengaluru, Karnataka - 564012<br>29)<br>o:<br>s<br>:29YXXCT5310P1ZF<br>Karnataka (Code 29)||Invoi<br>Place<br>of Su|ce No: SLE<br><br>pply: Kam|/25-26/047\|<br>ataka (29)\|||
+|en<br>S.No|<sup>Description</sup>|HSNISAC\||Qty|Unit<br>|Rate (Rs.)<br>|Amount (Rs.)<br>|
+|<br>|<br><br>of Goods / Services<br>LED Tube Light 20W|94054900|6\||Nos\||246.45|1,478.70|
+|No. 40,|arket Street, Mysuru, Karnataka - 562646<br> <br> <br>Extension Board 4-Socket|85366990|9|Nos\||357.31]|3,215.79<br>|
+||<br>Copper Wire 1.5 sq mm 90m|85444999|17|Coil \||1,613.05|27,421.85|
+||||Taxable|Value||32,116.34<br>|
+||||CGST|||2,890.47\|<br>|
+||||@ 9%\|<br>SGST|||2,890.47\||
+||||<br>@ 9%<br>Round O|<br>ff\|||-0.28|
+||||<br> <br>Total (R|<br>s.),||37,897.00|
+
+
+
+Amount in words: Rupees Thirty Seven Thousand Eight Hundred Ninety Seven Only 
+
+For Sri Lakshmi Electricals \| 
+
+Authorised Signatory 
+

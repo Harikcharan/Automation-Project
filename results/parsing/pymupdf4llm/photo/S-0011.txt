@@ -1,0 +1,21 @@
+# TAX INVOICE. 
+
+|Sri Lakshmi Electricais<br>No. 7,Industrial<br>Area, Bengaluru, Karnataka<br>- 564012 \|<br>GSTIN: 29FTRPR1424S22H\|<br>State: Kamataka (Code 29)<br>Bill To:<br>Om Distributors,<br>No. 29, Industrial Area, Hubballi, Karnataka - 567123<br>GSTIN: 29L.YWF18201Y12A\|<br>‘State: Karnataka<br>(Code 29)<br>SNoDritin||Invoice<br>No: SLE/25-2<br>Place of Supp<br>|6/011<br>ly: Kamataka (29)<br> <br>|
+|---|---|---|---|
+|.. escpo<br>|HSN/SAC\||Qty|Rate (Rs.)\|<br>Amount (Rs.) \||
+|of Goods / Services,<br>LED Bulb 9W<br>||161<br>Nos|<br>104.75,<br>16,864.75,|
+|Copper Wire 1.5 sq mm 90m|85444999\||Coll,|1,387.78<br>2,775.56|
+|||Taxable Value\||\|<br>19,640.31|
+|||CGST|1,767.63|
+|||@ 9%\|<br>SGST<br>|1,767.63|
+|||<br>@ 9%<br>Round Off<br>|0.43,|
+|||Total (Rs.)|23,176.00|
+
+
+
+Amount in words: Rupees Twenty Three Thousand One Hundred Seventy Six Only 
+
+For Sri Lakshmi Electricals 
+
+Authorised Signatory 
+

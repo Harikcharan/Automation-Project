@@ -1,0 +1,37 @@
+TAX INVOICE
+Srl Lakshmi Electricals
+No 7 Industrial Area , Bengaluru; GSTIN: Karnataka 564012
+29FTRPR1424S2ZH"
+State: Karnataka (Code 29)
+Bill To:
+Anil Reddy
+Bengaluru; Karnataka Invoice No: SLE25-26 1039
+GSTIN: Invoice Date: 28-Oct-2025
+StaTiNk anacaistercod (Code 29) Place of Supply: Karataka (29)
+S.No Description of Goods
+Services HSN SAC
+Ceiling Fan 1200mm Oty Unlt Rale (Rs:)
+84145110 Amount (Rs:)
+LED Bulb 9w Nos 2,242.10
+85395000 24,663.10
+Copper ' Wire 1.5 sq mm 90m Nos 107.74
+85444999 959.14
+Solar Lantern Coil 1,733.55
+85131010 38.138.10
+Nos 736.77
+20.629.56
+Taxable Value
+95.389.90
+CGST @ 2.5%
+SGST @ 2,5% 515.74
+CGST 515.74
+@ 9%
+SGST @ 9% 6,728.43
+6,728.43
+Round Otf
+-0.24
+Total (Rs:)
+Amount in words: Aupees 5 One Lakh Nine 1,09,878.00
+Thousand Eight Hundred Seventy Eight = Only
+For Sri Lakshmi Electricals
+Authorised Signalory

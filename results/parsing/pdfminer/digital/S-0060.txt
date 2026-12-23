@@ -1,0 +1,142 @@
+TAX INVOICE
+
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+
+Bill To:
+Royal Traders
+No. 25, Market Street, Thiruvananthapuram, Kerala - 685635
+GSTIN: 32GBLCD6201C3Z0
+State: Kerala (Code 32)
+
+Invoice No: SLE/25-26/060
+Invoice Date: 29-Mar-2026
+Place of Supply: Kerala (32)
+
+S.No
+
+Description of Goods / Services
+
+HSN/SAC
+
+Qty
+
+Unit
+
+Rate (Rs.)
+
+Amount (Rs.)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Copper Wire 1.5 sq mm 90m
+
+Solar Lantern
+
+Extension Board 4-Socket
+
+Modular Switch 6A
+
+Ceiling Fan 1200mm
+
+LED Bulb 9W
+
+85444999
+
+85131010
+
+85366990
+
+85365090
+
+84145110
+
+24
+
+11
+
+38
+
+46
+
+25
+
+85395000
+
+182
+
+Coil
+
+Nos
+
+Nos
+
+Nos
+
+Nos
+
+Nos
+
+Taxable Value
+
+IGST @ 5%
+
+IGST @ 18%
+
+Round Off
+
+Total (Rs.)
+
+Amount in words: Rupees One Lakh Fifty Six Thousand Four Hundred Seventy Eight Only
+
+1,490.24
+
+35,765.76
+
+821.89
+
+381.36
+
+52.00
+
+2,236.95
+
+87.86
+
+9,040.79
+
+14,491.68
+
+2,392.00
+
+55,923.75
+
+15,990.52
+
+1,33,604.50
+
+452.04
+
+22,421.47
+
+-0.01
+
+1,56,478.00
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory
+
+

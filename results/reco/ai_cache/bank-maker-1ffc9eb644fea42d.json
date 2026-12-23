@@ -1,0 +1,129 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "reason": "amount_error_in_books",
+   "who_corrects": "us",
+   "action": "Rectify the amount error for payment to Surya Distributors in cash book.",
+   "entry": [
+    [
+     "Surya Distributors",
+     0.0,
+     27.0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     27.0,
+     0.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 1,
+   "reason": "duplicate_in_books",
+   "who_corrects": "us",
+   "action": "Reverse the duplicate salary payment entry recorded in the cash book.",
+   "entry": [
+    [
+     "HDFC Bank Current A/c",
+     18000.0,
+     0.0
+    ],
+    [
+     "Salaries",
+     0.0,
+     18000.0
+    ]
+   ],
+   "confidence": 0.98
+  },
+  {
+   "item": 2,
+   "reason": "cheque_not_presented",
+   "who_corrects": "them",
+   "action": "No entry needed as cheque is not yet presented in the bank.",
+   "entry": [],
+   "confidence": 0.99
+  },
+  {
+   "item": 3,
+   "reason": "deposit_not_credited",
+   "who_corrects": "them",
+   "action": "No entry needed as cash deposit is not yet credited by the bank.",
+   "entry": [],
+   "confidence": 0.99
+  },
+  {
+   "item": 4,
+   "reason": "direct_credit_not_in_books",
+   "who_corrects": "us",
+   "action": "Record direct RTGS receipt from National Power Solutions in books.",
+   "entry": [
+    [
+     "HDFC Bank Current A/c",
+     23733.0,
+     0.0
+    ],
+    [
+     "National Power Solutions",
+     0.0,
+     23733.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 5,
+   "reason": "interest_not_in_books",
+   "who_corrects": "us",
+   "action": "Record sweep FD interest credited by the bank.",
+   "entry": [
+    [
+     "HDFC Bank Current A/c",
+     1680.82,
+     0.0
+    ],
+    [
+     "Interest Income",
+     0.0,
+     1680.82
+    ]
+   ],
+   "confidence": 0.99
+  },
+  {
+   "item": 6,
+   "reason": "charges_not_in_books",
+   "who_corrects": "us",
+   "action": "Record SMS alert charges debited by the bank.",
+   "entry": [
+    [
+     "Bank Charges",
+     100.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     9.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     9.0,
+     0.0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     0.0,
+     118.0
+    ]
+   ],
+   "confidence": 0.95
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"reason\": \"amount_error_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Rectify the amount error for payment to Surya Distributors in cash book.\",\n    \"entry\": [\n      [\"Surya Distributors\", 0.0, 27.0],\n      [\"HDFC Bank Current A/c\", 27.0, 0.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 1,\n    \"reason\": \"duplicate_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Reverse the duplicate salary payment entry recorded in the cash book.\",\n    \"entry\": [\n      [\"HDFC Bank Current A/c\", 18000.0, 0.0],\n      [\"Salaries\", 0.0, 18000.0]\n    ],\n    \"confidence\": 0.98\n  },\n  {\n    \"item\": 2,\n    \"reason\": \"cheque_not_presented\",\n    \"who_corrects\": \"them\",\n    \"action\": \"No entry needed as cheque is not yet presented in the bank.\",\n    \"entry\": [],\n    \"confidence\": 0.99\n  },\n  {\n    \"item\": 3,\n    \"reason\": \"deposit_not_credited\",\n    \"who_corrects\": \"them\",\n    \"action\": \"No entry needed as cash deposit is not yet credited by the bank.\",\n    \"entry\": [],\n    \"confidence\": 0.99\n  },\n  {\n    \"item\": 4,\n    \"reason\": \"direct_credit_not_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record direct RTGS receipt from National Power Solutions in books.\",\n    \"entry\": [\n      [\"HDFC Bank Current A/c\", 23733.0, 0.0],\n      [\"National Power Solutions\", 0.0, 23733.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 5,\n    \"reason\": \"interest_not_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record sweep FD interest credited by the bank.\",\n    \"entry\": [\n      [\"HDFC Bank Current A/c\", 1680.82, 0.0],\n      [\"Interest Income\", 0.0, 1680.82]\n    ],\n    \"confidence\": 0.99\n  },\n  {\n    \"item\": 6,\n    \"reason\": \"charges_not_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record SMS alert charges debited by the bank.\",\n    \"entry\": [\n      [\"Bank Charges\", 100.0, 0.0],\n      [\"Input CGST\", 9.0, 0.0],\n      [\"Input SGST\", 9.0, 0.0],\n      [\"HDFC Bank Current A/c\", 0.0, 118.0]\n    ],\n    \"confidence\": 0.95\n  }\n]",
+ "provider": "gemini",
+ "seconds": 2.5,
+ "tokens": 2457
+}

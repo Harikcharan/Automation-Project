@@ -1,0 +1,6 @@
+{
+ "raw": "{\"kind\": \"journal\", \"mapping\": {\"date\": \"\\u0926\\u093f\\u0928\\u093e\\u0902\\u0915\", \"voucher\": \"\\u0935\\u093e\\u0909\\u091a\\u0930 \\u0938\\u0902\\u0916\\u094d\\u092f\\u093e\", \"account\": \"\\u0916\\u093e\\u0924\\u0947 \\u0915\\u093e \\u0928\\u093e\\u092e\", \"debit\": \"\\u0928\\u093e\\u092e\\u0947\", \"credit\": \"\\u091c\\u092e\\u093e\", \"narration\": \"\\u0935\\u093f\\u0935\\u0930\\u0923\"}, \"positive_amount_means\": \"debit\"}",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 4.1
+}

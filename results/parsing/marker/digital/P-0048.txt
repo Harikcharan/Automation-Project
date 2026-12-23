@@ -1,0 +1,34 @@
+No. 207, Ring Road, Mangaluru, Karnataka - 563119
+
+GSTIN: 29CLLFO0887V3Z6
+
+## GST BILL
+
+Bill No: KA/237
+
+Dated: 2025-12-16
+
+M/s Sri Lakshmi Electricals, No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+Party GSTIN: 29FTRPR1424S2ZH
+
+State Code: 29
+
+| Particulars                              | Qty     | Rate           | Amount (Rs) |
+|------------------------------------------|---------|----------------|-------------|
+| Solar Lantern (HSN 85131010)             | 2 Nos   | 492.18         | 984.36      |
+| Copper Wire 1.5 sq mm 90m (HSN 85444999) | 19 Coil | 1076.86        | 20460.34    |
+| LED Bulb 9W (HSN 85395000)               | 33 Nos  | 72.30          | 2385.90     |
+|                                          |         | Total          | 23830.60    |
+|                                          |         | Add: CGST 2.5% | 24.61       |
+|                                          |         | Add: SGST 2.5% | 24.61       |
+|                                          |         | Add: CGST 9%   | 2056.16     |
+|                                          |         | Add: SGST 9%   | 2056.16     |
+|                                          |         | Less/Add: R/O  | -0.14       |
+|                                          |         | Grand Total    | 27992.00    |
+
+Rupees Twenty Seven Thousand Nine Hundred Ninety Two Only
+
+Receiver's Signature
+
+for Kaveri Agencies

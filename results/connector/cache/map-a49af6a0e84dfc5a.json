@@ -1,0 +1,6 @@
+{
+ "raw": "{\"kind\": \"other\", \"mapping\": {\"amount\": \"Amount (Rs.)\", \"narration\": \"Description of Goods / Services\"}, \"positive_amount_means\": null}",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 5.2
+}

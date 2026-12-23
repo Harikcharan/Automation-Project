@@ -1,0 +1,6 @@
+{
+ "raw": "```json\n{\"kind\": \"other\", \"mapping\": {\"account\": \"Price Level\", \"drcr\": \"Price Level\", \"narration\": \"Price Level\"}, \"positive_amount_means\": null}\n```",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 2.7
+}

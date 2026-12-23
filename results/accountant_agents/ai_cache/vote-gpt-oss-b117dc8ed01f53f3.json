@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Skyline Broadband Pvt Ltd",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Annapurna Caterers",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Om Distributors",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Prakash Properties",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"account\": \"Skyline Broadband Pvt Ltd\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Annapurna Caterers\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Om Distributors\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Prakash Properties\",\n    \"itc\": null,\n    \"cash\": null\n  }\n]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 21.9,
+ "tokens": 2860
+}

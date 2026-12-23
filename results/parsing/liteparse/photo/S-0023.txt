@@ -1,0 +1,35 @@
+
+--- Page 1 ---
+                                                  TAX  INVOICE
+
+Sri Lakshmi Electricals      Karnataka
+            Area, Bengaluru,                     -
+No. 7, Industrial                                564012
+GSTIN:  29FTRPR142452ZH
+State: Kamataka (Code 29
+
+Bill To:
+
+Beng:
+GSTIN:  Unregistered
+State: Kamataka    (Code 29                                                 Amount(Rs.)
+        Description of    Goods    / Services          HSNISAC                           7,183.40
+        MCB     32A Single Pole                        85362010             .        30,149.16
+        Copper     Wire 1.5 sq mm  90m                 85444999                          9580.48
+        Extension    Board 4-Socket                    85366990                          3,340.59
+        Modular    Switch6A                                85365090
+        Ceiling Fan      1200mm                            84145110     Taxable Value    56,848.14
+                                                                        CGST @ 9%
+
+                                                                        SGST @ 9%
+
+
+
+
+
+Amount in words: RupeesSixty SevenThousand Eighty One  Only.
+
+                                                                        For Sri Lakshmi Electricals
+
+
+                                                                        Authorised Signatory

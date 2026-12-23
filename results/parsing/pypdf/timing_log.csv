@@ -1,0 +1,31 @@
+﻿doc_id,quality,status,seconds,chars,note
+S-0001,digital,ok,0.007,1006,
+S-0001,photo,unsupported,,0,pypdf cannot open photo documents
+S-0001,scanned,empty,0.001,0,
+S-0002,digital,ok,0.005,765,
+S-0002,photo,unsupported,,0,pypdf cannot open photo documents
+S-0002,scanned,empty,0.001,0,
+S-0004,digital,ok,0.007,912,
+S-0004,photo,unsupported,,0,pypdf cannot open photo documents
+S-0004,scanned,empty,0.001,0,
+S-0006,digital,ok,0.006,863,
+S-0006,photo,unsupported,,0,pypdf cannot open photo documents
+S-0006,scanned,empty,0.001,0,
+S-0007,digital,ok,0.007,1035,
+S-0007,photo,unsupported,,0,pypdf cannot open photo documents
+S-0007,scanned,empty,0.001,0,
+S-0008,digital,ok,0.006,855,
+S-0008,photo,unsupported,,0,pypdf cannot open photo documents
+S-0008,scanned,empty,0.001,0,
+S-0009,digital,ok,0.005,814,
+S-0009,photo,unsupported,,0,pypdf cannot open photo documents
+S-0009,scanned,empty,0.001,0,
+S-0010,digital,ok,0.005,699,
+S-0010,photo,unsupported,,0,pypdf cannot open photo documents
+S-0010,scanned,empty,0.001,0,
+S-0011,digital,ok,0.005,763,
+S-0011,photo,unsupported,,0,pypdf cannot open photo documents
+S-0011,scanned,empty,0.001,0,
+S-0012,digital,ok,0.004,687,
+S-0012,photo,unsupported,,0,pypdf cannot open photo documents
+S-0012,scanned,empty,0.001,0,

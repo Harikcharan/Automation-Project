@@ -1,0 +1,17 @@
+K S Rao & Associates
+No.130,GandhiNagar,Hubballi,Karnataka-564114
+GSTIN:29CLHFA5464Y1ZL
+GST BILL
+BillNo:KSR/395 Dated:2025-10-22
+M/s Sri Lakshmi Electricals, No.7, Industrial Area,Bengaluru, Karnataka -564012
+PartyGSTIN:29FTRPR1424S2ZH State Code:29
+Particulars Qty Rate Amount (Rs)
+AccountingandTaxFilingFees(HSN998222) 1 Qtr 6000.00 6000.00
+Total 6000.00
+Add:CGST 9% 540.00
+Add:SGST 9% 540.00
+Less/Add: R/O 0.00
+Grand Total 7080.00
+RupeesSevenThousandEightyOnly
+Receiver'sSignature
+forKSRao&Associates

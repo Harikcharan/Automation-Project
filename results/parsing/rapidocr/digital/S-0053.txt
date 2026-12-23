@@ -1,0 +1,26 @@
+TAX INVOICE
+Sri LakshmiElectricals
+No.7,IndustrialArea,Bengaluru,Karnataka-564012
+GSTIN:29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Bill To: InvoiceNo:SLE/25-26/053
+Anil Reddy InvoiceDate:05-Feb-2026
+Bengaluru,Karnataka Place of Supply:Karnataka (29)
+GSTIN:Unregistered
+State: Karnataka (Code 29)
+S.No Description ofGoods/Services HSN/SAC Qty Unit Rate (Rs.) Amount (Rs.)
+1 MCB 32A Single Pole 85362010 21 Nos 161.49 3,391.29
+2 ExtensionBoard 4-Socket 85366990 17 Nos 380.10 6,461.70
+3 LED Tube Light 20W 94054900 7 Nos 237.42 1,661.94
+4 LED Bulb 9W 85395000 23 Nos 89.44 2,057.12
+5 Solar Lantern 85131010 14 Nos 734.13 10,277.82
+TaxableValue 23,849.87
+CGST @ 2.5% 256.95
+SGST @ 2.5% 256.95
+CGST( @9% 1,221.48
+SGST @ 9% 1,221.48
+Round Off 0.27
+Total (Rs.) 26,807.00
+Amount inwords:RupeesTwentySixThousand Eight Hundred SevenOnly
+For Sri Lakshmi Electricals
+Authorised Signatory

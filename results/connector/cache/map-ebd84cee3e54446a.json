@@ -1,0 +1,6 @@
+{
+ "raw": "```json\n{\"kind\": \"journal\", \"mapping\": {\"date\": \"txn_dt\", \"voucher\": \"doc_ref\", \"account\": \"ledger_nm\", \"debit\": \"dr_amt\", \"credit\": \"cr_amt\", \"narration\": \"rmk\"}, \"positive_amount_means\": \"debit\"}\n```",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.7
+}

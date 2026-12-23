@@ -1,0 +1,277 @@
+﻿doc_id,quality,status,seconds,chars,note
+P-0001,digital,ok,0.187,740,
+P-0001,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0001,scanned,empty,0.012,0,
+P-0004,digital,ok,0.161,1038,
+P-0004,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0004,scanned,empty,0.013,0,
+P-0005,digital,ok,0.115,539,
+P-0005,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0005,scanned,empty,0.015,0,
+P-0006,digital,ok,0.153,749,
+P-0006,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0006,scanned,empty,0.006,0,
+P-0009,digital,ok,0.136,751,
+P-0009,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0009,scanned,empty,0.006,0,
+P-0011,digital,ok,0.141,1006,
+P-0011,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0011,scanned,empty,0.005,0,
+P-0012,digital,ok,0.289,932,
+P-0012,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0012,scanned,empty,0.003,0,
+P-0013,digital,ok,0.063,776,
+P-0013,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0013,scanned,empty,0.003,0,
+P-0014,digital,ok,0.055,740,
+P-0014,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0014,scanned,empty,0.003,0,
+P-0015,digital,ok,0.053,753,
+P-0015,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0015,scanned,empty,0.005,0,
+P-0016,digital,ok,0.352,538,
+P-0016,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0016,scanned,empty,0.053,0,
+P-0017,digital,ok,0.272,798,
+P-0017,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0017,scanned,empty,0.005,0,
+P-0018,digital,ok,0.073,740,
+P-0018,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0018,scanned,empty,0.003,0,
+P-0020,digital,ok,0.068,687,
+P-0020,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0020,scanned,empty,0.004,0,
+P-0021,digital,ok,0.125,758,
+P-0021,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0021,scanned,empty,0.007,0,
+P-0022,digital,ok,0.116,538,
+P-0022,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0022,scanned,empty,0.009,0,
+P-0024,digital,ok,0.118,715,
+P-0024,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0024,scanned,empty,0.006,0,
+P-0026,digital,ok,0.100,753,
+P-0026,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0026,scanned,empty,0.006,0,
+P-0027,digital,ok,0.094,656,
+P-0027,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0027,scanned,empty,0.005,0,
+P-0028,digital,ok,0.096,760,
+P-0028,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0028,scanned,empty,0.006,0,
+P-0029,digital,ok,0.099,674,
+P-0029,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0029,scanned,empty,0.004,0,
+P-0030,digital,ok,0.083,740,
+P-0030,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0030,scanned,empty,0.005,0,
+P-0031,digital,ok,0.121,712,
+P-0031,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0031,scanned,empty,0.007,0,
+P-0033,digital,ok,0.223,740,
+P-0033,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0033,scanned,empty,0.008,0,
+P-0034,digital,ok,0.147,754,
+P-0034,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0034,scanned,empty,0.005,0,
+P-0035,digital,ok,0.130,538,
+P-0035,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0035,scanned,empty,0.009,0,
+P-0036,digital,ok,0.211,1113,
+P-0036,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0036,scanned,empty,0.007,0,
+P-0039,digital,ok,0.136,742,
+P-0039,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0039,scanned,empty,0.005,0,
+P-0040,digital,ok,0.101,538,
+P-0040,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0040,scanned,empty,0.005,0,
+P-0041,digital,ok,0.127,757,
+P-0041,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0041,scanned,empty,0.007,0,
+P-0043,digital,ok,0.113,687,
+P-0043,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0043,scanned,empty,0.005,0,
+P-0044,digital,ok,0.119,677,
+P-0044,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0044,scanned,empty,0.004,0,
+P-0045,digital,ok,0.057,760,
+P-0045,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0045,scanned,empty,0.004,0,
+P-0046,digital,ok,0.091,740,
+P-0046,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0046,scanned,empty,0.005,0,
+P-0047,digital,ok,0.059,661,
+P-0047,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0047,scanned,empty,0.006,0,
+P-0048,digital,ok,0.131,693,
+P-0048,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0048,scanned,empty,0.006,0,
+P-0049,digital,ok,0.181,539,
+P-0049,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0049,scanned,empty,0.030,0,
+P-0052,digital,ok,0.227,778,
+P-0052,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0052,scanned,empty,0.003,0,
+P-0053,digital,ok,0.058,740,
+P-0053,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0053,scanned,empty,0.004,0,
+P-0056,digital,ok,0.052,651,
+P-0056,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0056,scanned,empty,0.004,0,
+P-0057,digital,ok,0.228,746,
+P-0057,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0057,scanned,empty,0.009,0,
+P-0058,digital,ok,0.071,740,
+P-0058,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0058,scanned,empty,0.004,0,
+P-0060,digital,ok,0.210,751,
+P-0060,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0060,scanned,empty,0.005,0,
+P-0061,digital,ok,0.133,825,
+P-0061,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0061,scanned,empty,0.003,0,
+P-0065,digital,ok,0.058,756,
+P-0065,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0065,scanned,empty,0.003,0,
+P-0066,digital,ok,0.097,757,
+P-0066,photo,unsupported,,0,pdfplumber cannot open photo documents
+P-0066,scanned,empty,0.005,0,
+S-0001,digital,ok,0.107,1006,
+S-0001,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0001,scanned,empty,0.014,0,
+S-0002,digital,ok,0.101,765,
+S-0002,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0002,scanned,empty,0.014,0,
+S-0004,digital,ok,0.122,912,
+S-0004,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0004,scanned,empty,0.013,0,
+S-0006,digital,ok,0.102,863,
+S-0006,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0006,scanned,empty,0.010,0,
+S-0007,digital,ok,0.233,1035,
+S-0007,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0007,scanned,empty,0.008,0,
+S-0008,digital,ok,0.094,855,
+S-0008,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0008,scanned,empty,0.007,0,
+S-0009,digital,ok,0.090,814,
+S-0009,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0009,scanned,empty,0.005,0,
+S-0010,digital,ok,0.080,699,
+S-0010,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0010,scanned,empty,0.004,0,
+S-0011,digital,ok,0.089,763,
+S-0011,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0011,scanned,empty,0.005,0,
+S-0012,digital,ok,0.122,687,
+S-0012,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0012,scanned,empty,0.007,0,
+S-0014,digital,ok,0.077,687,
+S-0014,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0014,scanned,empty,0.005,0,
+S-0015,digital,ok,0.107,1023,
+S-0015,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0015,scanned,empty,0.005,0,
+S-0016,digital,ok,0.098,943,
+S-0016,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0016,scanned,empty,0.004,0,
+S-0017,digital,ok,0.131,1035,
+S-0017,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0017,scanned,empty,0.004,0,
+S-0018,digital,ok,0.082,804,
+S-0018,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0018,scanned,empty,0.004,0,
+S-0019,digital,ok,0.091,707,
+S-0019,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0019,scanned,empty,0.010,0,
+S-0020,digital,ok,0.245,1034,
+S-0020,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0020,scanned,empty,0.007,0,
+S-0021,digital,ok,0.206,785,
+S-0021,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0021,scanned,empty,0.009,0,
+S-0022,digital,ok,0.177,902,
+S-0022,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0022,scanned,empty,0.007,0,
+S-0023,digital,ok,0.154,882,
+S-0023,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0023,scanned,empty,0.007,0,
+S-0024,digital,ok,0.146,796,
+S-0024,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0024,scanned,empty,0.006,0,
+S-0027,digital,ok,0.352,834,
+S-0027,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0027,scanned,empty,0.011,0,
+S-0028,digital,ok,0.334,712,
+S-0028,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0028,scanned,empty,0.003,0,
+S-0031,digital,ok,0.395,845,
+S-0031,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0031,scanned,empty,0.014,0,
+S-0033,digital,ok,0.211,888,
+S-0033,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0033,scanned,empty,0.005,0,
+S-0035,digital,ok,0.084,907,
+S-0035,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0035,scanned,empty,0.004,0,
+S-0036,digital,ok,0.076,805,
+S-0036,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0036,scanned,empty,0.003,0,
+S-0037,digital,ok,0.087,953,
+S-0037,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0037,scanned,empty,0.003,0,
+S-0038,digital,ok,0.098,725,
+S-0038,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0038,scanned,empty,0.003,0,
+S-0039,digital,ok,0.066,875,
+S-0039,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0039,scanned,empty,0.004,0,
+S-0042,digital,ok,0.082,1037,
+S-0042,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0042,scanned,empty,0.004,0,
+S-0045,digital,ok,0.084,984,
+S-0045,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0045,scanned,empty,0.004,0,
+S-0046,digital,ok,0.064,825,
+S-0046,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0046,scanned,empty,0.004,0,
+S-0047,digital,ok,0.064,834,
+S-0047,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0047,scanned,empty,0.003,0,
+S-0049,digital,ok,0.073,780,
+S-0049,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0049,scanned,empty,0.004,0,
+S-0050,digital,ok,0.090,981,
+S-0050,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0050,scanned,empty,0.003,0,
+S-0051,digital,ok,0.085,859,
+S-0051,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0051,scanned,empty,0.004,0,
+S-0052,digital,ok,0.071,770,
+S-0052,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0052,scanned,empty,0.004,0,
+S-0053,digital,ok,0.117,903,
+S-0053,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0053,scanned,empty,0.006,0,
+S-0054,digital,ok,0.082,957,
+S-0054,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0054,scanned,empty,0.003,0,
+S-0055,digital,ok,0.071,943,
+S-0055,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0055,scanned,empty,0.003,0,
+S-0056,digital,ok,0.061,765,
+S-0056,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0056,scanned,empty,0.004,0,
+S-0057,digital,ok,0.152,1025,
+S-0057,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0057,scanned,empty,0.018,0,
+S-0058,digital,ok,0.119,974,
+S-0058,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0058,scanned,empty,0.006,0,
+S-0059,digital,ok,0.079,933,
+S-0059,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0059,scanned,empty,0.003,0,
+S-0060,digital,ok,0.233,990,
+S-0060,photo,unsupported,,0,pdfplumber cannot open photo documents
+S-0060,scanned,empty,0.051,0,

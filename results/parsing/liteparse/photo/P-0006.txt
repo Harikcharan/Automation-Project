@@ -1,0 +1,22 @@
+
+--- Page 1 ---
+       Quick Fix     Service:
+
+    INVOICE
+Billed To
+Sri LakshmiElectricals
+No.7. Industrial Area, Bengalury,
+GSTIN:        Kamataka     -    564012
+ State: Kamataka (Code 29
+
+#
+ ‘Shop    Electrical Repairs.
+
+
+                                                                Sub Total
+                                                                CGST (Taxable)
+                                                                SGST
+                                                                IGST
+                                                                Rounding
+In words: Rupees Three Thousand Two Hundred Twenty OneOnly      Grand Total (INR)
+Thank you for your business, Thisis.acomputer-generated invoice.

@@ -1,0 +1,6 @@
+{
+ "raw": "```json\n{\n  \"kind\": \"bank_statement\",\n  \"mapping\": {\n    \"date\": \"Date\",\n    \"narration\": \"Narration\",\n    \"voucher\": \"Chq./Ref.No.\",\n    \"withdrawal\": \"Withdrawal Amt.\",\n    \"deposit\": \"Deposit Amt.\",\n    \"balance\": \"Closing Balance\"\n  },\n  \"positive_amount_means\": null\n}\n```",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.5
+}

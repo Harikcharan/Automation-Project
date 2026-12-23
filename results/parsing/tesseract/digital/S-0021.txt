@@ -1,0 +1,19 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Bill To: Invoice No: SLE/25-26/021
+Shree Agencies Invoice Date: 09-Aug-2025
+No. 207, Market Street, Kochi, Kerala - 686572 Place of Supply: Kerala (32)
+GSTIN: 32BXOPW5155G3Z0
+State: Kerala (Code 32)
+Copper Wire 1.5 sq mm 90m 85444999 1,492.00 19,396.00
+LED Bulb 9W 85395000 103.76 20,752.00
+Modular Switch 6A 85365090 53.62 6,112.68
+Taxable Value 46,260.68
+IGST @ 18% 8,326.92
+Total (Rs.) 54,588.00
+Amount in words: Rupees Fifty Four Thousand Five Hundred Eighty Eight Only
+For Sri Lakshmi Electricals
+Authorised Signatory

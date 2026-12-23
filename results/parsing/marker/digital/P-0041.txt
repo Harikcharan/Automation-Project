@@ -1,0 +1,37 @@
+No. 118, Market Street, Hubballi, Karnataka - 561188
+
+GSTIN 29LZZFC8808G3ZX
+
+Tax Invoice (Original for R
+
+ient)
+
+Billed To
+
+Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN: 29FTRPR1424S2ZH
+
+Invoice # SBP/372
+
+Invoice Date 03/11/2025 Place of Supply Karnataka (29) Supplier State Karnataka (29)
+
+State: Karnataka (Code 29)
+
+| # | Item                       | HSN    | Qty | Rate     | Taxable  | GST% | CGST   | SGST   | IGST | Total    |
+|---|----------------------------|--------|-----|----------|----------|------|--------|--------|------|----------|
+| 1 | Broadband Internet Charges | 998422 | 1   | 1,405.75 | 1,405.75 | 18%  | 126.52 | 126.52 | 0.00 | 1,658.79 |
+
+| Sub Total (Taxable) | 1,405.75 |
+|---------------------|----------|
+| CGST                | 126.52   |
+| SGST                | 126.52   |
+| IGST                | 0.00     |
+| Rounding            | 0.21     |
+| Grand Total (INR)   | 1,659.00 |
+
+In words: Rupees One Thousand Six Hundred Fifty Nine Only
+
+Thank you for your business. This is a computer-generated invoice.

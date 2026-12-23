@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Prakash Properties",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Electricity Charges",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Purchases",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Sai Power Solutions",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[{\"item\": 0, \"account\": \"Prakash Properties\", \"itc\": null, \"cash\": null}, {\"item\": 1, \"account\": \"Electricity Charges\", \"itc\": null, \"cash\": null}, {\"item\": 2, \"account\": \"Purchases\", \"itc\": true, \"cash\": null}, {\"item\": 3, \"account\": \"Sai Power Solutions\", \"itc\": null, \"cash\": null}]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 2.4,
+ "tokens": 3272
+}

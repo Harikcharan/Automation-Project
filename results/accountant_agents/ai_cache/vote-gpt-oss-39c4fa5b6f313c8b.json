@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "HDFC Term Loan",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 2,
+   "account": "Bharat Agencies",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Skyline Broadband Pvt Ltd",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"account\": \"HDFC Term Loan\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Sales\",\n    \"itc\": null,\n    \"cash\": false\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Bharat Agencies\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Skyline Broadband Pvt Ltd\",\n    \"itc\": null,\n    \"cash\": null\n  }\n]\n```",
+ "error": "",
+ "provider": "groq",
+ "seconds": 23.7,
+ "tokens": 3070
+}

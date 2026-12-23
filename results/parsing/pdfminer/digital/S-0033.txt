@@ -1,0 +1,122 @@
+TAX INVOICE
+
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+
+Bill To:
+Ganesh Agencies
+No. 62, Temple Road, Bengaluru, Karnataka - 561290
+GSTIN: 29TVZFR2060E3Z2
+State: Karnataka (Code 29)
+
+Invoice No: SLE/25-26/033
+Invoice Date: 27-Sep-2025
+Place of Supply: Karnataka (29)
+
+S.No
+
+Description of Goods / Services
+
+HSN/SAC
+
+Qty
+
+Unit
+
+Rate (Rs.)
+
+Amount (Rs.)
+
+1
+
+2
+
+3
+
+4
+
+Solar Lantern
+
+Extension Board 4-Socket
+
+LED Bulb 9W
+
+LED Tube Light 20W
+
+85131010
+
+85366990
+
+85395000
+
+94054900
+
+9
+
+20
+
+188
+
+8
+
+Nos
+
+Nos
+
+Nos
+
+Nos
+
+Taxable Value
+
+CGST @ 2.5%
+
+SGST @ 2.5%
+
+CGST @ 9%
+
+SGST @ 9%
+
+Round Off
+
+Total (Rs.)
+
+Amount in words: Rupees Forty Thousand Nine Hundred Ninety Four Only
+
+742.23
+
+354.48
+
+101.96
+
+317.31
+
+6,680.07
+
+7,089.60
+
+19,168.48
+
+2,538.48
+
+35,476.63
+
+167.00
+
+167.00
+
+2,591.68
+
+2,591.68
+
+0.01
+
+40,994.00
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory
+
+

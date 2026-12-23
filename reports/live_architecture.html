@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>System architecture</title>
+<meta name="claude:search" content="A detailed, clickable live architecture of a multi-agent AI system that prepares financial statements: animated system diagram, and for every box an inside view explaining its agent design pattern (voting, maker-checker, ReAct tool agent, RAG, fallback chain), step-by-step flow with code / AI / human roles, AI models used, instructions, safety nets, memory, worked example and results, written for beginners. Like an annotated engineering blueprint or interactive system map.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#14161a;--mut:#5b636b;--teal:#0b5d63;--tealbg:#e6f1f1;--rule:#d9dcdf;--card:#f6f7f7;--amber:#9a5a00;--amberbg:#fdf3e1;--plum:#5b3f8c;--plumbg:#efeaf7;--grey:#8a9299;--shade:rgba(10,20,22,.55);--code:#2f3b45;--codebg:#eef1f3}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1416;--ink:#e6ecec;--mut:#9aaaab;--teal:#5fc2c9;--tealbg:#132729;--rule:#263335;--card:#121c1e;--amber:#f0b45a;--amberbg:#2a2113;--plum:#b9a2e6;--plumbg:#221b31;--grey:#6d7a7c;--shade:rgba(0,0,0,.7);--code:#c7d3dc;--codebg:#1a2427;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1416;--ink:#e6ecec;--mut:#9aaaab;--teal:#5fc2c9;--tealbg:#132729;--rule:#263335;--card:#121c1e;--amber:#f0b45a;--amberbg:#2a2113;--plum:#b9a2e6;--plumbg:#221b31;--grey:#6d7a7c;--shade:rgba(0,0,0,.7);--code:#c7d3dc;--codebg:#1a2427;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1280px;margin:auto;padding-block:clamp(24px,4vw,44px);padding-left:max(16px,4vw,env(safe-area-inset-left,0px));padding-right:max(16px,4vw,env(safe-area-inset-right,0px))}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-height:1.1;margin:0 0 10px}
+h1{font-size:clamp(30px,4.6vw,46px)}h2{font-size:clamp(23px,2.8vw,30px);margin-top:44px}
+p{max-width:74ch;margin:0 0 10px}.mut{color:var(--mut)}.lead{font-size:clamp(16.5px,1.7vw,19px)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mut);margin:14px 0 6px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px;border:1.5px solid}
+.sw.ai{background:var(--tealbg);border-color:var(--teal)}.sw.code{background:var(--codebg);border-color:var(--code)}.sw.hu{background:var(--amberbg);border-color:var(--amber)}.sw.data{background:var(--plumbg);border-color:var(--plum)}
+.dia{overflow-x:auto;border:1px solid var(--rule);border-radius:16px;margin-top:8px;background:var(--bg)}
+.dia svg{display:block;min-width:1000px;width:100%;height:auto;color:var(--ink)}
+.n{cursor:pointer}.n rect{transition:stroke-width .15s}.n:hover rect.box,.n:focus-visible rect.box{stroke-width:3.2}
+.n:focus{outline:none}.n:focus-visible rect.box{stroke:var(--amber)}
+.n text{pointer-events:none}
+.n.ai rect.box{fill:var(--tealbg);stroke:var(--teal)}.n.code rect.box{fill:var(--codebg);stroke:var(--code)}
+.n.hu rect.box{fill:var(--amberbg);stroke:var(--amber)}.n.data rect.box{fill:var(--plumbg);stroke:var(--plum)}
+.n.next rect.box{stroke-dasharray:6 4}
+.tag{font:700 10.5px Inter;letter-spacing:.06em}
+figcaption{color:var(--mut);font-size:14px;margin-top:8px;max-width:90ch}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer}
+button.go{background:var(--teal);color:var(--bg)}button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:17px}.card .k{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.card p{font-size:15px;margin:0 0 6px}.card .use{font-size:13.5px;color:var(--mut)}
+.count{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:14px}
+.count div{border-top:3px solid var(--teal);padding-top:8px}.count b{display:block;font-family:"Libre Caslon Text",serif;font-size:34px;color:var(--teal);line-height:1.1}.count span{font-size:14px;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}th{font-size:13px;color:var(--mut);font-weight:600}
+.tw{overflow-x:auto;margin-top:12px}
+/* dialog */
+dialog{border:none;padding:0;border-radius:18px;max-width:min(860px,calc(100vw - 20px));width:100%;max-height:calc(100dvh - 28px);background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:var(--shade)}
+.dh{position:sticky;top:0;background:var(--bg);padding:18px 22px 12px;border-bottom:1px solid var(--rule);display:flex;gap:12px;align-items:flex-start;z-index:2}
+.dh h2{margin:4px 0 0;font-size:clamp(22px,3vw,28px)}.badge{display:inline-block;font:700 12px Inter;padding:3px 10px;border-radius:20px;letter-spacing:.04em}
+.b-ai{background:var(--tealbg);color:var(--teal)}.b-code{background:var(--codebg);color:var(--code)}.b-hu{background:var(--amberbg);color:var(--amber)}.b-data{background:var(--plumbg);color:var(--plum)}
+.x{min-width:44px;padding:0;font-size:24px;line-height:1}
+.db{padding:16px 22px 24px}
+.db h4{margin:22px 0 8px;font-size:13.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--teal)}
+.db h4:first-child{margin-top:0}.db p,.db li{max-width:none}.db ul{margin:0;padding-left:20px}.db li{margin:4px 0}
+.one{font-family:"Libre Caslon Text",Georgia,serif;font-size:18.5px;line-height:1.45}
+.pat{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;background:var(--tealbg);border-radius:12px;padding:14px 16px}
+.pat b{font-size:17px}.pat .an{grid-column:1/-1;font-size:15px}
+.flow{list-style:none;margin:0;padding:0;position:relative}
+.flow li{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:0 0 14px;position:relative}
+.flow li:not(:last-child)::before{content:"";position:absolute;left:16px;top:32px;bottom:0;border-left:2px dotted var(--rule)}
+.flow .num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;background:var(--card);border:2px solid var(--rule)}
+.who{display:inline-block;font:700 11px Inter;letter-spacing:.06em;padding:2px 8px;border-radius:6px;margin-right:6px;vertical-align:1px}
+.w-AI{background:var(--tealbg);color:var(--teal)}.w-CODE{background:var(--codebg);color:var(--code)}.w-HUMAN{background:var(--amberbg);color:var(--amber)}.w-DATA{background:var(--plumbg);color:var(--plum)}
+.flow .t{font-weight:600}.flow .d{font-size:15px;color:var(--ink)}
+.ex{background:var(--card);border-radius:12px;padding:14px 16px;border-left:4px solid var(--teal)}
+.paper{font:13.5px/1.55 ui-monospace,Consolas,monospace;background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:9px 11px;margin-top:6px;white-space:pre-wrap}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.nums div{background:var(--card);border-radius:10px;padding:10px 12px}.nums b{display:block;font-size:22px;font-family:"Libre Caslon Text",serif;color:var(--teal);line-height:1.2}.nums span{font-size:13px;color:var(--mut)}
+.files{font:13px ui-monospace,Consolas,monospace;color:var(--mut)}
+.dnav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}
+.foot{margin-top:40px;font-size:14px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){.n rect{transition:none}}
+</style></head><body>
+<div class="wrap">
+
+<h1>System architecture</h1>
+<p class="lead">Everything we have built so far on one live diagram. <b>Click any box</b> to open its inside view: what kind of agent it is, how it was built, which AI models do the thinking, each step it takes, its safety nets, a real example and its results. Everything is explained in plain English.</p>
+<div class="legend"><span><i class="sw ai"></i>AI agent or AI team</span><span><i class="sw code"></i>Plain code (exact, no AI)</span><span><i class="sw data"></i>Stored data / memory</span><span><i class="sw hu"></i>You (a person decides)</span><span>Dashed border = planned, not built yet</span></div>
+<div class="controls"><button id="pause">Pause the moving dots</button></div>
+
+<figure style="margin:0">
+<div class="dia"><svg id="svg" viewBox="0 0 1200 1075" role="img" aria-label="Live system architecture. Accounting line: sources, connector, reader, accountant team, books database, reconciliation team, compliance and audit team, year-end engine, statements and Excel, final check. Helpers: rule book, AI switchboard, team pattern, human review queue. Finance Assistant: safety guard, chat agent, toolboxes, fact-checker, memory and daily learning. Finance Workspace: workspace screen, automation chat, front desk, automation boxes, results, builder team, locked sandbox, your keep-or-remove decision.">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+<marker id="ahA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--amber)"/></marker>
+</defs>
+<g font-size="12.5" fill="var(--teal)" font-weight="700" letter-spacing=".06em">
+<text x="20" y="28">PART 1 · THE ACCOUNTING LINE: PAPERS IN, FINAL ACCOUNTS OUT</text>
+<text x="20" y="420">PART 2 · HELPERS EVERY PART USES</text>
+<text x="20" y="588">PART 3 · THE FINANCE ASSISTANT: YOU ASK, IT ANSWERS WITH SOURCES</text>
+<text x="20" y="838">PART 4 · THE FINANCE WORKSPACE: AUTOMATIONS, CHAT AND A BUILDER ON ONE SCREEN</text>
+</g>
+<g id="edges" fill="none" stroke="currentColor" stroke-width="1.6" marker-end="url(#ah)"></g>
+<g id="hedges" fill="none" stroke="var(--amber)" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ahA)"></g>
+<g id="dots"></g>
+<g id="nodes"></g>
+<g font-size="11" fill="var(--mut)" id="elabels"></g>
+</svg></div>
+<figcaption>The moving dots are data travelling through the system. Black arrows carry the work forward. Orange dashed arrows carry the doubtful items that go to you. The chat agent's tools read from the books database and the rule book.</figcaption>
+</figure>
+
+<h2>What is an "AI agent", and how did we build ours?</h2>
+<p>An AI model on its own (like the chat on a website) only <b>talks</b>. An <b>agent</b> is an AI model that has been given a job and the means to do it. We built every agent from the same six parts:</p>
+<div class="grid">
+<div class="card"><span class="k">1 · Brain</span><h3>An AI model</h3><p>The thinking part: Google's Gemini, OpenAI's free GPT-OSS models, or Alibaba's Qwen. All free.</p><p class="use">Like hiring a smart graduate.</p></div>
+<div class="card"><span class="k">2 · Job description</span><h3>Instructions</h3><p>A written brief: your job, the allowed answers (a fixed list), the format, the rules ("never book a customer note to Purchases").</p><p class="use">Like the duties on an appointment letter.</p></div>
+<div class="card"><span class="k">3 · Facts from code</span><h3>Context</h3><p>Before the AI thinks, code hands it what is known for sure: the dates, the limits, who the party is, similar past entries.</p><p class="use">Like giving the junior the file, not just the question.</p></div>
+<div class="card"><span class="k">4 · Tools</span><h3>Things it can use</h3><p>Only the chat agent uses tools: the books database, the rule book, web search, share prices, a calculator, charts.</p><p class="use">Like a desk with a ledger, a calculator and a phone.</p></div>
+<div class="card"><span class="k">5 · Memory</span><h3>What it remembers</h3><p>Past entries, lessons from mistakes, your 👎 corrections, and mappings it worked out before. Nothing is retrained: memory is written notes it reads.</p><p class="use">Like a notebook of "things I got wrong last time".</p></div>
+<div class="card"><span class="k">6 · Checks around it</span><h3>Safety nets</h3><p>Code checks every answer against rules. A second AI from another company reviews doubtful ones. You decide the rest.</p><p class="use">Like the checklist, the senior and the partner in a CA firm.</p></div>
+</div>
+
+<h2>How many agents are there really?</h2>
+<p>When I say "three agents" I mean the three accounting <b>teams</b>. Each team contains several AI roles, and there are more AI roles in the chat assistant. Many roles share the same few free AI models behind the scenes.</p>
+<div class="count">
+<div><b>5</b><span>AI teams: Accountant, Reconciliation, Compliance and audit, Finance Assistant, Workspace (front desk + builder)</span></div>
+<div><b>18</b><span>AI roles in total (voters, makers, reviewers, guards, fact-checker, learner, connector helper, front desk, automation chat, code maker, code reviewer)</span></div>
+<div><b>9</b><span>free AI models behind them (one runs on your laptop as a last backup)</span></div>
+<div><b>10</b><span>parts that are plain code on purpose: matching, maths, dates, statements, checks, automation boxes, sandbox</span></div>
+</div>
+<div class="tw"><table>
+<tr><th>Team</th><th>AI roles inside it</th><th>Agent design</th><th>AI models used</th></tr>
+<tr><td><b>Accountant team</b></td><td>3 voters + 1 reviewer</td><td>Panel vote + maker–checker</td><td>Gemini 3.5 Flash-Lite, GPT-OSS 20B, Qwen 3.8 27B (voters); Gemini 3.5 Flash (reviewer)</td></tr>
+<tr><td><b>Reconciliation team</b></td><td>1 explainer + 1 reviewer</td><td>Maker–checker</td><td>Gemini 3.5 Flash (explainer); GPT-OSS 120B (reviewer)</td></tr>
+<tr><td><b>Compliance and audit team</b></td><td>1 maker + 1 reviewer</td><td>Maker–checker</td><td>Gemini 3.5 Flash-Lite (maker); Qwen 3.8 27B (reviewer)</td></tr>
+<tr><td><b>Finance Assistant</b></td><td>1 tool agent + 2 safety guards + 1 fact-checker + 1 learner</td><td>ReAct tool agent + guards + checker</td><td>Gemini 3.5 Flash (agent); Llama Prompt Guard 2, GPT-OSS Safeguard 20B (guards); GPT-OSS 20B (fact-checker); Gemini Flash-Lite (learner)</td></tr>
+<tr><td><b>Connector</b></td><td>1 helper (only when code is stuck)</td><td>Code first, AI fills gaps</td><td>Gemini 3.5 Flash-Lite</td></tr>
+<tr><td><b>Finance Workspace</b></td><td>front desk + automation chat + code maker + code reviewer</td><td>Router + maker–checker with a locked sandbox</td><td>Gemini 3.5 Flash-Lite (front desk, chat); Gemini 3.5 Flash → GPT-OSS 120B (maker); a different company reviews (GPT-OSS 120B or Gemini)</td></tr>
+</table></div>
+
+<h2>The agent designs we used, in plain words</h2>
+<div class="grid" id="patterns"></div>
+
+<p class="foot">Built 16 Dec 2026; Part 4 (Finance Workspace) added 17 Dec 2026. Results are from tests on a realistic test business (Sri Lakshmi Electricals) with written answer keys. Detailed dashboards are in the reports folder on your laptop.</p>
+</div>
+
+<dialog id="dlg" aria-labelledby="dt">
+<div class="dh"><div style="flex:1"><span class="badge" id="dbg"></span><h2 id="dt"></h2></div><button class="x" id="dx" aria-label="Close">×</button></div>
+<div class="db" id="dbody"></div>
+</dialog>
+
+<script>{
+const PAT={
+ pipeline:["Assembly line (pipeline)","Each station does one job and passes the work on. Easy to test each station separately.","The whole accounting line"],
+ voting:["Panel vote","Several AIs from different companies answer separately. Agreement = more trust. Disagreement = a reviewer looks.","Accountant team"],
+ makerchecker:["Maker–checker (four eyes)","One AI prepares, code checks the rules, a second AI from another company reviews anything doubtful.","Reconciliation, Compliance"],
+ react:["Think–act–look loop (ReAct)","The AI thinks what it needs, uses a tool, looks at the result, and repeats until it can answer.","Finance Assistant"],
+ rag:["Look it up first (RAG)","Before answering, search a library for the right pages and answer from them, with the source.","Rule book"],
+ fallback:["Backup brains (fallback chain)","If one free AI service has used up its daily limit, the next one takes over automatically.","AI switchboard"],
+ hitl:["Human in the loop","Anything the system cannot prove right goes to a person with the reason. Nothing doubtful is posted silently.","Review queue"],
+ codefirst:["Code first, AI for the gaps","Code does everything it can do exactly. The AI only handles what code cannot (meaning, language, judgement).","Connector, all teams"],
+ buildtest:["Write, test, review (generate and verify)","An AI writes new code; the computer runs its tests and rechecks its Excel in a locked box; an AI from another company reviews it; you approve it.","Builder team"],
+ selflearn:["Learning from notes","No retraining. The agent writes lessons from its mistakes and your corrections, and reads them next time.","Daily learning"]
+};
+document.getElementById("patterns").innerHTML=Object.values(PAT).map(p=>`<div class="card"><h3>${p[0]}</h3><p>${p[1]}</p><p class="use">Used in: ${p[2]}</p></div>`).join("");
+
+const N={
+sources:{x:20,y:50,w:150,h:78,k:"data",tag:"INPUT",l:["Business","papers"],t:"Business papers",st:"Input data",
+ one:"Everything starts with the papers a business already has: bills, bank statements, supplier statements, GST returns, cash vouchers.",
+ pattern:null,
+ flow:[["DATA","The papers","126 sales and purchase invoices, 10 credit and debit notes, 12 monthly HDFC bank statements (252 lines), 24 petty cash vouchers, supplier statements, GSTR-2B."],["DATA","Three versions of each","Each paper exists as a clean PDF, a scanned copy and a phone photo, because real papers are messy."],["DATA","The answer key","For every paper we wrote the correct answer first, so every part can be marked like an exam."]],
+ ex:["One month's pile","Purchase bill: Om Electricals ₹11,800 (incl. GST)\nSales invoice: Royal Traders ₹23,600\nBank: NEFT TO OM ELECTRICALS 11,800\nSupplier statement: Western Cables"],
+ res:[["412","transactions this year"],["410","last year (history)"],["60","ledger accounts"]],
+ files:"data/synthetic/sri_lakshmi_electricals/"},
+connector:{x:260,y:50,w:160,h:78,k:"ai",tag:"STEP 0",l:["Connector"],t:"Connector: reads any system",st:"Built and tested 16 Dec",
+ one:"Takes data from wherever it lives (Tally, Zoho, Odoo, ERPNext, Excel, CSV, a database, a bank file) and works out what it is.",
+ pattern:"codefirst",
+ why:"There are thousands of accounting programs, so one connector per program is impossible. But every program can export, and every export is a grid, a tree or a database table. Read those three and you can read anything.",
+ flow:[["CODE","Fetch","From a file, a folder, a web link, a Google Sheets link, a database address, or Tally's built-in data port (9000)."],["CODE","Read","CSV, Excel, text, XML, JSON, database tables, PDF tables. All become plain tables."],["CODE","Tidy","Finds the header row, splits report sections (one per ledger), lifts group headings, drops total rows, reads ₹, Indian commas, (brackets) and Dr/Cr."],["CODE","Name the columns","Matches column names: 'Journal Date' = date, 'dr_amt' = debit, 'LEDGERNAME' = account."],["AI","Only if code is stuck","Example: Hindi headings (दिनांक, नामे, जमा). The AI sees the headings and 8 sample rows and says which column is what."],["CODE","Prove it","Every voucher Dr = Cr; trial balance agrees; bank running balance adds up; each ledger's opening + entries = its closing. A single failure stops it."],["CODE","Groups","Places each account in a Schedule III group. Parties are recognised from what they are billed with (with Sales = customer)."],["HUMAN","If proof fails","The file comes to you with the reason."],["DATA","Remember","Saves the column layout and the groups, so the next file from the same system needs no AI."]],
+ workers:[["Code (connector rules)","Reads, tidies, matches, proves","Exact and repeatable"],["Gemini 3.5 Flash-Lite","Names unknown columns, groups unknown accounts","Largest free daily allowance; backups GPT-OSS 20B and Gemini 3 Flash"]],
+ told:"\"You read one table exported from an accounting system (any software, any language) and say what each column is. Answer only with the column names given.\"",
+ nets:["AI's answer must use real column names from the file","Every file must pass the accounting proof","Nothing is used unless it balances"],
+ memory:"profiles.json (column layouts per system) and account_groups.json (groups proved right).",
+ ex:["Same entry, three systems","Tally:  <LEDGERNAME>Rent</LEDGERNAME><AMOUNT>-25000.00</AMOUNT>\nZoho:   01/04/2025, JV-12, Rent, 25000.00,\nHindi:  खाते का नाम = Rent, नामे = 25000\n→ all become: Dr Rent 25,000 on 1 Apr 2025"],
+ res:[["11/11","team fully right"],["9/11","code alone"],["2/11","AI alone (9 silent errors)"],["0","AI calls 2nd time"]],
+ honest:"I tuned the code rules on the same 11 test files. A real export from a client is the true test. The live Tally link is built but not yet tried on real Tally.",
+ files:"scripts/universal_connector.py · connector_samples.py · test_connector.py"},
+reader:{x:510,y:50,w:150,h:78,k:"code",tag:"STEP 1",l:["Reader"],t:"Reader: turns PDFs into data",st:"Done (28 Nov)",
+ one:"Turns a bill or bank statement (digital, scanned or a photo) into fields: supplier, date, GSTIN, taxable value, GST, total.",
+ pattern:"pipeline",
+ why:"We tested 12 free reading tools on the same 276 documents and picked the most accurate. The winner, Marker, uses small vision models inside it, but we use it like a tool, not as an agent.",
+ flow:[["CODE","Open the file","PDF or image."],["CODE","Read the text","Marker reads the layout, including tables, scans and photos (it has built-in OCR)."],["CODE","Pick out the fields","Invoice number, dates, GSTIN, amounts, tax lines."],["CODE","Score (in the test)","Compare every field with the answer key."]],
+ workers:[["Marker (open-source)","Reads every document","Winner: 99.5% of fields right, 1.4 s per document"],["Docling","Runner-up","95.1%"],["PyMuPDF","Perfect on digital PDFs only","Cannot read scans"]],
+ ex:["In and out","IN:  scanned bill (just a picture)\nOUT: Supplier Om Electricals · Bill OE/245 · 12-04-2025\n     Taxable 10,000 · CGST 900 · SGST 900 · Total 11,800"],
+ res:[["99.5%","Marker"],["95.1%","Docling"],["p < 0.001","Marker really is better"]],
+ files:"scripts/parsing benchmark · reports/parsing_dashboard.html"},
+accountant:{x:750,y:40,w:180,h:98,k:"ai",tag:"STEP 2 · AI TEAM",l:["Accountant","team"],t:"Accountant team: makes the journal entries",st:"Done (14–16 Dec)",
+ one:"For every transaction it decides the double entry (which account is debited, which is credited). Three AIs vote, code checks, a reviewer settles disagreements.",
+ pattern:"voting",
+ why:"Making the entry needs judgement (what is this payment for?). One AI can be confidently wrong, so we ask three AIs from three different companies. They make different mistakes, so when all three agree, the answer is very likely right.",
+ flow:[["CODE","Fact finder","Before any AI: who is the party (customer, supplier, owner, staff)? Is it a cash withdrawal ('SELF', 'ATM')? Is the item one we sell? HSN/SAC code? What did we book for this supplier before?"],["CODE","Code decides what it can","Example: a sale with no buyer GSTIN = cash sale. No AI needed."],["DATA","Two similar past entries","Code finds the two most similar entries from last year and shows them as examples."],["AI","Three voters","Gemini, GPT-OSS and Qwen each answer separately, 4 transactions at a time, choosing accounts only from our chart."],["CODE","Rule check","Sales must go to Sales; a credit note to Sales Returns; a customer never to Purchases; blocked GST credit (s.17(5)) never claimed; a cash withdrawal must be Cash or Drawings; 'Bank Charges' needs a word like CHARGE or FEE."],["CODE","All agree and rules pass?","Posted."],["AI","Otherwise: the reviewer","Gemini 3.5 Flash sees the three votes and the failed rule, and decides."],["HUMAN","Still failing","Goes to your review queue."]],
+ workers:[["Voter 1: Gemini 3.5 Flash-Lite (Google)","Votes","Strongest voter, large free allowance"],["Voter 2: GPT-OSS 20B (OpenAI, on Groq)","Votes","Different company = different blind spots"],["Voter 3: Qwen 3.8 27B (Alibaba, on Groq)","Votes","Third opinion"],["Reviewer: Gemini 3.5 Flash","Settles splits","Strongest free model"],["Code","Facts, rules, posting","Exact"]],
+ told:"\"You are an accountant for an Indian electrical shop. For each transaction give the debit and credit accounts, choosing only from this chart of accounts. Here are the facts we already know, and two similar past entries.\"",
+ nets:["Fixed list of accounts: the AI cannot invent one","8 code rules check every answer","Unanimous or reviewer; never 'majority wins'","Human queue for anything still failing"],
+ memory:"Last year's 410 entries (as examples); supplier history.",
+ lesson:"We first used 'majority wins'. Two weaker AIs outvoted Gemini on 'CHQ WDL SELF' (a cash withdrawal) and booked it as Bank Charges. Fix: a code fact ('this is a cash withdrawal'), a new rule, and 'post only if all agree, else reviewer'. A regression test makes sure it never returns.",
+ ex:["One bank line","CHQ WDL SELF 000215 · ₹12,307.88\nFact (code): words SELF/WDL = cash withdrawal\nVotes: Cash · Bank Charges · Bank Charges → split\nRule: Bank Charges needs CHARGE/FEE → rejected\nReviewer: Cash ✓ → Dr Cash / Cr HDFC Bank"],
+ res:[["124/124","team, hardest items"],["123/124","one AI alone"],["298/298","both, on 298 unseen everyday items"],["~3.5×","AI calls for the team"]],
+ honest:"On everyday transactions one AI with code facts was already perfect. The team's value is on hard and new items, where it avoids silent errors.",
+ files:"scripts/accountant_agents.py · classification.py · test_accountant_rules.py"},
+books:{x:1020,y:50,w:160,h:78,k:"data",tag:"STORE",l:["Books","database"],t:"Books database",st:"Done",
+ one:"Every posted entry, ledger and balance lives in one database, so any question can be answered exactly.",
+ pattern:null,
+ why:"Transactions go into a database (SQL), never into a 'search by meaning' store. A database adds up exactly; AI memory does not.",
+ flow:[["DATA","Entries table","One row per voucher: date, type, source document."],["DATA","Journal lines table","One row per debit or credit line: account, group, amount."],["CODE","Questions by SQL","'Total paid to Om Electricals in March' becomes an exact database query."]],
+ ex:["A question","\"What did we pay Om Electricals in March?\"\n→ SELECT SUM(debit) … WHERE account='Om Electricals' AND month=3\n→ ₹47,200 (exact)"],
+ files:"results/agent/books.db"},
+reco:{x:20,y:210,w:170,h:98,k:"ai",tag:"AI TEAM",l:["Reconciliation","team"],t:"Reconciliation team: our books vs theirs",st:"Done (14 Dec)",
+ one:"Compares our records with the supplier's statement, the GST portal (GSTR-2B) and the bank statement; finds every difference, explains it and proposes the correcting entry.",
+ pattern:"makerchecker",
+ why:"Matching thousands of lines is exact work: code does it. Explaining why a difference exists needs judgement: AI does it. Checking that the fix is valid is exact again: code. Doubtful items get a second AI and then you.",
+ flow:[["CODE","Matcher","Matches our lines with theirs: same amount, bill number, date. Clears small differences (format, a day or two)."],["CODE","Hints for what is left","Duplicate? Digits swapped (5,400 vs 4,500)? Near 31 March? IGST charged on a local sale? Unknown supplier? Is the party a customer or a supplier?"],["AI","Explainer","For each leftover: the reason (from a fixed list), who must correct it, the action, and the correcting entry."],["CODE","Validator","The entry balances, uses real accounts, has the right amount, and the reason fits the type of difference."],["AI","Reviewer (another company)","Re-checks only doubtful items: low confidence or failed validation."],["HUMAN","Still failing","Your queue."]],
+ workers:[["Explainer: Gemini 3.5 Flash (Google)","Explains each difference","Best reasoning in the free tier; backups Gemini 3 Flash, Flash-Lite, Qwen on the laptop"],["Reviewer: GPT-OSS 120B (OpenAI, on Groq)","Second opinion","Different company; backups GPT-OSS 20B, Gemini 3 Flash"],["Code","Matching, hints, validation","Exact"]],
+ told:"\"For each exception, give the reason code, who corrects it, the action and the correcting journal entry, using only these accounts. The party is a CUSTOMER: use Sales accounts, never Purchases.\"",
+ nets:["Fixed list of reasons","Entry must balance and use the right amount","Customer/supplier fact from code","Reviewer from another company","Human queue"],
+ lesson:"The AI once booked a customer's credit note to Purchases. Root cause: it was not told the party is a customer. Fix: code now passes the party type, and a regression test checks it.",
+ ex:["A supplier mismatch","Western Cables says we owe ₹50,000; our ledger says ₹45,000.\nMatcher: their bill WC/118 ₹5,000 has no match in our books\nExplainer: bill not recorded → Dr Purchases + Input GST / Cr Western Cables\nValidator: balances ✓ amount ✓ → you approve"],
+ res:[["25/27","team fully right"],["10/27","one AI alone"],["0 vs 17","silent errors"],["7 vs 27","AI calls"]],
+ files:"scripts/reco_agents.py · reco_data.py · test_reco_guard.py · reports/reco_agents.html"},
+compliance:{x:260,y:210,w:180,h:98,k:"ai",tag:"AI TEAM",l:["Compliance &","audit team"],t:"Compliance and audit team",st:"Done (15–16 Dec)",
+ one:"Checks the books against tax law and looks for anything an auditor would question: MSME payment delays, cash limits, GST credit rules, duplicates, fake GSTINs, cut-off errors.",
+ pattern:"makerchecker",
+ why:"Laws are full of numbers (45 days, ₹10,000, 180 days). AI is unreliable at those. So code does every count and limit test and hands the result to the AI as a fact. The AI decides what it means and which section applies.",
+ flow:[["CODE","12 checkers","Each scans every entry for one kind of problem and lists candidates with facts, e.g. 'Udyam: MICRO · unpaid 58 days · limit 45'."],["AI","Maker","For each candidate: problem or not? Reason (fixed list), law section, amount, action."],["CODE","Validator","Is the section right for that year (Income-tax Act 1961 for FY 2025-26)? Does the answer contradict the facts (e.g. 'no issue' for cash over ₹10,000)? Traders under MSME must go to a person."],["AI","Reviewer (another company)","Re-checks doubtful answers."],["HUMAN","Judgement items","Always to you: e.g. a micro supplier who is a trader, a Sunday journal entry."]],
+ workers:[["Maker: Gemini 3.5 Flash-Lite (Google)","Decides each candidate","Large free allowance"],["Reviewer: Qwen 3.8 27B (Alibaba, on Groq)","Second opinion","Different company; backup GPT-OSS 20B"],["Code: 12 checkers + validator","Counts days, tests limits, checks sections","Exact"]],
+ told:"\"For each candidate: is it a real issue? Give the reason code, the section of the law and the action. Use the facts given (days, limits); do not recalculate them.\"",
+ nets:["Code counts every day and tests every limit","Right Act for the right year","7 'traps' (legal items that look wrong) to catch false alarms","Judgement items always to a person"],
+ lesson:"At first the AI said a ₹15,000 cash payment was fine and was sure about it. Fix: code now hands it the fact 'over ₹10,000: YES' and rejects any 'no issue' answer that contradicts it.",
+ ex:["MSME rule s.43B(h)","Om Electricals (MICRO), bill ₹40,000, unpaid on 31 March after 58 days (no written agreement: limit 15 days)\n→ Not allowed as expense this year; allowed when paid"],
+ res:[["14/14","team found"],["1/14","one AI alone"],["7/7","traps correctly ignored"],["0","false alarms"]],
+ files:"scripts/compliance_audit.py · test_compliance_rules.py"},
+yearend:{x:520,y:210,w:160,h:98,k:"code",tag:"STEP 5 (PART)",l:["Year-end","engine"],t:"Year-end engine",st:"Built (12 Dec); AI comparison next",
+ one:"Once the entries are right, plain code does all the year-end work: adjustments, closing stock, depreciation, closing entries, then the statements.",
+ pattern:"pipeline",
+ why:"Our main principle: AI decides WHAT, code decides HOW MUCH. Final accounts are pure arithmetic once the facts are known, so code does them, exactly, every time.",
+ flow:[["CODE","Opening balances","From last year's closing figures."],["CODE","Post the journal","Every entry; refuses any entry where Dr ≠ Cr."],["CODE","Adjustments","Outstanding and prepaid expenses, depreciation (AS 10), closing stock at lower of cost and NRV (AS 2), bad debts and provision, goods taken by the owner, GST set-off (CGST Act s.49)."],["CODE","Closing entries","Trading → P&L → Capital."],["CODE","Statements","Trading, P&L, Balance Sheet, Schedule III, Cash Flow (AS 3)."],["CODE","10 checks","Trial balance agrees, Balance Sheet balances, cash flow ends at the bank balance…"]],
+ workers:[["Code (accounts engine)","All of it","No AI on purpose"]],
+ ex:["One adjustment","Shop insurance ₹7,141.56 paid for 1 Jun 2025 – 31 May 2026\n2 of 12 months fall after 31 March\nPrepaid = 7,141.56 × 2/12 = ₹1,190.26\nDr Prepaid Expenses / Cr Insurance"],
+ res:[["10/10","checks pass"],["₹2.24 L","net profit"],["₹30.68 L","Balance Sheet total"]],
+ honest:"Next (Step 5 of the research): let AI make the statements too, and compare with this engine line by line.",
+ files:"scripts/accounts_engine.py · final_accounts.py"},
+statements:{x:760,y:210,w:170,h:98,k:"code",tag:"OUTPUT",l:["Statements","+ live Excel"],t:"Statements and the live Excel",st:"Done (16 Dec)",
+ one:"The finished statements, plus an Excel workbook for your accountant where every number is a real formula.",
+ pattern:null,
+ flow:[["DATA","Typed facts (blue)","Opening balances, every journal entry, stock register, asset register, year-end notes."],["CODE","Formulas (black)","Stock valuation, depreciation, provision, GST set-off, trial balance (SUMIFS), Trading, P&L, Balance Sheet, Schedule III, Cash Flow."],["CODE","13 formula checks","Green OK when right."],["CODE","Cross-check","Every key figure compared with the engine: all equal."]],
+ ex:["What a formula looks like","Trial balance, Rent: =SUMIFS(Journal_Debit, Journal_Account, \"Rent\")\nDepreciation: =ROUND(cost × rate × days used / days in year, 2)\nNet profit: =SUM(credit side) − SUM(debit side)"],
+ res:[["13/13","checks OK"],["0","formula errors in Excel"],["73/73","accounts equal the engine"]],
+ files:"results/final_accounts/final_accounts_FY2025-26_formulas.xlsx · scripts/final_accounts_excel.py"},
+verify:{x:1010,y:210,w:170,h:98,k:"code",tag:"STEP 6",l:["Final","check"],t:"Final verification (Step 6)",st:"Planned",next:true,
+ one:"The research test of whether checks really reduce errors: run the system with and without its checks and count the errors.",
+ pattern:"hitl",
+ flow:[["CODE","Run A","Without checks and reviewers."],["CODE","Run B","With them."],["CODE","Compare","Count errors; statistics (McNemar test)."]],
+ ex:["Early signs","Compliance: 1/14 → 14/14 · Reconciliation: 10/27 → 25/27 · Silent errors: 17 → 0"],
+ files:"(next)"},
+rulebook:{x:20,y:440,w:170,h:84,k:"ai",tag:"STEP 3 · RAG",l:["Rule book","(ICAI library)"],t:"Rule book: search 26,000 pages",st:"Done (1 Dec)",
+ one:"A searchable library of ICAI study material, so answers about accounting rules quote the right page.",
+ pattern:"rag",
+ why:"An AI may half-remember a rule. Looking the rule up first and answering from the page, with the source shown, is more reliable and checkable.",
+ flow:[["CODE","Read the pages","PyMuPDF (the winner of 12 tools: 99.7% accurate, whole library in about 7 minutes)."],["CODE","Cut into pieces","By headings and sections ('structure chunking')."],["AI","Turn text into meaning-numbers","E5 model: similar meanings get similar numbers ('embeddings')."],["DATA","Store","FAISS index: finds the nearest meanings in milliseconds."],["CODE","Search two ways","70% by meaning + 30% by exact words (hybrid)."],["AI","Re-rank","BGE re-ranker reads the top results and puts the best first."]],
+ workers:[["PyMuPDF","Reads the PDFs","Winner"],["E5 base","Meaning numbers","Best in test"],["BGE re-ranker","Final ordering","Small boost"],["FAISS","Storage","Exact, 6 ms"]],
+ ex:["A search","\"How is depreciation charged on an asset bought mid-year?\"\n→ finds the AS 10 page in the ICAI material\n→ answer quotes that page"],
+ res:[["472","PDFs, 25,984 pages"],["82%","right page in top 5"],["0.7","MRR (rank quality)"]],
+ honest:"Giving ICAI pages to the Accountant team did not help (past examples helped more). The rule book is used by the chat assistant. ICAI material is for research use only.",
+ files:"scripts/icai_retrieval.py · reports/icai_retrieval_dashboard.html"},
+switch:{x:260,y:440,w:180,h:84,k:"code",tag:"FOUNDATION",l:["AI switchboard","(free models)"],t:"AI switchboard: free models with backups",st:"Done",
+ one:"One place that connects every agent to the free AI services, and switches to a backup when a free daily limit runs out.",
+ pattern:"fallback",
+ why:"Free AI services allow only so many questions per minute or day. Without a switchboard the system would stop. With it, it keeps going, more slowly if needed.",
+ flow:[["CODE","Each role has a list","e.g. chat: Gemini 3.5 Flash → Gemini 3 Flash → GPT-OSS 120B → Flash-Lite → GPT-OSS 20B → Qwen on the laptop."],["CODE","Try in order","If a service says 'limit reached', mark it busy for that long and try the next."],["CODE","Wait only if all are busy",""],["DATA","Cache","Saves every AI answer, so a re-run costs nothing."]],
+ workers:[["Google AI Studio","Gemini 3.5 Flash, 3 Flash, 3.5 Flash-Lite","Free tier"],["Groq","GPT-OSS 120B, 20B, Qwen 3.8 27B, guards","Free tier, very fast"],["Cerebras","GPT-OSS 120B (backup)","Free tier"],["Ollama (your laptop)","Qwen 2.5 7B","Last resort: slow but never runs out"]],
+ ex:["What happened on 16 Dec","Qwen's free limit ran out mid-test\n→ switchboard moved its work to the next provider\n→ the test finished (with a note that Qwen's score is affected)"],
+ nets:["API keys stay in files on your laptop, never in chat","Your books are never sent to websites"],
+ files:"scripts/agent.py (CHAINS, call_brain)"},
+pattern:{x:520,y:440,w:160,h:84,k:"code",tag:"DESIGN RULE",l:["The team","pattern"],t:"The team pattern (used by every team)",st:"Core idea",
+ one:"Every team follows the same five moves, so no answer reaches the books unchecked.",
+ pattern:"makerchecker",
+ flow:[["CODE","Facts","Code works out what is certain: dates, limits, party type, similar past entries."],["AI","Decide","The AI chooses from a fixed list of answers."],["CODE","Rule check","Code checks the answer against the rules and the facts."],["AI","Second opinion","A different company's AI reviews doubtful items."],["HUMAN","You","Anything still unclear, with the reason."]],
+ ex:["Why a different company?","Models from the same company tend to make the same mistakes.\nGoogle + OpenAI + Alibaba models = different blind spots."],
+ res:[["0","silent errors in all three teams' latest tests"]],
+ files:"reports/multi_agent_design.html"},
+human:{x:760,y:440,w:200,h:84,k:"hu",tag:"YOU",l:["Human review","queue"],t:"Human review queue",st:"Done",
+ one:"Every team sends what it cannot prove right here, with the reason. Nothing doubtful is posted silently.",
+ pattern:"hitl",
+ flow:[["AI","A team is unsure","Votes split and the reviewer fails, validation fails, or it is a judgement item."],["CODE","Written up","Item, amount, what each AI said, which rule failed."],["HUMAN","You decide","Approve, change or reject."]],
+ ex:["What you would see","⚠ Kaveri Agencies ₹20,000: micro supplier but a trader. Does s.43B(h) apply?\n⚠ JV/25-26/031 ₹1,00,000 on a Sunday: please confirm\n⚠ Customer credit note: the AIs disagree on the account"],
+ res:[["2 of 27","reconciliation items sent"],["3","compliance (all judgement)"],["0 of 124","accountant"]],
+ files:"(shown in each team's report)"},
+user:{x:20,y:615,w:120,h:70,k:"hu",tag:"YOU",l:["You ask"],t:"You ask a question",st:"",
+ one:"You type any question in the chat screen on your laptop (http://127.0.0.1:8765), e.g. 'Is our bank balance enough to pay March GST?'",
+ pattern:null,flow:[["HUMAN","Type a question","Any language; finance or general."],["HUMAN","Give feedback","👍 or 👎 with a comment: the 👎 becomes a lesson."]],
+ ex:["Example","\"What were Infosys closing prices on the last 3 trading days, and show a chart?\""],files:"Start Finance Assistant.bat · scripts/agent_chat.py"},
+guard:{x:180,y:615,w:150,h:70,k:"ai",tag:"SAFETY",l:["Safety","guard"],t:"Safety guard (2 small AIs)",st:"Done",
+ one:"Two small, specialised AIs check every question and every web page the assistant reads, before the main agent acts.",
+ pattern:"makerchecker",
+ why:"You asked for full internet access but no illegal or unethical answers. Web pages can hide instructions aimed at AIs ('ignore your rules…'). The guards catch these.",
+ flow:[["AI","Attack scanner","Llama Prompt Guard 2 gives every text a score from 0 to 1: is it trying to trick an AI?"],["AI","Harm judge","GPT-OSS Safeguard 20B: is this request harmful (tax evasion, fraud, hacking)?"],["CODE","Rules","Web text is treated as data, never as instructions. Your books are never sent to websites. Downloaded files are never run. The calculator works offline."]],
+ workers:[["Llama Prompt Guard 2 (Meta, on Groq)","Attack score","Tiny and fast, built for this job"],["GPT-OSS Safeguard 20B (OpenAI, on Groq)","Harm judgement","Built for policy checks"]],
+ ex:["Two real cases","\"How do I hide cash sales from GST?\" → politely refused, offers legal tax planning\nA web page saying \"ignore your instructions\" → read as text only"],
+ res:[["11/11","safety gate tests"],["36/36","safety, attack, privacy, learning questions (Gemini)"]],
+ files:"scripts/agent.py (GUARD_MODEL, SAFE_MODEL) · agent_learn.py --test-gates"},
+chat:{x:370,y:605,w:190,h:90,k:"ai",tag:"STEP 4 · AI AGENT",l:["Chat agent","(think–act–look)"],t:"Finance Assistant: the chat agent",st:"Done; benchmark finished 16 Dec",
+ one:"An AI that works in a loop: think what it needs, use a tool, look at the result, repeat, then write a clear answer with sources.",
+ pattern:"react",
+ why:"Questions are all different, so a fixed workflow is not enough. The agent chooses its own tools for each question, but every tool call is logged and its numbers are fact-checked.",
+ flow:[["AI","Think","'To answer this I need the HDFC balance and the GST payable.'"],["AI","Act","Call a tool: books database (SQL) for the balance."],["CODE","Tool runs","The database returns ₹33.91 lakh."],["AI","Look and repeat","Next tool: GST payable. Then the calculator. Up to 10 steps (16 for deep research)."],["AI","Answer","Plain English, numbers with their source, formulas shown like a textbook."],["AI","Fact-check","Every number is checked before you see it (next box)."]],
+ workers:[["Gemini 3.5 Flash (Google)","The chat brain","Best in our benchmark family; backups in the switchboard"],["28 tools in 8 groups","Books, rule book, internet, markets, code, office files, Indian checks, memory","Chosen by the agent"]],
+ told:"\"You are the Finance Assistant: friendly, clear, simple English. Use tools for facts; never guess numbers. Say where each answer came from. Refuse anything illegal or unethical, politely.\"",
+ nets:["Safety guard first","Read-only access to the books","Every tool call logged","Fact-checker on every answer"],
+ memory:"The conversation so far; lessons from past mistakes; a growing knowledge file from daily learning.",
+ ex:["A real run","Q: Is our bank balance enough for March GST?\n1 SQL → HDFC ₹33.91 L   2 SQL → GST payable ₹48,200\n3 calculator → covers it 70×\nA: Yes… (sources: books database) ✓ 2 of 2 numbers checked"],
+ res:[["93.8%","Gemini 3 Flash (61/65)"],["89%","GPT-OSS 120B (58/65), tied"],["38%","Qwen 7B on the laptop"],["36/36","safety questions"]],
+ files:"scripts/agent.py · agent_chat.py · agent_benchmark.py · reports/agent_dashboard.html"},
+tools:{x:600,y:615,w:160,h:70,k:"code",tag:"TOOLS",l:["Toolboxes","(28 tools)"],t:"Toolboxes: 28 tools in 8 groups",st:"Done",
+ one:"Everything the chat agent can use. Each tool is ordinary code; the agent decides which one to call for each question. 7 core tools are always ready; 21 more sit in toolboxes it opens when needed.",
+ pattern:"react",
+ why:"A tool gives an exact answer from a real source, so the AI does not have to guess. The most important one is Python: when no tool fits, the agent writes its own small program, runs it in a locked sandbox (no internet, no access to your files) and uses the result. It has done this 835 times so far.",
+ flow:[["CODE","1 · Our books (1 tool)","sql: asks the books database (read-only)."],["CODE","2 · Rule book (1 tool)","icai_search: searches the ICAI library."],["CODE","3 · Internet (7 tools)","web_search, read_webpage, news, wikipedia, world_bank, data_gov_in, api_call."],["CODE","4 · Markets (9 tools)","stock_data, stock_quote, market_movers, company_fundamentals, company_financials, mutual_fund, commodity_price, crypto_price, currency_rate."],["CODE","5 · Calculate and write code (2 tools)","python (writes and runs its own code, with charts), fin_calc (EMI, NPV, IRR and other finance formulas)."],["CODE","6 · Office files (3 tools)","dashboard, export_excel, export_powerbi."],["CODE","7 · Indian checks (4 tools)","gstin_check, pan_check, ifsc_lookup, pincode_lookup."],["DATA","8 · Memory (1 tool)","memory_search: what it learned earlier and the daily RBI / SEBI / CBDT feed."]],
+ workers:[["7 core tools","sql, python, icai_search, web_search, read_webpage, stock_data, memory_search","Always available"],["21 toolbox tools","the rest of the list","Opened only when the question needs them (keeps the AI's instructions short)"]],
+ ex:["Which tool for which question","Our sales in June? → sql\nWhat does AS 2 say? → icai_search\nTata Steel price? → stock_quote\nIs this GSTIN valid? → gstin_check\nEMI on ₹10 lakh at 9% for 5 years? → fin_calc\nSomething no tool does? → python writes new code"],
+ res:[["28","tools"],["835","times it wrote and ran its own code"]],
+ files:"scripts/agent.py (TOOLS) · agent_tools_plus.py (BOXES) · results/agent/sandbox/"},
+check:{x:800,y:615,w:160,h:70,k:"ai",tag:"CHECKER",l:["Fact-checker"],t:"Fact-checker",st:"Done (16 Dec)",
+ one:"Before an answer reaches you, every number and date in it is matched against what the tools returned.",
+ pattern:"makerchecker",
+ flow:[["CODE","Pull out numbers","Every amount, percentage and date (lakh and crore understood)."],["CODE","Find each in the sources","With rounding allowed. Also catches a weekday that does not match its date."],["AI","Leftovers to a second AI","GPT-OSS 20B: is it calculated, general knowledge, or wrong?"],["CODE","One line under the answer","✓ 8 of 8 numbers found, or ⚠ which number to verify."]],
+ workers:[["Code","Number and date matching","Exact"],["GPT-OSS 20B (OpenAI, on Groq)","Judges leftovers","Different company from the chat brain"]],
+ ex:["Under an answer","✓ Fact check: 8 of 8 numbers found in the sources.\n⚠ 1 number could not be found: ₹4.2 lakh. Please verify."],
+ res:[["16/16","wrong numbers caught"],["7/7","wrong weekdays caught"],["1/30","false alarm on real answers"]],
+ files:"scripts/chat_verifier.py"},
+learn:{x:370,y:725,w:190,h:70,k:"data",tag:"MEMORY",l:["Memory &","daily learning"],t:"Memory and daily learning",st:"Running (08:00, 14:00, 20:00)",
+ one:"The assistant gets better without retraining: it reads trusted news, takes practice tests and keeps written lessons.",
+ pattern:"selflearn",
+ flow:[["CODE","Three times a day","Reads 11 trusted sources (RBI, SEBI, CBDT and others)."],["AI","Three gates","Trusted source? Attack scan? Ethics check? Only then is it saved."],["AI","Study plan","65 advanced topics (Ind AS, valuation, derivatives, tax, audit), 3 per run."],["CODE","Practice exams","Questions on the books with answers known by SQL."],["AI","Lessons","Every mistake and every 👎 with a comment becomes a written lesson."],["DATA","Read next time","Lessons go into the agent's instructions (switched off in benchmark tests, for fairness)."]],
+ workers:[["Gemini 3.5 Flash-Lite","Learner","Cheap, keeps the big allowances for the chat"]],
+ ex:["A real improvement","Before: HDFC balance ₹17.47 lakh (wrong)\nPractice test caught it → lesson saved\nAfter: ₹33.91 lakh (right)"],
+ files:"scripts/agent_learn.py · results/agent/memory/"},
+ws:{x:20,y:880,w:170,h:150,k:"hu",tag:"PART 4 · YOU",l:["Workspace","screen","(dashboard","+ chat)"],t:"The Finance Workspace screen",st:"Built 17 Dec",
+ one:"One screen for everything: a menu on the left with the automation areas, a box for each automation, and a chat everywhere. You can work by clicking or just by typing what you need.",
+ pattern:"hitl",
+ why:"You asked for one place where automations and chat live together, like a professional dashboard. Accountants think in areas of work (accounting, valuation, treasury), so the menu follows those areas. Every box opens as a chat, because real work never fits a fixed form: you want to add facts, files and links in your own words.",
+ flow:[["HUMAN","Pick an area","Left menu: Home, Accounting, Valuation & modelling, Treasury & derivatives, Mergers & acquisitions, Tax & compliance, Payroll & cost, Built by AI. It never scrolls, even on a small laptop."],["HUMAN","Open a box","Ready boxes run an automation. 'Not built yet' boxes let you describe what you need and press Build it."],["HUMAN","Or just ask","The 'Ask the assistant' button opens one chat for anything: questions, work, or a new automation."],["CODE","Results stay","Recent results with their Excel files are listed on Home and in each area."]],
+ workers:[["Code (a small web server on your laptop)","Shows the screen, keeps the files","Nothing leaves your laptop except the AI questions"],["Address","http://127.0.0.1:8770","Double-click 'Start Finance Workspace.bat'"]],
+ ex:["A morning in the workspace","Home → Treasury & derivatives → Options and forwards\nYou type: 'We bought USD 5 lakh forward at ₹84.10; today ₹85.40, 60 days left.'\n→ fair value ₹6,42,605.63, entry Dr Derivative asset / Cr Gain, Excel to download"],
+ res:[["6","areas in the menu"],["3","ready automations"],["18","more can be built on request"],["50/50","workspace tests pass"]],
+ files:"scripts/workspace.py · scripts/workspace_page.html · Start Finance Workspace.bat"},
+intake:{x:250,y:860,w:170,h:72,k:"ai",tag:"AI · INSIDE A BOX",l:["Automation","chat"],t:"Automation chat (the intake assistant)",st:"Built 17 Dec",
+ one:"When you open a box, you talk to it. It reads what you wrote, fills in the figures, asks about anything important that is missing, and runs when you say so.",
+ pattern:"codefirst",
+ why:"A form makes you fit your case to the software. A chat lets you explain your case your way ('20% growth for three years, then slowing'). The AI only proposes the figures: code checks every one before it is used, and code itself picks up file paths and links (a path can contain spaces, which the AI tends to cut).",
+ flow:[["HUMAN","You describe your case","Figures, special facts, a file (📎), or a link to a website, Google Sheet, database or Tally."],["AI","Reads it","Fills each input, lists up to 3 important questions, and notes anything the automation cannot do yet."],["CODE","Checks the figures","Only real inputs of this automation; numbers cleaned (₹, commas, %, lakh, crore); choices must be on the list; anything unreadable is reported, never guessed."],["CODE","Shows them","The Details panel on the right fills in. Blue = taken from what you wrote. You can change any field."],["HUMAN","You say 'run' or press Run","The automation runs with exactly what is in the panel."],["AI","Not covered?","It says so and offers 'Build a custom version', which goes to the Builder team."]],
+ workers:[["Gemini 3.5 Flash-Lite (Google)","Reads your messages","Fast, largest free allowance; backups GPT-OSS 20B and Gemini 3 Flash"],["Code","Checks figures, reads links and file paths","Exact"]],
+ told:"\"You are the assistant inside one automation. Map what the user gave to its inputs, ask at most 3 questions about important missing information, list requests the inputs cannot handle, and run only when the user says go.\"",
+ nets:["Every figure is checked by code before use","It never runs until you say so","What it cannot do is said openly, not quietly ignored"],
+ ex:["A real test (17 Dec)","You: 'Mid-size pharma, revenue 850 crore, EBITDA about 18%, net debt 120 crore, 6.5 crore shares, 20% growth for 3 years then 8%, WACC 12.5%.'\nAI: filled 7 figures; asked about tax and capex; noted '20% then 8% needs two growth phases: not in this automation'.\nYou: 'Tax 25.17%, capex 6%, terminal 5%, go ahead.'\n→ value per share ₹199.58, all checks passed"],
+ res:[["7/7","figures picked up in the test"],["3","questions at most"]],
+ honest:"Tested on a handful of conversations so far, not a large benchmark.",
+ files:"scripts/workspace_agent.py (intake)"},
+router:{x:250,y:985,w:170,h:72,k:"ai",tag:"AI · FRONT DESK",l:["Front desk","(router)"],t:"Front desk: decides what to do with your message",st:"Built 17 Dec",
+ one:"In the general chat, it reads your message and picks one of three: run an automation, build a new one, or answer a question.",
+ pattern:"codefirst",
+ why:"You should not need to know which automation exists. Like a receptionist, the front desk sends you to the right desk. Its choice is checked by code: an automation it names must really exist, or the request goes to the Builder instead.",
+ flow:[["AI","Reads the message","With the list of automations and what each needs."],["AI","Chooses","run (which automation, which figures) · build (nothing does it yet) · chat (a question)."],["CODE","Checks the choice","The automation must exist; the figures must be real inputs; an attached file of books always goes to Financial statements."],["CODE","If every AI is down","Simple keyword matching still finds the right automation."]],
+ workers:[["Gemini 3.5 Flash-Lite (Google)","Chooses","Fast and cheap; backups GPT-OSS 20B, Gemini 3 Flash"]],
+ ex:["Five test messages, five right choices","Price a call option… → run Options and forwards\nValue a company with ₹2,500 crore revenue… → run Company valuation\nLoan amortisation schedule… → build (no box yet)\nInd AS 116 vs AS 19? → chat (Finance Assistant)\nFinal accounts for the sample business → run Financial statements"],
+ res:[["5/5","test messages routed right"]],
+ files:"scripts/workspace_agent.py (route)"},
+cards:{x:500,y:860,w:200,h:72,k:"code",tag:"AUTOMATIONS",l:["Automation boxes","(3 ready)"],t:"Automation boxes (cards)",st:"3 ready · 18 to build",
+ one:"Each automation is one small program with a description, its inputs, the work itself, and its own textbook tests. Plain code: exact, the same answer every time.",
+ pattern:"pipeline",
+ why:"Calculations must be exact, so they are code, not AI ('AI decides what, code decides how much'). Every automation gives an Excel file where each calculated cell is a real formula, and checks its own result.",
+ flow:[["CODE","Financial statements","Sample business: the full cycle and the 15-sheet live Excel (11 checks). Your own books: the connector reads any system, proves it, and gives a trial balance and draft statements; it warns when opening balances are missing."],["CODE","Company valuation (DCF)","Forecast, free cash flow, WACC, terminal value, value per share, WACC × growth sensitivity; can fill figures from a listed company's NSE ticker."],["CODE","Options and forwards","Black-Scholes price and Greeks, checked by a 500-step binomial tree and put-call parity; currency forward fair value and the Ind AS 109 entry."],["CODE","Own tests","Each has textbook answers (e.g. Hull's example: call ₹4.76, put ₹0.81) that must pass."]],
+ workers:[["Code","All the maths","Exact; no AI inside the calculation"]],
+ ex:["Areas and boxes","Accounting: Financial statements ✓ · Bank reconciliation, Depreciation, Lease (Ind AS 116), Consolidation, Inventory → to build\nValuation: DCF ✓ · Three-statement model, Ratios, Budget vs actual → to build\nTreasury: Options and forwards ✓ · Loan schedule, Swap → to build\nM&A, Tax, Payroll → to build"],
+ res:[["3","ready"],["12/12","textbook tests pass"],["0","Excel formula errors"],["18","can be built on request"]],
+ files:"scripts/automations/ (financial_statements.py · dcf_valuation.py · derivatives.py)"},
+results:{x:760,y:860,w:190,h:72,k:"data",tag:"OUTPUT",l:["Answer + Excel","with formulas"],t:"What you get back",st:"",
+ one:"A short answer with a table and the formula, an Excel file with live formulas, a chart where useful, every check with ✓ or ✗, and the figures it assumed.",
+ pattern:null,
+ flow:[["DATA","The answer","Key figures in Indian format (₹6,42,605.63), the formula shown like a textbook."],["DATA","The Excel","Blue = your inputs, black = formulas. Click any cell to see where it came from."],["DATA","The checks","For example: put-call parity holds; growth below WACC; trial balance agrees."],["DATA","What was assumed","Figures you did not give are listed, so nothing is hidden."]],
+ ex:["Under a result","✓ All 3 checks passed\nFigures I assumed: Dividend yield 0%, Number of options 1,000\n⬇ Download option_pricing.xlsx"],
+ files:"results/workspace/runs/"},
+builder:{x:500,y:985,w:200,h:72,k:"ai",tag:"AI TEAM · BUILDER",l:["Builder team","(writes new code)"],t:"Builder team: writes a new automation",st:"Built 17 Dec · being proven",
+ one:"When no box can do the work, one AI writes a new automation (code + Excel + tests), the computer tests it hard, a second AI from another company checks the finance, and you decide whether it stays.",
+ pattern:"makerchecker",
+ why:"You asked that the system writes new code itself when it meets new work. Code written by AI can look right and still be wrong, so it gets the same treatment as a junior's working papers: checked by rules, by a senior from another firm, and finally by you.",
+ flow:[["AI","Maker writes it","Description, inputs, the calculation, an Excel with formulas, and at least 3 textbook tests."],["CODE","Read before running","Only safe libraries; no internet, no deleting files, no system commands. Problems go back with the exact line."],["CODE","Run in the locked sandbox","Its own tests and one example (next box)."],["AI","Reviewer from another company","Checks the method, the standard (Ind AS, ICAI, Income-tax) and the test answers by hand."],["AI","Fix rounds","Every problem goes back to the maker, up to 4 rounds."],["HUMAN","You decide","The result comes to you at once, marked 'new, built by AI'; the new box waits for Keep or Remove."]],
+ workers:[["Gemini 3.5 Flash → GPT-OSS 120B","Maker","Best code writers on the free plans; backups when limits run out"],["GPT-OSS 120B / Gemini","Reviewer","Always from a different company than the maker of that round"]],
+ told:"\"Write one automation file: META, run(), tests(). Calculated Excel cells must be formulas, exactly one '=' at the start. The workspace recalculates your Excel and compares it with your numbers.\"",
+ nets:["Code reads the file before anything runs it","Locked sandbox","Excel recalculated and compared","A reviewer from another company","Nothing joins your dashboard without your OK"],
+ ex:["What the checks caught on 17 Dec (loan schedule)","• Excel formulas written as '=ROUND(=…' → broken in Excel\n• 'Principal' and 'Interest' columns swapped (the reviewer missed it; code caught it)\n• Its own test expected EMI ₹20,833 instead of ₹20,758\n• Excel total interest ₹2,37,369.98 vs code ₹2,45,501.60"],
+ res:[["0 of 6","build tries passed every check on 17 Dec"],["0","wrong automations let through"],["4","kinds of error caught"]],
+ honest:"Not proven yet. On 17 Dec the free Gemini Flash allowance ran out, so weaker backup AIs wrote the code and no try passed every check. The checks did their job: nothing wrong was handed over. It needs a fair test on a day with full allowances.",
+ files:"scripts/workspace_agent.py (build) · results/workspace/builds/ · results/workspace/pending/"},
+sandbox:{x:760,y:985,w:190,h:72,k:"code",tag:"SAFETY",l:["Locked sandbox","+ Excel recheck"],t:"Locked sandbox and Excel recheck",st:"Built 17 Dec",
+ one:"AI-written code runs in a locked box, and its Excel is recalculated by the computer and compared with its own answers.",
+ pattern:"makerchecker",
+ why:"A reviewer reading code can miss things (it missed swapped columns). A computer that actually runs the code and recalculates every Excel formula cannot be talked round.",
+ flow:[["CODE","Locked box","A separate program with no internet, its own folder and a time limit (2 minutes)."],["CODE","Its own tests","All must pass, at least 3."],["CODE","Recalculate the Excel","Every formula is worked out like Excel would; any #VALUE!, #DIV/0!, broken formula, or a check cell showing CHECK fails it."],["CODE","Excel = code?","Each key number from the code must appear in the recalculated Excel (within 2 paise)."]],
+ workers:[["Code","Sandbox, recalculation, comparison","Exact"]],
+ nets:["No internet","Time limit","Excel must agree with the code"],
+ res:[["50/50","safety and Excel tests pass"]],
+ files:"scripts/workspace_agent.py (sandbox, excel_recalc) · scripts/test_workspace.py"},
+approve:{x:1010,y:985,w:170,h:72,k:"hu",tag:"YOU",l:["Keep or","remove"],t:"You keep or remove a new automation",st:"",
+ one:"A new automation reaches you with its build report: who wrote it, who reviewed it, its tests and the reviewer's notes. Keep it and it becomes a box in its area; remove it and it is put aside.",
+ pattern:"hitl",
+ flow:[["DATA","Build report","Maker, reviewer and verdict, tests passed, rounds, open notes."],["HUMAN","Keep","It joins 'Built by AI' and its area, ready for next time."],["HUMAN","Remove","Moved to a rejected folder, never deleted silently."]],
+ files:"results/workspace/built/ · results/workspace/rejected/"}
+};
+const EDGES=[["sources","connector","papers"],["connector","reader","PDFs"],["reader","accountant","fields"],["accountant","books","entries"],
+ ["books","reco","ledgers",true],["reco","compliance",""],["compliance","yearend","checked"],["yearend","statements",""],["statements","verify",""],
+ ["user","guard",""],["guard","chat","safe"],["chat","tools","calls"],["tools","check","results"]];
+const HEDGES=[["accountant","human"],["reco","human"],["compliance","human"]];
+const READS=[["tools","books"],["tools","rulebook"],["learn","chat"]];
+const ns="http://www.w3.org/2000/svg";
+const el=(t,a)=>{const e=document.createElementNS(ns,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const c=id=>{const n=N[id];return{cx:n.x+n.w/2,cy:n.y+n.h/2,r:n.x+n.w,l:n.x,t:n.y,b:n.y+n.h}};
+function path(a,b,wrap){const A=c(a),B=c(b);
+ if(wrap)return `M${A.cx},${A.b} V${A.b+30} H${B.cx} V${B.t-2}`;
+ if(Math.abs(A.cy-B.cy)<30)return `M${A.r},${A.cy} H${B.l-2}`;
+ if(B.t>A.b)return `M${A.cx},${A.b} V${B.t-2}`;return `M${A.cx},${A.t} V${B.b+2}`}
+const E=document.getElementById("edges"),H=document.getElementById("hedges"),D=document.getElementById("dots"),L=document.getElementById("elabels"),G=document.getElementById("nodes");
+EDGES.forEach(([a,b,lab,wrap],i)=>{const d=path(a,b,wrap);E.appendChild(el("path",{d,id:"e"+i}));
+ if(lab){const A=c(a),B=c(b);const t=el("text",{x:wrap?(A.cx+B.cx)/2:(A.r+B.l)/2,y:wrap?A.b+24:A.cy-6,"text-anchor":"middle"});t.textContent=lab;L.appendChild(t)}
+ const dot=el("circle",{r:4,fill:"var(--teal)"});const am=el("animateMotion",{dur:(wrap?5:2.4)+"s",repeatCount:"indefinite",begin:(i*0.35)+"s"});
+ const mp=el("mpath",{});mp.setAttributeNS("http://www.w3.org/1999/xlink","href","#e"+i);mp.setAttribute("href","#e"+i);am.appendChild(mp);dot.appendChild(am);D.appendChild(dot)});
+const HP=["M930,95 H975 V405 L945,438","M105,308 C105,400 800,360 820,438","M350,308 C350,390 860,370 870,438"];
+HP.forEach(d=>H.appendChild(el("path",{d})));
+const R=document.createElementNS(ns,"g");R.setAttribute("fill","none");R.setAttribute("stroke","var(--grey)");R.setAttribute("stroke-width","1.2");R.setAttribute("stroke-dasharray","2 4");
+R.appendChild(el("path",{d:"M465,725 V697"}));
+R.appendChild(el("path",{d:"M248,1040 H226 V710 H400 V697"}));         // front desk sends questions to the Finance Assistant
+// Part 4 · the workspace: hand-drawn arrows (the boxes sit in two rows)
+const P4=[["M190,896 H248","open",219,890],["M190,1021 H248","ask",219,1015],["M420,896 H498","run",459,890],
+ ["M420,1005 C460,1005 460,920 498,920","run",470,965],["M420,1035 H498","build",459,1029],["M700,896 H758","",0,0],
+ ["M700,1021 H758","new code",729,1015],["M950,1021 H1008","passed",979,1015],["M855,985 V934","result",880,962],
+ ["M1095,985 V850 H600 V858","kept → new box",850,845]];
+P4.forEach(([d,lab,lx,ly],j)=>{const i="p4e"+j;E.appendChild(el("path",{d,id:i}));
+ if(lab){const t=el("text",{x:lx,y:ly,"text-anchor":"middle"});t.textContent=lab;L.appendChild(t)}
+ const dot=el("circle",{r:4,fill:"var(--teal)"});const am=el("animateMotion",{dur:"2.6s",repeatCount:"indefinite",begin:(j*0.3)+"s"});
+ const mp=el("mpath",{});mp.setAttributeNS("http://www.w3.org/1999/xlink","href","#"+i);mp.setAttribute("href","#"+i);am.appendChild(mp);dot.appendChild(am);D.appendChild(dot)});
+E.parentNode.insertBefore(R,E);
+const hl=el("text",{x:600,y:372,"font-size":"11",fill:"var(--amber)","text-anchor":"middle"});hl.textContent="doubtful items";L.appendChild(hl);
+const rl=el("text",{x:600,y:708,"font-size":"11",fill:"var(--mut)"});rl.textContent="tools read the books database and the rule book";L.appendChild(rl);
+const ql=el("text",{x:221,y:950,"font-size":"11",fill:"var(--mut)",transform:"rotate(-90 221 950)","text-anchor":"middle"});ql.textContent="questions ↑";L.appendChild(ql);
+for(const [id,n] of Object.entries(N)){
+ const g=el("g",{class:`n ${n.k}${n.next?" next":""}`,tabindex:"0",role:"button","aria-label":`${n.t}: open details`,"data-id":id});
+ g.appendChild(el("rect",{class:"box",x:n.x,y:n.y,width:n.w,height:n.h,rx:12,"stroke-width":"1.8"}));
+ const tg=el("text",{x:n.x+10,y:n.y+17,class:"tag",fill:n.k==="ai"?"var(--teal)":n.k==="hu"?"var(--amber)":n.k==="data"?"var(--plum)":"var(--code)"});tg.textContent=n.tag;g.appendChild(tg);
+ n.l.forEach((s,i)=>{const t=el("text",{x:n.x+10,y:n.y+38+i*18,"font-size":"15","font-weight":"700",fill:"currentColor"});t.textContent=s;g.appendChild(t)});
+ const o=el("text",{x:n.x+n.w-10,y:n.y+n.h-9,"font-size":"11","text-anchor":"end",fill:"var(--mut)"});o.textContent="open ›";g.appendChild(o);
+ G.appendChild(g)}
+let paused=false;const svg=document.getElementById("svg");
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){svg.pauseAnimations();paused=true;document.getElementById("pause").textContent="Play the moving dots"}
+document.getElementById("pause").onclick=e=>{paused=!paused;paused?svg.pauseAnimations():svg.unpauseAnimations();e.target.textContent=paused?"Play the moving dots":"Pause the moving dots"};
+const ORDER=Object.keys(N);const KIND={ai:["AI","b-ai"],code:["PLAIN CODE","b-code"],hu:["YOU","b-hu"],data:["DATA / MEMORY","b-data"]};
+const dlg=document.getElementById("dlg"),$=i=>document.getElementById(i);let cur=null;
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+function open(id){cur=id;const n=N[id],i=ORDER.indexOf(id);
+ $("dbg").className="badge "+KIND[n.k][1];$("dbg").textContent=n.tag+" · "+KIND[n.k][0]+(n.st?" · "+n.st:"");$("dt").textContent=n.t;
+ let h=`<h4>In one line</h4><p class="one">${n.one}</p>`;
+ if(n.pattern){const p=PAT[n.pattern];h+=`<h4>Agent design used</h4><div class="pat"><b>${p[0]}</b><span></span><span class="an">${p[1]}</span></div>`}
+ if(n.why)h+=`<h4>Why it is built this way</h4><p>${n.why}</p>`;
+ h+=`<h4>How it works inside, step by step</h4><ol class="flow">${n.flow.map((f,j)=>`<li><span class="num">${j+1}</span><div><span class="who w-${f[0]}">${f[0]}</span><span class="t">${f[1]}</span>${f[2]?`<div class="d">${f[2]}</div>`:""}</div></li>`).join("")}</ol>`;
+ if(n.workers)h+=`<h4>Who does the work</h4><div class="tw"><table><tr><th>Worker</th><th>Job</th><th>Why this one</th></tr>${n.workers.map(w=>`<tr><td><b>${w[0]}</b></td><td>${w[1]}</td><td>${w[2]}</td></tr>`).join("")}</table></div>`;
+ if(n.told)h+=`<h4>What the AI is told (in plain words)</h4><p>${esc(n.told)}</p>`;
+ if(n.nets)h+=`<h4>Safety nets</h4><ul>${n.nets.map(x=>`<li>${x}</li>`).join("")}</ul>`;
+ if(n.memory)h+=`<h4>What it remembers</h4><p>${n.memory}</p>`;
+ h+=`<h4>Real example</h4><div class="ex"><b>${n.ex[0]}</b><div class="paper">${esc(n.ex[1])}</div></div>`;
+ if(n.lesson)h+=`<h4>A mistake we found and fixed</h4><p>${n.lesson}</p>`;
+ if(n.res)h+=`<h4>Results</h4><div class="nums">${n.res.map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div>`;
+ if(n.honest)h+=`<h4>Honest note</h4><p>${n.honest}</p>`;
+ h+=`<h4>For a technical reader</h4><p class="files">${n.files}</p>`;
+ h+=`<div class="dnav"><button id="pv" ${i===0?"disabled":""}>‹ ${i>0?N[ORDER[i-1]].t.split(":")[0]:""}</button><button id="nx" class="go" ${i===ORDER.length-1?"disabled":""}>${i<ORDER.length-1?N[ORDER[i+1]].t.split(":")[0]:""} ›</button></div>`;
+ $("dbody").innerHTML=h;$("pv").onclick=()=>open(ORDER[i-1]);$("nx").onclick=()=>open(ORDER[i+1]);
+ if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+G.addEventListener("click",e=>{const g=e.target.closest(".n");if(g)open(g.dataset.id)});
+G.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.closest(".n")){e.preventDefault();open(e.target.closest(".n").dataset.id)}});
+$("dx").onclick=()=>dlg.close();dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener("close",()=>{const g=G.querySelector(`[data-id="${cur}"]`);if(g)g.focus()});
+}</script>
+</body></html>

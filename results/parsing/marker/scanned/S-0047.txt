@@ -1,0 +1,38 @@
+## TAX INVOICE
+
+Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN: 29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+Bill To:
+
+Ganesh Electric Stores
+
+No. 40, Market Street, Mysuru, Karnataka - 562646
+
+Invoice No: SLE/25-26/047 Invoice Date: 23-Dec-2025 Place of Supply: Karnataka (29)
+
+GSTIN: 29YXXCT5310P1ZF
+
+State: Karnataka (Code 29)
+
+| S.No | Description of Goods / Services | HSN/SAC  | Qty Unit      |      | Rate (Rs.) | Amount (Rs.) |
+|------|---------------------------------|----------|---------------|------|------------|--------------|
+| 1    | LED Tube Light 20W              | 94054900 | 6             | Nos  | 246.45     | 1,478.70     |
+| 2    | Extension Board 4-Socket        | 85366990 | 9             | Nos  | 357.31     | 3,215.79     |
+| 3    | Copper Wire 1.5 sq mm 90m       | 85444999 | 17            | Coil | 1,613.05   | 27,421.85    |
+|      |                                 |          | Taxable Value |      |            | 32,116.34    |
+|      |                                 |          | CGST @ 9%     |      |            | 2,890.47     |
+|      |                                 |          | SGST @ 9%     |      |            | 2,890.47     |
+|      |                                 |          | Round Off     |      |            | -0.28        |
+|      |                                 |          | Total (Rs.)   |      |            | 37,897.00    |
+
+Amount in words: Rupees Thirty Seven Thousand Eight Hundred Ninety Seven Only
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory

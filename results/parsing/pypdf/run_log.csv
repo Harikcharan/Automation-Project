@@ -1,0 +1,277 @@
+﻿doc_id,quality,status,seconds,chars,note
+P-0001,digital,ok,0.007,740,
+P-0001,photo,unsupported,,0,pypdf cannot open photo documents
+P-0001,scanned,empty,0.001,0,
+P-0004,digital,ok,0.011,1038,
+P-0004,photo,unsupported,,0,pypdf cannot open photo documents
+P-0004,scanned,empty,0.001,0,
+P-0005,digital,ok,0.005,539,
+P-0005,photo,unsupported,,0,pypdf cannot open photo documents
+P-0005,scanned,empty,0.001,0,
+P-0006,digital,ok,0.008,749,
+P-0006,photo,unsupported,,0,pypdf cannot open photo documents
+P-0006,scanned,empty,0.001,0,
+P-0009,digital,ok,0.007,751,
+P-0009,photo,unsupported,,0,pypdf cannot open photo documents
+P-0009,scanned,empty,0.002,0,
+P-0011,digital,ok,0.017,1006,
+P-0011,photo,unsupported,,0,pypdf cannot open photo documents
+P-0011,scanned,empty,0.003,0,
+P-0012,digital,ok,0.008,932,
+P-0012,photo,unsupported,,0,pypdf cannot open photo documents
+P-0012,scanned,empty,0.001,0,
+P-0013,digital,ok,0.008,776,
+P-0013,photo,unsupported,,0,pypdf cannot open photo documents
+P-0013,scanned,empty,0.001,0,
+P-0014,digital,ok,0.005,740,
+P-0014,photo,unsupported,,0,pypdf cannot open photo documents
+P-0014,scanned,empty,0.001,0,
+P-0015,digital,ok,0.006,753,
+P-0015,photo,unsupported,,0,pypdf cannot open photo documents
+P-0015,scanned,empty,0.001,0,
+P-0016,digital,ok,0.006,538,
+P-0016,photo,unsupported,,0,pypdf cannot open photo documents
+P-0016,scanned,empty,0.001,0,
+P-0017,digital,ok,0.006,798,
+P-0017,photo,unsupported,,0,pypdf cannot open photo documents
+P-0017,scanned,empty,0.001,0,
+P-0018,digital,ok,0.004,740,
+P-0018,photo,unsupported,,0,pypdf cannot open photo documents
+P-0018,scanned,empty,0.001,0,
+P-0020,digital,ok,0.005,687,
+P-0020,photo,unsupported,,0,pypdf cannot open photo documents
+P-0020,scanned,empty,0.001,0,
+P-0021,digital,ok,0.006,758,
+P-0021,photo,unsupported,,0,pypdf cannot open photo documents
+P-0021,scanned,empty,0.001,0,
+P-0022,digital,ok,0.005,538,
+P-0022,photo,unsupported,,0,pypdf cannot open photo documents
+P-0022,scanned,empty,0.001,0,
+P-0024,digital,ok,0.008,715,
+P-0024,photo,unsupported,,0,pypdf cannot open photo documents
+P-0024,scanned,empty,0.001,0,
+P-0026,digital,ok,0.005,753,
+P-0026,photo,unsupported,,0,pypdf cannot open photo documents
+P-0026,scanned,empty,0.001,0,
+P-0027,digital,ok,0.006,656,
+P-0027,photo,unsupported,,0,pypdf cannot open photo documents
+P-0027,scanned,empty,0.001,0,
+P-0028,digital,ok,0.004,760,
+P-0028,photo,unsupported,,0,pypdf cannot open photo documents
+P-0028,scanned,empty,0.001,0,
+P-0029,digital,ok,0.005,674,
+P-0029,photo,unsupported,,0,pypdf cannot open photo documents
+P-0029,scanned,empty,0.001,0,
+P-0030,digital,ok,0.005,740,
+P-0030,photo,unsupported,,0,pypdf cannot open photo documents
+P-0030,scanned,empty,0.001,0,
+P-0031,digital,ok,0.006,712,
+P-0031,photo,unsupported,,0,pypdf cannot open photo documents
+P-0031,scanned,empty,0.001,0,
+P-0033,digital,ok,0.005,740,
+P-0033,photo,unsupported,,0,pypdf cannot open photo documents
+P-0033,scanned,empty,0.001,0,
+P-0034,digital,ok,0.006,754,
+P-0034,photo,unsupported,,0,pypdf cannot open photo documents
+P-0034,scanned,empty,0.002,0,
+P-0035,digital,ok,0.005,538,
+P-0035,photo,unsupported,,0,pypdf cannot open photo documents
+P-0035,scanned,empty,0.001,0,
+P-0036,digital,ok,0.008,1113,
+P-0036,photo,unsupported,,0,pypdf cannot open photo documents
+P-0036,scanned,empty,0.002,0,
+P-0039,digital,ok,0.006,742,
+P-0039,photo,unsupported,,0,pypdf cannot open photo documents
+P-0039,scanned,empty,0.002,0,
+P-0040,digital,ok,0.006,538,
+P-0040,photo,unsupported,,0,pypdf cannot open photo documents
+P-0040,scanned,empty,0.001,0,
+P-0041,digital,ok,0.006,757,
+P-0041,photo,unsupported,,0,pypdf cannot open photo documents
+P-0041,scanned,empty,0.002,0,
+P-0043,digital,ok,0.005,687,
+P-0043,photo,unsupported,,0,pypdf cannot open photo documents
+P-0043,scanned,empty,0.001,0,
+P-0044,digital,ok,0.005,677,
+P-0044,photo,unsupported,,0,pypdf cannot open photo documents
+P-0044,scanned,empty,0.001,0,
+P-0045,digital,ok,0.003,760,
+P-0045,photo,unsupported,,0,pypdf cannot open photo documents
+P-0045,scanned,empty,0.001,0,
+P-0046,digital,ok,0.003,740,
+P-0046,photo,unsupported,,0,pypdf cannot open photo documents
+P-0046,scanned,empty,0.002,0,
+P-0047,digital,ok,0.003,661,
+P-0047,photo,unsupported,,0,pypdf cannot open photo documents
+P-0047,scanned,empty,0.001,0,
+P-0048,digital,ok,0.004,693,
+P-0048,photo,unsupported,,0,pypdf cannot open photo documents
+P-0048,scanned,empty,0.001,0,
+P-0049,digital,ok,0.003,539,
+P-0049,photo,unsupported,,0,pypdf cannot open photo documents
+P-0049,scanned,empty,0.001,0,
+P-0052,digital,ok,0.006,778,
+P-0052,photo,unsupported,,0,pypdf cannot open photo documents
+P-0052,scanned,empty,0.001,0,
+P-0053,digital,ok,0.005,740,
+P-0053,photo,unsupported,,0,pypdf cannot open photo documents
+P-0053,scanned,empty,0.001,0,
+P-0056,digital,ok,0.007,651,
+P-0056,photo,unsupported,,0,pypdf cannot open photo documents
+P-0056,scanned,empty,0.001,0,
+P-0057,digital,ok,0.005,746,
+P-0057,photo,unsupported,,0,pypdf cannot open photo documents
+P-0057,scanned,empty,0.001,0,
+P-0058,digital,ok,0.005,740,
+P-0058,photo,unsupported,,0,pypdf cannot open photo documents
+P-0058,scanned,empty,0.001,0,
+P-0060,digital,ok,0.003,751,
+P-0060,photo,unsupported,,0,pypdf cannot open photo documents
+P-0060,scanned,empty,0.001,0,
+P-0061,digital,ok,0.004,825,
+P-0061,photo,unsupported,,0,pypdf cannot open photo documents
+P-0061,scanned,empty,0.001,0,
+P-0065,digital,ok,0.006,756,
+P-0065,photo,unsupported,,0,pypdf cannot open photo documents
+P-0065,scanned,empty,0.001,0,
+P-0066,digital,ok,0.003,757,
+P-0066,photo,unsupported,,0,pypdf cannot open photo documents
+P-0066,scanned,empty,0.001,0,
+S-0001,digital,ok,0.066,1006,
+S-0001,photo,unsupported,,0,pypdf cannot open photo documents
+S-0001,scanned,empty,0.004,0,
+S-0002,digital,ok,0.017,765,
+S-0002,photo,unsupported,,0,pypdf cannot open photo documents
+S-0002,scanned,empty,0.002,0,
+S-0004,digital,ok,0.058,912,
+S-0004,photo,unsupported,,0,pypdf cannot open photo documents
+S-0004,scanned,empty,0.003,0,
+S-0006,digital,ok,0.017,863,
+S-0006,photo,unsupported,,0,pypdf cannot open photo documents
+S-0006,scanned,empty,0.003,0,
+S-0007,digital,ok,0.023,1035,
+S-0007,photo,unsupported,,0,pypdf cannot open photo documents
+S-0007,scanned,empty,0.004,0,
+S-0008,digital,ok,0.019,855,
+S-0008,photo,unsupported,,0,pypdf cannot open photo documents
+S-0008,scanned,empty,0.003,0,
+S-0009,digital,ok,0.017,814,
+S-0009,photo,unsupported,,0,pypdf cannot open photo documents
+S-0009,scanned,empty,0.004,0,
+S-0010,digital,ok,0.016,699,
+S-0010,photo,unsupported,,0,pypdf cannot open photo documents
+S-0010,scanned,empty,0.002,0,
+S-0011,digital,ok,0.017,763,
+S-0011,photo,unsupported,,0,pypdf cannot open photo documents
+S-0011,scanned,empty,0.002,0,
+S-0012,digital,ok,0.017,687,
+S-0012,photo,unsupported,,0,pypdf cannot open photo documents
+S-0012,scanned,empty,0.003,0,
+S-0014,digital,ok,0.014,687,
+S-0014,photo,unsupported,,0,pypdf cannot open photo documents
+S-0014,scanned,empty,0.003,0,
+S-0015,digital,ok,0.021,1023,
+S-0015,photo,unsupported,,0,pypdf cannot open photo documents
+S-0015,scanned,empty,0.003,0,
+S-0016,digital,ok,0.026,943,
+S-0016,photo,unsupported,,0,pypdf cannot open photo documents
+S-0016,scanned,empty,0.003,0,
+S-0017,digital,ok,0.031,1035,
+S-0017,photo,unsupported,,0,pypdf cannot open photo documents
+S-0017,scanned,empty,0.005,0,
+S-0018,digital,ok,0.036,804,
+S-0018,photo,unsupported,,0,pypdf cannot open photo documents
+S-0018,scanned,empty,0.004,0,
+S-0019,digital,ok,0.036,707,
+S-0019,photo,unsupported,,0,pypdf cannot open photo documents
+S-0019,scanned,empty,0.002,0,
+S-0020,digital,ok,0.028,1034,
+S-0020,photo,unsupported,,0,pypdf cannot open photo documents
+S-0020,scanned,empty,0.003,0,
+S-0021,digital,ok,0.020,785,
+S-0021,photo,unsupported,,0,pypdf cannot open photo documents
+S-0021,scanned,empty,0.003,0,
+S-0022,digital,ok,0.023,902,
+S-0022,photo,unsupported,,0,pypdf cannot open photo documents
+S-0022,scanned,empty,0.003,0,
+S-0023,digital,ok,0.023,882,
+S-0023,photo,unsupported,,0,pypdf cannot open photo documents
+S-0023,scanned,empty,0.002,0,
+S-0024,digital,ok,0.018,796,
+S-0024,photo,unsupported,,0,pypdf cannot open photo documents
+S-0024,scanned,empty,0.003,0,
+S-0027,digital,ok,0.021,834,
+S-0027,photo,unsupported,,0,pypdf cannot open photo documents
+S-0027,scanned,empty,0.003,0,
+S-0028,digital,ok,0.017,712,
+S-0028,photo,unsupported,,0,pypdf cannot open photo documents
+S-0028,scanned,empty,0.003,0,
+S-0031,digital,ok,0.019,845,
+S-0031,photo,unsupported,,0,pypdf cannot open photo documents
+S-0031,scanned,empty,0.003,0,
+S-0033,digital,ok,0.027,888,
+S-0033,photo,unsupported,,0,pypdf cannot open photo documents
+S-0033,scanned,empty,0.005,0,
+S-0035,digital,ok,0.088,907,
+S-0035,photo,unsupported,,0,pypdf cannot open photo documents
+S-0035,scanned,empty,0.005,0,
+S-0036,digital,ok,0.021,805,
+S-0036,photo,unsupported,,0,pypdf cannot open photo documents
+S-0036,scanned,empty,0.003,0,
+S-0037,digital,ok,0.023,953,
+S-0037,photo,unsupported,,0,pypdf cannot open photo documents
+S-0037,scanned,empty,0.002,0,
+S-0038,digital,ok,0.017,725,
+S-0038,photo,unsupported,,0,pypdf cannot open photo documents
+S-0038,scanned,empty,0.002,0,
+S-0039,digital,ok,0.019,875,
+S-0039,photo,unsupported,,0,pypdf cannot open photo documents
+S-0039,scanned,empty,0.002,0,
+S-0042,digital,ok,0.024,1037,
+S-0042,photo,unsupported,,0,pypdf cannot open photo documents
+S-0042,scanned,empty,0.003,0,
+S-0045,digital,ok,0.020,984,
+S-0045,photo,unsupported,,0,pypdf cannot open photo documents
+S-0045,scanned,empty,0.001,0,
+S-0046,digital,ok,0.008,825,
+S-0046,photo,unsupported,,0,pypdf cannot open photo documents
+S-0046,scanned,empty,0.001,0,
+S-0047,digital,ok,0.017,834,
+S-0047,photo,unsupported,,0,pypdf cannot open photo documents
+S-0047,scanned,empty,0.003,0,
+S-0049,digital,ok,0.019,780,
+S-0049,photo,unsupported,,0,pypdf cannot open photo documents
+S-0049,scanned,empty,0.003,0,
+S-0050,digital,ok,0.015,981,
+S-0050,photo,unsupported,,0,pypdf cannot open photo documents
+S-0050,scanned,empty,0.001,0,
+S-0051,digital,ok,0.008,859,
+S-0051,photo,unsupported,,0,pypdf cannot open photo documents
+S-0051,scanned,empty,0.001,0,
+S-0052,digital,ok,0.006,770,
+S-0052,photo,unsupported,,0,pypdf cannot open photo documents
+S-0052,scanned,empty,0.001,0,
+S-0053,digital,ok,0.008,903,
+S-0053,photo,unsupported,,0,pypdf cannot open photo documents
+S-0053,scanned,empty,0.001,0,
+S-0054,digital,ok,0.007,957,
+S-0054,photo,unsupported,,0,pypdf cannot open photo documents
+S-0054,scanned,empty,0.001,0,
+S-0055,digital,ok,0.009,943,
+S-0055,photo,unsupported,,0,pypdf cannot open photo documents
+S-0055,scanned,empty,0.002,0,
+S-0056,digital,ok,0.008,765,
+S-0056,photo,unsupported,,0,pypdf cannot open photo documents
+S-0056,scanned,empty,0.001,0,
+S-0057,digital,ok,0.008,1025,
+S-0057,photo,unsupported,,0,pypdf cannot open photo documents
+S-0057,scanned,empty,0.001,0,
+S-0058,digital,ok,0.014,974,
+S-0058,photo,unsupported,,0,pypdf cannot open photo documents
+S-0058,scanned,empty,0.001,0,
+S-0059,digital,ok,0.011,933,
+S-0059,photo,unsupported,,0,pypdf cannot open photo documents
+S-0059,scanned,empty,0.001,0,
+S-0060,digital,ok,0.018,990,
+S-0060,photo,unsupported,,0,pypdf cannot open photo documents
+S-0060,scanned,empty,0.001,0,

@@ -1,0 +1,17 @@
+{
+ "llm_zero__qwen25_7b": {
+  "compared": 50,
+  "same_decision": 43,
+  "share": 0.86
+ },
+ "llm_fewshot__qwen25_7b": {
+  "compared": 272,
+  "same_decision": 272,
+  "share": 1.0
+ },
+ "llm_zero__llama31_8b": {
+  "compared": 50,
+  "same_decision": 43,
+  "share": 0.86
+ }
+}

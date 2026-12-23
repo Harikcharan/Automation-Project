@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Sree Durga Constructions",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Purchases",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "HDFC Term Loan",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Repairs & Maintenance",
+   "itc": true,
+   "cash": null
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"account\": \"Sree Durga Constructions\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Purchases\",\n    \"itc\": true,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"HDFC Term Loan\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Repairs & Maintenance\",\n    \"itc\": true,\n    \"cash\": null\n  }\n]\n```",
+ "error": "",
+ "provider": "groq",
+ "seconds": 30.8,
+ "tokens": 3160
+}

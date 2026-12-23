@@ -1,0 +1,21 @@
+Surya Distributors
+No. 179, Nehru Street, Mangaluru, Karnataka - 567973
+INVOICE
+Tax Invoice (Original for Recipient)
+GSTIN 29EFBFX8883B3ZB
+Billed To
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+HSN 85365090
+Taxable 11,280.80
+# Item Qty Rate
+239 47.20
+1 Modular Switch 6A
+In words: Rupees Thirteen Thousand Three Hundred Eleven Only
+Thank you for your business. This is a computer-generated invoice.
+Invoice # SD/335
+Invoice Date 30/03/2026
+Place of Supply Karnataka (29) Supplier State Karnataka (29)
+GST% CGST SGST IGsT Total 18% 1,015.27 1,015.27 0.00 13,311.34
+Sub Total (Taxable) 11,280.80 CGST 1,015.27 SGST 1,015.27 IGST 0.00 Rounding -0.34 Grand Total (INR) 13,311.00

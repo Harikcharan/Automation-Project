@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Drawings",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Om Electricals",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 3,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  }
+ ],
+ "raw": "[\n  {\"item\": 0, \"account\": \"Drawings\", \"itc\": null, \"cash\": null},\n  {\"item\": 1, \"account\": \"Om Electricals\", \"itc\": null, \"cash\": null},\n  {\"item\": 2, \"account\": \"Sales\", \"itc\": null, \"cash\": false},\n  {\"item\": 3, \"account\": \"Sales\", \"itc\": null, \"cash\": false}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 2.5,
+ "tokens": 3721
+}

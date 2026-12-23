@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Interest on Loan",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Salaries",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Insurance",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Nandi Krishna Enterprises",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\"item\": 0, \"account\": \"Interest on Loan\", \"itc\": null, \"cash\": null},\n  {\"item\": 1, \"account\": \"Salaries\", \"itc\": null, \"cash\": null},\n  {\"item\": 2, \"account\": \"Insurance\", \"itc\": null, \"cash\": null},\n  {\"item\": 3, \"account\": \"Nandi Krishna Enterprises\", \"itc\": null, \"cash\": null}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.2,
+ "tokens": 2653
+}

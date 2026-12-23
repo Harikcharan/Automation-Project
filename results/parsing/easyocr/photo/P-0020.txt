@@ -1,0 +1,20 @@
+TAX INVOICE
+Annapurna Caterers
+No; 91 Nehru Streel; Bengaluru; Karnataka - 566658
+GSTIN; 29TYGCFZOOONIZJ
+State: Karnalaka (Code 291
+BilI To: Invoice No: AC 891
+Sri Lakshmi Electricals Invoice Date: 02-Jul-2025
+No Industrial Area , Bengaluru; Karnataka - 564012 Place 0l Supply: Karnataka (29)
+GSTIN: 29FTRPRI424SZZH
+State; Karalaka (Code 29)
+5.No Description ol Goods Services HSNSAC Qty Unit Rale (Rs:) Amouni (Rs )
+Stali Tea and Snacks 996331 Month 1,617.57 1,617.57
+Taxable Value 1,617.57
+CGST @ 2.5% 40.44
+SGST @ 2.5%/ 40.44
+Round Off ~0.45
+Total (Rs ) .698.00
+Amount in words: Rupees One Thousand Six Hundred Ninety Eight = Only
+For Annapurna Calerers
+Authorised Signatory

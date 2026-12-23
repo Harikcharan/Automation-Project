@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Input SGST",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Salaries",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Telephone & Internet",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Skyline Broadband Pvt Ltd",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\"item\": 0, \"account\": \"Input SGST\", \"itc\": null, \"cash\": null},\n  {\"item\": 1, \"account\": \"Salaries\", \"itc\": null, \"cash\": null},\n  {\"item\": 2, \"account\": \"Telephone & Internet\", \"itc\": true, \"cash\": null},\n  {\"item\": 3, \"account\": \"Skyline Broadband Pvt Ltd\", \"itc\": null, \"cash\": null}\n]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 32.8,
+ "tokens": 2959
+}

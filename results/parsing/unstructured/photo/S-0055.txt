@@ -1,0 +1,13 @@
+TAX INVOICE
+‘Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2Z2H
+State: Karnataka (Code 29)
+Bill To: | Surya Enterprises
+No. 36, 1st Cross, Hubballi, Kamataka - 569197 GSTIN: 29GPXCMS930H1ZR,
+State: Kamataka (Code 29)
+| S.No | Description of Goods / Services ~LHsnisac | Ceiling Fan 1200mm | 84145110
+| LED Bub ow | 95395000 LED Tube Light 20W | 94054900 Solar Lantern ; 85131010
+{ z
+MCB 32A Single Pole 85362010
+CGST @ 2.5% SGST @ 2.5% CGST @ 9%
+‘Amount in words: Rupees Eighty Seven Thousand Nine Hundred Thirty Two Only

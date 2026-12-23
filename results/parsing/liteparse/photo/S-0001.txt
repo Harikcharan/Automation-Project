@@ -1,0 +1,31 @@
+
+--- Page 1 ---
+              TAX INVOICE
+Sri Lakshmi Electricals
+No. 7,    Industrial Area, Bengaluru, Karnataka-
+GSTIN:    29FTRPR1424522H      564012
+State:   Karnataka (Code 29
+
+Bill To:
+Sai Power Solutions                                                         Invoice No:     SLE/25-26/001
+No. 2,   Main Road,     Mysuru, Kamataka- 560964                            Invoice  Date:   01-Apr-2025
+GSTIN:                                                                      Place of Supply: Kamataka (29)
+State:   Kamataka (Code 29                                                                                         J
+          Copper Wire     1.5 sq mm90m              85444990    |       aty     [unt     |        [Amount (rey     |
+          Ceiling Fan 1200mm        |                              |           4      coi     1,648.52 34,618.92
+          Solar Lantern        ‘8st.                                                                      9,335.08
+          LED   Bulb                                851.        |               EE       727.49           7.274.90
+                                                                               |     Nos
+          Extension     Board                       85395000                 180 17,872.20
+              4-Socket                                                    7
+                                                    85366990                         Nos
+         Modular Switch 6A                          85365090       |                 Nos
+                                                                [       Taxable  Value      1 84,419.96
+                                                                   CGST@25%                                  181.87
+                                                                   SGST @ 2.5%                               181.87
+                                                                               @    9%
+                                                                   CGST                                    6,943.06
+                                                                   SGST @ 9%                               6,943.06
+                                                                   Round Off                                   0.18
+                                                                [          (Rs.)                          98,670.00
+Amount in words: Rupees     Ninety Eight Thousand   Six Hundred Seventy Only

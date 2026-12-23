@@ -1,0 +1,28 @@
+{
+ "data": [
+  {
+   "refs": "CHQ PAID-SURYA DISTRIBUTORS (2026-03-10)",
+   "party": "Surya Distributors",
+   "reason": "amount_error_ours",
+   "who_corrects": "us",
+   "action": "Rectify the payment amount entered as 83769.0 instead of actual 83796.0",
+   "entry": [
+    [
+     "Surya Distributors",
+     27.0,
+     0.0
+    ],
+    [
+     "Bank Charges",
+     0.0,
+     27.0
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"refs\": \"CHQ PAID-SURYA DISTRIBUTORS (2026-03-10)\",\n    \"party\": \"Surya Distributors\",\n    \"reason\": \"amount_error_ours\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Rectify the payment amount entered as 83769.0 instead of actual 83796.0\",\n    \"entry\": [\n      [\"Surya Distributors\", 27.0, 0.0],\n      [\"Bank Charges\", 0.0, 27.0]\n    ],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 1.5,
+ "tokens": 2182
+}

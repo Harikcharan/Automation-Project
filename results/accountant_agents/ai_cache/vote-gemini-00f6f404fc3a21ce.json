@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Comfort Furniture Mart",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "GST Cash Ledger",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Sales",
+   "itc": null,
+   "cash": true
+  },
+  {
+   "item": 3,
+   "account": "Sales",
+   "itc": null,
+   "cash": true
+  }
+ ],
+ "raw": "[\n  {\"item\": 0, \"account\": \"Comfort Furniture Mart\", \"itc\": null, \"cash\": null},\n  {\"item\": 1, \"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": null},\n  {\"item\": 2, \"account\": \"Sales\", \"itc\": null, \"cash\": true},\n  {\"item\": 3, \"account\": \"Sales\", \"itc\": null, \"cash\": true}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 19.5,
+ "tokens": 3516
+}

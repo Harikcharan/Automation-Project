@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "GST Cash Ledger",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Professional Fees",
+   "itc": true,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Sales",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 3,
+   "account": "Sales",
+   "itc": null,
+   "cash": true
+  }
+ ],
+ "raw": "```json\n[\n  {\"item\": 0, \"account\": \"GST Cash Ledger\", \"itc\": null, \"cash\": null},\n  {\"item\": 1, \"account\": \"Professional Fees\", \"itc\": true, \"cash\": null},\n  {\"item\": 2, \"account\": \"Sales\", \"itc\": null, \"cash\": false},\n  {\"item\": 3, \"account\": \"Sales\", \"itc\": null, \"cash\": true}\n]\n```",
+ "error": "",
+ "provider": "groq",
+ "seconds": 25.6,
+ "tokens": 3310
+}

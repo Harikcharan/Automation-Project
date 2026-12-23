@@ -1,0 +1,46 @@
+{
+ "data": [
+  {
+   "item": 12,
+   "reason": "amount_error_ours",
+   "who_corrects": "us",
+   "action": "Rectify the typing error of Rs 9 in our sales invoice amount to match their purchase book.",
+   "entry": [
+    [
+     "Sales",
+     9.0,
+     0.0
+    ],
+    [
+     "Surya Enterprises",
+     0.0,
+     9.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 13,
+   "reason": "posted_to_wrong_party",
+   "who_corrects": "us",
+   "action": "Transfer the invoice amount wrongly posted to Quick Fix Services to the correct party Vision Print House.",
+   "entry": [
+    [
+     "Vision Print House",
+     5774.0,
+     0.0
+    ],
+    [
+     "Quick Fix Services",
+     0.0,
+     5774.0
+    ]
+   ],
+   "confidence": 0.95
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 12,\n    \"reason\": \"amount_error_ours\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Rectify the typing error of Rs 9 in our sales invoice amount to match their purchase book.\",\n    \"entry\": [\n      [\"Sales\", 9.0, 0.0],\n      [\"Surya Enterprises\", 0.0, 9.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 13,\n    \"reason\": \"posted_to_wrong_party\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Transfer the invoice amount wrongly posted to Quick Fix Services to the correct party Vision Print House.\",\n    \"entry\": [\n      [\"Vision Print House\", 5774.0, 0.0],\n      [\"Quick Fix Services\", 0.0, 5774.0]\n    ],\n    \"confidence\": 0.95\n  }\n]",
+ "provider": "gemini",
+ "seconds": 1.3,
+ "tokens": 1344
+}

@@ -1,0 +1,27 @@
+{
+ "data": [
+  {
+   "item": 10,
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the customer’s debit note for goods returned.",
+   "entry": [
+    [
+     "Sales Returns",
+     4720.0,
+     0.0
+    ],
+    [
+     "Output GST",
+     0.0,
+     4720.0
+    ]
+   ],
+   "confidence": 0.9
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 10,\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the customer’s debit note for goods returned.\",\n    \"entry\": [\n      [\"Sales Returns\", 4720.0, 0.0],\n      [\"Output GST\", 0.0, 4720.0]\n    ],\n    \"confidence\": 0.9\n  }\n]\n```",
+ "provider": "groq",
+ "seconds": 2.0,
+ "tokens": 2376
+}

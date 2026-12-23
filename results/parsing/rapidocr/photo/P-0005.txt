@@ -1,0 +1,19 @@
+Vision Print House
+No.226,MainRoad.HubballiKarnataka-564002
+GSTIN:29HLOPJ8666A3ZG
+GSTBILL
+BillNo:VPH/406
+Dated:2025-04-22
+M/sSriLakshmiElectricalsNo.7,ndustrialAreaBengaluru,Kamataka-564012 PartyGSTIN:29FTRPR1424S2ZH
+State Code:29
+Particulars Qty Rate
+Amount(Rs)
+Printing of Pamphlets (HSN998912) 1Lot 8633.54 8633.54
+Total 8633.54
+Add:CGST9% 777.02
+Add:SGST9% 777.02
+Less/Add:R/O 0.42
+Grand Total 10188.00
+RupeesTenThousandOne HundredEighty EightOnly
+Receiver's Signature
+forVision Print House

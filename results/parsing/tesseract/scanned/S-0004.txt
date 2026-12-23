@@ -1,0 +1,21 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Bill To: Invoice No: SLE/25-26/004
+Bharat Agencies Invoice Date: 20-Apr-2025
+No. 183, Industrial Area, Kolkata, West Bengal - 706537 Place of Supply: West Bengal (19)
+GSTIN: 19QLNCD4061H1ZD
+State: West Bengal (Code 19)
+Savas pt Ragaaly Siig Nee Paswsac [ty | Unt | Reto(Re) | Amounts)
+|2 | LED Bub ow 25395000 | 21 | Nos | 93.57 1,964.97
+| 3 | LED Tube Light 20w 94054900 | 65] Nos] 28.13 | 18,273.45
+14 | Ceiling Fan 1200mm 84145110 | 25| Nos | 1,719.19 42,979.75
+Taxable Value 81,507.50
+IGST @ 18% 12,503.77
+FRondon | 8
+Total (Rs.) 94,613.00
+Amount in words: Rupees Ninety Four Thousand Six Hundred Thirteen Only
+For Sri Lakshmi Electricals
+Authorised Signatory

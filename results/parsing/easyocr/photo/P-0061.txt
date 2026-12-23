@@ -1,0 +1,29 @@
+INVOICE
+Om Electricals 562724 Tax Invoice (Original tor Recipiont)
+No 238, Ist Cioss Bengaluru; Karnataka
+GSTIN ZOMFKPB2697M1ZI
+Invoice # 0EJ436
+Invoice Date 02,03,2026
+Billed To Place of Supply Karnataka ,(29)
+Sri Lakshmi Electricals Karnataka - 564012 Supplier State Karnataka (29)
+Industrial Area, Bengaluru:
+GSTIN: 29FtaPR142452ZH
+Stale: Karnataka (Code 291 IGST Total
+GSTR CGsT SGsT
+Rale Tarable 0 00 13,447,16
+Hsh Oly 1,025.63 025.63
+ltem 11,395.90 1898
+85444993 139.59 0,00 4591,02
+5 eq mm 90m 350.16 350.16
+Copour WWtr@ 3.,890 70 8=
+85395000 7205
+LED Bulb 9W 15.286.60
+Sub Tolal (Taxable) 1,375.79
+CGST 1,375.79
+SGST 0.00
+IGST -0.18
+Rounding 18,038.00
+Grand Total (INR)
+In words: Rupees Eighteen Thousand Thirty Eight Only
+compulor '~Qenerated [nvoicu
+Thank you lor youfe business: Ths i5

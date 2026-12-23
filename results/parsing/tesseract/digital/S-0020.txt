@@ -1,0 +1,25 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Bill To: Invoice No: SLE/25-26/020
+Classic Sales Corporation Invoice Date: 06-Aug-2025
+No. 54, Industrial Area, Hubballi, Karnataka - 561169 Place of Supply: Karnataka (29)
+GSTIN: 29QNGCO06216I3ZY
+State: Karnataka (Code 29)
+Solar Lantern 85131010 652.98 1,958.94
+Modular Switch 6A 85365090 76.13 17,281.51
+Extension Board 4-Socket 85366990 392.87 8,250.27
+| 4 | Copper Wire 1.5 sq mm 90m 85444999 1,562.97 37,511.28
+MCB 32A Single Pole 85362010 194.38 13,995.36
+16 | LED Bulb ow 85395000 104.26 20,852.00
+Taxable Value 99,849.36
+CGST @ 2.5% 48.97
+SGST @ 2.5% 48.97
+CGST @ 9% 8,810.14
+SGST @ 9% 8,810.14
+Total (Rs.) 1,17,568.00
+Amount in words: Rupees One Lakh Seventeen Thousand Five Hundred Sixty Eight Only
+For Sri Lakshmi Electricals
+Authorised Signatory

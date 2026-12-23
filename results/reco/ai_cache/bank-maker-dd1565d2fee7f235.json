@@ -1,0 +1,119 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "reason": "amount_error_in_books",
+   "who_corrects": "us",
+   "action": "Rectify recording error in payment to Surya Distributors for cheque B-0238 (difference of Rs 27).",
+   "entry": [
+    [
+     "Surya Distributors",
+     0.0,
+     27.0
+    ],
+    [
+     "Bank Charges",
+     27.0,
+     0.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 1,
+   "reason": "duplicate_in_books",
+   "who_corrects": "us",
+   "action": "Reverse duplicate salary payment entry for Ravi Kumar entered on 2026-03-05.",
+   "entry": [
+    [
+     "HDFC Bank Current A/c",
+     18000.0,
+     0.0
+    ],
+    [
+     "Salaries",
+     0.0,
+     18000.0
+    ]
+   ],
+   "confidence": 0.99
+  },
+  {
+   "item": 2,
+   "reason": "cheque_not_presented",
+   "who_corrects": "them",
+   "action": "No entry required; cheque issued to Annapurna Caterers has not been presented for clearing yet.",
+   "entry": [],
+   "confidence": 0.99
+  },
+  {
+   "item": 3,
+   "reason": "deposit_not_credited",
+   "who_corrects": "them",
+   "action": "No entry required; cash deposited on 31/03/2026 is not yet credited in the bank statement.",
+   "entry": [],
+   "confidence": 0.99
+  },
+  {
+   "item": 4,
+   "reason": "direct_credit_not_in_books",
+   "who_corrects": "us",
+   "action": "Record direct RTGS credit received from National Power Solutions.",
+   "entry": [
+    [
+     "HDFC Bank Current A/c",
+     23733.0,
+     0.0
+    ],
+    [
+     "National Power Solutions",
+     0.0,
+     23733.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 5,
+   "reason": "interest_not_in_books",
+   "who_corrects": "us",
+   "action": "Record interest credited by the bank on sweep FD.",
+   "entry": [
+    [
+     "HDFC Bank Current A/c",
+     1680.82,
+     0.0
+    ],
+    [
+     "Interest Income",
+     0.0,
+     1680.82
+    ]
+   ],
+   "confidence": 0.99
+  },
+  {
+   "item": 6,
+   "reason": "charges_not_in_books",
+   "who_corrects": "us",
+   "action": "Record SMS alert charges debited by the bank.",
+   "entry": [
+    [
+     "Bank Charges",
+     118.0,
+     0.0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     0.0,
+     118.0
+    ]
+   ],
+   "confidence": 0.99
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"reason\": \"amount_error_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Rectify recording error in payment to Surya Distributors for cheque B-0238 (difference of Rs 27).\",\n    \"entry\": [\n      [\"Surya Distributors\", 0.0, 27.0],\n      [\"Bank Charges\", 27.0, 0.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 1,\n    \"reason\": \"duplicate_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Reverse duplicate salary payment entry for Ravi Kumar entered on 2026-03-05.\",\n    \"entry\": [\n      [\"HDFC Bank Current A/c\", 18000.0, 0.0],\n      [\"Salaries\", 0.0, 18000.0]\n    ],\n    \"confidence\": 0.99\n  },\n  {\n    \"item\": 2,\n    \"reason\": \"cheque_not_presented\",\n    \"who_corrects\": \"them\",\n    \"action\": \"No entry required; cheque issued to Annapurna Caterers has not been presented for clearing yet.\",\n    \"entry\": [],\n    \"confidence\": 0.99\n  },\n  {\n    \"item\": 3,\n    \"reason\": \"deposit_not_credited\",\n    \"who_corrects\": \"them\",\n    \"action\": \"No entry required; cash deposited on 31/03/2026 is not yet credited in the bank statement.\",\n    \"entry\": [],\n    \"confidence\": 0.99\n  },\n  {\n    \"item\": 4,\n    \"reason\": \"direct_credit_not_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record direct RTGS credit received from National Power Solutions.\",\n    \"entry\": [\n      [\"HDFC Bank Current A/c\", 23733.0, 0.0],\n      [\"National Power Solutions\", 0.0, 23733.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 5,\n    \"reason\": \"interest_not_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record interest credited by the bank on sweep FD.\",\n    \"entry\": [\n      [\"HDFC Bank Current A/c\", 1680.82, 0.0],\n      [\"Interest Income\", 0.0, 1680.82]\n    ],\n    \"confidence\": 0.99\n  },\n  {\n    \"item\": 6,\n    \"reason\": \"charges_not_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record SMS alert charges debited by the bank.\",\n    \"entry\": [\n      [\"Bank Charges\", 118.0, 0.0],\n      [\"HDFC Bank Current A/c\", 0.0, 118.0]\n    ],\n    \"confidence\": 0.99\n  }\n]",
+ "provider": "gemini",
+ "seconds": 3.6,
+ "tokens": 2386
+}

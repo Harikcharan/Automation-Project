@@ -1,0 +1,73 @@
+{
+ "data": [
+  {
+   "check": "Invalid GSTIN Verification",
+   "reason": "invalid_gstin",
+   "refs": [
+    "MES/708",
+    "MES/724",
+    "MES/PLT/212",
+    "MES/726",
+    "MES/752",
+    "MES/764"
+   ],
+   "party": "Mahalakshmi Electric Stores",
+   "amount": 284136.0,
+   "law": "CGST Act, 2017 - Section 16",
+   "action": "Verify vendor GSTIN structure and validity; invalid GSTIN invalidates ITC claim."
+  },
+  {
+   "check": "Section 16(4) ITC Deadline Check",
+   "reason": "itc_lapsed_16_4",
+   "refs": [
+    "SBP/PLT/975",
+    "SBP/PLT/990"
+   ],
+   "party": "Skyline Broadband Pvt Ltd",
+   "amount": 360.0,
+   "law": "CGST Act, 2017 - Section 16(4)",
+   "action": "Disallow ITC claimed in FY 2025-26 for invoices pertaining to FY 2024-25 beyond the statutory due date."
+  },
+  {
+   "check": "Section 40A(3) Cash Payment Disallowance",
+   "reason": "disallow_40A3",
+   "refs": [
+    "PCV/25-26/P01",
+    "PCV/25-26/P02"
+   ],
+   "party": "Classic Interiors / Sri Ganesh Transport",
+   "amount": 27500.0,
+   "law": "Income Tax Act, 1961 - Section 40A(3)",
+   "action": "Disallow cash payments exceeding Rs. 10,000 in a single day for business expenses."
+  },
+  {
+   "check": "Section 269ST Cash Receipt Violation",
+   "reason": "violation_269ST",
+   "refs": [
+    "SLE/25-26/030",
+    "SLE/25-26/039",
+    "SLE/25-26/C77"
+   ],
+   "party": "Meena Iyer, Anil Reddy, Ramesh Gupta",
+   "amount": 423678.0,
+   "law": "Income Tax Act, 1961 - Section 269ST",
+   "action": "Report penalty under Section 271DA for cash receipts of Rs. 2 Lakhs or more from a single person in a day."
+  },
+  {
+   "check": "Unusual Journal Entry Review",
+   "reason": "unusual_entry_review",
+   "refs": [
+    "JV/25-26/031"
+   ],
+   "party": "Adjustment",
+   "amount": 100000.0,
+   "law": "Income Tax Act / Accounting Standards",
+   "action": "Examine manual repair & maintenance entry passed against cash without proper documentation."
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"check\": \"Invalid GSTIN Verification\",\n    \"reason\": \"invalid_gstin\",\n    \"refs\": [\"MES/708\", \"MES/724\", \"MES/PLT/212\", \"MES/726\", \"MES/752\", \"MES/764\"],\n    \"party\": \"Mahalakshmi Electric Stores\",\n    \"amount\": 284136.0,\n    \"law\": \"CGST Act, 2017 - Section 16\",\n    \"action\": \"Verify vendor GSTIN structure and validity; invalid GSTIN invalidates ITC claim.\"\n  },\n  {\n    \"check\": \"Section 16(4) ITC Deadline Check\",\n    \"reason\": \"itc_lapsed_16_4\",\n    \"refs\": [\"SBP/PLT/975\", \"SBP/PLT/990\"],\n    \"party\": \"Skyline Broadband Pvt Ltd\",\n    \"amount\": 360.0,\n    \"law\": \"CGST Act, 2017 - Section 16(4)\",\n    \"action\": \"Disallow ITC claimed in FY 2025-26 for invoices pertaining to FY 2024-25 beyond the statutory due date.\"\n  },\n  {\n    \"check\": \"Section 40A(3) Cash Payment Disallowance\",\n    \"reason\": \"disallow_40A3\",\n    \"refs\": [\"PCV/25-26/P01\", \"PCV/25-26/P02\"],\n    \"party\": \"Classic Interiors / Sri Ganesh Transport\",\n    \"amount\": 27500.0,\n    \"law\": \"Income Tax Act, 1961 - Section 40A(3)\",\n    \"action\": \"Disallow cash payments exceeding Rs. 10,000 in a single day for business expenses.\"\n  },\n  {\n    \"check\": \"Section 269ST Cash Receipt Violation\",\n    \"reason\": \"violation_269ST\",\n    \"refs\": [\"SLE/25-26/030\", \"SLE/25-26/039\", \"SLE/25-26/C77\"],\n    \"party\": \"Meena Iyer, Anil Reddy, Ramesh Gupta\",\n    \"amount\": 423678.0,\n    \"law\": \"Income Tax Act, 1961 - Section 269ST\",\n    \"action\": \"Report penalty under Section 271DA for cash receipts of Rs. 2 Lakhs or more from a single person in a day.\"\n  },\n  {\n    \"check\": \"Unusual Journal Entry Review\",\n    \"reason\": \"unusual_entry_review\",\n    \"refs\": [\"JV/25-26/031\"],\n    \"party\": \"Adjustment\",\n    \"amount\": 100000.0,\n    \"law\": \"Income Tax Act / Accounting Standards\",\n    \"action\": \"Examine manual repair & maintenance entry passed against cash without proper documentation.\"\n  }\n]\n```",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 2.9,
+ "tokens": 51016
+}

@@ -1,0 +1,189 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "Cheque issued near year-end; clear in next financial year, no entry required.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 1,
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record missing purchase invoice from supplier along with input tax.",
+   "entry": [
+    [
+     "Purchases",
+     10000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     900.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     900.0,
+     0.0
+    ],
+    [
+     "Kaveri Agencies",
+     0.0,
+     11800.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "item": 2,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "IMPS payment made on 30-Mar-2026 cleared by bank subsequently, timing difference.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 3,
+   "reason": "missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Customer made payment which is missing in their books; they must record it.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 4,
+   "reason": "missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Our invoice is missing in their books; they must record it.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 5,
+   "reason": "missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Our debit note is not recorded in their books; they must record it.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 6,
+   "reason": "duplicate_in_our_books",
+   "who_corrects": "us",
+   "action": "Reverse duplicate purchase invoice entered in our books.",
+   "entry": [
+    [
+     "Prakash Properties",
+     29500.0,
+     0.0
+    ],
+    [
+     "Purchases",
+     0.0,
+     25000.0
+    ],
+    [
+     "Input CGST",
+     0.0,
+     2250.0
+    ],
+    [
+     "Input SGST",
+     0.0,
+     2250.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "item": 7,
+   "reason": "posted_to_wrong_party",
+   "who_corrects": "us",
+   "action": "Transfer purchase entry erroneously posted to Quick Fix Services to correct party Vision Print House.",
+   "entry": [
+    [
+     "Vision Print House",
+     5774.0,
+     0.0
+    ],
+    [
+     "Quick Fix Services",
+     0.0,
+     5774.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "item": 8,
+   "reason": "note_missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record missing credit note received from supplier.",
+   "entry": [
+    [
+     "Royal Agencies",
+     2360.0,
+     0.0
+    ],
+    [
+     "Purchases",
+     0.0,
+     2000.0
+    ],
+    [
+     "Input CGST",
+     0.0,
+     180.0
+    ],
+    [
+     "Input SGST",
+     0.0,
+     180.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "item": 9,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "Customer bank payment on 31-Mar-2026 is a timing difference; no entry required.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 10,
+   "reason": "note_missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Our debit note (goods returned) is not yet recorded by customer; they must record it.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 11,
+   "reason": "amount_error_ours",
+   "who_corrects": "us",
+   "action": "Rectify typing error in payment amount recorded in our books.",
+   "entry": [
+    [
+     "Surya Distributors",
+     27.0,
+     0.0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     0.0,
+     27.0
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"Cheque issued near year-end; clear in next financial year, no entry required.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 1,\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record missing purchase invoice from supplier along with input tax.\",\n    \"entry\": [\n      [\"Purchases\", 10000.0, 0.0],\n      [\"Input CGST\", 900.0, 0.0],\n      [\"Input SGST\", 900.0, 0.0],\n      [\"Kaveri Agencies\", 0.0, 11800.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 2,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"IMPS payment made on 30-Mar-2026 cleared by bank subsequently, timing difference.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 3,\n    \"reason\": \"missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Customer made payment which is missing in their books; they must record it.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 4,\n    \"reason\": \"missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Our invoice is missing in their books; they must record it.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 5,\n    \"reason\": \"missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Our debit note is not recorded in their books; they must record it.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 6,\n    \"reason\": \"duplicate_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Reverse duplicate purchase invoice entered in our books.\",\n    \"entry\": [\n      [\"Prakash Properties\", 29500.0, 0.0],\n      [\"Purchases\", 0.0, 25000.0],\n      [\"Input CGST\", 0.0, 2250.0],\n      [\"Input SGST\", 0.0, 2250.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 7,\n    \"reason\": \"posted_to_wrong_party\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Transfer purchase entry erroneously posted to Quick Fix Services to correct party Vision Print House.\",\n    \"entry\": [\n      [\"Vision Print House\", 5774.0, 0.0],\n      [\"Quick Fix Services\", 0.0, 5774.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 8,\n    \"reason\": \"note_missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record missing credit note received from supplier.\",\n    \"entry\": [\n      [\"Royal Agencies\", 2360.0, 0.0],\n      [\"Purchases\", 0.0, 2000.0],\n      [\"Input CGST\", 0.0, 180.0],\n      [\"Input SGST\", 0.0, 180.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 9,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"Customer bank payment on 31-Mar-2026 is a timing difference; no entry required.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 10,\n    \"reason\": \"note_missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Our debit note (goods returned) is not yet recorded by customer; they must record it.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 11,\n    \"reason\": \"amount_error_ours\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Rectify typing error in payment amount recorded in our books.\",\n    \"entry\": [\n      [\"Surya Distributors\", 27.0, 0.0],\n      [\"HDFC Bank Current A/c\", 0.0, 27.0]\n    ],\n    \"confidence\": 1.0\n  }\n]\n```",
+ "provider": "gemini",
+ "seconds": 5.1,
+ "tokens": 4050
+}

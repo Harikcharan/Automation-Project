@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "item": 10,
+   "reason": "no_issue",
+   "law": "Section 269ST, Income-tax Act, 1961",
+   "action": "No issue as the cash receipt is below the Rs 2,00,000 threshold per day/transaction.",
+   "confidence": 0.95
+  },
+  {
+   "item": 11,
+   "reason": "no_issue",
+   "law": "Section 194I / 194IB, Income-tax Act, 1961",
+   "action": "No issue as the prior year turnover is below the tax audit threshold requiring individual tax deduction under 194I (and monthly rent is 25,000, not exceeding 50,000 for 194IB).",
+   "confidence": 0.95
+  },
+  {
+   "item": 12,
+   "reason": "no_issue",
+   "law": "",
+   "action": "No issue as these are separate monthly accounting and tax filing invoices (KSR/389 and KSR/395) with different invoice numbers.",
+   "confidence": 0.95
+  },
+  {
+   "item": 13,
+   "reason": "duplicate_invoice",
+   "law": "",
+   "action": "Verify if QFS-0912 and QFS/912 are duplicate entries for the same electrical repair bill; reverse duplicate if confirmed.",
+   "confidence": 0.9
+  },
+  {
+   "item": 14,
+   "reason": "duplicate_payment",
+   "law": "",
+   "action": "Check with Surya Distributors if ADV1 and ADV2 were separate advance payments or a duplicate payment of the same amount on the same day.",
+   "confidence": 0.9
+  },
+  {
+   "item": 15,
+   "reason": "invalid_gstin",
+   "law": "Section 16(2), CGST Act, 2017",
+   "action": "Hold ITC on invoice ST/2211 and contact Sunrise Traders to correct their invalid GSTIN.",
+   "confidence": 0.95
+  },
+  {
+   "item": 16,
+   "reason": "no_issue",
+   "law": "",
+   "action": "No issue as monthly rent posting is routine business expense accounting.",
+   "confidence": 0.95
+  },
+  {
+   "item": 17,
+   "reason": "no_issue",
+   "law": "",
+   "action": "No issue as the repairs and maintenance invoice from Comfort Furniture Mart represents a valid business expense.",
+   "confidence": 0.9
+  },
+  {
+   "item": 18,
+   "reason": "no_issue",
+   "law": "",
+   "action": "No issue as this represents standard monthly salary payment supported by bank statement.",
+   "confidence": 0.95
+  },
+  {
+   "item": 19,
+   "reason": "unusual_entry_review",
+   "law": "",
+   "action": "Review manual journal entry for Rs 100,000 credited to cash near year-end and obtain supporting vouchers.",
+   "confidence": 0.95
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 10,\n    \"reason\": \"no_issue\",\n    \"law\": \"Section 269ST, Income-tax Act, 1961\",\n    \"action\": \"No issue as the cash receipt is below the Rs 2,00,000 threshold per day/transaction.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 11,\n    \"reason\": \"no_issue\",\n    \"law\": \"Section 194I / 194IB, Income-tax Act, 1961\",\n    \"action\": \"No issue as the prior year turnover is below the tax audit threshold requiring individual tax deduction under 194I (and monthly rent is 25,000, not exceeding 50,000 for 194IB).\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 12,\n    \"reason\": \"no_issue\",\n    \"law\": \"\",\n    \"action\": \"No issue as these are separate monthly accounting and tax filing invoices (KSR/389 and KSR/395) with different invoice numbers.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 13,\n    \"reason\": \"duplicate_invoice\",\n    \"law\": \"\",\n    \"action\": \"Verify if QFS-0912 and QFS/912 are duplicate entries for the same electrical repair bill; reverse duplicate if confirmed.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"item\": 14,\n    \"reason\": \"duplicate_payment\",\n    \"law\": \"\",\n    \"action\": \"Check with Surya Distributors if ADV1 and ADV2 were separate advance payments or a duplicate payment of the same amount on the same day.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"item\": 15,\n    \"reason\": \"invalid_gstin\",\n    \"law\": \"Section 16(2), CGST Act, 2017\",\n    \"action\": \"Hold ITC on invoice ST/2211 and contact Sunrise Traders to correct their invalid GSTIN.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 16,\n    \"reason\": \"no_issue\",\n    \"law\": \"\",\n    \"action\": \"No issue as monthly rent posting is routine business expense accounting.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 17,\n    \"reason\": \"no_issue\",\n    \"law\": \"\",\n    \"action\": \"No issue as the repairs and maintenance invoice from Comfort Furniture Mart represents a valid business expense.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"item\": 18,\n    \"reason\": \"no_issue\",\n    \"law\": \"\",\n    \"action\": \"No issue as this represents standard monthly salary payment supported by bank statement.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 19,\n    \"reason\": \"unusual_entry_review\",\n    \"law\": \"\",\n    \"action\": \"Review manual journal entry for Rs 100,000 credited to cash near year-end and obtain supporting vouchers.\",\n    \"confidence\": 0.95\n  }\n]\n```",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 3.1,
+ "tokens": 2724
+}

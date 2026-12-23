@@ -1,0 +1,17 @@
+Vision Print House
+No.226,MainRoad,Hubballi,Karnataka-564002
+GSTIN:29HLOPJ8666A3ZG
+GST BILL
+BillNo:VPH/406 Dated:2025-04-22
+M/s Sri Lakshmi Electricals, No.7, Industrial Area,Bengaluru, Karnataka -564012
+PartyGSTIN:29FTRPR1424S2ZH State Code:29
+Particulars Qty Rate Amount (Rs)
+PrintingofPamphlets(HSN998912) 1 Lot 8633.54 8633.54
+Total 8633.54
+Add:CGST 9% 777.02
+Add: SGST 9% 777.02
+Less/Add: R/O 0.42
+Grand Total 10188.00
+RupeesTenThousandOneHundred EightyEightOnly
+Receiver'sSignature
+for Vision Print House

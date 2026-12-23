@@ -1,0 +1,28 @@
+INVOICE
+Prakash Properties 566868 Tax Invoice (Original Iot Recipient)
+No: 159 Main Road; Bengaluru; Karnataka
+GSTIN 29PNYCGSTATHZZP
+Invoice Ppi262
+Invoice Dale 02/06/2025
+Billed To Place of Supply Karnataka (29)
+Sri Lakshmi Electricals Karnataka 564012 Supplier State Karnataka (29)
+No Industrial Area. Bengaluru;
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29) SGST IGST Total
+Taxable GST ? CGst
+aly Rale 2,250,00 0,00 29,500,00
+HSN 2,250,00
+Mem 25,000.00 187
+997212 25,000 00
+Shop Roni Sub Total (Taxable) 25,000.00
+2,250.00
+CGST
+2,250.00
+SGST 0.00
+IGST
+0.00
+Rounding
+Grand Total (INR) 29,500.00
+In words: Rupees Twenty Nine Thousand Five Hundred Only
+businuss: Thie i5 compuler-E ~genorated invoice:
+Thank you {of Your

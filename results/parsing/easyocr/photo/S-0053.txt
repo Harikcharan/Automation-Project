@@ -1,0 +1,34 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No 7, Industrial Area, Bengaluru; Karnataka - 564012
+GSTIN: 29FTRPRI424S2ZH
+State: Karnataka (Code 29)
+Invoice No: SLE25-26/053
+BilI To: Invoice Date: 05-Feb-2026
+Anil Reddy Place ol Supply: Karnataka (29)
+Bengaluru; Karnataka
+GSTIN: Unregistered
+State: Karnalaka (Code 29)
+aty Unit Rate (Rs ) Amouni (Rs )
+Descriplion 0f Goods Servlces HSNSAC
+S.No 161.49 3,391.29
+85362010 Nos
+MCB 324 Single Pole 6,461.70
+85366990 Nos 380.10
+Extension Board 4 Socket 1,661,94
+94054900 Nos 237 42
+LED Tube Lighi 20w 2,057,.12
+85395000 Nos 0944
+LED Bulb 9W 10,277.82
+85131010 Nos 734.13
+Solar Lantern
+Taxable Value 23, ,849, 87
+CGST @ 2.5% 256.95
+SGST @ 2.5% 256.95
+CGST @ 9% 1,221.48
+SGST @ 9% 1,221.48
+Round Off 0.27
+Tolal (Rs ) 26,807.00
+Amount in words: Rupees Twenty Six Thousand Eight Hundred Seven Only
+For Srl Lakshmi Electricals
+Authorised Signatory

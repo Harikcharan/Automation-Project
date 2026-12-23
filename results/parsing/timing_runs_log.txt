@@ -1,0 +1,314 @@
+﻿=== timing pymupdf ===
+
+[pymupdf] parsing 10 invoices x 3 versions = 30 documents
+
+[pymupdf] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\pymupdf\timing_log.csv
+=== timing pdfplumber ===
+
+[pdfplumber] parsing 10 invoices x 3 versions = 30 documents
+
+[pdfplumber] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\pdfplumber\timing_log.csv
+=== timing pypdf ===
+
+[pypdf] parsing 10 invoices x 3 versions = 30 documents
+
+[pypdf] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\pypdf\timing_log.csv
+=== timing pdfminer ===
+
+[pdfminer] parsing 10 invoices x 3 versions = 30 documents
+
+[pdfminer] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\pdfminer\timing_log.csv
+=== timing pymupdf4llm ===
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+
+[pymupdf4llm] parsing 10 invoices x 3 versions = 30 documents
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+  30/30 documents
+
+[pymupdf4llm] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\pymupdf4llm\timing_log.csv
+=== timing tesseract ===
+
+[tesseract] parsing 10 invoices x 3 versions = 30 documents
+  30/30 documents
+
+[tesseract] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\tesseract\timing_log.csv
+=== timing rapidocr ===
+
+[rapidocr] parsing 10 invoices x 3 versions = 30 documents
+  30/30 documents
+
+[rapidocr] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\rapidocr\timing_log.csv
+=== timing liteparse ===
+
+[liteparse] parsing 10 invoices x 3 versions = 30 documents
+  30/30 documents
+
+[liteparse] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\liteparse\timing_log.csv
+=== timing marker ===
+python.exe : 2026-11-28 15:12:03,452 [INFO] marker: Table processing stats: {'tables_ocr': 1, 'tables_total': 1}
+At line:1 char:863
++ ... ns_log.txt; & $py -u "scripts\parsing\run_$k.py" --timing --limit 10  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-11-28 15:1...bles_total': 1}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+[marker] parsing 10 invoices x 3 versions = 30 documents
+2026-11-28 15:12:04,668 [INFO] marker: Table processing stats: {'tables_ocr': 2, 'tables_total': 1}
+2026-11-28 15:12:06,388 [INFO] marker: Table processing stats: {'tables_ocr': 3, 'tables_total': 1}
+2026-11-28 15:12:07,889 [INFO] marker: Table processing stats: {'tables_ocr': 4, 'tables_total': 1}
+2026-11-28 15:12:08,953 [INFO] marker: Table processing stats: {'tables_ocr': 5, 'tables_total': 1}
+2026-11-28 15:12:10,265 [INFO] marker: Table processing stats: {'tables_ocr': 6, 'tables_total': 1}
+2026-11-28 15:12:11,896 [INFO] marker: Table processing stats: {'tables_ocr': 7, 'tables_total': 1}
+2026-11-28 15:12:13,315 [INFO] marker: Table processing stats: {'tables_ocr': 8, 'tables_total': 1}
+2026-11-28 15:12:15,262 [INFO] marker: Table processing stats: {'tables_ocr': 9, 'tables_total': 1}
+2026-11-28 15:12:16,788 [INFO] marker: Table processing stats: {'tables_ocr': 10, 'tables_total': 1}
+2026-11-28 15:12:17,960 [INFO] marker: Table processing stats: {'tables_ocr': 11, 'tables_total': 1}
+2026-11-28 15:12:19,672 [INFO] marker: Table processing stats: {'tables_ocr': 12, 'tables_total': 1}
+2026-11-28 15:12:21,271 [INFO] marker: Table processing stats: {'tables_ocr': 13, 'tables_total': 1}
+2026-11-28 15:12:22,435 [INFO] marker: Table processing stats: {'tables_ocr': 14, 'tables_total': 1}
+2026-11-28 15:12:23,998 [INFO] marker: Table processing stats: {'tables_ocr': 15, 'tables_total': 1}
+2026-11-28 15:12:25,672 [INFO] marker: Table processing stats: {'tables_ocr': 16, 'tables_total': 1}
+2026-11-28 15:12:26,767 [INFO] marker: Table processing stats: {'tables_ocr': 17, 'tables_total': 1}
+2026-11-28 15:12:28,477 [INFO] marker: Table processing stats: {'tables_ocr': 18, 'tables_total': 1}
+2026-11-28 15:12:30,047 [INFO] marker: Table processing stats: {'tables_ocr': 19, 'tables_total': 1}
+2026-11-28 15:12:31,210 [INFO] marker: Table processing stats: {'tables_ocr': 20, 'tables_total': 1}
+2026-11-28 15:12:33,155 [INFO] marker: Table processing stats: {'tables_ocr': 21, 'tables_total': 1}
+2026-11-28 15:12:34,497 [INFO] marker: Table processing stats: {'tables_ocr': 22, 'tables_total': 1}
+2026-11-28 15:12:35,613 [INFO] marker: Table processing stats: {'tables_ocr': 23, 'tables_total': 1}
+2026-11-28 15:12:37,070 [INFO] marker: Table processing stats: {'tables_ocr': 24, 'tables_total': 1}
+2026-11-28 15:12:38,205 [INFO] marker: Table processing stats: {'tables_ocr': 25, 'tables_total': 1}
+2026-11-28 15:12:39,150 [INFO] marker: Table processing stats: {'tables_ocr': 26, 'tables_total': 1}
+2026-11-28 15:12:40,766 [INFO] marker: Table processing stats: {'tables_ocr': 27, 'tables_total': 1}
+2026-11-28 15:12:42,298 [INFO] marker: Table processing stats: {'tables_ocr': 28, 'tables_total': 1}
+2026-11-28 15:12:43,049 [INFO] marker: Table processing stats: {'tables_ocr': 29, 'tables_total': 1}
+2026-11-28 15:12:44,244 [INFO] marker: Table processing stats: {'tables_ocr': 30, 'tables_total': 1}
+2026-11-28 15:12:45,733 [INFO] marker: Table processing stats: {'tables_ocr': 31, 'tables_total': 1}
+  30/30 documents
+
+[marker] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\marker\timing_log.csv
+=== timing unstructured ===
+python.exe : Thank you for using Unstructured Open Source! Try Unstructured's commercial offering for improved output 
+quality. 10,000 free pages to start. Learn more: https://transform.unstructured.io/?utm_source=unstructured_oss Hide 
+this notice: UNSTRUCTURED_DISABLE_NOTICE=1
+At line:1 char:863
++ ... ns_log.txt; & $py -u "scripts\parsing\run_$k.py" --timing --limit 10  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Thank you for u...ISABLE_NOTICE=1:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+No languages specified, defaulting to English.
+
+[unstructured] parsing 10 invoices x 3 versions = 30 documents
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+  30/30 documents
+
+[unstructured] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\unstructured\timing_log.csv
+=== timing docling ===
+python.exe : 
+At line:1 char:863
++ ... ns_log.txt; & $py -u "scripts\parsing\run_$k.py" --timing --limit 10  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
+Loading weights:  32%|███▏      | 245/770 [00:00<00:00, 2429.61it/s]
+Loading weights:  63%|██████▎   | 488/770 [00:00<00:00, 1960.59it/s]
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 3021.99it/s]
+
+[docling] parsing 10 invoices x 3 versions = 30 documents
+[WARNING] 2026-11-28 15:15:20,242 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+  30/30 documents
+
+[docling] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\docling\timing_log.csv
+=== timing easyocr ===
+python.exe : D:\Empirical_Research\Automation 
+Project\.venv\Lib\site-packages\torch\ao\nn\quantized\dynamic\modules\rnn.py:162: UserWarning: 
+torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce 
+tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch 
+release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at 
+C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\quantized\Quantizer.cpp:116.)
+At line:1 char:863
++ ... ns_log.txt; & $py -u "scripts\parsing\run_$k.py" --timing --limit 10  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\Empirical_Re...tizer.cpp:116.):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  w_ih = torch.quantize_per_tensor(
+D:\Empirical_Research\Automation Project\.venv\Lib\site-packages\torch\utils\data\dataloader.py:759: UserWarning: 
+'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+[easyocr] parsing 10 invoices x 3 versions = 30 documents
+  30/30 documents
+
+[easyocr] speed test saved to D:\Empirical_Research\Automation Project\results\parsing\easyocr\timing_log.csv
+Scored 12 tools on 92 test invoices x 3 versions.
+tool             digital   scanned     photo       all
+marker            100.0%     99.6%     99.0%     99.5%
+docling            99.2%     98.3%     87.9%     95.1%
+rapidocr           86.4%     82.2%     76.6%     81.7%
+tesseract          94.8%     88.0%     56.8%     79.8%
+liteparse          96.3%     91.0%     39.1%     75.5%
+easyocr            66.8%     73.4%     52.7%     64.3%
+unstructured       95.2%     53.4%     34.5%     61.0%
+pymupdf4llm        84.0%     63.0%     31.5%     59.5%
+pypdf             100.0%      0.0%      0.0%     33.3%
+pymupdf           100.0%      0.0%      0.0%     33.3%
+pdfplumber         96.3%      0.0%      0.0%     32.1%
+pdfminer           56.9%      0.0%      0.0%     19.0%
+
+Saved D:\Empirical_Research\Automation Project\results\parsing\scores.json and scores_summary.csv
+
+Dashboard written to D:\Empirical_Research\Automation Project\reports\parsing_dashboard.html

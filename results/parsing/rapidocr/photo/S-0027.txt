@@ -1,0 +1,28 @@
+TAXINVOICE
+Sri Lakshmi Electricals
+No.7,IndustrialArea,Bengaluru,Kanataka-564012 GSTIN:29FTRPR1424S2ZH
+State:Karnataka (Code 29)
+BillTo:
+Sai Power Solutions InvoiceNo:SLE/25-26/027
+No.2,MainRoad,Mysuru,Kanataka-560964 GSTIN:29BAIFQ389913ZB Invoice Date:04-Sep-2025
+State:Kamataka(Code 29) Place ofSupply:Kanataka(29)
+S.No Description of Goods/Services
+1 HSN/SAC Qty Unit Rate(Rs.)
+Solar Lantern 85131010 Amount(Rs.)
+2 8 Nos 873.37
+LEDBulb9W 85395000 6,986.96
+3 170 Nos 105.64
+Modular Switch6A 85365090 17,958.80
+121 Nos 64.13
+7,759.73
+TaxableValue 32.705.49
+CGST@2.5% 174.67
+SGST@2.5% 174.67
+CGST@9% 2,314.67
+SGST@9% 2,314.67
+Round Off
+-0.17
+Total(Rs.) 37,684.00
+Amountinwords:Rupees Thirty Seven Thousand Six Hundred EightyFourOnly
+ForSri Lakshmi Electricals
+Authorised Signatory

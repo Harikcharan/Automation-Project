@@ -1,0 +1,17 @@
+{
+ "data": [
+  {
+   "refs": "All entries match completely",
+   "party": "Ganesh Electric Stores",
+   "reason": "other",
+   "who_corrects": "none",
+   "action": "No reconciliation items found; both books match completely with a closing balance of nil.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"refs\": \"All entries match completely\",\n    \"party\": \"Ganesh Electric Stores\",\n    \"reason\": \"other\",\n    \"who_corrects\": \"none\",\n    \"action\": \"No reconciliation items found; both books match completely with a closing balance of nil.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 1.1,
+ "tokens": 1668
+}

@@ -1,0 +1,6 @@
+{
+ "raw": "[{\"account\": \"National Traders\", \"group\": \"Trade Receivables\"}, {\"account\": \"Tax - CGST @ 9 %\", \"group\": \"Other Current Assets\"}, {\"account\": \"Tax - IGST @ 18%\", \"group\": \"Other Current Assets\"}, {\"account\": \"Tax - SGST @ 9 %\", \"group\": \"Other Current Assets\"}, {\"account\": \"Titan Corporation\", \"group\": \"Trade Receivables\"}, {\"account\": \"United Traders\", \"group\": \"Trade Receivables\"}]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.2
+}

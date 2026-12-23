@@ -1,0 +1,536 @@
+{"id": "S-0001", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 82.43, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0001", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.3, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0002", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.09, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0003", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.88, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0001", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.87, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "P-0002", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 12.53, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "P-0003", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 15.42, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0004", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.6, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0005", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.14, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0004", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 21.34, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0006", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.88, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0002", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 15.15, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0003", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 16.74, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0007", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.19, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0008", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.61, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0009", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.8, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0010", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.54, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0004", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 22.92, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0005", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 18.98, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0011", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.53, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0005", "raw": "{\n  \"account\": \"Printing & Stationery\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.81, "account": "Printing & Stationery", "itc": false, "cash": false, "valid": true}
+{"id": "B-0012", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.32, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0006", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 19.99, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "P-0006", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.88, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0013", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.3, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0014", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.46, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0015", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.25, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0016", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.34, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0017", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": true\n}", "seconds": 5.98, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "P-0007", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.98, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "P-0008", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.06, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "P-0009", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.65, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "B-0018", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.31, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0019", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.28, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0020", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.97, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0021", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.7, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0022", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.43, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0007", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 26.6, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0023", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 9.82, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0024", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.8, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-020", "raw": "{\n  \"account\": \"Postage & Courier\",\n  \"cash\": true\n}", "seconds": 5.45, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "P-0010", "raw": "{\n  \"account\": \"Staff Welfare\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 12.26, "account": "Staff Welfare", "itc": false, "cash": false, "valid": true}
+{"id": "B-0025", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.61, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0011", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 20.12, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0026", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.51, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0027", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.63, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0012", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.37, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0028", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.4, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "DN-25-26-009", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.9, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "B-0029", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.77, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0013", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 18.68, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0030", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.84, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0031", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.55, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0032", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.36, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "S-0008", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 20.37, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0009", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 16.55, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0033", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.84, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0034", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.59, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0035", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.43, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0036", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.99, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0037", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.38, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0038", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.89, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0010", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.55, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0011", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.06, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0039", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 8.53, "account": "HDFC Bank Current A/c", "itc": false, "cash": false, "valid": true}
+{"id": "B-0040", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.63, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0014", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.31, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "B-0041", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.29, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0042", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.32, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0043", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": true\n}", "seconds": 5.72, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "B-0044", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.95, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0045", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.83, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0015", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 12.09, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "B-0046", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.82, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0047", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.76, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0048", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.95, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-007", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.19, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0049", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.51, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0050", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.84, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0051", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.35, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0052", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.22, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0053", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.78, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0016", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.78, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0054", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.05, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0055", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.52, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0012", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.74, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "P-0017", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 22.43, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0056", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": true,\n  \"cash\": true\n}", "seconds": 6.49, "account": "Cash", "itc": true, "cash": true, "valid": true}
+{"id": "B-0057", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": false\n}", "seconds": 6.26, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0058", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.24, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0059", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.74, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0060", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.76, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0061", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.31, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0062", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.84, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-005", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.05, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "P-0018", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.31, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "S-0013", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.41, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "P-0019", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 22.48, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "P-0020", "raw": "{\n  \"account\": \"Staff Welfare\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.44, "account": "Staff Welfare", "itc": false, "cash": false, "valid": true}
+{"id": "B-0063", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.17, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0064", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.02, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0021", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.7, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "B-0065", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.06, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0066", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.22, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0022", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 12.14, "account": "Purchase Returns", "itc": false, "cash": false, "valid": true}
+{"id": "B-0067", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.22, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-004", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.88, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "S-0014", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.23, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0068", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.91, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0069", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.28, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0015", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 26.45, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "PCV-25-26-012", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.04, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0070", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.91, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0016", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 25.5, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0071", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.33, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0072", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.04, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0073", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.91, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0074", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.54, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-001", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.01, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "PCV-25-26-009", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 6.28, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "P-0023", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.25, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0075", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": true,\n  \"cash\": true\n}", "seconds": 6.4, "account": "Cash", "itc": true, "cash": true, "valid": true}
+{"id": "PCV-25-26-006", "raw": "{\n  \"account\": \"Printing & Stationery\",\n  \"cash\": false\n}", "seconds": 4.98, "account": "Printing & Stationery", "itc": null, "cash": false, "valid": true}
+{"id": "B-0076", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.24, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0017", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 26.04, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0018", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 16.82, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0077", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.48, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0019", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.27, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0078", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.43, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0079", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.92, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0080", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.36, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0081", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.44, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-017", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.43, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0082", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.89, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0024", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.03, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0083", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.76, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0084", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": false\n}", "seconds": 6.49, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0085", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.53, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0086", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.06, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0087", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.99, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0025", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.42, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "P-0026", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.59, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "B-0088", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.57, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0089", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.19, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0090", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.46, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0020", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 26.12, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0021", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 16.65, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0022", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 21.9, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0023", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 22.12, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0091", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.31, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0092", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.92, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0024", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 16.94, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0093", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": true,\n  \"cash\": true\n}", "seconds": 6.47, "account": "Cash", "itc": true, "cash": true, "valid": true}
+{"id": "B-0094", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.83, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0095", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.37, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0096", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.6, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0097", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.8, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0025", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.58, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0026", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 13.01, "account": "Sales", "itc": false, "cash": true, "valid": true}
+{"id": "B-0098", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.05, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0027", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.78, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "CN-25-26-006", "raw": "{\n  \"account\": \"Sales Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.46, "account": "Sales Returns", "itc": true, "cash": false, "valid": true}
+{"id": "B-0099", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.23, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0100", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.6, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0101", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.6, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0102", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.84, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0103", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 7.77, "account": "HDFC Bank Current A/c", "itc": false, "cash": false, "valid": true}
+{"id": "B-0104", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.44, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0105", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.57, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0028", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.65, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "B-0106", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.47, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "DN-25-26-010", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 13.06, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "P-0029", "raw": "{\n  \"account\": \"Staff Welfare\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.38, "account": "Staff Welfare", "itc": false, "cash": false, "valid": true}
+{"id": "S-0027", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.25, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0107", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.61, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0108", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.74, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0109", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.98, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0110", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.82, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0030", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.18, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "S-0028", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 13.95, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0111", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.6, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0112", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.29, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0113", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.65, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-003", "raw": "{\n  \"account\": \"Printing & Stationery\",\n  \"cash\": false\n}", "seconds": 4.98, "account": "Printing & Stationery", "itc": null, "cash": false, "valid": true}
+{"id": "B-0114", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.95, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0115", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.22, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "S-0029", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 20.83, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0030", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 21.77, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0116", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.3, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0117", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.35, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0118", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.55, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0031", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.26, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "CN-25-26-005", "raw": "{\n  \"account\": \"Sales Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.27, "account": "Sales Returns", "itc": true, "cash": false, "valid": true}
+{"id": "B-0119", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": true\n}", "seconds": 7.29, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "B-0120", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": true\n}", "seconds": 6.19, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "S-0032", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.12, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "P-0031", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 20.24, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0121", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.37, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0032", "raw": "{\n  \"account\": \"Staff Welfare\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.31, "account": "Staff Welfare", "itc": false, "cash": false, "valid": true}
+{"id": "S-0033", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 19.92, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0034", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 16.43, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0122", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.15, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0123", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.53, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0124", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.43, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0125", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.39, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-024", "raw": "{\n  \"account\": \"Postage & Courier\",\n  \"cash\": true\n}", "seconds": 5.04, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "P-0033", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.69, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "P-0034", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.09, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "B-0126", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.32, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0127", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.67, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0128", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": true\n}", "seconds": 5.98, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "B-0129", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.47, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0130", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.76, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0131", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.13, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0132", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.21, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0133", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.56, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0134", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.39, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0035", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.47, "account": "Purchase Returns", "itc": false, "cash": false, "valid": true}
+{"id": "B-0135", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.11, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0136", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.96, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-008", "raw": "{\n  \"account\": \"Printing & Stationery\",\n  \"cash\": false\n}", "seconds": 5.03, "account": "Printing & Stationery", "itc": null, "cash": false, "valid": true}
+{"id": "PCV-25-26-011", "raw": "{\n  \"account\": \"Printing & Stationery\",\n  \"cash\": false\n}", "seconds": 5.69, "account": "Printing & Stationery", "itc": null, "cash": false, "valid": true}
+{"id": "P-0036", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 24.75, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "S-0035", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 22.59, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0137", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.64, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0138", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.0, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0037", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 22.56, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "P-0038", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.09, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "S-0036", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.07, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0139", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.61, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0140", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 7.69, "account": "HDFC Bank Current A/c", "itc": false, "cash": false, "valid": true}
+{"id": "P-0039", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 20.04, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0141", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.72, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0142", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": true\n}", "seconds": 6.27, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "B-0143", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.32, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0040", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.5, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "S-0037", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 23.92, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0038", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 13.56, "account": "Sales", "itc": false, "cash": true, "valid": true}
+{"id": "B-0144", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.8, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0145", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.66, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0146", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.27, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0147", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.2, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0039", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 21.87, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0148", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": true\n}", "seconds": 7.72, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "B-0149", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.51, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0150", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.47, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0151", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.45, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "DN-25-26-008", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.45, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "P-0041", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 12.06, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "B-0152", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.42, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0153", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.0, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0042", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.26, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "P-0043", "raw": "{\n  \"account\": \"Staff Welfare\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.45, "account": "Staff Welfare", "itc": false, "cash": false, "valid": true}
+{"id": "B-0154", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.52, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0155", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.01, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0044", "raw": "{\n  \"account\": \"Staff Welfare\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.78, "account": "Staff Welfare", "itc": false, "cash": false, "valid": true}
+{"id": "B-0156", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.8, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0157", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.7, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0158", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.42, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0159", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.79, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0040", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 23.26, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0041", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 16.78, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0042", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 25.09, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0160", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.95, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0161", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.31, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0162", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.38, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0163", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.86, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0164", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.7, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0165", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.12, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0043", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.19, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0166", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.76, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0044", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 19.53, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0167", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.46, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0168", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.36, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0169", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.41, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-014", "raw": "{\n  \"account\": \"Printing & Stationery\",\n  \"cash\": false\n}", "seconds": 5.5, "account": "Printing & Stationery", "itc": null, "cash": false, "valid": true}
+{"id": "B-0170", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.71, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0171", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.85, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0172", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.41, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0173", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.99, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0045", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 12.07, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "B-0174", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.27, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "CN-25-26-004", "raw": "{\n  \"account\": \"Sales Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.06, "account": "Sales Returns", "itc": true, "cash": false, "valid": true}
+{"id": "B-0175", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.04, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0176", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.86, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0046", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.83, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "B-0177", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.14, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-018", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.92, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0178", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 8.5, "account": "HDFC Bank Current A/c", "itc": false, "cash": false, "valid": true}
+{"id": "B-0179", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.17, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0180", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.74, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0181", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": true\n}", "seconds": 6.42, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "B-0182", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": false\n}", "seconds": 6.41, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "B-0183", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.77, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0047", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.18, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "P-0048", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 16.97, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "S-0045", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 25.71, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0046", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 19.01, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0184", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.35, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0185", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": true\n}", "seconds": 6.55, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "B-0186", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.43, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0049", "raw": "{\n  \"account\": \"Printing & Stationery\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.58, "account": "Printing & Stationery", "itc": false, "cash": false, "valid": true}
+{"id": "B-0187", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.86, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0050", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.19, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "S-0047", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 19.36, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "P-0051", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.08, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "PCV-25-26-023", "raw": "{\n  \"account\": \"Postage & Courier\",\n  \"cash\": true\n}", "seconds": 5.56, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "B-0188", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.68, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0189", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.4, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0190", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.77, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0191", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.32, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0192", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.21, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0048", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 28.61, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "S-0049", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 15.41, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "P-0052", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 18.99, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "P-0053", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.69, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "B-0193", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.75, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0054", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 13.36, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "P-0055", "raw": "{\n  \"account\": \"Printing & Stationery\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 12.29, "account": "Printing & Stationery", "itc": false, "cash": false, "valid": true}
+{"id": "B-0194", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.11, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0195", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.18, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0196", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.74, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0197", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.7, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0198", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.39, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-021", "raw": "{\n  \"account\": \"Postage & Courier\",\n  \"cash\": true\n}", "seconds": 5.69, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "B-0199", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.43, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0200", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.37, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0201", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.29, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "DN-25-26-007", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 15.08, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "B-0202", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.64, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "CN-25-26-001", "raw": "{\n  \"account\": \"Sales Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 13.41, "account": "Sales Returns", "itc": true, "cash": false, "valid": true}
+{"id": "B-0203", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.49, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0056", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 15.9, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0204", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.41, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0205", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": true,\n  \"cash\": true\n}", "seconds": 7.57, "account": "Cash", "itc": true, "cash": true, "valid": true}
+{"id": "B-0206", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.88, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-016", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.61, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0207", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.4, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0208", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.01, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "S-0050", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 28.03, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0209", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": false\n}", "seconds": 7.87, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "S-0051", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 21.42, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0210", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.33, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0211", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.31, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0212", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.26, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0213", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 8.11, "account": "HDFC Bank Current A/c", "itc": false, "cash": true, "valid": true}
+{"id": "B-0214", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.54, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0215", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.62, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0216", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.14, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0217", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.18, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0052", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 15.25, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "P-0057", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 13.24, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "B-0218", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.68, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0219", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.47, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0058", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.26, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "PCV-25-26-022", "raw": "{\n  \"account\": \"Postage & Courier\",\n  \"cash\": true\n}", "seconds": 6.1, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "B-0220", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.13, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0221", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.86, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0053", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 22.72, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "P-0059", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.19, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0222", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.65, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-015", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.16, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0223", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.08, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "CN-25-26-002", "raw": "{\n  \"account\": \"Sales Returns\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.74, "account": "Sales Returns", "itc": false, "cash": false, "valid": true}
+{"id": "B-0224", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": true\n}", "seconds": 6.59, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "B-0225", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": true,\n  \"cash\": true\n}", "seconds": 7.46, "account": "Cash", "itc": true, "cash": true, "valid": true}
+{"id": "B-0226", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.27, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0227", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.67, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0228", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.75, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0229", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": false\n}", "seconds": 6.03, "account": "HDFC Bank Current A/c", "itc": null, "cash": false, "valid": true}
+{"id": "S-0054", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 23.3, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0230", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.31, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0231", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.41, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0232", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.96, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0060", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.29, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "PCV-25-26-010", "raw": "{\n  \"account\": \"Postage & Courier\",\n  \"cash\": true\n}", "seconds": 4.98, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "P-0061", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.62, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "P-0062", "raw": "{\n  \"account\": \"Bank Charges\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.28, "account": "Bank Charges", "itc": false, "cash": false, "valid": true}
+{"id": "S-0055", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 23.1, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0233", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.14, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0234", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.85, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0235", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.95, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0236", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.85, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0063", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.78, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "B-0237", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.78, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0064", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 20.88, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "S-0056", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.33, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0238", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.83, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0239", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.66, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0057", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 26.08, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0240", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.42, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-013", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.68, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0241", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.45, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0058", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 25.75, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0242", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.48, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-002", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.04, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0243", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.79, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "PCV-25-26-019", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.16, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "B-0244", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.43, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "P-0065", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.67, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0245", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.95, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0246", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.41, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0059", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 22.73, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "B-0247", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.82, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "S-0060", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 27.61, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "P-0066", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.31, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "B-0248", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.43, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0249", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.51, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0250", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.5, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0251", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.31, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "B-0252", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.4, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "CN-25-26-003", "raw": "{\n  \"account\": \"Sales Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.86, "account": "Sales Returns", "itc": true, "cash": false, "valid": true}
+{"id": "X-0053", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.9, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0118", "raw": "{\n  \"account\": \"Rent\",\n  \"cash\": false\n}", "seconds": 4.85, "account": "Rent", "itc": null, "cash": false, "valid": true}
+{"id": "X-0023", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 15.1, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "X-0103", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.52, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0102", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.88, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0094", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.9, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0078", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.69, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0117", "raw": "{\n  \"account\": \"Petty Cash\",\n  \"cash\": true\n}", "seconds": 5.66, "account": "Petty Cash", "itc": null, "cash": true, "valid": false}
+{"id": "X-0005", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.28, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "X-0061", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.69, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0033", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.93, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "X-0027", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.4, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "X-0122", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.2, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "X-0069", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.53, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0017", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.71, "account": "Purchase Returns", "itc": false, "cash": false, "valid": true}
+{"id": "X-0008", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 10.93, "account": "Purchase Returns", "itc": false, "cash": false, "valid": true}
+{"id": "X-0068", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.57, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0034", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.17, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "X-0100", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.37, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0056", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 6.51, "account": "HDFC Bank Current A/c", "itc": false, "cash": false, "valid": true}
+{"id": "X-0062", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.79, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0110", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.55, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "X-0020", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 16.94, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "X-0052", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.92, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0109", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 5.62, "account": "Rent", "itc": false, "cash": false, "valid": true}
+{"id": "X-0090", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.12, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0058", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.87, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0088", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.95, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0084", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.54, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0055", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.85, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0114", "raw": "{\n  \"account\": \"Postage & Courier\",\n  \"cash\": true\n}", "seconds": 5.5, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "X-0097", "raw": "{\n  \"account\": \"Output IGST\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 6.43, "account": "Output IGST", "itc": true, "cash": false, "valid": true}
+{"id": "X-0029", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.79, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "X-0013", "raw": "{\n  \"account\": \"POS billing terminal with barcode scanner\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.4, "account": "POS billing terminal with barcode scanner", "itc": true, "cash": false, "valid": false}
+{"id": "X-0042", "raw": "{\n  \"account\": \"HDFC Bank Current A/c\",\n  \"cash\": true\n}", "seconds": 6.89, "account": "HDFC Bank Current A/c", "itc": null, "cash": true, "valid": true}
+{"id": "X-0046", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.03, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0123", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.21, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "X-0105", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.76, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0024", "raw": "{\n  \"account\": \"Purchases for goods bought for resale\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 13.19, "account": "Purchases for goods bought for resale", "itc": true, "cash": false, "valid": false}
+{"id": "X-0108", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.7, "account": "Rent", "itc": false, "cash": true, "valid": true}
+{"id": "X-0044", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.25, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0026", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.88, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "X-0101", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.47, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0018", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.29, "account": "Purchase Returns", "itc": false, "cash": false, "valid": true}
+{"id": "X-0028", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.91, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "X-0075", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": true,\n  \"cash\": true\n}", "seconds": 6.75, "account": "Cash", "itc": true, "cash": true, "valid": true}
+{"id": "X-0116", "raw": "{\n  \"account\": \"Petty Cash\",\n  \"cash\": true\n}", "seconds": 5.19, "account": "Petty Cash", "itc": null, "cash": true, "valid": false}
+{"id": "X-0040", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.67, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0015", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.44, "account": "Rent", "itc": false, "cash": false, "valid": true}
+{"id": "X-0039", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.88, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0070", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.71, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0121", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.69, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0091", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.62, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0030", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 14.51, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "X-0011", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.4, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "X-0050", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.89, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0066", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.61, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0083", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.89, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0119", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.73, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0057", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.76, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0089", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.71, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0104", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.98, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0096", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 7.25, "account": "Cash", "itc": false, "cash": false, "valid": true}
+{"id": "X-0124", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.27, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "X-0107", "raw": "{\n  \"account\": \"Rent\",\n  \"cash\": false\n}", "seconds": 5.76, "account": "Rent", "itc": null, "cash": false, "valid": true}
+{"id": "X-0072", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.61, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0081", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.04, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0021", "raw": "{\n  \"account\": \"Purchases for goods bought for resale\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 13.91, "account": "Purchases for goods bought for resale", "itc": true, "cash": false, "valid": false}
+{"id": "X-0077", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.7, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0099", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.7, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0045", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.19, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0035", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.08, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "X-0063", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.63, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0022", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.96, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "X-0012", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.03, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "X-0074", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": true,\n  \"cash\": true\n}", "seconds": 6.9, "account": "Cash", "itc": true, "cash": true, "valid": true}
+{"id": "X-0115", "raw": "{\n  \"account\": \"Postage & Courier\",\n  \"cash\": true\n}", "seconds": 5.36, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "X-0095", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 6.75, "account": "Cash", "itc": false, "cash": false, "valid": true}
+{"id": "X-0080", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.62, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0054", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.96, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0073", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.68, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0043", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.84, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0031", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.23, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "X-0085", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.23, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0004", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.75, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "X-0067", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.65, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0048", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.02, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0001", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.71, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "X-0093", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.13, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0079", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.56, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0082", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.91, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0014", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.7, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "X-0098", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.35, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0065", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.5, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0071", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.12, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0038", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.92, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0112", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.44, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "X-0019", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 13.95, "account": "Purchases", "itc": false, "cash": false, "valid": true}
+{"id": "X-0037", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 7.1, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0006", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.29, "account": "Purchases", "itc": true, "cash": false, "valid": true}
+{"id": "X-0113", "raw": "{\n  \"account\": \"Postage & Courier\",\n  \"cash\": true\n}", "seconds": 5.01, "account": "Postage & Courier", "itc": null, "cash": true, "valid": true}
+{"id": "X-0064", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.61, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0051", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.95, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0060", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.33, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0092", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.86, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0036", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.14, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0009", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.59, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "X-0002", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.51, "account": "Rent", "itc": true, "cash": false, "valid": true}
+{"id": "X-0111", "raw": "{\n  \"account\": \"Travelling Expenses\",\n  \"cash\": true\n}", "seconds": 5.06, "account": "Travelling Expenses", "itc": null, "cash": true, "valid": true}
+{"id": "X-0049", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.72, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0120", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.73, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0010", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 12.13, "account": "Purchase Returns", "itc": true, "cash": false, "valid": true}
+{"id": "X-0047", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.87, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0086", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.86, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0032", "raw": "{\n  \"account\": \"Sales\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 11.64, "account": "Sales", "itc": true, "cash": false, "valid": true}
+{"id": "X-0106", "raw": "{\"account\": \"Cash\",\n \"itc\": false,\n \"cash\": true\n}", "seconds": 6.7, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0016", "raw": "{\n  \"account\": \"Rent\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 11.17, "account": "Rent", "itc": false, "cash": false, "valid": true}
+{"id": "X-0059", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.73, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0076", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": true,\n  \"cash\": true\n}", "seconds": 5.91, "account": "Cash", "itc": true, "cash": true, "valid": true}
+{"id": "X-0003", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 12.01, "account": "Purchase Returns", "itc": false, "cash": false, "valid": true}
+{"id": "X-0007", "raw": "{\n  \"account\": \"Purchase Returns\",\n  \"itc\": false,\n  \"cash\": false\n}", "seconds": 10.96, "account": "Purchase Returns", "itc": false, "cash": false, "valid": true}
+{"id": "X-0041", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 6.69, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0087", "raw": "{\n  \"account\": \"Cash\",\n  \"itc\": false,\n  \"cash\": true\n}", "seconds": 5.8, "account": "Cash", "itc": false, "cash": true, "valid": true}
+{"id": "X-0025", "raw": "{\n  \"account\": \"Purchases\",\n  \"itc\": true,\n  \"cash\": false\n}", "seconds": 17.83, "account": "Purchases", "itc": true, "cash": false, "valid": true}

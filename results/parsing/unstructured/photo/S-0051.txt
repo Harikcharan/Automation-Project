@@ -1,0 +1,31 @@
+TAX INVOICE
+GSTIN: 29FTRPR142: State: Karnataka (Code 29)
+invoice No: SLE/25-26/051 Invoice Date: 23-Jan-2026 Place of Supply: Karnataka (29)
+HSNISAC
+Amount (Rs.)
+94054900
+1,575.42
+85365090
+10,632.40
+85131010
+4,127.20
+85362010
+5,172.66
+Taxable Value
+21,507.68 |
+CGST @ 2.5%
+103.18 |
+SGST @ 2.5%
+103.18
+CGST @ 9%
+1,564.25
+SGST @ 9%
+1,564.25 |
+Round Off
+0.46
+Total (Rs.)
+24,843.00
+‘Amount in words: Rupees Twenty Four Thousand Eight Hundred Forty Three Only
+For Sri
+Lakshmi Electricals
+Authorised Signatory

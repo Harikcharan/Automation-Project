@@ -1,0 +1,24 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Bill To: Invoice No: SLE/25-26/054
+Surya Enterprises Invoice Date: 23-Feb-2026
+No. 36, 1st Cross, Hubballi, Karnataka - 569197 Place of Supply: Karnataka (29)
+GSTIN: 29GPXCM5930H1ZR
+State: Karnataka (Code 29)
+LED Tube Light 20w 94054900 250.16 17,761.36
+Copper Wire 1.5 sq mm 90m 85444999 1,377.37 2,754.74
+MCB 32A Single Pole 85362010 | 66 | Nos | 244.73 16,152.18
+|4 | Solar Lantern 85131010 790.13 11,061.82
+LED Bulb 9W 85395000 109.93 14,840.55
+Taxable Value 62,570.65
+CGST @ 2.5% 276.55
+SGST @ 2.5% 276.55
+CGST @ 9% 4,635.80
+SGST @ 9% 4,635.80
+Total (Rs.) 72,395.00
+Amount in words: Rupees Seventy Two Thousand Three Hundred Ninety Five Only
+For Sri Lakshmi Electricals
+Authorised Signatory

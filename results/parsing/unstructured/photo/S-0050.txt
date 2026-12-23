@@ -1,0 +1,54 @@
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+TAX INVOICE
+Bill To:
+Deepa Nair
+Bengaluru, Karnataka GSTIN: Unregistered
+State: Karnataka (Code 29)
+Invoice No: SLE/25-26/050 Invoice Date: 21-Jan-2026 Place of Supply: Kamataka (29)
+S.No | Description of Goods / Services
+HSN/SAC
+Qty
+Amount (Rs.)
+1 LED Tube Light 20W
+94054900
+9
+2,601.27
+Extension Board 4-Socket
+85366990
+15
+5,330.70
+Copper Wire 1.5 sq mm 90m
+85444999
+16
+27,759.20
+MCB 32A Single Pole
+85362010
+17
+4,387.53
+Modular Switch 6A
+85365090
+208
+14,456.00
+Solar Lantern
+85131010
+at Nos
+14,186.34
+Taxable Value
+68,721.04
+CGST @ 2.5%
+354.66
+SGST @ 2.5%
+354.66
+CGST @ 9%
+4,908.12
+SGST @ 9%
+4,908.12
+Round Off
+0.40
+Total (Rs.)
+79,247.00
+‘Amount in words: Rupees Seventy Nine Thousand Two Hundred Forty Seven Only
+For Sri Lakshmi Electricals
+Authorised Signatory

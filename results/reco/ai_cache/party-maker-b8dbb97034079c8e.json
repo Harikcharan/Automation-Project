@@ -1,0 +1,211 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "No action needed; cheque issued near year-end is a timing difference in bank/party clearance.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 1,
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the missing purchase invoice from Kaveri Agencies in our books.",
+   "entry": [
+    [
+     "Purchases",
+     10000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     900.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     900.0,
+     0.0
+    ],
+    [
+     "Kaveri Agencies",
+     0.0,
+     11800.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 2,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "No action needed; IMPS payment made on 30-03-2026 will be credited by them in the next financial year.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 3,
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the missing payment receipt/entry in National Power Solutions account.",
+   "entry": [
+    [
+     "National Power Solutions",
+     23733.0,
+     0.0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     0.0,
+     23733.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 4,
+   "reason": "missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Request Om Distributors to record our invoice SLE/25-26/043 in their books.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 5,
+   "reason": "note_missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Request Om Electricals to accept and record our debit note DN/25-26/008.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 6,
+   "reason": "duplicate_in_our_books",
+   "who_corrects": "us",
+   "action": "Reverse the duplicate invoice entry posted in Prakash Properties account.",
+   "entry": [
+    [
+     "Prakash Properties",
+     29500.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     29500.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 7,
+   "reason": "posted_to_wrong_party",
+   "who_corrects": "us",
+   "action": "Transfer the entry erroneously posted under Quick Fix Services to Vision Print House.",
+   "entry": [
+    [
+     "Vision Print House",
+     5774.0,
+     0.0
+    ],
+    [
+     "Quick Fix Services",
+     0.0,
+     5774.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 8,
+   "reason": "note_missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the credit note received from Royal Agencies in our books.",
+   "entry": [
+    [
+     "Royal Agencies",
+     2360.0,
+     0.0
+    ],
+    [
+     "Purchase Returns",
+     0.0,
+     2000.0
+    ],
+    [
+     "Input CGST",
+     0.0,
+     180.0
+    ],
+    [
+     "Input SGST",
+     0.0,
+     180.0
+    ]
+   ],
+   "confidence": 0.9
+  },
+  {
+   "item": 9,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "No action needed; NEFT payment made on 31-03-2026 is a timing difference.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 10,
+   "reason": "note_missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the debit note for goods returned issued by Sai Power Solutions.",
+   "entry": [
+    [
+     "Purchases",
+     0.0,
+     4000.0
+    ],
+    [
+     "Input CGST",
+     0.0,
+     360.0
+    ],
+    [
+     "Input SGST",
+     0.0,
+     360.0
+    ],
+    [
+     "Sai Power Solutions",
+     4720.0,
+     0.0
+    ]
+   ],
+   "confidence": 0.9
+  },
+  {
+   "item": 11,
+   "reason": "amount_error_ours",
+   "who_corrects": "us",
+   "action": "Rectify the typing error in our payment entry for Surya Distributors.",
+   "entry": [
+    [
+     "Surya Distributors",
+     27.0,
+     0.0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     0.0,
+     27.0
+    ]
+   ],
+   "confidence": 0.95
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"No action needed; cheque issued near year-end is a timing difference in bank/party clearance.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 1,\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the missing purchase invoice from Kaveri Agencies in our books.\",\n    \"entry\": [\n      [\"Purchases\", 10000.0, 0.0],\n      [\"Input CGST\", 900.0, 0.0],\n      [\"Input SGST\", 900.0, 0.0],\n      [\"Kaveri Agencies\", 0.0, 11800.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 2,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"No action needed; IMPS payment made on 30-03-2026 will be credited by them in the next financial year.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 3,\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the missing payment receipt/entry in National Power Solutions account.\",\n    \"entry\": [\n      [\"National Power Solutions\", 23733.0, 0.0],\n      [\"HDFC Bank Current A/c\", 0.0, 23733.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 4,\n    \"reason\": \"missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Request Om Distributors to record our invoice SLE/25-26/043 in their books.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 5,\n    \"reason\": \"note_missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Request Om Electricals to accept and record our debit note DN/25-26/008.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 6,\n    \"reason\": \"duplicate_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Reverse the duplicate invoice entry posted in Prakash Properties account.\",\n    \"entry\": [\n      [\"Prakash Properties\", 29500.0, 0.0],\n      [\"Sales\", 0.0, 29500.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 7,\n    \"reason\": \"posted_to_wrong_party\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Transfer the entry erroneously posted under Quick Fix Services to Vision Print House.\",\n    \"entry\": [\n      [\"Vision Print House\", 5774.0, 0.0],\n      [\"Quick Fix Services\", 0.0, 5774.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 8,\n    \"reason\": \"note_missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the credit note received from Royal Agencies in our books.\",\n    \"entry\": [\n      [\"Royal Agencies\", 2360.0, 0.0],\n      [\"Purchase Returns\", 0.0, 2000.0],\n      [\"Input CGST\", 0.0, 180.0],\n      [\"Input SGST\", 0.0, 180.0]\n    ],\n    \"confidence\": 0.9\n  },\n  {\n    \"item\": 9,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"No action needed; NEFT payment made on 31-03-2026 is a timing difference.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 10,\n    \"reason\": \"note_missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the debit note for goods returned issued by Sai Power Solutions.\",\n    \"entry\": [\n      [\"Purchases\", 0.0, 4000.0],\n      [\"Input CGST\", 0.0, 360.0],\n      [\"Input SGST\", 0.0, 360.0],\n      [\"Sai Power Solutions\", 4720.0, 0.0]\n    ],\n    \"confidence\": 0.9\n  },\n  {\n    \"item\": 11,\n    \"reason\": \"amount_error_ours\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Rectify the typing error in our payment entry for Surya Distributors.\",\n    \"entry\": [\n      [\"Surya Distributors\", 27.0, 0.0],\n      [\"HDFC Bank Current A/c\", 0.0, 27.0]\n    ],\n    \"confidence\": 0.95\n  }\n]",
+ "provider": "gemini",
+ "seconds": 5.3,
+ "tokens": 3509
+}

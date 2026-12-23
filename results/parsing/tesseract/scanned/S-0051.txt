@@ -1,0 +1,21 @@
+TAX INVOICE
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Bill To: Invoice No: SLE/25-26/051
+Priya Sharma Invoice Date: 23-Jan-2026
+Bengaluru, Karnataka Place of Supply: Karnataka (29)
+GSTIN: Unregistered
+State: Karnataka (Code 29)
+[So | Description of Goods / Services Prswsac | Gly [unt | Rate(Ra) | Amount Ra) |
+fs [sowtanem i avoro [S| nee meee |r|
+Taxable Value 21,507.68
+CGST @ 2.5% | 103.18 |
+CGST @ 9% | 1,564.25 |
+SGST @ 9% 1,564.25
+Round Off [0.4 |
+Total (Rs.) 24,843.00
+Amount in words: Rupees Twenty Four Thousand Eight Hundred Forty Three Only
+For Sri Lakshmi Electricals
+Authorised Signatory

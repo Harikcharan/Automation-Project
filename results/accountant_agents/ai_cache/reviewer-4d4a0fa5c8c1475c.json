@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Ganesh Agencies",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "National Power Solutions",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Salaries",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Interest on Loan",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[{\"item\": 0, \"account\": \"Ganesh Agencies\", \"itc\": null, \"cash\": null}, {\"item\": 1, \"account\": \"National Power Solutions\", \"itc\": null, \"cash\": null}, {\"item\": 2, \"account\": \"Salaries\", \"itc\": null, \"cash\": null}, {\"item\": 3, \"account\": \"Interest on Loan\", \"itc\": null, \"cash\": null}]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 4.3,
+ "tokens": 3685
+}

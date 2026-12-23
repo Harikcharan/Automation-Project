@@ -1,0 +1,17 @@
+KSRao&Associates
+No.130,Gandhi Nagar,Hubballi,Karnataka-564114
+GSTIN:29CLHFA5464Y1ZL
+GSTBILL
+BillNo:KSR/395 Dated:2025-10-22
+M/sSriLakshmiElctricalsNo.7ndustrialArea,Bengaluru,Kanataka564012
+PartyGSTIN:29FTRPR1424S2ZH State Code:29
+Particulars Qty Rate Amount(Rs)
+Accounting andTaxFilingFees(HSN998222) 1Qtr 6000.00 6000.00
+Total 6000.00
+Add:CGST9% 540.00
+Add:SGST9% 540.00
+Less/Add:R/O 0.00
+GrandTotal 7080.00
+RupeesSevenThousandEightyOnly
+Receiver'sSignature
+forKSRao&Associates

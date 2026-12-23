@@ -1,0 +1,179 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "Cheque issued near year-end, cleared after 31 March; no entry needed.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 1,
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record missing purchase invoice from Kaveri Agencies.",
+   "entry": [
+    [
+     "Purchases",
+     10000.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     900.0,
+     0.0
+    ],
+    [
+     "Input SGST",
+     900.0,
+     0.0
+    ],
+    [
+     "Kaveri Agencies",
+     0.0,
+     11800.0
+    ]
+   ],
+   "confidence": 0.98
+  },
+  {
+   "item": 2,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "IMPS payment near year-end, cleared after 31 March; no entry needed.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 3,
+   "reason": "missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Our payment not recorded by National Power Solutions; they must record it.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 4,
+   "reason": "amount_error_theirs",
+   "who_corrects": "them",
+   "action": "Our invoice amount is correct; Om Distributors to correct their books.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 5,
+   "reason": "note_missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Our debit note issued to Om Electricals not recorded by them; they must record it.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 6,
+   "reason": "posted_to_wrong_party",
+   "who_corrects": "us",
+   "action": "Document belongs to Vision Print House; transfer from Prakash Properties.",
+   "entry": [
+    [
+     "Vision Print House",
+     29500.0,
+     0.0
+    ],
+    [
+     "Prakash Properties",
+     0.0,
+     29500.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 7,
+   "reason": "posted_to_wrong_party",
+   "who_corrects": "us",
+   "action": "Document belongs to Vision Print House; transfer from Quick Fix Services.",
+   "entry": [
+    [
+     "Vision Print House",
+     5774.0,
+     0.0
+    ],
+    [
+     "Quick Fix Services",
+     0.0,
+     5774.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 8,
+   "reason": "note_missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record credit note received from Royal Agencies.",
+   "entry": [
+    [
+     "Royal Agencies",
+     2360.0,
+     0.0
+    ],
+    [
+     "Purchase Returns",
+     0.0,
+     2000.0
+    ],
+    [
+     "Input CGST",
+     0.0,
+     180.0
+    ],
+    [
+     "Input SGST",
+     0.0,
+     180.0
+    ]
+   ],
+   "confidence": 0.95
+  },
+  {
+   "item": 9,
+   "reason": "timing_in_transit",
+   "who_corrects": "none",
+   "action": "NEFT payment near year-end, credited after 31 March; no entry needed.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 10,
+   "reason": "note_missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Our debit note for goods returned not recorded by Sai Power Solutions; they must record it.",
+   "entry": [],
+   "confidence": 0.95
+  },
+  {
+   "item": 11,
+   "reason": "amount_error_ours",
+   "who_corrects": "us",
+   "action": "Rectify typing error in payment amount recorded in our books.",
+   "entry": [
+    [
+     "Surya Distributors",
+     27.0,
+     0.0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     0.0,
+     27.0
+    ]
+   ],
+   "confidence": 0.95
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 0,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"Cheque issued near year-end, cleared after 31 March; no entry needed.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 1,\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record missing purchase invoice from Kaveri Agencies.\",\n    \"entry\": [\n      [\"Purchases\", 10000.0, 0.0],\n      [\"Input CGST\", 900.0, 0.0],\n      [\"Input SGST\", 900.0, 0.0],\n      [\"Kaveri Agencies\", 0.0, 11800.0]\n    ],\n    \"confidence\": 0.98\n  },\n  {\n    \"item\": 2,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"IMPS payment near year-end, cleared after 31 March; no entry needed.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 3,\n    \"reason\": \"missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Our payment not recorded by National Power Solutions; they must record it.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 4,\n    \"reason\": \"amount_error_theirs\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Our invoice amount is correct; Om Distributors to correct their books.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 5,\n    \"reason\": \"note_missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Our debit note issued to Om Electricals not recorded by them; they must record it.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 6,\n    \"reason\": \"posted_to_wrong_party\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Document belongs to Vision Print House; transfer from Prakash Properties.\",\n    \"entry\": [\n      [\"Vision Print House\", 29500.0, 0.0],\n      [\"Prakash Properties\", 0.0, 29500.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 7,\n    \"reason\": \"posted_to_wrong_party\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Document belongs to Vision Print House; transfer from Quick Fix Services.\",\n    \"entry\": [\n      [\"Vision Print House\", 5774.0, 0.0],\n      [\"Quick Fix Services\", 0.0, 5774.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 8,\n    \"reason\": \"note_missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record credit note received from Royal Agencies.\",\n    \"entry\": [\n      [\"Royal Agencies\", 2360.0, 0.0],\n      [\"Purchase Returns\", 0.0, 2000.0],\n      [\"Input CGST\", 0.0, 180.0],\n      [\"Input SGST\", 0.0, 180.0]\n    ],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 9,\n    \"reason\": \"timing_in_transit\",\n    \"who_corrects\": \"none\",\n    \"action\": \"NEFT payment near year-end, credited after 31 March; no entry needed.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 10,\n    \"reason\": \"note_missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Our debit note for goods returned not recorded by Sai Power Solutions; they must record it.\",\n    \"entry\": [],\n    \"confidence\": 0.95\n  },\n  {\n    \"item\": 11,\n    \"reason\": \"amount_error_ours\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Rectify typing error in payment amount recorded in our books.\",\n    \"entry\": [\n      [\"Surya Distributors\", 27.0, 0.0],\n      [\"HDFC Bank Current A/c\", 0.0, 27.0]\n    ],\n    \"confidence\": 0.95\n  }\n]\n```",
+ "provider": "gemini",
+ "seconds": 5.4,
+ "tokens": 3676
+}

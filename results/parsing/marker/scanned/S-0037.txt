@@ -1,0 +1,38 @@
+## TAX INVOICE
+
+Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN: 29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+Bill To:
+
+Surya Enterprises
+
+No. 36, 1st Cross, Hubballi, Karnataka - 569197 GSTIN: 29GPXCM5930H1ZR
+
+Invoice No: SLE/25-26/037 Invoice Date: 22-Oct-2025 Place of Supply: Karnataka (29)
+
+State: Karnataka (Code 29)
+
+| S.No | Description of Goods / Services | HSN/SAC  | Qty Unit      |     | Rate (Rs.) | Amount (Rs.) |
+|------|---------------------------------|----------|---------------|-----|------------|--------------|
+| 1    | Extension Board 4-Socket        | 85366990 | 38            | Nos | 345.11     | 13,114.18    |
+| 2    | Copper Wire 1.5 sq mm 90m       | 85444999 | 27 Coil       |     | 1,369.64   | 36,980.28    |
+| 3    | Ceiling Fan 1200mm              | 84145110 | 24 Nos        |     | 2,099.33   | 50,383.92    |
+| 4    | LED Tube Light 20W              | 94054900 | 53            | Nos | 258.61     | 13,706.33    |
+| 5    | MCB 32A Single Pole             | 85362010 | 89            | Nos | 239.24     | 21,292.36    |
+|      |                                 |          | Taxable Value |     |            | 1,35,477.07  |
+|      |                                 |          | CGST @ 9%     |     |            | 12,192.94    |
+|      |                                 |          | SGST @ 9%     |     |            | 12,192.94    |
+|      |                                 |          | Round Off     |     |            | 0.05         |
+|      |                                 |          | Total (Rs.)   |     |            | 1,59,863.00  |
+
+Amount in words: Rupees One Lakh Fifty Nine Thousand Eight Hundred Sixty Three Only
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory

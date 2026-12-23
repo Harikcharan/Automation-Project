@@ -1,0 +1,27 @@
+{
+ "data": [
+  {
+   "item": 6,
+   "reason": "duplicate_in_our_books",
+   "who_corrects": "us",
+   "action": "Reverse the duplicate invoice entry for PP/456",
+   "entry": [
+    [
+     "Prakash Properties",
+     29500.0,
+     0.0
+    ],
+    [
+     "Purchases",
+     0.0,
+     29500.0
+    ]
+   ],
+   "confidence": 0.95
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 6,\n    \"reason\": \"duplicate_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Reverse the duplicate invoice entry for PP/456\",\n    \"entry\": [\n      [\"Prakash Properties\", 29500.0, 0.0],\n      [\"Purchases\", 0.0, 29500.0]\n    ],\n    \"confidence\": 0.95\n  }\n]\n```",
+ "provider": "groq",
+ "seconds": 12.9,
+ "tokens": 2225
+}

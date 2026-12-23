@@ -1,0 +1,26 @@
+# TAX INVOICE 
+
+Sri Lakshmi Electricals No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S22H\| State: Karnataka (Code 
+
+|29) \|<br>Bill T<br>Surya<br>No. 36<br>GSTIN<br>State:<br>|o:<br>Enterprises,<br>, 1st Cross, Hubbailli, Karnataka - 569197<br>: 29GPXCM5930H1ZR<br>Karnataka (Code 29)\|<br>||Inv<br>No:<br>Invo<br>Plac<br>|oice<br>SLE/25-2<br>ice Date: 2<br>e of Suppl<br>|6/037<br>2-Oct-2025\|<br>y: Karnataka (29)\|<br>||
+|---|---|---|---|---|---|---|
+|S.No|Description|HSN/SAC\||Qty|Unit|Rate (Rs.)|Amount (Rs.),|
+||of Goods / Services \|<br>Extension|85366990||Nos\||345.11]|13,114.18\||
+|2|Board 4-Socket<br>Copper Wire 1.5 sq mm 90m|85444999\||27|Coil||36,980.28|
+||Ceiling|84145110|24]|Nos\||2,099.33|50,383.92,|
+|4|Fan 1200mm_<br>LED Tube Light 20W|94054900|53\||Nos\||258.61\||13,706.33|
+||MCB 32A Single|85362010|89\||Nos|239.24|21,292.36\||
+||Pole\|||Taxable|Value||1,35,477.07\||
+||||‘CGST|||12,192.94\||
+||||@ 9%\|<br>SGST|||12,192.94\||
+||||<br>@ 9% \|<br>Round|<br>Off||0.05\||
+||||Total (R|s.)||1,59,863.00|
+
+
+
+## Amount in words: Rupees One Lakh Fifty Nine Thousand Eight Hundred Sixty Three Only 
+
+For Sri Lakshmi Electricals\| 
+
+Authorised Signatory 
+

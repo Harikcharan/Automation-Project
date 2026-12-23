@@ -1,0 +1,38 @@
+Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN: 29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+Bill To:
+
+Ganesh Agencies
+
+No. 62, Temple Road, Bengaluru, Karnataka - 561290
+
+Invoice No: SLE/25-26/022 Invoice Date: 12-Aug-2025 Place of Supply: Karnataka (29)
+
+GSTIN: 29TVZFR2060E3Z2
+
+State: Karnataka (Code 29)
+
+| S.No | Description of Goods / Services | HSN/SAC  | Qty Unit      |     | Rate (Rs.) | Amount (Rs.) |
+|------|---------------------------------|----------|---------------|-----|------------|--------------|
+| 1    | MCB 32A Single Pole             | 85362010 | 51            | Nos | 177.94     | 9,074.94     |
+| 2    | LED Bulb 9W                     | 85395000 | 13            | Nos | 109.78     | 1,427.14     |
+| 3    | LED Tube Light 20W              | 94054900 | 21            | Nos | 247.43     | 5,196.03     |
+| 4    | Ceiling Fan 1200mm              | 84145110 | 2             | Nos | 2,175.69   | 4,351.38     |
+| 5    | Modular Switch 6A               | 85365090 | 84            | Nos | 73.70      | 6,190.80     |
+|      |                                 |          | Taxable Value |     |            | 26,240.29    |
+|      |                                 |          | CGST @ 9%     |     |            | 2,361.61     |
+|      |                                 |          | SGST @ 9%     |     |            | 2,361.61     |
+|      |                                 |          | Round Off     |     |            | 0.49         |
+|      |                                 |          | Total (Rs.)   |     |            | 30,964.00    |
+
+Amount in words: Rupees Thirty Thousand Nine Hundred Sixty Four Only
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory

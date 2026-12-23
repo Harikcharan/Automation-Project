@@ -1,0 +1,32 @@
+TAXINVOICE
+Sri Lakshmi Electricals
+No.7ndustrilAraBengaluruanataa642 GSTIN:29FTRPR1424S2ZH
+State:Kamataka（Code 29)
+Bill To:
+Om Distributors InvoiceNo:SLE/25-26/017
+No.29,IndustrialAreaHubball,Kanataka567123 GSTIN:29LYWFI8201Y1ZA Place of Supply:Kamataka(29) Invoice Date:23-Jul-2025
+State:Kamataka（Code 29)
+S.No Description ofGoods/Services
+1 HSN/SAC Qty Unit Rate(Rs.)
+CellingFan1200mm 84145110 18 Amount(Rs.)
+2 CopperWire1.5sqmm90m Nos 2.385.91 42,946.38
+3 85444999 30 Coil 1,546.01
+LEDTube Light20W 94054900 46.380.30
+4 80 Nos 246.84
+MCB32A SinglePole 85362010 19.747.20
+5 36 Nos 243.07
+Solar Lantern 85131010 8,750.52
+6 3 Nos 647.62
+Extension Board4-Socket 85366990 1,942.86
+30 Nos 321.46
+9,643.80
+TaxableValue 1,29,411.06
+CGST@2.5% 48.57
+SGST@2.5% 48.57
+CGST@9% 11,472.14
+SGST@9% 11,472.14
+Round Off -0.48
+Total(Rs.) 1,52,452.00
+Amountin words:RupeesOneLakhFiftyTwoThousand Four Hundred Fifty Two Only
+ForSri Lakshmi Electricals
+Authorised Signatory

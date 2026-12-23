@@ -1,0 +1,38 @@
+
+--- Page 1 ---
+    TAX INVOICE
+
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+
+Bill To:                                                            Invoice No: SLE/25-26/042
+Ganesh Agencies                                                     Invoice Date: 10-Nov-2025
+No. 62, Temple Road, Bengaluru, Karnataka - 561290                  Place of Supply: Karnataka (29)
+GSTIN: 29TVZFR2060E3Z2
+State: Karnataka (Code 29)
+
+S.No     Description of Goods / Services              HSN/SAC   Qty     Unit       Rate (Rs.)      Amount (Rs.)
+1     Copper Wire 1.5 sq mm 90m                       85444999      17         Coil    1,556.81    26,465.77
+2     Solar Lantern                                   85131010      22          Nos      553.29    12,172.38
+3     MCB 32A Single Pole                             85362010      64          Nos      250.12    16,007.68
+4     LED Tube Light 20W                              94054900      74          Nos      235.80    17,449.20
+5     Modular Switch 6A                               85365090  246             Nos       87.54    21,534.84
+6     Extension Board 4-Socket                        85366990      39          Nos      330.86    12,903.54
+
+                                                                      Taxable Value                 1,06,533.41
+                                                                        CGST @ 2.5%                304.31
+                                                                        SGST @ 2.5%                304.31
+                                                                CGST @ 9%                              8,492.50
+                                                                SGST @ 9%                              8,492.50
+                                                                Round Off                                 -0.03
+                                                                Total (Rs.)                         1,24,127.00
+
+Amount in words: Rupees One Lakh Twenty Four Thousand One Hundred Twenty Seven Only
+
+
+                                                                                       For Sri Lakshmi Electricals
+
+
+                                                                                       Authorised Signatory

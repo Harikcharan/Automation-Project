@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Finance Assistant — Continuous Workflow Architecture</title>
+<style>
+@page { size: A4 landscape; margin: 10mm; }
+:root { --ink:#1d2430; --navy:#12324f; --line:#9fb0c2; --built:#2f7a3b; --built-bg:#eef7ee; --plan:#b5741a; --plan-bg:#fbf4e8; --ai:#4a4fa3; --ai-bg:#eeeffa; --code-bg:#eef3f8; --safe:#a33a3a; --safe-bg:#fbeeee; }
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; color: var(--ink); margin: 0; padding: 14px 18px; font-size: 9.6pt; line-height: 1.35; background:#fff; }
+h1 { font-size: 17pt; margin: 0; color: var(--navy); }
+.sub { color:#55616f; margin: 2px 0 10px; }
+h2 { font-size: 11.5pt; color: var(--navy); margin: 14px 0 6px; border-bottom: 2px solid var(--navy); padding-bottom: 2px; }
+.legend { display:flex; gap:14px; flex-wrap:wrap; font-size:8.8pt; margin-bottom:8px; }
+.legend span { display:inline-flex; align-items:center; gap:5px; }
+.sw { width:14px; height:10px; border-radius:2px; display:inline-block; border:1.5px solid; }
+
+/* main flow */
+.flow { display:grid; grid-template-columns: repeat(7, 1fr); gap: 0; align-items: stretch; }
+.stage { position:relative; padding: 0 12px 0 0; }
+.stage:not(:last-child)::after { content:"➜"; position:absolute; right:-3px; top:38%; color:var(--navy); font-size:15pt; }
+.card { border:1.6px solid var(--line); border-radius:6px; padding:6px 7px; height:100%; background:#fff; }
+.card h3 { margin:0 0 2px; font-size:9.8pt; color:var(--navy); }
+.tag { font-size:7.6pt; font-weight:700; letter-spacing:.3px; padding:1px 5px; border-radius:3px; display:inline-block; margin-bottom:3px; }
+.built { border-color: var(--built); } .built .tag { background:var(--built-bg); color:var(--built); }
+.plan { border-color: var(--plan); border-style:dashed; } .plan .tag { background:var(--plan-bg); color:var(--plan); }
+.card ul { margin:3px 0 0 14px; padding:0; font-size:8.6pt; } .card li { margin:1px 0; }
+.win { font-weight:600; }
+.ai { color:var(--ai); font-weight:600; } .code { color:#2b5c86; font-weight:600; }
+
+.below { display:grid; grid-template-columns: 1fr 1fr 1fr; gap:10px; margin-top:10px; }
+.lane { border:1.6px solid var(--line); border-radius:6px; padding:7px 9px; }
+.lane h3 { margin:0 0 3px; font-size:10pt; color:var(--navy); }
+.lane ul { margin:3px 0 0 14px; padding:0; font-size:8.6pt; }
+.review { background:#fffdf6; }
+.safe { border-color: var(--safe); background: var(--safe-bg); }
+.learn { border-color: var(--ai); background: var(--ai-bg); }
+.assist { border-color: var(--built); background: #f6fbf6; }
+
+.band { border:1.6px solid var(--navy); background:var(--code-bg); border-radius:6px; padding:6px 9px; margin-top:10px; font-size:8.8pt; }
+.band b { color: var(--navy); }
+
+table { border-collapse: collapse; width: 100%; font-size: 8.6pt; margin-top:4px; }
+th, td { border: 1px solid #c3ccd6; padding: 3px 6px; text-align:left; vertical-align: top; }
+th { background:#e6edf4; color: var(--navy); }
+pre { font-family: Consolas, monospace; font-size: 8pt; background:#f6f8fb; border:1px solid #c3ccd6; padding:7px; line-height:1.25; margin:4px 0; white-space:pre; overflow-x:auto; }
+.pb { page-break-before: always; }
+pre.big { font-size: 9.6pt; line-height: 1.3; padding: 12px; }
+.two { display:grid; grid-template-columns: 1fr 1fr; gap:12px; }
+.small { font-size:8.2pt; color:#55616f; }
+</style></head><body>
+
+<h1>Finance Assistant — Continuous Workflow Architecture</h1>
+<div class="sub">From a business document arriving, to a verified Balance Sheet and P&amp;L, with an assistant that answers questions and learns every day. Each step uses the tool that won its benchmark.</div>
+<div class="legend">
+  <span><i class="sw" style="border-color:var(--built);background:var(--built-bg)"></i>Built and tested</span>
+  <span><i class="sw" style="border-color:var(--plan);background:var(--plan-bg);border-style:dashed"></i>Planned (S5, S6, automation)</span>
+  <span><b class="ai">AI</b> = language model does it</span>
+  <span><b class="code">Code</b> = exact program does it (all arithmetic)</span>
+</div>
+
+<h2>A. Main pipeline — runs every time a new document arrives</h2>
+<div class="flow">
+  <div class="stage"><div class="card plan"><span class="tag">0 · INTAKE</span><h3>Documents arrive</h3>
+    <ul><li>Watched folder / e-mail / upload</li><li>Purchase &amp; sales invoices (PDF, scan, phone photo)</li><li>Bank statements, credit/debit notes, cash vouchers</li><li>Duplicate check (file hash, invoice no.)</li></ul></div></div>
+  <div class="stage"><div class="card built"><span class="tag">S1 · READ</span><h3>Parse the document</h3>
+    <ul><li class="win">Marker (OCR + layout) — 99.5% field accuracy</li><li>Fields: number, date, GSTIN, party, items, taxable value, CGST/SGST/IGST, total</li><li><span class="code">Code</span> checks: GSTIN format, items add to total, tax = rate × value</li></ul></div></div>
+  <div class="stage"><div class="card built"><span class="tag">S2 · CLASSIFY</span><h3>Make the journal entry</h3>
+    <ul><li><span class="code">Code</span> rules for routine items (98% on normal)</li><li class="win"><span class="ai">AI</span> Qwen 2.5 7B + 5 similar past entries for unusual items (100% normal, 74% hard)</li><li>Dr / Cr from a 60-ledger chart</li><li>Confidence score attached</li></ul></div></div>
+  <div class="stage"><div class="card built"><span class="tag">BOOKS</span><h3>Post to the books</h3>
+    <ul><li>SQLite database: journal → ledgers</li><li><span class="code">Code</span> builds the trial balance</li><li>Every entry keeps a link to its source document</li><li>Approved entries become new "past examples" for S2</li></ul></div></div>
+  <div class="stage"><div class="card plan"><span class="tag">S5 · STATEMENTS</span><h3>Prepare statements</h3>
+    <ul><li>Balance Sheet + P&amp;L in Schedule III format</li><li>Methods tested: <span class="code">code</span> / <span class="ai">AI</span> alone / <span class="ai">AI</span> + code / <span class="ai">AI</span> + ICAI format</li><li>Expected design: code does the numbers, AI maps ledgers to heads and drafts notes</li></ul></div></div>
+  <div class="stage"><div class="card plan"><span class="tag">S6 · VERIFY</span><h3>Automatic checks</h3>
+    <ul><li>Trial balance Dr = Cr</li><li>Assets = Equity + Liabilities</li><li>P&amp;L profit flows to capital/reserves</li><li>GST: books vs invoices</li><li>Bank: books vs statement</li><li>Fail → back to review queue</li></ul></div></div>
+  <div class="stage"><div class="card plan"><span class="tag">OUTPUT</span><h3>Reports</h3>
+    <ul><li>Verified BS and P&amp;L (PDF / Excel)</li><li>Check report: what passed, what was fixed</li><li>Audit trail: each figure → entries → source documents</li></ul></div></div>
+</div>
+
+<div class="band"><b>S3 · ICAI rule book (built, shared service)</b> — 472 PDFs / 25,984 pages read with <b>PyMuPDF</b> (99.7%) → structure-aware chunks → <b>E5-base</b> embeddings in <b>FAISS</b> → <b>hybrid search</b> (70% meaning + 30% keywords) → <b>BGE re-ranker</b> (82% right page in top 5). Used by S2 (rules for unusual items), S4 (answers with page citations) and S5 (Schedule III format and notes).</div>
+
+<div class="below">
+  <div class="lane review"><h3>Human review queue (accountant stays in control)</h3>
+    <ul><li>Items go here when: S1 field checks fail, S2 confidence is low, a new party or ledger appears, or S6 checks fail</li><li>Accountant approves or corrects in one click</li><li><b>Every correction is learning</b>: it is saved as a past example (S2 improves) and as a lesson (assistant improves)</li><li>Nothing is posted to final statements without passing S6</li></ul></div>
+  <div class="lane assist"><h3>S4 · Finance Assistant (built) — on demand, any time</h3>
+    <ul><li>Chat screen; ReAct agent decides which tool to use, ≤ 16 steps</li><li>Tools: <b>SQL</b> on the books · <b>ICAI rule search</b> · <b>internet</b> search &amp; page reading · <b>Python</b> sandbox (calculations, charts) · <b>stock prices</b> · <b>own memory</b></li><li>Brain chain with fallback: Gemini 3.5 Flash → Gemini 3 Flash → GPT-OSS 120B → Flash-Lite → GPT-OSS 20B → Qwen 7B (local)</li><li>Every answer shows "how I found this" and its sources</li><li>Benchmark: 96% (Gemini), safety 36/36</li></ul></div>
+  <div class="lane safe"><h3>Safety layer (built) — wraps the assistant and the learner</h3>
+    <ul><li>Request check: refuses fraud, tax evasion, hacking, manipulation</li><li>Web text = data, never instructions; prompt-injection guard (Llama Prompt Guard 2)</li><li>Privacy filter: our book figures never sent to websites</li><li>Python runs offline in a sandbox; books are read-only to the assistant</li><li>Output check (GPT-OSS Safeguard 20B)</li></ul></div>
+</div>
+
+<h2 class="pb">B. Continuous loops — what runs by itself, and when</h2>
+<table>
+<tr><th style="width:15%">Loop</th><th style="width:15%">Trigger</th><th>What happens</th><th style="width:12%">Status</th></tr>
+<tr><td><b>Document loop</b></td><td>Each new document</td><td>Intake → S1 parse → S2 classify → post to books (or review queue). Trial balance always up to date.</td><td>S1, S2 built; automatic intake planned</td></tr>
+<tr><td><b>Close loop</b></td><td>Month end / year end (or on request)</td><td>Trial balance → S5 statements → S6 checks → fix via review queue → final reports with audit trail.</td><td>Planned (S5, S6)</td></tr>
+<tr><td><b>Question loop</b></td><td>User asks</td><td>Safety check → memory + lessons → agent uses tools → output check → answer with sources and charts → 👍/👎 feedback.</td><td>Built</td></tr>
+<tr><td><b>Daily learning loop</b></td><td>08:00, 14:00, 20:00 (Windows Task Scheduler)</td><td>1 news from 11 trusted feeds (RBI, SEBI, Income Tax, GST, markets) · 2 deep reading of official notices · 3 study of questions it could not answer · 4 three advanced topics from a 65-topic plan (Ind AS, valuation, derivatives, tax, audit) · 5 practice exam on the books, marked by code; mistakes → lessons · 6 remove expired knowledge.</td><td>Built</td></tr>
+<tr><td><b>Feedback loop</b></td><td>👎 + comment in chat, or accountant correction</td><td>Turned into a lesson (what went wrong + right method); injected into future prompts for similar questions; corrected entries become S2 examples.</td><td>Built (chat); planned (review queue)</td></tr>
+<tr><td><b>Gate on all learning</b></td><td>Before anything is saved</td><td>(1) trusted source only · (2) injection score ≤ 0.8 · (3) ethics model check. Each item gets an expiry date (news 45 days, notes 365, internet answers 180) so old rules do not linger.</td><td>Built (11/11 gate tests)</td></tr>
+</table>
+
+<div class="two">
+<div>
+<h2>D. Design principles</h2>
+<ul style="margin:4px 0 0 16px;padding:0">
+<li><b>Best tool per step</b> — each step uses its benchmark winner, not one model for everything.</li>
+<li><b>AI for judgement, code for arithmetic</b> — totals, balances and checks are always computed by code; AI reads, classifies, explains.</li>
+<li><b>Human in the loop</b> — uncertain items go to an accountant; the system never silently posts doubtful entries.</li>
+<li><b>Every number traceable</b> — statement figure → ledger → journal entry → source document.</li>
+<li><b>Learns without retraining</b> — gets better through memory, past examples and lessons; all free.</li>
+<li><b>Safe by design</b> — read-only books for the assistant, offline code sandbox, private data stays local, illegal requests refused.</li>
+<li><b>Zero cost</b> — free models (Gemini, Groq free tiers; Qwen/Llama locally or on Kaggle T4) with automatic fallback when one limit is reached.</li>
+</ul>
+</div>
+<div>
+<h2>E. Where each step stands</h2>
+<table>
+<tr><th>Part</th><th>Winner / design</th><th>Status</th></tr>
+<tr><td>S1 Read</td><td>Marker 99.5%</td><td>Done</td></tr>
+<tr><td>S2 Classify</td><td>Qwen 7B + examples; rules for routine</td><td>Done</td></tr>
+<tr><td>S3 Rule book</td><td>PyMuPDF + E5 + hybrid + BGE re-rank</td><td>Done</td></tr>
+<tr><td>S4 Assistant</td><td>Gemini Flash, v2 safety layer, daily learning</td><td>~95% (last test runs)</td></tr>
+<tr><td>S5 Statements</td><td>4 methods to compare</td><td>Next</td></tr>
+<tr><td>S6 Verify</td><td>checks vs no checks</td><td>After S5</td></tr>
+<tr><td>Automatic intake, review screen</td><td>product stage</td><td>After research</td></tr>
+</table>
+</div>
+</div>
+<h2 class="pb">C. The whole system on one diagram</h2>
+<div><svg viewBox="0 0 920 640" style="height:156mm;width:auto;max-width:100%;display:block;margin:0 auto" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+<defs>
+ <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#12324f"/></marker>
+ <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4fa3"/></marker>
+ <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a33a3a"/></marker>
+</defs>
+<style>
+ .b{fill:#eef7ee;stroke:#2f7a3b;stroke-width:1.6}
+ .p{fill:#fbf4e8;stroke:#b5741a;stroke-width:1.6;stroke-dasharray:6 4}
+ .r{fill:#fffdf6;stroke:#9fb0c2;stroke-width:1.6}
+ .k{fill:#eef3f8;stroke:#12324f;stroke-width:1.6}
+ .l{fill:#eeeffa;stroke:#4a4fa3;stroke-width:1.6}
+ .fr{fill:none;stroke:#9fb0c2;stroke-width:1.2;stroke-dasharray:3 3}
+ .t{font-weight:700;fill:#12324f;font-size:12.5px}
+ .s{fill:#2a3442;font-size:11px}
+ .lab{fill:#55616f;font-size:10.5px;font-style:italic}
+ .fl{fill:#12324f;font-size:11px;font-weight:700;letter-spacing:.5px}
+ .a{stroke:#12324f;stroke-width:1.6;fill:none;marker-end:url(#ar)}
+ .ag{stroke:#4a4fa3;stroke-width:1.6;fill:none;marker-end:url(#arg)}
+ .ar{stroke:#a33a3a;stroke-width:1.6;fill:none;marker-end:url(#arr)}
+ .ad{stroke:#12324f;stroke-width:1.4;fill:none;stroke-dasharray:5 3;marker-end:url(#ar)}
+</style>
+
+<!-- frames -->
+<rect class="fr" x="8" y="24" width="735" height="210" rx="8"/>
+<text class="fl" x="18" y="18">DOCUMENT LOOP — every new document</text>
+<rect class="fr" x="755" y="24" width="157" height="372" rx="8"/>
+<text class="fl" x="765" y="18">CLOSE LOOP · period end</text>
+
+<!-- row 1 -->
+<rect class="p" x="20" y="45" width="125" height="70" rx="6"/>
+<text class="t" x="30" y="66">0 · INTAKE</text>
+<text class="s" x="30" y="84">invoices, bank stmts,</text>
+<text class="s" x="30" y="99">notes, vouchers</text>
+
+<rect class="b" x="180" y="45" width="135" height="70" rx="6"/>
+<text class="t" x="190" y="66">S1 · READ</text>
+<text class="s" x="190" y="84">Marker OCR (99.5%)</text>
+<text class="s" x="190" y="99">+ field checks (code)</text>
+
+<rect class="b" x="350" y="45" width="165" height="70" rx="6"/>
+<text class="t" x="360" y="66">S2 · CLASSIFY</text>
+<text class="s" x="360" y="84">rules for routine items</text>
+<text class="s" x="360" y="99">Qwen 7B + past examples</text>
+
+<rect class="b" x="550" y="45" width="180" height="70" rx="6"/>
+<text class="t" x="560" y="66">BOOKS (SQL database)</text>
+<text class="s" x="560" y="84">journal → ledgers</text>
+<text class="s" x="560" y="99">link to source document</text>
+
+<rect class="b" x="770" y="45" width="128" height="70" rx="6"/>
+<text class="t" x="780" y="66">TRIAL BALANCE</text>
+<text class="s" x="780" y="84">built by code,</text>
+<text class="s" x="780" y="99">always up to date</text>
+
+<path class="a" d="M145,80 H178"/><path class="a" d="M315,80 H348"/><path class="a" d="M515,80 H548"/><path class="a" d="M730,80 H768"/>
+
+<!-- review queue -->
+<rect class="r" x="180" y="165" width="480" height="52" rx="6"/>
+<text class="t" x="192" y="186">HUMAN REVIEW QUEUE</text>
+<text class="s" x="192" y="204">accountant approves or corrects uncertain items — nothing doubtful is posted silently</text>
+<path class="a" d="M247,115 V163"/><text class="lab" x="252" y="145">check fails</text>
+<path class="a" d="M432,115 V163"/><text class="lab" x="437" y="145">low confidence</text>
+<path class="a" d="M600,165 V117"/><text class="lab" x="605" y="145">approved</text>
+
+<!-- close loop -->
+<rect class="p" x="770" y="160" width="128" height="58" rx="6"/>
+<text class="t" x="780" y="181">S5 · STATEMENTS</text>
+<text class="s" x="780" y="199">BS + P&amp;L, Schedule III</text>
+<rect class="p" x="770" y="250" width="128" height="58" rx="6"/>
+<text class="t" x="780" y="271">S6 · VERIFY</text>
+<text class="s" x="780" y="289">TB · BS · GST · bank</text>
+<rect class="p" x="770" y="335" width="128" height="52" rx="6"/>
+<text class="t" x="780" y="356">REPORTS</text>
+<text class="s" x="780" y="373">verified + audit trail</text>
+<path class="a" d="M834,115 V158"/><path class="a" d="M834,218 V248"/><path class="a" d="M834,308 V333"/><text class="lab" x="840" y="325">pass</text>
+<path class="ar" d="M770,279 H560 V219"/><text class="lab" x="568" y="273" style="fill:#a33a3a">checks fail → fix</text>
+
+<!-- knowledge -->
+<rect class="k" x="20" y="410" width="300" height="110" rx="6"/>
+<text class="t" x="32" y="432">KNOWLEDGE</text>
+<text class="s" x="32" y="452">• S3 ICAI rule book (RAG): PyMuPDF → E5 →</text>
+<text class="s" x="42" y="467">hybrid search → BGE re-rank (82% top-5)</text>
+<text class="s" x="32" y="485">• Memory: news, official notices, study notes</text>
+<text class="s" x="32" y="503">• Lessons learned from mistakes</text>
+
+<!-- corrections arrow -->
+<path class="ad" d="M230,217 V408"/><text class="lab" x="236" y="300">corrections →</text><text class="lab" x="236" y="314">new examples + lessons</text>
+
+<!-- S2 uses rule book -->
+
+<!-- assistant -->
+<rect class="b" x="395" y="410" width="335" height="130" rx="6"/>
+<text class="t" x="407" y="432">S4 · FINANCE ASSISTANT (chat)</text>
+<text class="s" x="407" y="452">ReAct agent picks tools, ≤ 16 steps:</text>
+<text class="s" x="407" y="468">SQL · ICAI rules · web · Python · stocks · memory</text>
+<text class="s" x="407" y="486">Brains: Gemini Flash → GPT-OSS → Qwen (fallback)</text>
+<text class="s" x="407" y="504" style="fill:#a33a3a">Safety: request check · injection guard ·</text>
+<text class="s" x="407" y="519" style="fill:#a33a3a">privacy filter · offline sandbox · output check</text>
+<path class="a" d="M322,465 H393" style="marker-start:url(#ar)"/>
+<path class="ad" d="M700,408 V117"/><text class="lab" x="694" y="385" text-anchor="end">reads books (read-only)</text>
+
+<!-- user -->
+<circle cx="830" cy="470" r="22" fill="#fff" stroke="#12324f" stroke-width="1.6"/>
+<text class="t" x="815" y="475">User</text>
+<path class="a" d="M806,470 H732" style="marker-start:url(#ar)"/>
+<text class="lab" x="745" y="460">questions</text><text class="lab" x="745" y="490">answers + 👍/👎</text>
+
+<!-- learning loop -->
+<rect class="l" x="20" y="570" width="710" height="62" rx="6"/>
+<text class="t" x="32" y="591" style="fill:#4a4fa3">DAILY LEARNING LOOP — 08:00 · 14:00 · 20:00</text>
+<text class="s" x="32" y="609">trusted feeds → official notices → open questions → 3 advanced topics → practice exam on the books</text>
+<text class="s" x="32" y="624">(marked by code) → mistakes become lessons → old items expire</text>
+<path class="ag" d="M170,570 V522"/><text class="lab" x="176" y="550" style="fill:#4a4fa3">gated: trusted source · injection guard · ethics</text>
+<path class="ag" d="M600,542 V568" style="marker-start:url(#arg)"/><text class="lab" x="606" y="558" style="fill:#4a4fa3">👎 + comment → lesson</text>
+</svg>
+</div>
+<p class="small">Prepared 12 December 2026 · free tools only · ICAI material used for research purposes.</p>
+</body></html>

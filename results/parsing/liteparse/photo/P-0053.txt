@@ -1,0 +1,25 @@
+
+--- Page 1 ---
+Prakash Properties
+
+                                                                       INVOICE
+                                                                       for                 Recipient;
+
+                                                                  Invoice     # PP/422
+                                                                  Invoice Date     0201/2026
+                                                                  Place of Supply    Kamataka
+                                                                  Supplier State      (29)
+                                                                       Kamataka (29)
+
+                                        Taxable                    GSTS    COST     sast
+                                        2500000                     18%    225000        Total
+                                                                       225000     000         2950000
+
+                                                                  Sub Total    (Taxable)    25,000.00
+                                                                   cesT                      2,250.00
+                                                                   SGST                   2,250.00
+                                                                   1GST
+                                                                   Rounding                   0.00
+                                                                                              0.00
+In words:  Rupees Twenty     Nine   Thousand Five Hundred Only     Grand Total  (INR)    29,500.00
+Thank you  or yourbusiness.  Thiss  a        invoice

@@ -1,0 +1,50 @@
+## Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN:29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+Bill To:
+
+Sai Power Solutions
+
+No. 2, Main Road, Mysuru, Karnataka - 560964
+
+GSTIN: 29BAIFQ3899I3ZB
+
+Invoice No: SLE/25-26/045
+
+Invoice Date: 17-Dec-2025
+
+Place of Supply: Karnataka (29)
+
+| State: Karnataka (Code 29) Rate (Rs.)   | State: Karnataka (Code 29) Rate (Rs.)   | State: Karnataka (Code 29) Rate (Rs.) - HSN/SAC   | State: Karnataka (Code 29) Rate (Rs.) - Qty   | State: Karnataka (Code 29) Rate (Rs.) - Unit   | State: Karnataka (Code 29) Rate (Rs.) - 2,200.60   |   Amount (Rs.) - 4,401.20 |
+|-----------------------------------------|-----------------------------------------|---------------------------------------------------|-----------------------------------------------|------------------------------------------------|----------------------------------------------------|---------------------------|
+| S.No                                    | Description of Goods / Services         | HSN/SAC                                           | 2                                             | Nos                                            | 2,200.60                                           |                  4,401.20 |
+| 1                                       | Ceiling Fan 1200mm                      | 84145110 85365090                                 | 87                                            | Nos                                            | 49.06                                              |                  4,268.22 |
+| 2                                       | Modular Switch 6A                       | 85395000                                          | 85                                            | Nos                                            | 96.44                                              |                  8,197.40 |
+| 3                                       | LED Bulb 9W                             |                                                   | 28                                            | Nos                                            | 309.86                                             |                  8,676.08 |
+| 4                                       | Extension Board 4-Socket                | 85366990                                          | 5                                             | Nos                                            | 825.28                                             |                  4,126.40 |
+| 5                                       | Solar Lantern                           | 85131010                                          | 51                                            | Nos                                            | 273.09                                             |                 13,927.59 |
+|                                         |                                         | 94054900                                          |                                               |                                                |                                                    |                           |
+| 6                                       | LED Tube Light 20W                      | LED Tube Light 20W                                | LED Tube Light 20W                            | LED Tube Light 20W                             | LED Tube Light 20W                                 |                 43,596.89 |
+
+Amount in words: Rupees Fifty Thousand Nine Hundred Eight Only
+
+| Taxable Value   |   43,596.89 |
+|-----------------|-------------|
+|                 |      103.16 |
+| CGST @ 2.5%     |      103.16 |
+| SGST @ 2.5%     |    3,552.35 |
+| CGST @ 9%       |    3,552.35 |
+| SGST @ 9%       |        0.09 |
+| Round Off       |             |
+| Total (Rs.)     |   50,908.00 |
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory
+
+## TAX INVOICE

@@ -1,0 +1,6 @@
+{
+ "raw": "{\"kind\": \"journal\", \"mapping\": {\"date\": \"DATE\", \"voucher\": \"VOUCHERNUMBER\", \"vtype\": \"VOUCHERTYPENAME\", \"account\": \"LEDGERNAME\", \"amount\": \"AMOUNT\", \"drcr\": \"ISDEEMEDPOSITIVE\", \"narration\": \"NARRATION\"}, \"positive_amount_means\": \"credit\"}",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.1
+}

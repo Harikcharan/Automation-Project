@@ -1,0 +1,35 @@
+{
+ "data": [
+  {
+   "item": 12,
+   "reason": "amount_error_theirs",
+   "who_corrects": "them",
+   "action": "Notify Surya Enterprises to correct the invoice amount in their books from 123678 to 123687.",
+   "entry": [],
+   "confidence": 1.0
+  },
+  {
+   "item": 13,
+   "reason": "posted_to_wrong_party",
+   "who_corrects": "us",
+   "action": "Transfer the invoice from Vision Print House to Quick Fix Services.",
+   "entry": [
+    [
+     "Quick Fix Services",
+     5774.0,
+     0.0
+    ],
+    [
+     "Vision Print House",
+     0.0,
+     5774.0
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 12,\n    \"reason\": \"amount_error_theirs\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Notify Surya Enterprises to correct the invoice amount in their books from 123678 to 123687.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 13,\n    \"reason\": \"posted_to_wrong_party\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Transfer the invoice from Vision Print House to Quick Fix Services.\",\n    \"entry\": [\n      [\"Quick Fix Services\", 5774.0, 0.0],\n      [\"Vision Print House\", 0.0, 5774.0]\n    ],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 3.6,
+ "tokens": 1424
+}

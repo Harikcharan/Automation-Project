@@ -1,0 +1,37 @@
+{
+ "data": [
+  {
+   "item": 20,
+   "reason": "no_issue",
+   "law": "Section 30 of the Income-tax Act, 1961",
+   "action": "Annual maintenance contract for inverter and UPS is routine revenue expenditure; no adjustment needed.",
+   "confidence": 1.0
+  },
+  {
+   "item": 21,
+   "reason": "capital_as_revenue",
+   "law": "Section 32 of the Income-tax Act, 1961",
+   "action": "Capitalise the split AC and installation cost as plant and machinery and claim depreciation.",
+   "confidence": 1.0
+  },
+  {
+   "item": 22,
+   "reason": "cutoff_error",
+   "law": "Section 145 of the Income-tax Act, 1961",
+   "action": "Remove the voucher dated 02-04-2026 from FY 2025-26 accounts as it belongs to FY 2026-27.",
+   "confidence": 1.0
+  },
+  {
+   "item": 23,
+   "reason": "cutoff_error",
+   "law": "Section 145 of the Income-tax Act, 1961",
+   "action": "Remove the credit note dated 05-04-2026 from FY 2025-26 books as it pertains to FY 2026-27.",
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 20,\n    \"reason\": \"no_issue\",\n    \"law\": \"Section 30 of the Income-tax Act, 1961\",\n    \"action\": \"Annual maintenance contract for inverter and UPS is routine revenue expenditure; no adjustment needed.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 21,\n    \"reason\": \"capital_as_revenue\",\n    \"law\": \"Section 32 of the Income-tax Act, 1961\",\n    \"action\": \"Capitalise the split AC and installation cost as plant and machinery and claim depreciation.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 22,\n    \"reason\": \"cutoff_error\",\n    \"law\": \"Section 145 of the Income-tax Act, 1961\",\n    \"action\": \"Remove the voucher dated 02-04-2026 from FY 2025-26 accounts as it belongs to FY 2026-27.\",\n    \"confidence\": 1.0\n  },\n  {\n    \"item\": 23,\n    \"reason\": \"cutoff_error\",\n    \"law\": \"Section 145 of the Income-tax Act, 1961\",\n    \"action\": \"Remove the credit note dated 05-04-2026 from FY 2025-26 books as it pertains to FY 2026-27.\",\n    \"confidence\": 1.0\n  }\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.4,
+ "tokens": 1421
+}

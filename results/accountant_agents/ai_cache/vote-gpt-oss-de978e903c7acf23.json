@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Comfort Furniture Mart",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "GST Cash Ledger",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Sales",
+   "itc": null,
+   "cash": true
+  },
+  {
+   "item": 3,
+   "account": "Sales",
+   "itc": null,
+   "cash": true
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"account\": \"Comfort Furniture Mart\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"GST Cash Ledger\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Sales\",\n    \"itc\": null,\n    \"cash\": true\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Sales\",\n    \"itc\": null,\n    \"cash\": true\n  }\n]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 24.7,
+ "tokens": 3327
+}

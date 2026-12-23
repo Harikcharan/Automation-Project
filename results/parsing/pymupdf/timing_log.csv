@@ -1,0 +1,31 @@
+﻿doc_id,quality,status,seconds,chars,note
+S-0001,digital,ok,0.009,2270,
+S-0001,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0001,scanned,empty,0.003,0,
+S-0002,digital,ok,0.007,1657,
+S-0002,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0002,scanned,empty,0.002,0,
+S-0004,digital,ok,0.008,2013,
+S-0004,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0004,scanned,empty,0.002,0,
+S-0006,digital,ok,0.007,1800,
+S-0006,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0006,scanned,empty,0.002,0,
+S-0007,digital,ok,0.008,2281,
+S-0007,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0007,scanned,empty,0.003,0,
+S-0008,digital,ok,0.008,1798,
+S-0008,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0008,scanned,empty,0.004,0,
+S-0009,digital,ok,0.010,1693,
+S-0009,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0009,scanned,empty,0.003,0,
+S-0010,digital,ok,0.010,1542,
+S-0010,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0010,scanned,empty,0.003,0,
+S-0011,digital,ok,0.010,1663,
+S-0011,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0011,scanned,empty,0.005,0,
+S-0012,digital,ok,0.009,1521,
+S-0012,photo,unsupported,,0,pymupdf cannot open photo documents
+S-0012,scanned,empty,0.002,0,

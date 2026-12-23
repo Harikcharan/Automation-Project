@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Kaveri Agencies",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Salaries",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Salaries",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Interest on Loan",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\"item\": 0, \"account\": \"Kaveri Agencies\", \"itc\": null, \"cash\": null},\n  {\"item\": 1, \"account\": \"Salaries\", \"itc\": null, \"cash\": null},\n  {\"item\": 2, \"account\": \"Salaries\", \"itc\": null, \"cash\": null},\n  {\"item\": 3, \"account\": \"Interest on Loan\", \"itc\": null, \"cash\": null}\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 4.9,
+ "tokens": 2701
+}

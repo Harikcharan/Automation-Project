@@ -1,0 +1,6 @@
+{
+ "raw": "```json\n{\"kind\": \"other\", \"mapping\": {\"amount\": \"Total\", \"account\": \"Item\"}, \"positive_amount_means\": \"debit\"}\n```",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 1.7
+}

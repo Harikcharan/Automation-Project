@@ -1,0 +1,8 @@
+{
+ "data": [],
+ "raw": "{\"item\": 1, \"reason\": \"no_issue\", \"law\": \"Section 43B(h) of the Income-tax Act, 1961\", \"action\": \"No disallowance required as the supplier is a Medium Enterprise and s.43B(h) applies only to Micro and Small Enterprises.\", \"confidence\": 1.0}",
+ "error": "",
+ "provider": "groq",
+ "seconds": 0.8,
+ "tokens": 1023
+}

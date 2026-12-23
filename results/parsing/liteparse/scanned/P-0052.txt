@@ -1,0 +1,34 @@
+
+--- Page 1 ---
+        TAX INVOICE
+
+    Royal Agencies
+    No. 49, Nehru Street, Kochi, Kerala - 687350
+    GSTIN: 32KHGFC7260Z3ZW
+    State: Kerala (Code 32
+
+    Bill To:                                                                  Invoice No: RA/201
+    Sri Lakshmi Electricals                                                   Invoice Date: 02-Jan-2026
+    No. 7,   Industrial Area, Bengaluru, Karnataka - 564012                   Place of Supply: Karnataka (29)
+    GSTIN: 29FTRPR1424S2ZH
+    State: Karnataka (Code 29
+
+    S.No   |    Description of Goods / Services                          Qty      Unit      Rate (Rs.)       Amount (Rs.)
+    1      Solar Lantern                                       85131010       5         Nos      438.74      2,193.70
+    2     LED Tube Light 20W                                   94054900        42       Nos      202.22      8,493.24
+    3     Extension Board     4-Socket                         85366990       8         Nos      256.00      2,048.00
+
+                                                                         Taxable Value                          12,734.94
+                                                                         IGST @ 5%                                 109.69
+                                                                         IGST @ 18%                              1,897.42
+                                                                         Round Off                                  -0.05
+                                                                         Total (Rs.)                            14,742.00
+Amount in words: Rupees Fourteen Thousand Seven Hundred Forty TwoOnly
+
+
+
+                                                                                                 For Royal Agencies
+
+
+
+                                                                                                 Authorised Signatory

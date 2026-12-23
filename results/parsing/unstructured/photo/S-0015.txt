@@ -1,0 +1,11 @@
+TAX INVOICE
+‘Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH
+‘State: Kamataka (Code 29)
+Invoice No: SLE/25-26/015 Invoice Date: 08-Jul-2025 ‘No. 29, Industrial Area, Hubballi, Karnataka - 567123 Place of Supply: Karnataka (29) GSTIN: 29LYWFI8201Y1ZA.
+HSNISAC Amount (Rs.) 94054900 Nos 7,295.34 85362010 Nos 23,184.00 85131010 Nos 20,919.00 Coil Nos
+85444999 27,972.80 84145110 2,532.44 85365090 Nos 13,324.20
+Taxable Value 95,227.78 CGST @ 2.5% 522.98 SGST @ 2.5% 522.98 CGST @ 9% 6,687.79 SGST @ 9% 6,687.79 Round Off -0.32 Total (Rs.) 1,09,649.00
+‘Amount in words: Rupees One Lakh Nine Thousand Six Hundred Forty Nine Only
+For Sri Lakshmi Electricals
+Authorised Signatory

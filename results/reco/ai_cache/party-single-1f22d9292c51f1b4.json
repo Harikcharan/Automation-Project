@@ -1,0 +1,17 @@
+{
+ "data": [
+  {
+   "refs": "CHQ 004512, 4720.0",
+   "party": "Annapurna Caterers",
+   "reason": "missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Their statement does not reflect the payment of Rs. 4720 made on 28-03-2026 via Cheque 004512. They need to record this receipt.",
+   "entry": [],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"refs\": \"CHQ 004512, 4720.0\",\n    \"party\": \"Annapurna Caterers\",\n    \"reason\": \"missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Their statement does not reflect the payment of Rs. 4720 made on 28-03-2026 via Cheque 004512. They need to record this receipt.\",\n    \"entry\": [],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 1.2,
+ "tokens": 1913
+}

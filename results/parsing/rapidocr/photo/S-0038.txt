@@ -1,0 +1,24 @@
+TAXINVOICE
+No.7,IndustrialArea,Bengaluru,Karnataka-564012 SriLakshmi Electricals
+GSTIN:29FTRPR1424S2ZH
+State:Kanataka(Code 29) InvoiceNo:SLE/25-26/038
+Invoice Date:22-Oct-2025 Placeof Supply:Kamataka(29)
+Bill To:
+RameshKumar
+Bengaluru,Kanataka
+GSTIN:Unregistered Amount(Rs.)
+State:Karnataka（Code 29) Unit Rate(Rs.)
+HSN/SAC Qty 5,988.14
+Description ofGoods/Services 71 Nos 84.34
+S.No 85365090 8,908.50
+1 ModularSwitch6A 30 Nos 296.95
+85366990
+2 ExtensionBoard4-Socket 14,896.64
+TaxableValue 1,340.70
+CGST@9% 1,340.70
+SGST@9% -0.04
+Round Off 17,578.00
+Total(Rs.)
+Amountinwords:RupeesSeventeen ThousandFive Hundred Seventy EightOnly
+ForSri Lakshmi Electricals
+Authorised Signatory

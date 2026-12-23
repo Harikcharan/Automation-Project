@@ -1,0 +1,28 @@
+
+--- Page 1 ---
+    Kaveri Agencies
+                                     No. 207, Ring Road, Mangaluru, Karnataka -    5631  19
+GSTIN: 29CLLFO0887V326
+
+        GSTBILL
+
+    Bill No: KA/225                                                                              Dated: 2025-09-26
+    Mis Sri Lakshmi Electricals, No. 7, Industrial Area, Bengaluru, Kamataka - 564012               State Code: 29
+    Party GSTIN:
+
+    Particulars                                                         Rate                 Amount       (Rs)
+    MCB 32A Single Pole (HSN 85362010                                    47 Nos                 164.54     7733.38
+    Modular Switch 6A (HSN 85365090                                      59 Nos            45.31           2673.29
+    Ceiling Fan    1200mm (HSN  84145110                            4       Nos            1594.89         6379.56
+    LED     Tube Light 20W (HSN 94054900                                 29 Nos                 205.30     5953.70
+                                                                                                 Total    22739.93
+                                                                                          Add: CGST 9%    2046.59
+                                                                                          Add: SGST 9%    2046.59
+                                                                                         Less/Add: R/O       -0.11
+                                                                                           Grand Total    26833.00
+
+    Rupees Twenty Six Thousand Eight    Hundred Thirty Three Only
+
+
+
+    Signature                                                                            for Kaveri Agencies

@@ -1,0 +1,42 @@
+## Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN:29FTRPR1424S2ZH State: Kamnataka (Code 29)
+
+## Bill To: Anil Reddy
+
+State: Karnataka (Code 29)
+
+Bengaluru, Karnataka GSTIN: Unregistered
+
+## TAX INVOICE
+
+Invoice No: SLE/25-26/039
+
+Place of Supply: Kamnataka (29)
+
+Invoice Date: 28-Oct-2025
+
+|   S.No | Description of Goods / Services   |   Description of Goods / Services | Description of Goods / Services   | Description of Goods / Services   | Description of Goods / Services   | Description of Goods / Services   |
+|--------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
+|      1 | Ceiling Fan 1200mm HSN/SAC        |                                   | Qty                               | Unit                              | Rate (Rs.)                        | Amount (Rs.)                      |
+|      2 | LED Bulb 9W                       |                          84145110 | 11                                | Nos                               | 2,242.10                          | 24,663.10                         |
+|      3 | Copper Wire 1.5 sq mm 90m         |                          85395000 | 111                               | Nos                               | 107.74                            | 11,959.14                         |
+|      4 | Solar Lantern                     |                          85444999 | 22                                | Coil                              | 1,733.55                          | 38,138.10                         |
+|        |                                   |                          85131010 | 28                                | Nos                               | 736.77                            |                                   |
+|        |                                   |                                   |                                   |                                   |                                   | 20,629.56                         |
+
+Total (Rs.) Amount in words: Rupees One Lakh Nine Thousand Eight Hundred Seventy Eight Only
+
+| Taxable Value   | 95,389.90   |
+|-----------------|-------------|
+| CGST @ 2.5%     |             |
+| SGST @ 2.5%     | 515.74      |
+| CGST @ 9%       | 515.74      |
+|                 | 6,728.43    |
+| SGST @ 9%       | 6,728.43    |
+| Round Off       | -0.24       |
+|                 | 1,09,878.00 |
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory

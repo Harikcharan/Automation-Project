@@ -1,0 +1,19 @@
+Kaveri Agencies
+No.207ingRoadMangauruaataka56319 GSTIN:29CLLFO0887V3Z6
+GSTBILL
+Dated:2026-01-15
+BillNo:KA/246 State Code:29
+M/sSriLakshmictricalso.7ndustialAreaBengaluruKamataka56402 PartyGSTIN:29FTRPR1424S2ZH
+Rate Amount(Rs)
+Qty 13523.25
+Particulars 25Nos 540.93
+SolarLantern(HSN85131010) 38Coil 1207.12 45870.56
+CopperWire1.5sqmm90m（HSN85444999) Total 59393.81
+Add:CGST2.5% 338.08
+Add:SGST2.5% 338.08
+Add:CGST9% 4128.35
+Add:SGST9% 4128.35
+Less/Add:R/O 0.33
+GrandTotal 68327.00
+RupeesSixtyEightThousandThreeHundredTwentySevenOnly
+Receiver'sSignature for KaveriAgencies

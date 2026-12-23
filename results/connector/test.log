@@ -1,0 +1,67 @@
+code  01_tally_daybook.xml         kind=chart_of_accounts, j fully_right=True accts=42/42 groups=42/42 ai=0 
+code  02_zoho_journal.csv          kind=journal              fully_right=True accts=42/42 groups=42/42 ai=0 
+code  03_odoo_journal_items.xlsx   kind=journal              fully_right=True accts=42/42 groups=42/42 ai=0 
+code  04_erpnext_gl.json           kind=journal              fully_right=True accts=42/42 groups=42/42 ai=0 
+code  05_busy_ledger.xlsx          kind=ledger               fully_right=False accts=46/46 groups=39/46 ai=0 21 accounts without a group: Annapurna Caterers, Bharat Agencies, Classic Sales Corporatio
+code  06_trial_balance.xlsx        kind=trial_balance        fully_right=True accts=46/46 groups=46/46 ai=0 
+code  07_amount_drcr.csv           kind=journal              fully_right=True accts=42/42 groups=42/42 ai=0 
+code  08_signed_amount.txt         kind=journal              fully_right=True accts=42/42 groups=42/42 ai=0 
+code  09_accounts.sqlite           kind=journal, chart_of_ac fully_right=True accts=42/42 groups=42/42 ai=0 
+code  10_hdfc_bank.csv             kind=bank_statement       fully_right=True accts= groups= ai=0 
+code  11_hindi_journal.csv         kind=unknown              fully_right=False accts=0/42 groups=0/42 ai=0 could not tell what this table is
+ai    01_tally_daybook.xml         kind=chart_of_accounts, j fully_right=False accts=42/42 groups=41/42 ai=3 
+ai    02_zoho_journal.csv          kind=journal              fully_right=False accts=42/42 groups=36/42 ai=2 
+ai    03_odoo_journal_items.xlsx   kind=journal              fully_right=True accts=42/42 groups=42/42 ai=2 
+ai    04_erpnext_gl.json           kind=journal              fully_right=False accts=42/42 groups=36/42 ai=2 
+ai    05_busy_ledger.xlsx          kind=ledger               fully_right=False accts=46/46 groups=40/46 ai=3 
+ai    06_trial_balance.xlsx        kind=trial_balance        fully_right=False accts=46/46 groups=45/46 ai=2 
+ai    07_amount_drcr.csv           kind=journal              fully_right=False accts=42/42 groups=36/42 ai=2 
+ai    08_signed_amount.txt         kind=journal              fully_right=False accts=42/42 groups=36/42 ai=2 
+ai    09_accounts.sqlite           kind=journal, chart_of_ac fully_right=False accts=42/42 groups=41/42 ai=3 
+ai    10_hdfc_bank.csv             kind=bank_statement       fully_right=True accts= groups= ai=1 
+ai    11_hindi_journal.csv         kind=journal              fully_right=False accts=42/42 groups=36/42 ai=2 
+team  01_tally_daybook.xml         kind=chart_of_accounts, j fully_right=True accts=42/42 groups=42/42 ai=0 
+team  02_zoho_journal.csv          kind=journal              fully_right=True accts=42/42 groups=42/42 ai=0 
+team  03_odoo_journal_items.xlsx   kind=journal              fully_right=True accts=42/42 groups=42/42 ai=0 
+team  04_erpnext_gl.json           kind=journal              fully_right=True accts=42/42 groups=42/42 ai=0 
+team  05_busy_ledger.xlsx          kind=ledger               fully_right=True accts=46/46 groups=46/46 ai=1 
+team  06_trial_balance.xlsx        kind=trial_balance        fully_right=True accts=46/46 groups=46/46 ai=0 
+team  07_amount_drcr.csv           kind=journal              fully_right=True accts=42/42 groups=42/42 ai=0 
+team  08_signed_amount.txt         kind=journal              fully_right=True accts=42/42 groups=42/42 ai=0 
+team  09_accounts.sqlite           kind=journal, chart_of_ac fully_right=True accts=42/42 groups=42/42 ai=0 
+team  10_hdfc_bank.csv             kind=bank_statement       fully_right=True accts= groups= ai=0 
+team  11_hindi_journal.csv         kind=journal              fully_right=True accts=42/42 groups=42/42 ai=1 
+{
+ "code": {
+  "files": 11,
+  "kind_right": 10,
+  "fully_right": 9,
+  "silent_wrong": 0,
+  "to_human": 0,
+  "ai_calls": 0
+ },
+ "ai": {
+  "files": 11,
+  "kind_right": 11,
+  "fully_right": 2,
+  "silent_wrong": 9,
+  "to_human": 0,
+  "ai_calls": 24
+ },
+ "team": {
+  "files": 11,
+  "kind_right": 11,
+  "fully_right": 11,
+  "silent_wrong": 0,
+  "to_human": 0,
+  "ai_calls": 2
+ },
+ "team (2nd time)": {
+  "files": 11,
+  "kind_right": 11,
+  "fully_right": 11,
+  "silent_wrong": 0,
+  "to_human": 0,
+  "ai_calls": 0
+ }
+}

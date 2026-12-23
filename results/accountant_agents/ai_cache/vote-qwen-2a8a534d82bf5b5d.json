@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Prakash Properties",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Royal Agencies",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 2,
+   "account": "Annapurna Caterers",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Salaries",
+   "itc": null,
+   "cash": null
+  }
+ ],
+ "raw": "[{\"item\": 0, \"account\": \"Prakash Properties\", \"itc\": null, \"cash\": null}, {\"item\": 1, \"account\": \"Royal Agencies\", \"itc\": null, \"cash\": null}, {\"item\": 2, \"account\": \"Annapurna Caterers\", \"itc\": null, \"cash\": null}, {\"item\": 3, \"account\": \"Salaries\", \"itc\": null, \"cash\": null}]",
+ "error": "",
+ "provider": "groq",
+ "seconds": 46.3,
+ "tokens": 2846
+}

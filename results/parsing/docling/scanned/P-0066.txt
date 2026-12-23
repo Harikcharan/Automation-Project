@@ -1,0 +1,37 @@
+## Surya Distributors
+
+No. 179, Nehru Street, Mangaluru, Karnataka - 567973 GSTIN 29EFBFX8883B3ZB
+
+## Billed To Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN:29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+## INVOICE INVOICE
+
+Tax Invoice (Original for Recipient) Tax Invoice (Original for Recipient)
+
+Invoice # SD/335
+
+Invoice Date 30/03/2026
+
+Place of Supply Karnataka (29)
+
+Supplier State Karnataka (29)
+
+|   # | Item                       |   HSN |   Qty |      Rate | Taxable   | GST%                | CGST                | SGST                |   IGST |     Total |
+|-----|----------------------------|-------|-------|-----------|-----------|---------------------|---------------------|---------------------|--------|-----------|
+|   1 | 85365090 Modular Switch 6A |   239 | 47.20 | 11,280.80 | 18%       | 1,015.27            | 1,015.27            |                     |   0.00 | 13,311.34 |
+|     |                            |       |       |           |           | Sub Total (Taxable) | Sub Total (Taxable) | Sub Total (Taxable) |        | 11,280.80 |
+|     |                            |       |       |           |           | CGST                |                     |                     |        |  1,015.27 |
+|     |                            |       |       |           |           | SGST                |                     |                     |        |  1,015.27 |
+|     |                            |       |       |           |           | IGST                |                     |                     |        |      0.00 |
+|     |                            |       |       |           |           | Rounding            |                     |                     |        |     -0.34 |
+|     |                            |       |       |           |           | Grand Total (INR)   | Grand Total (INR)   | Grand Total (INR)   |        | 13,311.00 |
+
+In words: Rupees Thirteen Thousand Three Hundred Eleven Only
+
+Thank you for your business. This is a computer-generated invoice.

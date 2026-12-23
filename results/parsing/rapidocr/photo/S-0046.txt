@@ -1,0 +1,29 @@
+TAXINVOICE
+Sri Lakshmi Electricals
+No.7,ndustrialArea,Bengaluru,Karnataka-564012
+GSTIN:29FTRPR1424S2ZH
+State:Karmataka（Code29)
+InvoiceNo:SLE/25-26/046
+Bill To: InvoiceDate:18-Dec-2025
+Shree Agencies Place of Supply:Kerala(32)
+No.207,MarketStreetKochiKerala-686572
+GSTIN:32BXOPW5155G3Z0
+State:Kerala(Code32)
+HSN/SAC Qty Unit Rate(Rs.) Amount(Rs.)
+S.No Descriptionof Goods/Services Nos 256.29 16,402.56
+85362010 64
+1 MCB32A SinglePole 92 Nos 78.94 7,262.48
+ModularSwitch6A 85365090 19,737.04
+2 8 Nos 2,467.13
+84145110
+3 CeilingFan1200mm 195 Nos 108.60 21,177.00
+85395000
+4 LEDBulb9W 64,579.08
+TaxableValue
+IGST@18% 11,624.24
+-0.32
+Round Off
+Total(Rs.) 76,203.00
+Amountinwords:RupeesSeventy SixThousandTwoHundredThree Only
+For Sri Lakshmi Electricals
+Authorised Signatory

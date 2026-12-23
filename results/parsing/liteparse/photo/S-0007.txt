@@ -1,0 +1,30 @@
+
+--- Page 1 ---
+                                                                TAX INVOICE
+
+   SriLakshmi  Electricals                                  564012
+   No. 7, Industrial Area, Bengaluru,                       -
+   GSTIN:     20FTRPR142452ZH
+   State: Karnataka (Code 29                                                        Invoice No:   SLE/25-26/007
+   Bill To:                                                                         Invoice   Date: 06-May-2025
+   National Power      Solutions                                                    Place of Supply:  Kamataka (29)
+       181,    Main                          560750    -
+   No.             Road, Mysuru,                Kamataka
+   GSTIN:     29FHCCH1654M22Q
+   State:     Kamataka (Code 29                                   HSNISAC     Qty   | unit        |    Rate(®s)        Amount (Rs)    |
+               Description of Goods /          Services.          85131010                    Nos            769.36           12,300.76
+               Solar Lantern        90m                           85444999                    Coil          1547.94           44,193.12
+               Copper Wire     1.5 5 mm                           84145110                    Nos          1,921.44
+               Celling Fan 1200mm                                 94054900                                   253.58
+               LED Tube Light   20W                                                                       48.63
+Modular            Switch 6A                                      85365090
+               Extension   Board 4-Socket                         85366990                                                               |
+                                                                                                                                 307.74  |
+                                                                                                                       898673            |
+                                                                                                                                         |
+
+       Amount in     words: Rupees    One Lakh     Thirty    Thousand Seven Hundred Fifty One Only
+                                                                                                          For Sri      Lakshmi Electricals
+
+
+                                                                                                                       Authorised Signatory

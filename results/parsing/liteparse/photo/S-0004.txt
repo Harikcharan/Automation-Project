@@ -1,0 +1,28 @@
+
+--- Page 1 ---
+TAX INVOICE
+
+
+
+                                                                    Invoice No:  SLE/25-26/004
+        19QLNCD4061H12D        -                                                  20-Apr-2025
+GSTIN:  Industral Area.  Kolkata, West Bengal 706537                Invoice Date:
+State:  West Bengal (Code 19                                        Place of Supply: West Bengal (19)
+                      Goods / Services
+       Descriptionof
+1   |    Modular Switch  6a                             HSNSAC          Rate(Rs)                   |  Amount (Rs)
+        LED Bulb  ow                                    85365090    21    51.63
+                                                        85395000                                   |   6247.23
+        LED Tube  Light  20w                            94054900                           93.57       1,964.97
+    Ceiling Fan   1200mm                                                                  281.13
+    Solar Lantern                                       84145110                         1719.19
+                                                        85131010                                      42,979.75
+                                                                                          860.15      12,042.10
+                                                                                                      81,507.50
+
+
+Amount in words: Rupees Ninety Four Thousand Six Hundred Thirteen Only                   94,613.00
+
+                                                                        For Sri Lakshmi  Electricals
+
+                                                                                          Authorised Signatory

@@ -1,0 +1,69 @@
+{
+  "_about": "Sample synthetic business for Stage 1. Edit freely: names, items, rates, counts. GST rates are illustrative - adjust to the rates you want to test. Same seed = same data every time.",
+  "seed": 42,
+
+  "business": {
+    "slug": "sri_lakshmi_electricals",
+    "name": "Sri Lakshmi Electricals",
+    "entity_type": "sole_proprietor",
+    "state_code": "29",
+    "city": "Bengaluru",
+    "fy_start": "2025-04-01",
+    "fy_end": "2026-03-31",
+    "invoice_prefix": "SLE/25-26/",
+    "sales_template": "T1"
+  },
+
+  "counts": {
+    "sales_invoices": 60,
+    "goods_purchase_invoices": 25,
+    "customers": 12,
+    "goods_vendors": 5,
+    "interstate_share": 0.3,
+    "b2c_share": 0.2,
+    "dev_share": 0.3
+  },
+
+  "sales_items": [
+    {"name": "LED Bulb 9W",              "hsn": "85395000", "unit": "Nos",  "gst": 18, "sale_rate": [85, 120],    "cost_rate": [60, 80],     "qty": [10, 200]},
+    {"name": "LED Tube Light 20W",       "hsn": "94054900", "unit": "Nos",  "gst": 18, "sale_rate": [220, 320],   "cost_rate": [160, 210],   "qty": [5, 80]},
+    {"name": "Ceiling Fan 1200mm",       "hsn": "84145110", "unit": "Nos",  "gst": 18, "sale_rate": [1650, 2600], "cost_rate": [1250, 1900], "qty": [1, 25]},
+    {"name": "Copper Wire 1.5 sq mm 90m","hsn": "85444999", "unit": "Coil", "gst": 18, "sale_rate": [1350, 1800], "cost_rate": [1050, 1400], "qty": [1, 40]},
+    {"name": "MCB 32A Single Pole",      "hsn": "85362010", "unit": "Nos",  "gst": 18, "sale_rate": [160, 260],   "cost_rate": [110, 180],   "qty": [5, 100]},
+    {"name": "Modular Switch 6A",        "hsn": "85365090", "unit": "Nos",  "gst": 18, "sale_rate": [45, 90],     "cost_rate": [30, 60],     "qty": [20, 300]},
+    {"name": "Extension Board 4-Socket", "hsn": "85366990", "unit": "Nos",  "gst": 18, "sale_rate": [280, 450],   "cost_rate": [190, 320],   "qty": [2, 50]},
+    {"name": "Solar Lantern",            "hsn": "85131010", "unit": "Nos",  "gst": 5,  "sale_rate": [550, 900],   "cost_rate": [400, 650],   "qty": [1, 30]}
+  ],
+
+  "expense_items": [
+    {"name": "Shop Rent",                   "hsn": "997212",   "unit": "Month", "gst": 18, "rate": [25000, 25000], "qty": [1, 1], "account": "Rent",                 "itc": true,  "invoices_per_year": 12, "vendor": "Prakash Properties",       "vendor_state": "29"},
+    {"name": "Broadband Internet Charges",  "hsn": "998422",   "unit": "Month", "gst": 18, "rate": [999, 1499],    "qty": [1, 1], "account": "Telephone & Internet", "itc": true,  "invoices_per_year": 12, "vendor": "Skyline Broadband Pvt Ltd","vendor_state": "29"},
+    {"name": "Printing of Pamphlets",       "hsn": "998912",   "unit": "Lot",   "gst": 18, "rate": [3500, 9000],   "qty": [1, 1], "account": "Advertisement",        "itc": true,  "invoices_per_year": 3,  "vendor": "Vision Print House",       "vendor_state": "29"},
+    {"name": "Shop Electrical Repairs",     "hsn": "998719",   "unit": "Job",   "gst": 18, "rate": [1500, 6000],   "qty": [1, 1], "account": "Repairs & Maintenance","itc": true,  "invoices_per_year": 2,  "vendor": "Quick Fix Services",       "vendor_state": "29"},
+    {"name": "Accounting and Tax Filing Fees","hsn": "998222", "unit": "Qtr",   "gst": 18, "rate": [6000, 6000],   "qty": [1, 1], "account": "Professional Fees",    "itc": true,  "invoices_per_year": 4,  "vendor": "K S Rao & Associates",     "vendor_state": "29"},
+    {"name": "Laptop i5 16GB",              "hsn": "84713010", "unit": "Nos",   "gst": 18, "rate": [52000, 64000], "qty": [1, 1], "account": "Computers",            "itc": true,  "invoices_per_year": 1,  "vendor": "Digital World Systems",    "vendor_state": "33"},
+    {"name": "Office Table and Chair Set",  "hsn": "94036000", "unit": "Set",   "gst": 18, "rate": [14000, 22000], "qty": [1, 2], "account": "Furniture & Fixtures", "itc": true,  "invoices_per_year": 1,  "vendor": "Comfort Furniture Mart",   "vendor_state": "29"},
+    {"name": "Staff Tea and Snacks",        "hsn": "996331",   "unit": "Month", "gst": 5,  "rate": [1200, 2500],   "qty": [1, 1], "account": "Staff Welfare",        "itc": false, "invoices_per_year": 6,  "vendor": "Annapurna Caterers",       "vendor_state": "29"}
+  ],
+
+  "accounts": [
+    {"name": "Sales",                 "group": "Revenue from Operations",        "statement": "PL"},
+    {"name": "Purchases",             "group": "Purchases of Stock-in-Trade",    "statement": "PL"},
+    {"name": "Rent",                  "group": "Other Expenses",                 "statement": "PL"},
+    {"name": "Telephone & Internet",  "group": "Other Expenses",                 "statement": "PL"},
+    {"name": "Advertisement",         "group": "Other Expenses",                 "statement": "PL"},
+    {"name": "Repairs & Maintenance", "group": "Other Expenses",                 "statement": "PL"},
+    {"name": "Professional Fees",     "group": "Other Expenses",                 "statement": "PL"},
+    {"name": "Staff Welfare",         "group": "Employee Benefits Expense",      "statement": "PL"},
+    {"name": "Round Off",             "group": "Other Expenses",                 "statement": "PL"},
+    {"name": "Computers",             "group": "Property, Plant and Equipment",  "statement": "BS"},
+    {"name": "Furniture & Fixtures",  "group": "Property, Plant and Equipment",  "statement": "BS"},
+    {"name": "Input CGST",            "group": "Other Current Assets",           "statement": "BS"},
+    {"name": "Input SGST",            "group": "Other Current Assets",           "statement": "BS"},
+    {"name": "Input IGST",            "group": "Other Current Assets",           "statement": "BS"},
+    {"name": "Output CGST",           "group": "Other Current Liabilities",      "statement": "BS"},
+    {"name": "Output SGST",           "group": "Other Current Liabilities",      "statement": "BS"},
+    {"name": "Output IGST",           "group": "Other Current Liabilities",      "statement": "BS"},
+    {"name": "Cash",                  "group": "Cash and Cash Equivalents",      "statement": "BS"}
+  ]
+}

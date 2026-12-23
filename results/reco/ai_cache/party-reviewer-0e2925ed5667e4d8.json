@@ -1,0 +1,27 @@
+{
+ "data": [
+  {
+   "item": 10,
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record the debit note for goods returned from Sai Power Solutions",
+   "entry": [
+    [
+     "Input GST",
+     4720.0,
+     0.0
+    ],
+    [
+     "Purchases",
+     0.0,
+     4720.0
+    ]
+   ],
+   "confidence": 0.98
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"item\": 10,\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the debit note for goods returned from Sai Power Solutions\",\n    \"entry\": [\n      [\"Input GST\", 4720.0, 0.0],\n      [\"Purchases\", 0.0, 4720.0]\n    ],\n    \"confidence\": 0.98\n  }\n]\n```",
+ "provider": "groq",
+ "seconds": 15.7,
+ "tokens": 2098
+}

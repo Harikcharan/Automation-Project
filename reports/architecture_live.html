@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance Assistant — Live Architecture</title>
+<style>
+:root{--bg:#0a1222;--ink:#e6edf7;--mute:#8fa3bf;--navy:#5aa9ff;--green:#3ddc84;--amber:#ffb547;--red:#ff6b6b;--violet:#a78bfa;--cyan:#22d3ee;--sky:#38bdf8}
+*{box-sizing:border-box}
+html,body{margin:0;background:radial-gradient(1200px 700px at 30% 10%,#13213d 0%,var(--bg) 60%);color:var(--ink);font-family:"Segoe UI",Inter,Arial,sans-serif;min-height:100%}
+.wrap{max-width:1320px;margin:0 auto;padding:22px max(16px,env(safe-area-inset-left)) 28px max(16px,env(safe-area-inset-right))}
+h1{margin:0;font-size:26px}
+h1 span{background:linear-gradient(90deg,var(--cyan),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mute);margin:6px 0 12px;font-size:14px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:12.5px;color:var(--mute);margin-bottom:10px;align-items:center}
+.legend i{display:inline-block;width:22px;height:0;border-top:2px dashed;vertical-align:middle;margin-right:6px}
+.card{background:linear-gradient(180deg,#0f1a30,#0c1528);border:1px solid #1f2d4a;border-radius:16px;padding:10px;box-shadow:0 20px 60px rgba(0,0,0,.45);overflow-x:auto}
+#main{width:100%;min-width:900px;height:auto;display:block}
+.box{fill:#111d35;stroke-width:1.6}
+.built{stroke:var(--green)} .new{stroke:var(--amber);stroke-dasharray:6 4} .rev{stroke:#9fb0c2}
+.know{stroke:var(--navy)} .learn{stroke:var(--violet)} .assist{stroke:var(--cyan)} .conn{stroke:var(--sky)} .ai{stroke:var(--violet)}
+.mini{fill:#0d1730;stroke:var(--navy);stroke-width:1.2}
+.t{font-weight:700;font-size:12.5px;fill:#fff}
+.s{font-size:10.5px;fill:#b9c6da}
+.m{font-size:10px;fill:#c9d5e6;font-family:Consolas,monospace}
+.lab{font-size:10px;fill:var(--mute);font-style:italic}
+.fl{font-size:10.5px;fill:var(--mute);font-weight:700;letter-spacing:1px}
+.frame{fill:none;stroke:#2a3a5c;stroke-dasharray:3 4}
+.base{fill:none;stroke-width:2;opacity:.18}
+.flow{fill:none;stroke-width:2;stroke-dasharray:7 7;animation:march 1s linear infinite}
+@keyframes march{to{stroke-dashoffset:-14}}
+.glow{filter:url(#glow)}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{stroke-opacity:.5}50%{stroke-opacity:1}}
+.entry{fill:#22d3ee;animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:.45}50%{opacity:1}}
+.tagb{font-size:8.5px;font-weight:700;letter-spacing:.8px}
+button{background:#16233f;color:var(--ink);border:1px solid #2a3a5c;border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit;font-size:12.5px}
+button:hover{border-color:var(--cyan)}
+.paused .flow,.paused .pulse,.paused .entry{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.flow,.pulse,.entry{animation:none}}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+@media (max-width:820px){.paths{grid-template-columns:1fr}}
+.pc{background:#101b31;border:1px solid #1f2d4a;border-left:4px solid;border-radius:12px;padding:12px 14px;min-width:0}
+.pc h3{margin:0 0 4px;font-size:15px}.pc .w{color:var(--mute);font-size:12px;margin-bottom:6px}
+.pc ol,.pc ul{margin:4px 0 6px 18px;padding:0;font-size:13px;line-height:1.5}
+.pc .why{font-size:12px;color:#c9d5e6;background:#0c1528;border-radius:8px;padding:7px 9px;margin-top:6px}
+.note{margin-top:12px;font-size:13px;color:#c9d5e6;background:#101b31;border:1px solid #1f2d4a;border-radius:12px;padding:10px 14px}
+.foot{color:var(--mute);font-size:12px;margin-top:10px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style></head><body>
+<div class="wrap" id="root">
+<h1><span>Finance Assistant</span> — live architecture</h1>
+<div class="sub">Connects to wherever the books live, understands how far the accounting has gone, finishes the full accounting cycle up to verified statements, and answers questions — learning from trusted sources every day.</div>
+<div class="legend">
+ <span><i style="border-color:var(--sky)"></i>connect</span>
+ <span><i style="border-color:var(--green)"></i>built &amp; tested</span>
+ <span><i style="border-color:var(--amber)"></i>new — being built</span>
+ <span><i style="border-color:var(--red)"></i>check failed → review</span>
+ <span><i style="border-color:var(--navy)"></i>RAG (chunk → embed → vector)</span>
+ <span><i style="border-color:var(--violet)"></i>learning</span>
+ <span><i style="border-color:var(--cyan)"></i>questions &amp; answers</span>
+ <span><svg width="14" height="14" style="display:inline;vertical-align:middle"><circle cx="7" cy="7" r="6" fill="#22d3ee"/></svg> entry point: where the tool continues from</span>
+ <button id="pp" type="button">⏸ Pause</button>
+</div>
+
+<div class="card">
+<svg id="main" viewBox="0 0 1000 705" role="img" aria-label="Animated architecture of the Finance Assistant">
+<defs>
+ <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+
+<rect class="frame" x="8" y="24" width="166" height="384" rx="10"/><text class="fl" x="14" y="16">0 · CONNECT</text>
+<rect class="frame" x="192" y="24" width="186" height="384" rx="10"/><text class="fl" x="198" y="16">UNDERSTAND (AI)</text>
+<rect class="frame" x="395" y="24" width="600" height="428" rx="10"/><text class="fl" x="401" y="16">PATH 1 · ACCOUNTING CYCLE — every number by code, saved in the SQL books</text>
+<rect class="frame" x="8" y="464" width="507" height="150" rx="10"/><text class="fl" x="14" y="478">PATH 2 · KNOWLEDGE (RAG)</text>
+<rect class="frame" x="527" y="464" width="468" height="150" rx="10"/><text class="fl" x="533" y="478">PATH 3 · ASK ANYTHING (generative AI)</text>
+
+<g id="links"></g>
+<g id="conns"></g>
+
+<rect class="box ai pulse" x="200" y="40" width="170" height="358" rx="8"/>
+<text class="tagb" x="210" y="55" fill="#a78bfa">AI · NEW</text>
+<text class="t" x="210" y="72">Understand the data</text>
+<text class="s" x="210" y="92" style="fill:#fff;font-weight:700">1 Schema mapping</text>
+<text class="m" x="214" y="107">"Vch Dt" → date</text>
+<text class="m" x="214" y="120">"Dr Amt" → debit</text>
+<text class="m" x="214" y="133">"Ledger" → account</text>
+<text class="s" x="210" y="155" style="fill:#fff;font-weight:700">2 How far is the work?</text>
+<text class="m" x="214" y="170">documents  → step 1</text>
+<text class="m" x="214" y="183">journal    → step 3</text>
+<text class="m" x="214" y="196">ledgers    → step 4</text>
+<text class="m" x="214" y="209">trial bal. → step 6</text>
+<text class="m" x="214" y="222">draft stmt → step 14</text>
+<text class="m" x="214" y="235">mixed      → merge</text>
+<text class="s" x="210" y="257" style="fill:#fff;font-weight:700">3 Entity type</text>
+<text class="s" x="214" y="272">proprietor / firm →</text>
+<text class="s" x="214" y="285">Trading, P&amp;L, Balance Sheet</text>
+<text class="s" x="214" y="300">company → Schedule III</text>
+<text class="s" x="210" y="322" style="fill:#fff;font-weight:700">4 Validate (code)</text>
+<text class="s" x="214" y="337">dates parse · Dr = Cr per</text>
+<text class="s" x="214" y="350">voucher · unsure → ask once</text>
+<text class="s" x="214" y="363">and remember</text>
+<text class="lab" x="210" y="388">uses rules from Path 2 ↓</text>
+
+<g id="cycle"></g>
+
+<rect class="box rev" x="405" y="372" width="285" height="64" rx="8"/>
+<text class="t" x="417" y="392">Human review queue</text>
+<text class="s" x="417" y="409">accountant approves doubtful entries,</text>
+<text class="s" x="417" y="423">adjustments and fixes — nothing silent</text>
+
+<g id="rag"></g>
+<text class="s" x="18" y="578">Libraries: <tspan style="fill:#fff">rules</tspan> (ICAI, Schedule III, standards, learned notes) + <tspan style="fill:#fff">company docs</tspan> (new):</text>
+<text class="s" x="18" y="592">leases, loan letters, contracts, minutes — to apply rules and find facts for adjustments.</text>
+<text class="s" x="18" y="606" style="fill:#ffd88a">Not for transactions: accounts need every row + exact amounts → SQL books.</text>
+
+<rect class="box assist pulse" x="537" y="487" width="380" height="118" rx="8"/>
+<text class="tagb" x="549" y="502" fill="#22d3ee">BUILT · S4</text>
+<text class="t" x="549" y="519">Finance Assistant (chat agent)</text>
+<text class="s" x="549" y="537">picks tools: SQL books · rule search · web · Python · stocks · memory</text>
+<text class="s" x="549" y="553">LLM brains (free): Gemini Flash → GPT-OSS → Qwen, auto fallback</text>
+<text class="s" x="549" y="569">writes answers, notes to accounts, commentary; explains failed checks</text>
+<text class="s" x="549" y="587" style="fill:#ff9b9b">safety: request check · injection guard · privacy filter · sandbox</text>
+<circle cx="960" cy="546" r="25" fill="#111d35" stroke="#22d3ee" stroke-width="1.6" class="pulse"/>
+<text class="t" x="960" y="551" text-anchor="middle">User</text>
+
+<rect class="box learn pulse" x="8" y="630" width="909" height="62" rx="8"/>
+<text class="tagb" x="20" y="645" fill="#a78bfa">BUILT · RUNS 08:00 · 14:00 · 20:00</text>
+<text class="t" x="20" y="662">Daily learning loop</text>
+<text class="s" x="20" y="680">trusted feeds (RBI, SEBI, Income Tax, GST, markets) → official notices → open questions → 3 advanced topics → practice exam marked by code → lessons → gated (trusted source · injection guard · ethics)</text>
+</svg>
+</div>
+
+<div class="paths">
+ <div class="pc" style="border-left-color:var(--green)"><h3 style="color:var(--green)">Path 1 · Connect → continue → close</h3><div class="w">The automation. Runs by itself.</div>
+  <ol><li><b>Connect</b> read-only to files, links, databases, Tally / ERPs, e-mail</li><li><b>Understand</b>: AI maps columns, finds how far the work has gone, and the entity type</li><li><b>Continue</b> from that point through the 14 steps of the accounting cycle</li><li>Doubtful items go to the accountant; checks must pass before reports</li></ol>
+  <div class="why">AI decides <b>what</b> should happen (mapping, classification, adjustments, notes). Code decides <b>how much</b> (every total, balance and check).</div></div>
+ <div class="pc" style="border-left-color:var(--navy)"><h3 style="color:var(--navy)">Path 2 · Knowledge (RAG)</h3><div class="w">Long text → searchable library.</div>
+  <ol><li>Rule library + company documents</li><li>Parse (PyMuPDF / Marker) → chunk by structure</li><li>Embed (E5) → FAISS vector store</li><li>Hybrid search + BGE re-rank → right page, with citation</li></ol>
+  <div class="why">This is where chunking, embedding and vector storage live. They find the right rule or fact; they never calculate numbers.</div></div>
+ <div class="pc" style="border-left-color:var(--cyan)"><h3 style="color:var(--cyan)">Path 3 · Ask anything</h3><div class="w">Generative AI on top of everything.</div>
+  <ul><li>"Sales in March?" → <b>SQL</b> on the books</li><li>"Why is the BS not balancing?" → <b>checks + explanation</b></li><li>"Is depreciation per Schedule II?" → <b>rule search</b></li><li>"Draft the accounting policies note" → <b>generative writing</b></li><li>"Nifty today?" → <b>internet / stocks</b></li></ul></div>
+</div>
+<div class="note"><b>LLM:</b> yes — the tool is generative AI. Free pre-trained LLMs (Gemini, GPT-OSS, Qwen) read, judge and write at every "AI + CODE" step; we do not train them — they improve through examples, memory, lessons and daily learning.</div>
+<div class="foot"><span>Green = built and tested · amber = being built (Dec 2026 – Jan 2027)</span><span>MBA research prototype · free tools only</span></div>
+</div>
+
+<script>
+const NS="http://www.w3.org/2000/svg", SVG=document.getElementById("main");
+const C={sky:"#38bdf8",green:"#3ddc84",amber:"#ffb547",red:"#ff6b6b",navy:"#5aa9ff",violet:"#a78bfa",cyan:"#22d3ee"};
+function el(tag,attrs,parent,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;(parent||SVG).appendChild(e);return e;}
+const defs=SVG.querySelector("defs");
+Object.entries(C).forEach(([k,v])=>{const m=el("marker",{id:"m"+k,viewBox:"0 0 10 10",refX:8,refY:5,markerWidth:7,markerHeight:7,orient:"auto-start-reverse"},defs);el("path",{d:"M0,0L10,5L0,10z",fill:v},m);});
+
+const cg=document.getElementById("conns");
+[["Files & folders","PDF · Excel · CSV · XML"],["Links","Google Sheets · OneDrive · URL"],["Databases","MySQL · PostgreSQL · SQL Srv"],["ERP systems","Tally · ERPNext · Odoo · Zoho"],["E-mail & drives","invoices by mail · Drive"]]
+.forEach(([a,b],i)=>{const y=40+i*74;el("rect",{class:"box conn pulse",x:15,y,width:150,height:60,rx:8,style:`animation-delay:${i*.3}s`},cg);
+ el("text",{class:"tagb",x:25,y:y+15,fill:i==0?"#3ddc84":"#ffb547"},cg,i==0?"BUILT (files)":"NEW");el("text",{class:"t",x:25,y:y+32},cg,a);el("text",{class:"s",x:25,y:y+48},cg,b);});
+
+const X=[405,555,705,855],Y=[40,150,260,372],W=135,H=66;
+const steps=[
+ [0,0,"1 · Read documents","S1 Marker OCR","b",0,1],[1,0,"2 · Journal","S2 rules + AI","b",1,0],[2,0,"3 · Ledgers","post & balance","b",0,1],[3,0,"4–5 · Trial balance","+ opening balances","b",0,0],
+ [3,1,"6 · Reconcile","bank · GST · parties","n",0,1],[2,1,"7 · Rectify errors","AI finds, you approve","n",1,0],[1,1,"8 · Adjustments","stock · depreciation ·","n",1,0],[0,1,"9 · Adjusted TB","after adjustments","n",0,0],
+ [0,2,"10 · Closing entries","profit → capital","n",0,0],[1,2,"11 · Statements","Trading·P&L·BS/Sch III","n",1,0],[2,2,"12 · Cash flow","indirect (AS 3)","n",0,0],[3,2,"13 · Notes","AI drafts policies,","n",1,0],
+ [3,3,"14 · Verify","S6 code checks","n",0,1],[2,3,"Reports","PDF · Excel · audit trail","n",0,0]];
+const extra={"8 · Adjustments":"accruals · provisions","13 · Notes":"schedules by code","11 · Statements":"S5"};
+const cy=document.getElementById("cycle");
+steps.forEach(([c,r,t,s,st,ai,en],i)=>{const x=X[c],y=Y[r];
+ el("rect",{class:"box pulse "+(st=="b"?"built":"new"),x,y,width:W,height:H,rx:8,style:`animation-delay:${(i*.22).toFixed(2)}s`},cy);
+ el("text",{class:"tagb",x:x+10,y:y+14,fill:st=="b"?"#3ddc84":"#ffb547"},cy,st=="b"?"BUILT":"NEW");
+ if(ai)el("text",{class:"tagb",x:x+W-8,y:y+14,fill:"#a78bfa","text-anchor":"end"},cy,"AI + CODE");
+ el("text",{class:"t",x:x+10,y:y+31},cy,t);el("text",{class:"s",x:x+10,y:y+46},cy,s);
+ if(extra[t])el("text",{class:"s",x:x+10,y:y+59},cy,extra[t]);
+ if(en){el("circle",{class:"entry",cx:x,cy:y,r:7},cy);el("path",{d:`M${x-2.5},${y-3.5} L${x+3.5},${y} L${x-2.5},${y+3.5}z`,fill:"#0a1222"},cy);}
+});
+
+const L=[];
+for(let i=0;i<5;i++)L.push([`M165,${70+i*74} H198`,"sky",1.0]);
+L.push(["M370,73 H403","green",.9]);
+L.push(["M540,73 H553","green",.5],["M690,73 H703","green",.5],["M840,73 H853","green",.5]);
+L.push(["M922,106 V148","amber",.8]);
+L.push(["M855,183 H842","amber",.5],["M705,183 H692","amber",.5],["M555,183 H542","amber",.5]);
+L.push(["M472,216 V258","amber",.8]);
+L.push(["M540,293 H553","amber",.5],["M690,293 H703","amber",.5],["M840,293 H853","amber",.5]);
+L.push(["M922,326 V370","amber",.8]);
+L.push(["M855,405 H842","amber",.5]);
+L.push(["M922,438 V446 H600 V438","red",2.2]);
+L.push(["M285,555 V400","navy",1.6]);
+L.push(["M510,532 H535","navy",.7],["M535,556 H510","navy",.7]);
+L.push(["M935,536 H919","cyan",.6],["M919,557 H935","cyan",.6]);
+L.push(["M260,630 V616","violet",.6],["M720,605 V628","violet",.6]);
+
+const g=document.getElementById("links");
+L.forEach(([d,m,dur],i)=>{const id="p"+i,c=C[m];
+ el("path",{d,class:"base",stroke:c},g);
+ el("path",{id,d,class:"flow",stroke:c,"marker-end":`url(#m${m})`},g);
+ for(let k=0;k<2;k++){const dot=el("circle",{r:3.2,fill:c,class:"glow"},g);const am=el("animateMotion",{dur:dur+"s",repeatCount:"indefinite",begin:(-k*dur/2-i*.11).toFixed(2)+"s"},dot);el("mpath",{href:"#"+id},am);}
+});
+
+const rg=document.getElementById("rag");
+el("rect",{class:"box know pulse",x:15,y:487,width:495,height:70,rx:8},rg);
+el("text",{class:"tagb",x:25,y:501,fill:"#5aa9ff"},rg,"BUILT (rules) · NEW (company documents)");
+const R=[["Libraries","rules + company",25,92],["Parse","PyMuPDF",130,62],["Chunk","by structure",205,66],["Embed","E5 base",284,62],["Vector","FAISS",359,56],["Search","hybrid+rerank",428,76]];
+R.forEach(([a,b,x,w],i)=>{el("rect",{class:"mini",x,y:509,width:w,height:40,rx:6},rg);el("text",{class:"t",x:x+6,y:525,style:"font-size:11px"},rg,a);el("text",{class:"s",x:x+6,y:540,style:"font-size:9.5px"},rg,b);
+ if(i<R.length-1){const x1=x+w,x2=R[i+1][2];const d=`M${x1},529 H${x2-1}`;el("path",{d,class:"base",stroke:C.navy},rg);el("path",{d,class:"flow",stroke:C.navy},rg);}});
+
+const root=document.getElementById("root"),pp=document.getElementById("pp");
+pp.onclick=()=>{const p=root.classList.toggle("paused");p?SVG.pauseAnimations():SVG.unpauseAnimations();pp.textContent=p?"▶ Play":"⏸ Pause";};
+</script>
+</body></html>

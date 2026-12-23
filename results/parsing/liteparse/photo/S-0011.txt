@@ -1,0 +1,28 @@
+
+--- Page 1 ---
+                                                    TAX INVOICE
+Sri Lakshmi Electricals
+No. 7,                                          -
+GSTIN:    Industrial Area, Bengaluru, Karnataka  564012
+          20FTRPR1424S22H
+
+                                                                       Invoice No: SLE/25-26/011
+                                                                       Invoice Date: 30-May-2025
+No. 29, Industrial Area,   Hubball,             567123    of
+                                                                       Place
+GSTIN:                         -                                                Supply: Kamataka (29)
+State: Kamataka    (Code   29
+          Description of   Goods / Services               ay               [unt    | Ratems)      Amount (Rs)
+          LED Bulb 9W                                     161                   Nos      104.75           16,864.75 |
+          Copper Wire 1.5 sq mm 80m                                    2         ca    138778     |         2775.56
+                                                          Taxable Value                                19,640.31
+                                                                                               |           1,767.63
+                                                          CGST@            9%                                     |
+                                                          SGST@9%                              |       1,767.63   |
+                                                          Round         Off                    |                043|
+                                                                [Total (Rs)                    1       23,176.00  |
+Amount in words: Rupees Twenty Three Thousand One Hundred Seventy Six  Only
+
+                                                                                       For Sri Lakshmi Electricals
+
+                                                                                              Authorised Signatory

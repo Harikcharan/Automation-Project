@@ -1,0 +1,21 @@
+# TAX INVOICE 
+
+|Sri Lakshmi Electricals}<br>Fe ee<br>No. 7, Industrial Area, Bengaluru, Karnataka - 564012<br>GSTIN: 29FTRPR1424S2ZH<br>State: Karnataka (Code 29)|||||
+|---|---|---|---|---|
+|<br>Bill To:<br>Ganesh Electric Stores\|<br>No. 40, Market Street, Mysuru, Karnataka - 562646<br>GSTIN: 29YXXCT5310P1ZF<br>State: Karnataka (Code 29)||Invoice No: SL<br>Invoice Date:<br>Place ofSuppl|E/25-26/019]<br>26-Jul-2025]<br>y: Karnataka (29)||
+|S.No Description of Goods / Services|HSN/SAC|Qty\|<br>Unit<br>|Rate (Rs.) \|<br>|Amount (Rs.)<br>|
+|<br>1<br>Copper Wire 1.5 sq mm90m)|85444999]|6<br>Coil|1,458.61|8,751.66|
+|||Taxable Value}||8,751.66|
+|||CGST @ 9%||787.65)|
+|||SGST @ 9%]||787.65]|
+|||Round Off||0.04<br>|
+|||Total (Rs.)\|||10,327.00\||
+
+
+
+Amount in words: Rupees Ten Thousand Three Hundred Twenty Seven Only) 
+
+For Sri Lakshmi Electricals} 
+
+Authorised Signatory 
+

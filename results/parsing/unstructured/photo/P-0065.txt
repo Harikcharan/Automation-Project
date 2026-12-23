@@ -1,0 +1,21 @@
+Digital World Systems No. 190, Gandhi Nagar, Chennai, Tamil Nadu - 609038 GSTIN SSLABCW2442R1ZQ
+Billed To Sri Lakshmi Electricals
+No.7. Industrial Area, Bengalurs, Kamataka - 564012 GSTIN: 29FTRPR1424527H
+State: Kamataka (Code 29)
+tem HSN Qty Rate
+Laptop 6 1668 84713010 156,408.16
+Taxable 56,408.16
+In words: Rupees Sixty Six Thousand Five Hundred Sixty Two Only
+Thank you for your business. This isa computer-generated invoice.
+INVOICE
+1 (Original for Recipient,
+Invoice # DWs/696 Invoice Date 21/03/2026 Place of Supply Kamataka (29) Supplier State Tamil Nadu (33)
+GST% CGST sest —jasT 18% 0.00 0.00 10,153.47
+Total 66,561.63
+Sub Total (Taxable) cast
+SGST
+IGST
+Rounding
+56,408.16 0.00 0.00 10,153.47 0.37
+Grand Total (INR)
+66,562.00

@@ -1,0 +1,23 @@
+Om Electricals INVOICE
+No.238,1stCross,Bengaluru,Karnataka-562724 Tax Invoice(Original forRecipient)
+GSTIN29MFKPB2697M1ZI
+Invoice#OE/436
+Billed To InvoiceDate02/03/2026
+Sri LakshmiElectricals Place of SupplyKarnataka(29)
+No.7,IndustrialArea,Bengaluru,Karnataka-564012 SupplierStateKarnataka(29)
+GSTIN:29FTRPR1424S2ZH
+State:Karnataka(Code29)
+Taxable GST% CGST SGST IGST Total
+# Item HSN Qty Rate
+11,395.90 18% 1,025.63 1,025.63 0.00 13,447.16
+1 CopperWire1.5sqmm90m 85444999 10 1,139.59
+3,890.70 18% 350.16 350.16 0.00 4,591.02
+2 LEDBulb9W 85395000 54 72.05
+Sub Total (Taxable) 15,286.60
+CGST 1,375.79
+SGST 1,375.79
+IGST 0.00
+Rounding -0.18
+Grand Total (INR) 18,038.00
+Inwords:RupeesEighteenThousandThirtyEightOnly
+Thankyouforyourbusiness.Thisisacomputer-generated invoice.

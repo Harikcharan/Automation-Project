@@ -1,0 +1,247 @@
+﻿  entry builder check: every answer-key entry rebuilt exactly from its decisions
+
+=== rules ===
+[rules] done in 0.0 s
+
+=== tfidf_lr ===
+[tfidf_lr] done in 7.0 s
+
+=== knn_bge_small ===
+.venv\Scripts\python : 
+At line:1 char:344
++ ... ARNING="1"; .venv\Scripts\python scripts\classification.py *> results ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights:  22%|██▏       | 44/199 [00:00<00:00, 437.05it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1169.38it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits 
+and faster downloads.
+[knn_bge_small] done in 176.4 s
+
+=== knn_e5_base ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits 
+and faster downloads.
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 16/199 [00:00<00:01, 153.39it/s]
+Loading weights:  16%|█▌        | 32/199 [00:00<00:01, 149.13it/s]
+Loading weights:  26%|██▌       | 51/199 [00:00<00:00, 165.30it/s]
+Loading weights:  34%|███▍      | 68/199 [00:00<00:00, 145.68it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 364.84it/s]
+[knn_e5_base] done in 538.6 s
+
+method                 entry exam entry HARD  account  GST cr.  cash/cr   hard set by source
+rules                       98.3%      36.3%    98.3%   100.0%   100.0%   bank_statement 28%  cash_voucher 33%  invoice 54%
+tfidf_lr                    93.6%      36.3%    95.3%   100.0%    90.0%   bank_statement 31%  cash_voucher 33%  invoice 49%
+knn_e5_base                 88.9%      46.0%    93.3%   100.0%    74.0%   bank_statement 27%  cash_voucher 61%  invoice 77%
+knn_bge_small               87.6%      46.0%    93.0%    95.7%    68.0%   bank_statement 30%  cash_voucher 61%  invoice 71%
+  entry builder check: every answer-key entry rebuilt exactly from its decisions
+
+=== llm_zero__qwen25_3b ===
+[llm_zero__qwen25_3b] 0 done, 536 to go
+  [llm_zero__qwen25_3b] 20/536  (6.4 s each, about 55 min left)
+  [llm_zero__qwen25_3b] 40/536  (6.1 s each, about 51 min left)
+  [llm_zero__qwen25_3b] 60/536  (6.1 s each, about 48 min left)
+  [llm_zero__qwen25_3b] 80/536  (5.6 s each, about 43 min left)
+  [llm_zero__qwen25_3b] 100/536  (5.6 s each, about 40 min left)
+  [llm_zero__qwen25_3b] 120/536  (5.6 s each, about 38 min left)
+  [llm_zero__qwen25_3b] 140/536  (5.8 s each, about 38 min left)
+  [llm_zero__qwen25_3b] 160/536  (6.2 s each, about 39 min left)
+  [llm_zero__qwen25_3b] 180/536  (6.4 s each, about 38 min left)
+  [llm_zero__qwen25_3b] 200/536  (6.9 s each, about 38 min left)
+  [llm_zero__qwen25_3b] 220/536  (6.9 s each, about 36 min left)
+  [llm_zero__qwen25_3b] 240/536  (7.4 s each, about 36 min left)
+  [llm_zero__qwen25_3b] 260/536  (7.4 s each, about 34 min left)
+  [llm_zero__qwen25_3b] 280/536  (7.7 s each, about 33 min left)
+  [llm_zero__qwen25_3b] 300/536  (7.8 s each, about 31 min left)
+  [llm_zero__qwen25_3b] 320/536  (8.0 s each, about 29 min left)
+  [llm_zero__qwen25_3b] 340/536  (8.0 s each, about 26 min left)
+  [llm_zero__qwen25_3b] 360/536  (7.8 s each, about 23 min left)
+  [llm_zero__qwen25_3b] 380/536  (7.6 s each, about 20 min left)
+  [llm_zero__qwen25_3b] 400/536  (7.5 s each, about 17 min left)
+  [llm_zero__qwen25_3b] 420/536  (7.3 s each, about 14 min left)
+  [llm_zero__qwen25_3b] 440/536  (7.1 s each, about 11 min left)
+  [llm_zero__qwen25_3b] 460/536  (7.0 s each, about 9 min left)
+  [llm_zero__qwen25_3b] 480/536  (6.8 s each, about 6 min left)
+  [llm_zero__qwen25_3b] 500/536  (6.7 s each, about 4 min left)
+  [llm_zero__qwen25_3b] 520/536  (6.6 s each, about 2 min left)
+  [llm_zero__qwen25_3b] 536/536  (6.5 s each, about 0 min left)
+[llm_zero__qwen25_3b] done in 3468.1 s
+
+=== llm_zero__llama32_3b ===
+[llm_zero__llama32_3b] 0 done, 536 to go
+  [llm_zero__llama32_3b] 20/536  (5.6 s each, about 48 min left)
+  [llm_zero__llama32_3b] 40/536  (4.7 s each, about 39 min left)
+  [llm_zero__llama32_3b] 60/536  (4.5 s each, about 36 min left)
+  [llm_zero__llama32_3b] 80/536  (4.3 s each, about 32 min left)
+  [llm_zero__llama32_3b] 100/536  (4.2 s each, about 31 min left)
+  [llm_zero__llama32_3b] 120/536  (4.1 s each, about 29 min left)
+  [llm_zero__llama32_3b] 140/536  (4.1 s each, about 27 min left)
+  [llm_zero__llama32_3b] 160/536  (4.1 s each, about 26 min left)
+  [llm_zero__llama32_3b] 180/536  (4.2 s each, about 25 min left)
+  [llm_zero__llama32_3b] 200/536  (4.4 s each, about 25 min left)
+  [llm_zero__llama32_3b] 220/536  (4.3 s each, about 23 min left)
+  [llm_zero__llama32_3b] 240/536  (4.3 s each, about 21 min left)
+  [llm_zero__llama32_3b] 260/536  (4.3 s each, about 20 min left)
+  [llm_zero__llama32_3b] 280/536  (4.2 s each, about 18 min left)
+  [llm_zero__llama32_3b] 300/536  (4.2 s each, about 17 min left)
+  [llm_zero__llama32_3b] 320/536  (4.2 s each, about 15 min left)
+  [llm_zero__llama32_3b] 340/536  (4.2 s each, about 14 min left)
+  [llm_zero__llama32_3b] 360/536  (4.2 s each, about 12 min left)
+  [llm_zero__llama32_3b] 380/536  (4.2 s each, about 11 min left)
+  [llm_zero__llama32_3b] 400/536  (4.3 s each, about 10 min left)
+  [llm_zero__llama32_3b] 420/536  (4.3 s each, about 8 min left)
+  [llm_zero__llama32_3b] 440/536  (4.3 s each, about 7 min left)
+  [llm_zero__llama32_3b] 460/536  (4.3 s each, about 5 min left)
+  [llm_zero__llama32_3b] 480/536  (4.3 s each, about 4 min left)
+  [llm_zero__llama32_3b] 500/536  (4.4 s each, about 3 min left)
+  [llm_zero__llama32_3b] 520/536  (4.4 s each, about 1 min left)
+  [llm_zero__llama32_3b] 536/536  (4.3 s each, about 0 min left)
+[llm_zero__llama32_3b] done in 2320.6 s
+
+=== llm_zero__gemma2_2b ===
+[llm_zero__gemma2_2b] 0 done, 536 to go
+  [llm_zero__gemma2_2b] 20/536  (9.6 s each, about 83 min left)
+  [llm_zero__gemma2_2b] 40/536  (9.8 s each, about 81 min left)
+  [llm_zero__gemma2_2b] 60/536  (10.5 s each, about 83 min left)
+  [llm_zero__gemma2_2b] 80/536  (10.1 s each, about 77 min left)
+  [llm_zero__gemma2_2b] 100/536  (10.6 s each, about 77 min left)
+  [llm_zero__gemma2_2b] 120/536  (11.1 s each, about 77 min left)
+  [llm_zero__gemma2_2b] 140/536  (11.5 s each, about 76 min left)
+  [llm_zero__gemma2_2b] 160/536  (11.6 s each, about 72 min left)
+  [llm_zero__gemma2_2b] 180/536  (11.4 s each, about 68 min left)
+  [llm_zero__gemma2_2b] 200/536  (11.5 s each, about 64 min left)
+  [llm_zero__gemma2_2b] 220/536  (11.6 s each, about 61 min left)
+  [llm_zero__gemma2_2b] 240/536  (11.5 s each, about 57 min left)
+  [llm_zero__gemma2_2b] 260/536  (11.5 s each, about 53 min left)
+  [llm_zero__gemma2_2b] 280/536  (11.3 s each, about 48 min left)
+  [llm_zero__gemma2_2b] 300/536  (11.3 s each, about 45 min left)
+  [llm_zero__gemma2_2b] 320/536  (11.4 s each, about 41 min left)
+  [llm_zero__gemma2_2b] 340/536  (11.3 s each, about 37 min left)
+  [llm_zero__gemma2_2b] 360/536  (11.4 s each, about 33 min left)
+  [llm_zero__gemma2_2b] 380/536  (11.4 s each, about 30 min left)
+  [llm_zero__gemma2_2b] 400/536  (11.5 s each, about 26 min left)
+  [llm_zero__gemma2_2b] 420/536  (11.4 s each, about 22 min left)
+  [llm_zero__gemma2_2b] 440/536  (11.4 s each, about 18 min left)
+  [llm_zero__gemma2_2b] 460/536  (11.4 s each, about 14 min left)
+  [llm_zero__gemma2_2b] 480/536  (11.3 s each, about 11 min left)
+  [llm_zero__gemma2_2b] 500/536  (11.4 s each, about 7 min left)
+  [llm_zero__gemma2_2b] 520/536  (11.4 s each, about 3 min left)
+  [llm_zero__gemma2_2b] 536/536  (11.4 s each, about 0 min left)
+[llm_zero__gemma2_2b] done in 6127.1 s
+
+=== llm_zero__phi35 ===
+[llm_zero__phi35] 0 done, 536 to go
+  [llm_zero__phi35] 20/536  (14.4 s each, about 124 min left)
+  [llm_zero__phi35] 40/536  (12.1 s each, about 100 min left)
+  [llm_zero__phi35] 60/536  (11.5 s each, about 91 min left)
+  [llm_zero__phi35] 80/536  (10.5 s each, about 80 min left)
+  [llm_zero__phi35] 100/536  (10.3 s each, about 75 min left)
+  [llm_zero__phi35] 120/536  (10.1 s each, about 70 min left)
+  [llm_zero__phi35] 140/536  (10.0 s each, about 66 min left)
+  [llm_zero__phi35] 160/536  (10.2 s each, about 64 min left)
+  [llm_zero__phi35] 180/536  (10.1 s each, about 60 min left)
+  [llm_zero__phi35] 200/536  (10.2 s each, about 57 min left)
+  [llm_zero__phi35] 220/536  (10.0 s each, about 53 min left)
+  [llm_zero__phi35] 240/536  (10.2 s each, about 50 min left)
+  [llm_zero__phi35] 260/536  (10.0 s each, about 46 min left)
+  [llm_zero__phi35] 280/536  (10.0 s each, about 43 min left)
+  [llm_zero__phi35] 300/536  (10.0 s each, about 39 min left)
+  [llm_zero__phi35] 320/536  (10.1 s each, about 36 min left)
+  [llm_zero__phi35] 340/536  (10.1 s each, about 33 min left)
+  [llm_zero__phi35] 360/536  (10.1 s each, about 30 min left)
+  [llm_zero__phi35] 380/536  (10.0 s each, about 26 min left)
+  [llm_zero__phi35] 400/536  (10.0 s each, about 23 min left)
+  [llm_zero__phi35] 420/536  (10.0 s each, about 19 min left)
+  [llm_zero__phi35] 440/536  (9.9 s each, about 16 min left)
+  [llm_zero__phi35] 460/536  (9.9 s each, about 13 min left)
+  [llm_zero__phi35] 480/536  (9.8 s each, about 9 min left)
+  [llm_zero__phi35] 500/536  (9.7 s each, about 6 min left)
+  [llm_zero__phi35] 520/536  (9.6 s each, about 3 min left)
+  [llm_zero__phi35] 536/536  (9.6 s each, about 0 min left)
+[llm_zero__phi35] done in 5151.1 s
+
+=== llm_zero__qwen25_7b ===
+[llm_zero__qwen25_7b] 0 done, 536 to go
+  [llm_zero__qwen25_7b] 20/536  (18.3 s each, about 158 min left)
+  [llm_zero__qwen25_7b] 40/536  (15.1 s each, about 124 min left)
+  [llm_zero__qwen25_7b] 60/536  (14.3 s each, about 114 min left)
+  [llm_zero__qwen25_7b] 80/536  (13.0 s each, about 99 min left)
+  [llm_zero__qwen25_7b] 100/536  (12.8 s each, about 93 min left)
+  [llm_zero__qwen25_7b] 120/536  (12.5 s each, about 87 min left)
+  [llm_zero__qwen25_7b] 140/536  (12.3 s each, about 81 min left)
+  [llm_zero__qwen25_7b] 160/536  (12.5 s each, about 78 min left)
+  [llm_zero__qwen25_7b] 180/536  (12.4 s each, about 74 min left)
+  [llm_zero__qwen25_7b] 200/536  (12.5 s each, about 70 min left)
+  [llm_zero__qwen25_7b] 220/536  (12.2 s each, about 64 min left)
+  [llm_zero__qwen25_7b] 240/536  (12.4 s each, about 61 min left)
+  [llm_zero__qwen25_7b] 260/536  (12.2 s each, about 56 min left)
+  [llm_zero__qwen25_7b] 280/536  (12.2 s each, about 52 min left)
+  [llm_zero__qwen25_7b] 300/536  (12.2 s each, about 48 min left)
+  [llm_zero__qwen25_7b] 320/536  (12.3 s each, about 44 min left)
+  [llm_zero__qwen25_7b] 340/536  (12.1 s each, about 40 min left)
+  [llm_zero__qwen25_7b] 360/536  (12.1 s each, about 35 min left)
+  [llm_zero__qwen25_7b] 380/536  (12.1 s each, about 31 min left)
+  [llm_zero__qwen25_7b] 400/536  (12.1 s each, about 27 min left)
+  [llm_zero__qwen25_7b] 420/536  (12.0 s each, about 23 min left)
+  [llm_zero__qwen25_7b] 440/536  (12.0 s each, about 19 min left)
+  [llm_zero__qwen25_7b] 460/536  (12.0 s each, about 15 min left)
+  [llm_zero__qwen25_7b] 480/536  (11.8 s each, about 11 min left)
+  [llm_zero__qwen25_7b] 500/536  (11.8 s each, about 7 min left)
+  [llm_zero__qwen25_7b] 520/536  (11.7 s each, about 3 min left)
+  [llm_zero__qwen25_7b] 536/536  (11.7 s each, about 0 min left)
+[llm_zero__qwen25_7b] done in 6279.5 s
+
+=== llm_zero__llama31_8b ===
+[llm_zero__llama31_8b] 0 done, 536 to go
+  [llm_zero__llama31_8b] 20/536  (18.4 s each, about 159 min left)
+  [llm_zero__llama31_8b] 40/536  (14.9 s each, about 123 min left)
+  [llm_zero__llama31_8b] 60/536  (13.9 s each, about 110 min left)
+  [llm_zero__llama31_8b] 80/536  (12.7 s each, about 96 min left)
+  [llm_zero__llama31_8b] 100/536  (12.5 s each, about 90 min left)
+  [llm_zero__llama31_8b] 120/536  (12.2 s each, about 84 min left)
+  [llm_zero__llama31_8b] 140/536  (12.0 s each, about 79 min left)
+  [llm_zero__llama31_8b] 160/536  (12.2 s each, about 76 min left)
+  [llm_zero__llama31_8b] 180/536  (12.0 s each, about 71 min left)
+  [llm_zero__llama31_8b] 200/536  (12.1 s each, about 68 min left)
+  [llm_zero__llama31_8b] 220/536  (11.8 s each, about 62 min left)
+  [llm_zero__llama31_8b] 240/536  (12.0 s each, about 59 min left)
+  [llm_zero__llama31_8b] 260/536  (11.9 s each, about 55 min left)
+  [llm_zero__llama31_8b] 280/536  (11.8 s each, about 50 min left)
+  [llm_zero__llama31_8b] 300/536  (11.8 s each, about 47 min left)
+  [llm_zero__llama31_8b] 320/536  (11.9 s each, about 43 min left)
+  [llm_zero__llama31_8b] 340/536  (11.7 s each, about 38 min left)
+  [llm_zero__llama31_8b] 360/536  (11.7 s each, about 34 min left)
+  [llm_zero__llama31_8b] 380/536  (11.7 s each, about 30 min left)
+  [llm_zero__llama31_8b] 400/536  (11.6 s each, about 26 min left)
+  [llm_zero__llama31_8b] 420/536  (11.6 s each, about 22 min left)
+  [llm_zero__llama31_8b] 440/536  (11.5 s each, about 18 min left)
+  [llm_zero__llama31_8b] 460/536  (11.5 s each, about 15 min left)
+  [llm_zero__llama31_8b] 480/536  (11.4 s each, about 11 min left)
+  [llm_zero__llama31_8b] 500/536  (11.3 s each, about 7 min left)
+  [llm_zero__llama31_8b] 520/536  (11.3 s each, about 3 min left)
+  [llm_zero__llama31_8b] 536/536  (11.2 s each, about 0 min left)
+[llm_zero__llama31_8b] done in 6028.9 s
+
+Best two AI models on the practice set: Qwen 2.5 7B (43.9%), Llama 3.1 8B (43.0%)
+
+=== llm_fewshot__qwen25_7b ===
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  49%|████▊     | 97/199 [00:00<00:00, 955.03it/s]Loading weights:  97%|█████████▋| 193/199 [00:00<00:00, 675.54it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 727.02it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[llm_fewshot__qwen25_7b] 0 done, 422 to go
+  [llm_fewshot__qwen25_7b] 20/422  (71.7 s each, about 481 min left)
+  [llm_fewshot__qwen25_7b] 40/422  (63.4 s each, about 404 min left)
+  [llm_fewshot__qwen25_7b] 60/422  (59.4 s each, about 358 min left)
+  [llm_fewshot__qwen25_7b] 80/422  (53.2 s each, about 303 min left)
+  [llm_fewshot__qwen25_7b] 100/422  (54.8 s each, about 294 min left)
+  [llm_fewshot__qwen25_7b] 120/422  (56.0 s each, about 282 min left)
+  [llm_fewshot__qwen25_7b] 140/422  (54.6 s each, about 257 min left)
+  [llm_fewshot__qwen25_7b] 160/422  (53.9 s each, about 235 min left)
+  [llm_fewshot__qwen25_7b] 180/422  (57.3 s each, about 231 min left)
+  [llm_fewshot__qwen25_7b] 200/422  (56.2 s each, about 208 min left)
+  [llm_fewshot__qwen25_7b] 220/422  (55.9 s each, about 188 min left)
+  [llm_fewshot__qwen25_7b] 240/422  (54.1 s each, about 164 min left)
+  [llm_fewshot__qwen25_7b] 260/422  (53.1 s each, about 143 min left)

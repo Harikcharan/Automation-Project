@@ -1,0 +1,824 @@
+﻿
+======================================================================
+ tesseract
+======================================================================
+
+[tesseract] parsing 92 invoices x 3 versions = 276 documents
+
+[tesseract] field accuracy (share of invoice fields read correctly):
+   digital   94.8%   fully-correct invoices: 60/92   avg 5.723 s/doc
+   scanned   88.0%   fully-correct invoices: 40/92   avg 346.478 s/doc
+   photo     56.8%   fully-correct invoices: 6/92   avg 6.925 s/doc
+   all       79.8%   fully-correct invoices: 106/276   avg 119.709 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\tesseract
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ rapidocr
+======================================================================
+
+[rapidocr] parsing 92 invoices x 3 versions = 276 documents
+  30/276 documents
+  60/276 documents
+  90/276 documents
+  120/276 documents
+  150/276 documents
+  180/276 documents
+  210/276 documents
+  240/276 documents
+  270/276 documents
+  276/276 documents
+
+[rapidocr] field accuracy (share of invoice fields read correctly):
+   digital   86.4%   fully-correct invoices: 24/92   avg 40.405 s/doc
+   scanned   82.2%   fully-correct invoices: 2/92   avg 38.43 s/doc
+   photo     76.6%   fully-correct invoices: 7/92   avg 34.915 s/doc
+   all       81.7%   fully-correct invoices: 33/276   avg 37.917 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\rapidocr
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ liteparse
+======================================================================
+
+[liteparse] parsing 92 invoices x 3 versions = 276 documents
+  30/276 documents
+  60/276 documents
+  90/276 documents
+  120/276 documents
+  150/276 documents
+  180/276 documents
+  210/276 documents
+  240/276 documents
+  270/276 documents
+  276/276 documents
+
+[liteparse] field accuracy (share of invoice fields read correctly):
+   digital   96.3%   fully-correct invoices: 66/92   avg 0.385 s/doc
+   scanned   91.0%   fully-correct invoices: 47/92   avg 3.549 s/doc
+   photo     39.1%   fully-correct invoices: 3/92   avg 2.396 s/doc
+   all       75.5%   fully-correct invoices: 116/276   avg 2.11 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\liteparse
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ marker
+======================================================================
+
+[marker] parsing 92 invoices x 3 versions = 276 documents
+.\.venv\Scripts\python : 
+At line:1 char:391
++ ... ,'easyocr'; .\.venv\Scripts\python -u scripts\parsing\run_all.py --on ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]D:\Empirical_Research\Automation 
+Project\.venv-marker\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` 
+cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in 
+C:\Users\ADMIN\.cache\huggingface\hub. Caching files will still work but in a degraded version that might require more 
+space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment 
+variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In 
+order to activate developer mode, see this article: 
+https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits 
+and faster downloads.
+D:\Empirical_Research\Automation Project\.venv-marker\Lib\site-packages\huggingface_hub\file_download.py:149: 
+UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your 
+machine does not support them in C:\Users\ADMIN\.cache\huggingface\hub\models--datalab-to--indra-ocr. Caching files 
+will still work but in a degraded version that might require more space on your disk. This warning can be disabled by 
+setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see 
+https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In 
+order to activate developer mode, see this article: 
+https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+
+Fetching 30 files:   3%|▎         | 1/30 [00:00<00:10,  2.73it/s]
+Fetching 30 files:   7%|▋         | 2/30 [00:02<00:36,  1.30s/it]
+Fetching 30 files:  13%|█▎        | 4/30 [00:02<00:15,  1.70it/s]
+Fetching 30 files:  17%|█▋        | 5/30 [00:03<00:12,  1.93it/s]
+Fetching 30 files:  20%|██        | 6/30 [00:03<00:10,  2.24it/s]
+Fetching 30 files:  23%|██▎       | 7/30 [00:03<00:08,  2.57it/s]
+Fetching 30 files:  30%|███       | 9/30 [00:04<00:07,  2.95it/s]
+Fetching 30 files:  33%|███▎      | 10/30 [00:04<00:05,  3.34it/s]
+Fetching 30 files:  40%|████      | 12/30 [00:04<00:03,  4.95it/s]
+Fetching 30 files:  43%|████▎     | 13/30 [00:04<00:03,  4.65it/s]
+Fetching 30 files:  47%|████▋     | 14/30 [00:04<00:03,  4.50it/s]
+Fetching 30 files:  50%|█████     | 15/30 [00:05<00:03,  4.68it/s]
+Fetching 30 files:  60%|██████    | 18/30 [00:05<00:03,  3.98it/s]
+Fetching 30 files:  63%|██████▎   | 19/30 [00:06<00:02,  4.19it/s]
+Fetching 30 files:  67%|██████▋   | 20/30 [00:06<00:02,  4.01it/s]
+Fetching 30 files:  70%|███████   | 21/30 [00:06<00:01,  4.63it/s]
+Fetching 30 files:  73%|███████▎  | 22/30 [00:06<00:01,  4.57it/s]
+Fetching 30 files:  80%|████████  | 24/30 [00:07<00:01,  5.43it/s]
+Fetching 30 files:  83%|████████▎ | 25/30 [00:07<00:01,  4.78it/s]
+Fetching 30 files:  90%|█████████ | 27/30 [00:08<00:00,  3.72it/s]
+Fetching 30 files:  93%|█████████▎| 28/30 [00:08<00:00,  3.36it/s]
+Fetching 30 files:  97%|█████████▋| 29/30 [00:08<00:00,  3.91it/s]
+Fetching 30 files: 100%|██████████| 30/30 [00:08<00:00,  3.46it/s]
+2026-11-28 11:40:40,507 [INFO] marker: Table processing stats: {'tables_ocr': 1, 'tables_total': 1}
+2026-11-28 11:40:47,230 [INFO] marker: Table processing stats: {'tables_ocr': 2, 'tables_total': 1}
+2026-11-28 11:40:53,848 [INFO] marker: Table processing stats: {'tables_ocr': 3, 'tables_total': 1}
+2026-11-28 11:40:57,744 [INFO] marker: Table processing stats: {'tables_ocr': 4, 'tables_total': 1}
+2026-11-28 11:41:04,421 [INFO] marker: Table processing stats: {'tables_ocr': 5, 'tables_total': 1}
+2026-11-28 11:41:10,962 [INFO] marker: Table processing stats: {'tables_ocr': 6, 'tables_total': 1}
+2026-11-28 11:41:17,248 [INFO] marker: Table processing stats: {'tables_ocr': 7, 'tables_total': 1}
+2026-11-28 11:41:24,572 [INFO] marker: Table processing stats: {'tables_ocr': 8, 'tables_total': 1}
+2026-11-28 11:41:31,075 [INFO] marker: Table processing stats: {'tables_ocr': 9, 'tables_total': 1}
+2026-11-28 11:41:37,004 [INFO] marker: Table processing stats: {'tables_ocr': 10, 'tables_total': 1}
+2026-11-28 11:41:44,266 [INFO] marker: Table processing stats: {'tables_ocr': 11, 'tables_total': 1}
+2026-11-28 11:41:50,756 [INFO] marker: Table processing stats: {'tables_ocr': 12, 'tables_total': 1}
+2026-11-28 11:41:56,394 [INFO] marker: Table processing stats: {'tables_ocr': 13, 'tables_total': 1}
+2026-11-28 11:42:03,487 [INFO] marker: Table processing stats: {'tables_ocr': 14, 'tables_total': 1}
+2026-11-28 11:42:09,940 [INFO] marker: Table processing stats: {'tables_ocr': 15, 'tables_total': 1}
+2026-11-28 11:42:14,414 [INFO] marker: Table processing stats: {'tables_ocr': 16, 'tables_total': 1}
+2026-11-28 11:42:21,444 [INFO] marker: Table processing stats: {'tables_ocr': 17, 'tables_total': 1}
+2026-11-28 11:42:27,859 [INFO] marker: Table processing stats: {'tables_ocr': 18, 'tables_total': 1}
+2026-11-28 11:42:33,032 [INFO] marker: Table processing stats: {'tables_ocr': 19, 'tables_total': 1}
+2026-11-28 11:42:39,885 [INFO] marker: Table processing stats: {'tables_ocr': 20, 'tables_total': 1}
+2026-11-28 11:42:46,147 [INFO] marker: Table processing stats: {'tables_ocr': 21, 'tables_total': 1}
+2026-11-28 11:42:50,512 [INFO] marker: Table processing stats: {'tables_ocr': 22, 'tables_total': 1}
+2026-11-28 11:42:56,957 [INFO] marker: Table processing stats: {'tables_ocr': 23, 'tables_total': 1}
+2026-11-28 11:43:02,444 [INFO] marker: Table processing stats: {'tables_ocr': 24, 'tables_total': 1}
+2026-11-28 11:43:06,840 [INFO] marker: Table processing stats: {'tables_ocr': 25, 'tables_total': 1}
+2026-11-28 11:43:13,819 [INFO] marker: Table processing stats: {'tables_ocr': 26, 'tables_total': 1}
+2026-11-28 11:43:20,089 [INFO] marker: Table processing stats: {'tables_ocr': 27, 'tables_total': 1}
+2026-11-28 11:43:24,361 [INFO] marker: Table processing stats: {'tables_ocr': 28, 'tables_total': 1}
+2026-11-28 11:43:31,414 [INFO] marker: Table processing stats: {'tables_ocr': 29, 'tables_total': 1}
+2026-11-28 11:43:37,721 [INFO] marker: Table processing stats: {'tables_ocr': 30, 'tables_total': 1}
+2026-11-28 11:43:41,384 [INFO] marker: Table processing stats: {'tables_ocr': 31, 'tables_total': 1}
+2026-11-28 11:43:47,179 [INFO] marker: Table processing stats: {'tables_ocr': 32, 'tables_total': 1}
+2026-11-28 11:43:53,079 [INFO] marker: Table processing stats: {'tables_ocr': 33, 'tables_total': 1}
+2026-11-28 11:43:58,664 [INFO] marker: Table processing stats: {'tables_ocr': 34, 'tables_total': 1}
+2026-11-28 11:44:05,650 [INFO] marker: Table processing stats: {'tables_ocr': 35, 'tables_total': 1}
+2026-11-28 11:44:12,623 [INFO] marker: Table processing stats: {'tables_ocr': 36, 'tables_total': 1}
+2026-11-28 11:44:16,937 [INFO] marker: Table processing stats: {'tables_ocr': 37, 'tables_total': 1}
+2026-11-28 11:44:23,304 [INFO] marker: Table processing stats: {'tables_ocr': 38, 'tables_total': 1}
+2026-11-28 11:44:29,572 [INFO] marker: Table processing stats: {'tables_ocr': 39, 'tables_total': 1}
+2026-11-28 11:44:34,632 [INFO] marker: Table processing stats: {'tables_ocr': 40, 'tables_total': 1}
+2026-11-28 11:44:41,177 [INFO] marker: Table processing stats: {'tables_ocr': 41, 'tables_total': 1}
+2026-11-28 11:44:48,245 [INFO] marker: Table processing stats: {'tables_ocr': 42, 'tables_total': 1}
+2026-11-28 11:44:52,766 [INFO] marker: Table processing stats: {'tables_ocr': 43, 'tables_total': 1}
+2026-11-28 11:44:59,298 [INFO] marker: Table processing stats: {'tables_ocr': 44, 'tables_total': 1}
+2026-11-28 11:45:05,666 [INFO] marker: Table processing stats: {'tables_ocr': 45, 'tables_total': 1}
+2026-11-28 11:45:09,410 [INFO] marker: Table processing stats: {'tables_ocr': 46, 'tables_total': 1}
+2026-11-28 11:45:15,820 [INFO] marker: Table processing stats: {'tables_ocr': 47, 'tables_total': 1}
+2026-11-28 11:45:22,321 [INFO] marker: Table processing stats: {'tables_ocr': 48, 'tables_total': 1}
+2026-11-28 11:45:28,396 [INFO] marker: Table processing stats: {'tables_ocr': 49, 'tables_total': 1}
+2026-11-28 11:45:35,855 [INFO] marker: Table processing stats: {'tables_ocr': 50, 'tables_total': 1}
+2026-11-28 11:45:42,575 [INFO] marker: Table processing stats: {'tables_ocr': 51, 'tables_total': 1}
+2026-11-28 11:45:47,039 [INFO] marker: Table processing stats: {'tables_ocr': 52, 'tables_total': 1}
+2026-11-28 11:45:54,082 [INFO] marker: Table processing stats: {'tables_ocr': 53, 'tables_total': 1}
+2026-11-28 11:46:00,853 [INFO] marker: Table processing stats: {'tables_ocr': 54, 'tables_total': 1}
+2026-11-28 11:46:06,134 [INFO] marker: Table processing stats: {'tables_ocr': 55, 'tables_total': 1}
+2026-11-28 11:46:13,322 [INFO] marker: Table processing stats: {'tables_ocr': 56, 'tables_total': 1}
+2026-11-28 11:46:20,040 [INFO] marker: Table processing stats: {'tables_ocr': 57, 'tables_total': 1}
+2026-11-28 11:46:24,940 [INFO] marker: Table processing stats: {'tables_ocr': 58, 'tables_total': 1}
+2026-11-28 11:46:32,344 [INFO] marker: Table processing stats: {'tables_ocr': 59, 'tables_total': 1}
+2026-11-28 11:46:39,002 [INFO] marker: Table processing stats: {'tables_ocr': 60, 'tables_total': 1}
+2026-11-28 11:46:43,866 [INFO] marker: Table processing stats: {'tables_ocr': 61, 'tables_total': 1}
+2026-11-28 11:46:50,691 [INFO] marker: Table processing stats: {'tables_ocr': 62, 'tables_total': 1}
+2026-11-28 11:46:57,521 [INFO] marker: Table processing stats: {'tables_ocr': 63, 'tables_total': 1}
+2026-11-28 11:47:02,469 [INFO] marker: Table processing stats: {'tables_ocr': 64, 'tables_total': 1}
+2026-11-28 11:47:09,179 [INFO] marker: Table processing stats: {'tables_ocr': 65, 'tables_total': 1}
+2026-11-28 11:47:15,388 [INFO] marker: Table processing stats: {'tables_ocr': 66, 'tables_total': 1}
+2026-11-28 11:47:19,999 [INFO] marker: Table processing stats: {'tables_ocr': 67, 'tables_total': 1}
+2026-11-28 11:47:26,530 [INFO] marker: Table processing stats: {'tables_ocr': 68, 'tables_total': 1}
+2026-11-28 11:47:32,610 [INFO] marker: Table processing stats: {'tables_ocr': 69, 'tables_total': 1}
+2026-11-28 11:47:37,497 [INFO] marker: Table processing stats: {'tables_ocr': 70, 'tables_total': 1}
+2026-11-28 11:47:44,505 [INFO] marker: Table processing stats: {'tables_ocr': 71, 'tables_total': 1}
+2026-11-28 11:47:50,796 [INFO] marker: Table processing stats: {'tables_ocr': 72, 'tables_total': 1}
+2026-11-28 11:47:55,576 [INFO] marker: Table processing stats: {'tables_ocr': 73, 'tables_total': 1}
+2026-11-28 11:48:02,744 [INFO] marker: Table processing stats: {'tables_ocr': 74, 'tables_total': 1}
+2026-11-28 11:48:09,327 [INFO] marker: Table processing stats: {'tables_ocr': 75, 'tables_total': 1}
+2026-11-28 11:48:14,434 [INFO] marker: Table processing stats: {'tables_ocr': 76, 'tables_total': 1}
+2026-11-28 11:48:21,526 [INFO] marker: Table processing stats: {'tables_ocr': 77, 'tables_total': 1}
+2026-11-28 11:48:28,087 [INFO] marker: Table processing stats: {'tables_ocr': 78, 'tables_total': 1}
+2026-11-28 11:48:33,081 [INFO] marker: Table processing stats: {'tables_ocr': 79, 'tables_total': 1}
+2026-11-28 11:48:39,862 [INFO] marker: Table processing stats: {'tables_ocr': 80, 'tables_total': 1}
+2026-11-28 11:48:45,815 [INFO] marker: Table processing stats: {'tables_ocr': 81, 'tables_total': 1}
+2026-11-28 11:48:52,033 [INFO] marker: Table processing stats: {'tables_ocr': 82, 'tables_total': 1}
+2026-11-28 11:48:58,920 [INFO] marker: Table processing stats: {'tables_ocr': 83, 'tables_total': 1}
+2026-11-28 11:49:05,253 [INFO] marker: Table processing stats: {'tables_ocr': 84, 'tables_total': 1}
+2026-11-28 11:49:09,948 [INFO] marker: Table processing stats: {'tables_ocr': 85, 'tables_total': 1}
+2026-11-28 11:49:16,820 [INFO] marker: Table processing stats: {'tables_ocr': 86, 'tables_total': 1}
+2026-11-28 11:49:22,826 [INFO] marker: Table processing stats: {'tables_ocr': 87, 'tables_total': 1}
+2026-11-28 11:49:28,023 [INFO] marker: Table processing stats: {'tables_ocr': 88, 'tables_total': 1}
+2026-11-28 11:49:34,841 [INFO] marker: Table processing stats: {'tables_ocr': 89, 'tables_total': 1}
+2026-11-28 11:49:41,200 [INFO] marker: Table processing stats: {'tables_ocr': 90, 'tables_total': 1}
+2026-11-28 11:49:46,572 [INFO] marker: Table processing stats: {'tables_ocr': 91, 'tables_total': 1}
+2026-11-28 11:49:53,423 [INFO] marker: Table processing stats: {'tables_ocr': 92, 'tables_total': 1}
+2026-11-28 11:49:59,919 [INFO] marker: Table processing stats: {'tables_ocr': 93, 'tables_total': 1}
+2026-11-28 11:50:05,892 [INFO] marker: Table processing stats: {'tables_ocr': 94, 'tables_total': 1}
+2026-11-28 11:50:15,889 [INFO] marker: Table processing stats: {'tables_ocr': 95, 'tables_total': 1}
+2026-11-28 11:50:23,020 [INFO] marker: Table processing stats: {'tables_ocr': 96, 'tables_total': 1}
+2026-11-28 11:50:27,923 [INFO] marker: Table processing stats: {'tables_ocr': 97, 'tables_total': 1}
+2026-11-28 11:50:35,549 [INFO] marker: Table processing stats: {'tables_ocr': 98, 'tables_total': 1}
+2026-11-28 11:50:42,536 [INFO] marker: Table processing stats: {'tables_ocr': 99, 'tables_total': 1}
+2026-11-28 11:50:47,675 [INFO] marker: Table processing stats: {'tables_ocr': 100, 'tables_total': 1}
+2026-11-28 11:50:54,428 [INFO] marker: Table processing stats: {'tables_ocr': 101, 'tables_total': 1}
+2026-11-28 11:51:00,650 [INFO] marker: Table processing stats: {'tables_ocr': 102, 'tables_total': 1}
+2026-11-28 11:51:04,916 [INFO] marker: Table processing stats: {'tables_ocr': 103, 'tables_total': 1}
+2026-11-28 11:51:11,080 [INFO] marker: Table processing stats: {'tables_ocr': 104, 'tables_total': 1}
+2026-11-28 11:51:17,036 [INFO] marker: Table processing stats: {'tables_ocr': 105, 'tables_total': 1}
+2026-11-28 11:51:22,541 [INFO] marker: Table processing stats: {'tables_ocr': 106, 'tables_total': 1}
+2026-11-28 11:51:29,584 [INFO] marker: Table processing stats: {'tables_ocr': 107, 'tables_total': 1}
+2026-11-28 11:51:36,668 [INFO] marker: Table processing stats: {'tables_ocr': 108, 'tables_total': 1}
+2026-11-28 11:51:41,273 [INFO] marker: Table processing stats: {'tables_ocr': 109, 'tables_total': 1}
+2026-11-28 11:51:47,954 [INFO] marker: Table processing stats: {'tables_ocr': 110, 'tables_total': 1}
+2026-11-28 11:51:54,945 [INFO] marker: Table processing stats: {'tables_ocr': 111, 'tables_total': 1}
+2026-11-28 11:51:59,728 [INFO] marker: Table processing stats: {'tables_ocr': 112, 'tables_total': 1}
+2026-11-28 11:52:06,688 [INFO] marker: Table processing stats: {'tables_ocr': 113, 'tables_total': 1}
+2026-11-28 11:52:12,825 [INFO] marker: Table processing stats: {'tables_ocr': 114, 'tables_total': 1}
+2026-11-28 11:52:17,939 [INFO] marker: Table processing stats: {'tables_ocr': 115, 'tables_total': 1}
+2026-11-28 11:52:24,749 [INFO] marker: Table processing stats: {'tables_ocr': 116, 'tables_total': 1}
+2026-11-28 11:52:31,294 [INFO] marker: Table processing stats: {'tables_ocr': 117, 'tables_total': 1}
+2026-11-28 11:52:36,388 [INFO] marker: Table processing stats: {'tables_ocr': 118, 'tables_total': 1}
+2026-11-28 11:52:43,136 [INFO] marker: Table processing stats: {'tables_ocr': 119, 'tables_total': 1}
+2026-11-28 11:52:49,721 [INFO] marker: Table processing stats: {'tables_ocr': 120, 'tables_total': 1}
+2026-11-28 11:52:54,567 [INFO] marker: Table processing stats: {'tables_ocr': 121, 'tables_total': 1}
+2026-11-28 11:53:01,681 [INFO] marker: Table processing stats: {'tables_ocr': 122, 'tables_total': 1}
+2026-11-28 11:53:08,267 [INFO] marker: Table processing stats: {'tables_ocr': 123, 'tables_total': 1}
+2026-11-28 11:53:12,887 [INFO] marker: Table processing stats: {'tables_ocr': 124, 'tables_total': 1}
+2026-11-28 11:53:19,819 [INFO] marker: Table processing stats: {'tables_ocr': 125, 'tables_total': 1}
+2026-11-28 11:53:28,074 [INFO] marker: Table processing stats: {'tables_ocr': 126, 'tables_total': 1}
+2026-11-28 11:53:33,669 [INFO] marker: Table processing stats: {'tables_ocr': 127, 'tables_total': 1}
+2026-11-28 11:53:40,168 [INFO] marker: Table processing stats: {'tables_ocr': 128, 'tables_total': 1}
+2026-11-28 11:53:46,615 [INFO] marker: Table processing stats: {'tables_ocr': 129, 'tables_total': 1}
+2026-11-28 11:53:52,562 [INFO] marker: Table processing stats: {'tables_ocr': 130, 'tables_total': 1}
+2026-11-28 11:53:59,495 [INFO] marker: Table processing stats: {'tables_ocr': 131, 'tables_total': 1}
+2026-11-28 11:54:05,972 [INFO] marker: Table processing stats: {'tables_ocr': 132, 'tables_total': 1}
+2026-11-28 11:54:10,781 [INFO] marker: Table processing stats: {'tables_ocr': 133, 'tables_total': 1}
+2026-11-28 11:54:17,653 [INFO] marker: Table processing stats: {'tables_ocr': 134, 'tables_total': 1}
+2026-11-28 11:54:24,394 [INFO] marker: Table processing stats: {'tables_ocr': 135, 'tables_total': 1}
+2026-11-28 11:54:30,843 [INFO] marker: Table processing stats: {'tables_ocr': 136, 'tables_total': 1}
+2026-11-28 11:54:37,803 [INFO] marker: Table processing stats: {'tables_ocr': 137, 'tables_total': 1}
+2026-11-28 11:54:44,441 [INFO] marker: Table processing stats: {'tables_ocr': 138, 'tables_total': 1}
+2026-11-28 11:54:48,407 [INFO] marker: Table processing stats: {'tables_ocr': 140, 'tables_total': 2}
+2026-11-28 11:54:55,038 [INFO] marker: Table processing stats: {'tables_ocr': 142, 'tables_total': 2}
+2026-11-28 11:55:01,880 [INFO] marker: Table processing stats: {'tables_ocr': 144, 'tables_total': 2}
+2026-11-28 11:55:08,413 [INFO] marker: Table processing stats: {'tables_ocr': 145, 'tables_total': 1}
+2026-11-28 11:55:15,439 [INFO] marker: Table processing stats: {'tables_ocr': 146, 'tables_total': 1}
+2026-11-28 11:55:22,631 [INFO] marker: Table processing stats: {'tables_ocr': 148, 'tables_total': 2}
+2026-11-28 11:55:25,723 [INFO] marker: Table processing stats: {'tables_ocr': 149, 'tables_total': 1}
+2026-11-28 11:55:31,743 [INFO] marker: Table processing stats: {'tables_ocr': 150, 'tables_total': 1}
+2026-11-28 11:55:37,406 [INFO] marker: Table processing stats: {'tables_ocr': 151, 'tables_total': 1}
+2026-11-28 11:55:41,710 [INFO] marker: Table processing stats: {'tables_ocr': 153, 'tables_total': 2}
+2026-11-28 11:55:48,294 [INFO] marker: Table processing stats: {'tables_ocr': 154, 'tables_total': 1}
+2026-11-28 11:55:54,588 [INFO] marker: Table processing stats: {'tables_ocr': 156, 'tables_total': 2}
+2026-11-28 11:55:58,806 [INFO] marker: Table processing stats: {'tables_ocr': 158, 'tables_total': 2}
+2026-11-28 11:56:05,758 [INFO] marker: Table processing stats: {'tables_ocr': 160, 'tables_total': 2}
+2026-11-28 11:56:12,095 [INFO] marker: Table processing stats: {'tables_ocr': 162, 'tables_total': 2}
+2026-11-28 11:56:17,769 [INFO] marker: Table processing stats: {'tables_ocr': 163, 'tables_total': 1}
+2026-11-28 11:56:24,681 [INFO] marker: Table processing stats: {'tables_ocr': 164, 'tables_total': 1}
+2026-11-28 11:56:31,182 [INFO] marker: Table processing stats: {'tables_ocr': 165, 'tables_total': 1}
+2026-11-28 11:56:36,348 [INFO] marker: Table processing stats: {'tables_ocr': 166, 'tables_total': 1}
+2026-11-28 11:56:43,074 [INFO] marker: Table processing stats: {'tables_ocr': 168, 'tables_total': 2}
+2026-11-28 11:56:49,932 [INFO] marker: Table processing stats: {'tables_ocr': 169, 'tables_total': 1}
+2026-11-28 11:56:54,199 [INFO] marker: Table processing stats: {'tables_ocr': 170, 'tables_total': 1}
+2026-11-28 11:57:01,033 [INFO] marker: Table processing stats: {'tables_ocr': 171, 'tables_total': 1}
+2026-11-28 11:57:07,302 [INFO] marker: Table processing stats: {'tables_ocr': 172, 'tables_total': 1}
+2026-11-28 11:57:11,726 [INFO] marker: Table processing stats: {'tables_ocr': 174, 'tables_total': 2}
+2026-11-28 11:57:18,538 [INFO] marker: Table processing stats: {'tables_ocr': 176, 'tables_total': 2}
+2026-11-28 11:57:25,526 [INFO] marker: Table processing stats: {'tables_ocr': 177, 'tables_total': 1}
+2026-11-28 11:57:29,742 [INFO] marker: Table processing stats: {'tables_ocr': 179, 'tables_total': 2}
+2026-11-28 11:57:36,983 [INFO] marker: Table processing stats: {'tables_ocr': 180, 'tables_total': 1}
+2026-11-28 11:57:42,929 [INFO] marker: Table processing stats: {'tables_ocr': 182, 'tables_total': 2}
+2026-11-28 11:57:46,675 [INFO] marker: Table processing stats: {'tables_ocr': 183, 'tables_total': 1}
+2026-11-28 11:57:52,784 [INFO] marker: Table processing stats: {'tables_ocr': 184, 'tables_total': 1}
+2026-11-28 11:57:58,381 [INFO] marker: Table processing stats: {'tables_ocr': 185, 'tables_total': 1}
+2026-11-28 11:58:03,097 [INFO] marker: Table processing stats: {'tables_ocr': 186, 'tables_total': 1}
+2026-11-28 11:58:09,265 [INFO] marker: Table processing stats: {'tables_ocr': 187, 'tables_total': 1}
+2026-11-28 11:58:15,050 [INFO] marker: Table processing stats: {'tables_ocr': 188, 'tables_total': 1}
+2026-11-28 11:58:19,255 [INFO] marker: Table processing stats: {'tables_ocr': 190, 'tables_total': 2}
+2026-11-28 11:58:26,118 [INFO] marker: Table processing stats: {'tables_ocr': 192, 'tables_total': 2}
+2026-11-28 11:58:32,639 [INFO] marker: Table processing stats: {'tables_ocr': 193, 'tables_total': 1}
+2026-11-28 11:58:36,223 [INFO] marker: Table processing stats: {'tables_ocr': 194, 'tables_total': 1}
+2026-11-28 11:58:42,578 [INFO] marker: Table processing stats: {'tables_ocr': 195, 'tables_total': 1}
+2026-11-28 11:58:48,934 [INFO] marker: Table processing stats: {'tables_ocr': 196, 'tables_total': 1}
+2026-11-28 11:58:53,070 [INFO] marker: Table processing stats: {'tables_ocr': 198, 'tables_total': 2}
+2026-11-28 11:58:59,740 [INFO] marker: Table processing stats: {'tables_ocr': 200, 'tables_total': 2}
+2026-11-28 11:59:05,978 [INFO] marker: Table processing stats: {'tables_ocr': 202, 'tables_total': 2}
+2026-11-28 11:59:10,340 [INFO] marker: Table processing stats: {'tables_ocr': 203, 'tables_total': 1}
+2026-11-28 11:59:16,230 [INFO] marker: Table processing stats: {'tables_ocr': 204, 'tables_total': 1}
+2026-11-28 11:59:22,195 [INFO] marker: Table processing stats: {'tables_ocr': 205, 'tables_total': 1}
+2026-11-28 11:59:26,734 [INFO] marker: Table processing stats: {'tables_ocr': 206, 'tables_total': 1}
+2026-11-28 11:59:33,407 [INFO] marker: Table processing stats: {'tables_ocr': 207, 'tables_total': 1}
+2026-11-28 11:59:39,378 [INFO] marker: Table processing stats: {'tables_ocr': 208, 'tables_total': 1}
+2026-11-28 11:59:43,374 [INFO] marker: Table processing stats: {'tables_ocr': 210, 'tables_total': 2}
+2026-11-28 11:59:49,997 [INFO] marker: Table processing stats: {'tables_ocr': 212, 'tables_total': 2}
+2026-11-28 11:59:56,705 [INFO] marker: Table processing stats: {'tables_ocr': 214, 'tables_total': 2}
+2026-11-28 12:00:00,228 [INFO] marker: Table processing stats: {'tables_ocr': 215, 'tables_total': 1}
+2026-11-28 12:00:06,299 [INFO] marker: Table processing stats: {'tables_ocr': 216, 'tables_total': 1}
+2026-11-28 12:00:14,135 [INFO] marker: Table processing stats: {'tables_ocr': 217, 'tables_total': 1}
+2026-11-28 12:00:18,992 [INFO] marker: Table processing stats: {'tables_ocr': 219, 'tables_total': 2}
+2026-11-28 12:00:25,899 [INFO] marker: Table processing stats: {'tables_ocr': 221, 'tables_total': 2}
+2026-11-28 12:00:32,271 [INFO] marker: Table processing stats: {'tables_ocr': 223, 'tables_total': 2}
+2026-11-28 12:00:35,994 [INFO] marker: Table processing stats: {'tables_ocr': 224, 'tables_total': 1}
+2026-11-28 12:00:42,401 [INFO] marker: Table processing stats: {'tables_ocr': 225, 'tables_total': 1}
+2026-11-28 12:00:48,812 [INFO] marker: Table processing stats: {'tables_ocr': 226, 'tables_total': 1}
+2026-11-28 12:00:53,786 [INFO] marker: Table processing stats: {'tables_ocr': 228, 'tables_total': 2}
+2026-11-28 12:01:00,942 [INFO] marker: Table processing stats: {'tables_ocr': 229, 'tables_total': 1}
+2026-11-28 12:01:07,488 [INFO] marker: Table processing stats: {'tables_ocr': 230, 'tables_total': 1}
+2026-11-28 12:01:11,693 [INFO] marker: Table processing stats: {'tables_ocr': 231, 'tables_total': 1}
+2026-11-28 12:01:17,682 [INFO] marker: Table processing stats: {'tables_ocr': 232, 'tables_total': 1}
+2026-11-28 12:01:23,539 [INFO] marker: Table processing stats: {'tables_ocr': 233, 'tables_total': 1}
+2026-11-28 12:01:27,693 [INFO] marker: Table processing stats: {'tables_ocr': 235, 'tables_total': 2}
+2026-11-28 12:01:34,791 [INFO] marker: Table processing stats: {'tables_ocr': 237, 'tables_total': 2}
+2026-11-28 12:01:41,646 [INFO] marker: Table processing stats: {'tables_ocr': 238, 'tables_total': 1}
+2026-11-28 12:01:45,589 [INFO] marker: Table processing stats: {'tables_ocr': 240, 'tables_total': 2}
+2026-11-28 12:01:52,580 [INFO] marker: Table processing stats: {'tables_ocr': 242, 'tables_total': 2}
+2026-11-28 12:01:58,814 [INFO] marker: Table processing stats: {'tables_ocr': 243, 'tables_total': 1}
+2026-11-28 12:02:02,349 [INFO] marker: Table processing stats: {'tables_ocr': 244, 'tables_total': 1}
+2026-11-28 12:02:08,357 [INFO] marker: Table processing stats: {'tables_ocr': 245, 'tables_total': 1}
+2026-11-28 12:02:14,530 [INFO] marker: Table processing stats: {'tables_ocr': 246, 'tables_total': 1}
+2026-11-28 12:02:21,073 [INFO] marker: Table processing stats: {'tables_ocr': 247, 'tables_total': 1}
+2026-11-28 12:02:28,696 [INFO] marker: Table processing stats: {'tables_ocr': 248, 'tables_total': 1}
+2026-11-28 12:02:35,665 [INFO] marker: Table processing stats: {'tables_ocr': 249, 'tables_total': 1}
+2026-11-28 12:02:39,192 [INFO] marker: Table processing stats: {'tables_ocr': 250, 'tables_total': 1}
+2026-11-28 12:02:45,360 [INFO] marker: Table processing stats: {'tables_ocr': 251, 'tables_total': 1}
+2026-11-28 12:02:51,124 [INFO] marker: Table processing stats: {'tables_ocr': 252, 'tables_total': 1}
+2026-11-28 12:02:54,645 [INFO] marker: Table processing stats: {'tables_ocr': 253, 'tables_total': 1}
+2026-11-28 12:03:00,945 [INFO] marker: Table processing stats: {'tables_ocr': 254, 'tables_total': 1}
+2026-11-28 12:03:06,752 [INFO] marker: Table processing stats: {'tables_ocr': 255, 'tables_total': 1}
+2026-11-28 12:03:11,476 [INFO] marker: Table processing stats: {'tables_ocr': 257, 'tables_total': 2}
+2026-11-28 12:03:17,961 [INFO] marker: Table processing stats: {'tables_ocr': 258, 'tables_total': 1}
+2026-11-28 12:03:25,780 [INFO] marker: Table processing stats: {'tables_ocr': 260, 'tables_total': 2}
+2026-11-28 12:03:29,748 [INFO] marker: Table processing stats: {'tables_ocr': 261, 'tables_total': 1}
+2026-11-28 12:03:35,890 [INFO] marker: Table processing stats: {'tables_ocr': 262, 'tables_total': 1}
+2026-11-28 12:03:41,835 [INFO] marker: Table processing stats: {'tables_ocr': 263, 'tables_total': 1}
+2026-11-28 12:03:45,553 [INFO] marker: Table processing stats: {'tables_ocr': 264, 'tables_total': 1}
+2026-11-28 12:03:50,876 [INFO] marker: Table processing stats: {'tables_ocr': 265, 'tables_total': 1}
+2026-11-28 12:03:56,342 [INFO] marker: Table processing stats: {'tables_ocr': 266, 'tables_total': 1}
+2026-11-28 12:04:00,319 [INFO] marker: Table processing stats: {'tables_ocr': 268, 'tables_total': 2}
+2026-11-28 12:04:06,903 [INFO] marker: Table processing stats: {'tables_ocr': 270, 'tables_total': 2}
+2026-11-28 12:04:13,759 [INFO] marker: Table processing stats: {'tables_ocr': 272, 'tables_total': 2}
+2026-11-28 12:04:18,264 [INFO] marker: Table processing stats: {'tables_ocr': 274, 'tables_total': 2}
+2026-11-28 12:04:24,966 [INFO] marker: Table processing stats: {'tables_ocr': 276, 'tables_total': 2}
+2026-11-28 12:04:31,321 [INFO] marker: Table processing stats: {'tables_ocr': 277, 'tables_total': 1}
+2026-11-28 12:04:35,262 [INFO] marker: Table processing stats: {'tables_ocr': 278, 'tables_total': 1}
+2026-11-28 12:04:41,265 [INFO] marker: Table processing stats: {'tables_ocr': 279, 'tables_total': 1}
+2026-11-28 12:04:47,172 [INFO] marker: Table processing stats: {'tables_ocr': 280, 'tables_total': 1}
+2026-11-28 12:04:51,188 [INFO] marker: Table processing stats: {'tables_ocr': 281, 'tables_total': 1}
+2026-11-28 12:04:57,325 [INFO] marker: Table processing stats: {'tables_ocr': 282, 'tables_total': 1}
+2026-11-28 12:05:03,402 [INFO] marker: Table processing stats: {'tables_ocr': 283, 'tables_total': 1}
+2026-11-28 12:05:06,814 [INFO] marker: Table processing stats: {'tables_ocr': 284, 'tables_total': 1}
+2026-11-28 12:05:13,002 [INFO] marker: Table processing stats: {'tables_ocr': 285, 'tables_total': 1}
+2026-11-28 12:05:18,671 [INFO] marker: Table processing stats: {'tables_ocr': 286, 'tables_total': 1}
+2026-11-28 12:05:24,109 [INFO] marker: Table processing stats: {'tables_ocr': 287, 'tables_total': 1}
+2026-11-28 12:05:30,920 [INFO] marker: Table processing stats: {'tables_ocr': 288, 'tables_total': 1}
+2026-11-28 12:05:37,339 [INFO] marker: Table processing stats: {'tables_ocr': 289, 'tables_total': 1}
+2026-11-28 12:05:42,218 [INFO] marker: Table processing stats: {'tables_ocr': 291, 'tables_total': 2}
+2026-11-28 12:05:50,161 [INFO] marker: Table processing stats: {'tables_ocr': 292, 'tables_total': 1}
+2026-11-28 12:05:57,726 [INFO] marker: Table processing stats: {'tables_ocr': 294, 'tables_total': 2}
+2026-11-28 12:06:02,355 [INFO] marker: Table processing stats: {'tables_ocr': 295, 'tables_total': 1}
+2026-11-28 12:06:09,089 [INFO] marker: Table processing stats: {'tables_ocr': 296, 'tables_total': 1}
+2026-11-28 12:06:15,738 [INFO] marker: Table processing stats: {'tables_ocr': 297, 'tables_total': 1}
+2026-11-28 12:06:20,026 [INFO] marker: Table processing stats: {'tables_ocr': 299, 'tables_total': 2}
+2026-11-28 12:06:26,600 [INFO] marker: Table processing stats: {'tables_ocr': 301, 'tables_total': 2}
+2026-11-28 12:06:33,111 [INFO] marker: Table processing stats: {'tables_ocr': 302, 'tables_total': 1}
+2026-11-28 12:06:37,383 [INFO] marker: Table processing stats: {'tables_ocr': 304, 'tables_total': 2}
+2026-11-28 12:06:44,587 [INFO] marker: Table processing stats: {'tables_ocr': 306, 'tables_total': 2}
+2026-11-28 12:06:51,392 [INFO] marker: Table processing stats: {'tables_ocr': 307, 'tables_total': 1}
+2026-11-28 12:06:55,431 [INFO] marker: Table processing stats: {'tables_ocr': 309, 'tables_total': 2}
+2026-11-28 12:07:02,621 [INFO] marker: Table processing stats: {'tables_ocr': 311, 'tables_total': 2}
+2026-11-28 12:07:09,753 [INFO] marker: Table processing stats: {'tables_ocr': 313, 'tables_total': 2}
+2026-11-28 12:07:14,415 [INFO] marker: Table processing stats: {'tables_ocr': 315, 'tables_total': 2}
+2026-11-28 12:07:22,235 [INFO] marker: Table processing stats: {'tables_ocr': 317, 'tables_total': 2}
+2026-11-28 12:07:29,645 [INFO] marker: Table processing stats: {'tables_ocr': 319, 'tables_total': 2}
+2026-11-28 12:07:34,749 [INFO] marker: Table processing stats: {'tables_ocr': 321, 'tables_total': 2}
+2026-11-28 12:07:41,717 [INFO] marker: Table processing stats: {'tables_ocr': 323, 'tables_total': 2}
+2026-11-28 12:07:49,034 [INFO] marker: Table processing stats: {'tables_ocr': 325, 'tables_total': 2}
+2026-11-28 12:07:56,203 [INFO] marker: Table processing stats: {'tables_ocr': 327, 'tables_total': 2}
+2026-11-28 12:08:00,690 [INFO] marker: Table processing stats: {'tables_ocr': 329, 'tables_total': 2}
+2026-11-28 12:08:08,307 [INFO] marker: Table processing stats: {'tables_ocr': 331, 'tables_total': 2}
+  30/276 documents
+  60/276 documents
+  90/276 documents
+  120/276 documents
+  150/276 documents
+  180/276 documents
+  210/276 documents
+  240/276 documents
+  270/276 documents
+  276/276 documents
+
+[marker] field accuracy (share of invoice fields read correctly):
+   digital  100.0%   fully-correct invoices: 92/92   avg 4.959 s/doc
+   scanned   99.6%   fully-correct invoices: 89/92   avg 6.678 s/doc
+   photo     99.0%   fully-correct invoices: 85/92   avg 6.468 s/doc
+   all       99.5%   fully-correct invoices: 266/276   avg 6.035 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\marker
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ unstructured
+======================================================================
+Thank you for using Unstructured Open Source! Try Unstructured's commercial offering for improved output quality. 
+10,000 free pages to start. Learn more: https://transform.unstructured.io/?utm_source=unstructured_oss Hide this 
+notice: UNSTRUCTURED_DISABLE_NOTICE=1
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+No languages specified, defaulting to English.
+
+[unstructured] parsing 92 invoices x 3 versions = 276 documents
+  30/276 documents
+  60/276 documents
+  90/276 documents
+  120/276 documents
+  150/276 documents
+  180/276 documents
+  210/276 documents
+  240/276 documents
+  270/276 documents
+  276/276 documents
+
+[unstructured] field accuracy (share of invoice fields read correctly):
+   digital   95.2%   fully-correct invoices: 76/92   avg 0.413 s/doc
+   scanned   53.4%   fully-correct invoices: 1/92   avg 6.305 s/doc
+   photo     34.5%   fully-correct invoices: 2/92   avg 2.897 s/doc
+   all       61.0%   fully-correct invoices: 79/276   avg 3.205 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\unstructured
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ docling
+======================================================================
+
+[docling] parsing 92 invoices x 3 versions = 276 documents
+
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
+Loading weights:  24%|██▍       | 184/770 [00:00<00:00, 1276.36it/s]
+Loading weights:  44%|████▍     | 338/770 [00:00<00:00, 1341.99it/s]
+Loading weights:  62%|██████▏   | 474/770 [00:00<00:00, 976.58it/s] 
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 1614.77it/s]
+[WARNING] 2026-11-28 12:27:02,016 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+[WARNING] 2026-11-28 12:35:41,325 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+[WARNING] 2026-11-28 12:59:33,533 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+[WARNING] 2026-11-28 13:25:19,167 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+  30/276 documents
+  60/276 documents
+2026-11-28 13:36:14,692 MatchingPostProcessor WARNING  30 of 41 pdf cells matched neither a row nor a column band of the 195x2 grid and were dropped from the table
+Discarding the 5x1 structure predicted for table 12 on page 1 because the predicted structure hit the 1024-step decode 
+limit; its text is kept as a single cell.
+[WARNING] 2026-11-28 13:38:39,462 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+[WARNING] 2026-11-28 13:39:05,954 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+[WARNING] 2026-11-28 13:46:02,495 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+[WARNING] 2026-11-28 13:51:06,577 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+  90/276 documents
+  120/276 documents
+  150/276 documents
+2026-11-28 13:54:50,701 MatchingPostProcessor WARNING  27 of 35 pdf cells matched neither a row nor a column band of the 2x2 grid and were dropped from the table
+Discarding the 1x1 structure predicted for table 0 on page 1 because the predicted structure has no row break; its 
+text is kept as a single cell.
+[WARNING] 2026-11-28 14:02:29,464 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+[WARNING] 2026-11-28 14:06:16,232 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+[WARNING] 2026-11-28 14:06:17,665 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+[WARNING] 2026-11-28 14:09:33,016 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+  180/276 documents
+  210/276 documents
+2026-11-28 14:10:42,572 MatchingPostProcessor WARNING  1 of 34 pdf cells matched neither a row nor a column band of the 13x12 grid and were dropped from the table
+[WARNING] 2026-11-28 14:12:18,797 [RapidOCR] main.py:164: The text detection result is empty
+RapidOCR returned empty result!
+  240/276 documents
+  270/276 documents
+2026-11-28 14:15:37,385 MatchingPostProcessor WARNING  1 of 32 pdf cells matched neither a row nor a column band of the 45x78 grid and were dropped from the table
+Discarding the 10x10 structure predicted for table 0 on page 1 because the predicted structure hit the 1024-step 
+decode limit; its text is kept as a single cell.
+  276/276 documents
+
+[docling] field accuracy (share of invoice fields read correctly):
+   digital   99.2%   fully-correct invoices: 86/92   avg 11.754 s/doc
+   scanned   98.3%   fully-correct invoices: 80/92   avg 26.233 s/doc
+   photo     87.9%   fully-correct invoices: 48/92   avg 36.712 s/doc
+   all       95.1%   fully-correct invoices: 214/276   avg 24.9 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\docling
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ easyocr
+======================================================================
+D:\Empirical_Research\Automation Project\.venv\Lib\site-packages\torch\ao\nn\quantized\dynamic\modules\rnn.py:162: 
+UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that 
+produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future 
+PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered 
+internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\quantized\Quantizer.cpp:116.)
+  w_ih = torch.quantize_per_tensor(
+D:\Empirical_Research\Automation Project\.venv\Lib\site-packages\torch\utils\data\dataloader.py:759: UserWarning: 
+'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+
+[easyocr] parsing 92 invoices x 3 versions = 276 documents
+  30/276 documents
+  60/276 documents
+  90/276 documents
+  120/276 documents
+  150/276 documents
+  180/276 documents
+  210/276 documents
+  240/276 documents
+  270/276 documents
+  276/276 documents
+
+[easyocr] field accuracy (share of invoice fields read correctly):
+   digital   66.8%   fully-correct invoices: 0/92   avg 17.646 s/doc
+   scanned   73.4%   fully-correct invoices: 5/92   avg 14.628 s/doc
+   photo     52.7%   fully-correct invoices: 1/92   avg 7.075 s/doc
+   all       64.3%   fully-correct invoices: 6/276   avg 13.116 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\easyocr
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py

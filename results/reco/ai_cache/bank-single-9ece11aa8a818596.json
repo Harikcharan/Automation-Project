@@ -1,0 +1,98 @@
+{
+ "data": [
+  {
+   "refs": "2026-03-05 | NEFT DR-SBIN0007788-RAVI KUMAR-SAL MAR26 | -18000.0 (duplicated in cash book)",
+   "party": "Ravi Kumar",
+   "reason": "duplicate_in_books",
+   "who_corrects": "us",
+   "action": "Reverse the duplicate salary payment entry recorded in the cash book.",
+   "entry": [
+    [
+     "HDFC Bank Current A/c",
+     18000.0,
+     0.0
+    ],
+    [
+     "Salaries",
+     0.0,
+     18000.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "refs": "2026-03-10 | CHQ PAID-SURYA DISTRIBUTORS | -83769.0 (Bank: -83796.0)",
+   "party": "Surya Distributors",
+   "reason": "amount_error_in_books",
+   "who_corrects": "us",
+   "action": "Rectify the amount error in cash book for the cheque paid to Surya Distributors (Difference of 27.0).",
+   "entry": [
+    [
+     "Surya Distributors",
+     0.0,
+     27.0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     27.0,
+     0.0
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "refs": "2026-03-31 | INT.CR SWEEP FD 4004195530 | 1680.82 (Bank statement only)",
+   "party": "HDFC Bank Current A/c",
+   "reason": "interest_not_in_books",
+   "who_corrects": "us",
+   "action": "Record the sweep FD interest credited by the bank in our cash book.",
+   "entry": [
+    [
+     "HDFC Bank Current A/c",
+     1680.82,
+     0.0
+    ],
+    [
+     "Interest Income",
+     0.0,
+     1680.82
+    ]
+   ],
+   "confidence": 1.0
+  },
+  {
+   "refs": "2026-03-31 | CHRG: SMS ALERT CHGS | -118.0, CGST @9% -10.62, SGST @9% -10.62 (Bank statement only)",
+   "party": "HDFC Bank Current A/c",
+   "reason": "charges_not_in_books",
+   "who_corrects": "us",
+   "action": "Record bank charges and GST debited by the bank in our cash book.",
+   "entry": [
+    [
+     "Bank Charges",
+     118.0,
+     0.0
+    ],
+    [
+     "Input CGST",
+     10.62,
+     0.0
+    ],
+    [
+     "Input SGST",
+     10.62,
+     0.0
+    ],
+    [
+     "HDFC Bank Current A/c",
+     0.0,
+     139.24
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "```json\n[\n  {\n    \"refs\": \"2026-03-05 | NEFT DR-SBIN0007788-RAVI KUMAR-SAL MAR26 | -18000.0 (duplicated in cash book)\",\n    \"party\": \"Ravi Kumar\",\n    \"reason\": \"duplicate_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Reverse the duplicate salary payment entry recorded in the cash book.\",\n    \"entry\": [\n      [\"HDFC Bank Current A/c\", 18000.0, 0.0],\n      [\"Salaries\", 0.0, 18000.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"refs\": \"2026-03-10 | CHQ PAID-SURYA DISTRIBUTORS | -83769.0 (Bank: -83796.0)\",\n    \"party\": \"Surya Distributors\",\n    \"reason\": \"amount_error_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Rectify the amount error in cash book for the cheque paid to Surya Distributors (Difference of 27.0).\",\n    \"entry\": [\n      [\"Surya Distributors\", 0.0, 27.0],\n      [\"HDFC Bank Current A/c\", 27.0, 0.0]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"refs\": \"2026-03-31 | INT.CR SWEEP FD 4004195530 | 1680.82 (Bank statement only)\",\n    \"party\": \"HDFC Bank Current A/c\",\n    \"reason\": \"interest_not_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record the sweep FD interest credited by the bank in our cash book.\",\n    \"entry\": [\n      [\"HDFC Bank Current A/c\", 1680.82, 0.0],\n      [\"Interest Income\", 0.0, 1680.82]\n    ],\n    \"confidence\": 1.0\n  },\n  {\n    \"refs\": \"2026-03-31 | CHRG: SMS ALERT CHGS | -118.0, CGST @9% -10.62, SGST @9% -10.62 (Bank statement only)\",\n    \"party\": \"HDFC Bank Current A/c\",\n    \"reason\": \"charges_not_in_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record bank charges and GST debited by the bank in our cash book.\",\n    \"entry\": [\n      [\"Bank Charges\", 118.0, 0.0],\n      [\"Input CGST\", 10.62, 0.0],\n      [\"Input SGST\", 10.62, 0.0],\n      [\"HDFC Bank Current A/c\", 0.0, 139.24]\n    ],\n    \"confidence\": 1.0\n  }\n]\n```",
+ "provider": "gemini",
+ "seconds": 3.6,
+ "tokens": 20866
+}

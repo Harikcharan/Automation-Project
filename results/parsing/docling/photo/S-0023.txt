@@ -1,0 +1,45 @@
+## Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN:29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+## Bill To: Ramesh Kumar
+
+Bengaluru, Karnataka
+
+GSTIN: Unregistered
+
+Invoice No: SLE/25-26/023
+
+Invoice Date: 14-Aug-2025
+
+Place of Supply: Karnataka (29)
+
+| State: Karnataka (Code 29)   | State: Karnataka (Code 29)     | State: Karnataka (Code 29) - HSN/SAC   | State: Karnataka (Code 29) - Qty   | State: Karnataka (Code 29) - Unit   |   State: Karnataka (Code 29) - Rate (Rs.) |   Amount (Rs.) - 7,183.40 |
+|------------------------------|--------------------------------|----------------------------------------|------------------------------------|-------------------------------------|-------------------------------------------|---------------------------|
+| S.No                         | Description of Goods/ Services | HSN/SAC                                | Qty                                | Unit                                |                                    256.55 |                  7,183.40 |
+| 1                            | MCB 32A Single Pole            | 85362010                               | 28 17                              | Nos Coil                            |                                  1,773.48 |                 30,149.16 |
+| 2                            | Copper Wire 1.5 sq mm 90m      | 85444999                               | 32                                 | Nos                                 |                                    299.39 |                  9,580.48 |
+|                              | Extension Board 4-Socket       | 85366990                               |                                    |                                     |                                           |                  3,340.59 |
+| 3                            |                                | 85365090                               | 53                                 | Nos                                 |                                     63.03 |                           |
+| 4                            | Modular Switch 6A              | 84145110                               | 3                                  | Nos                                 |                                  2,198.17 |                  6,594.51 |
+| 5                            | Ceiling Fan 1200mm             |                                        |                                    |                                     |                                           |                 56,848.14 |
+
+Amount in words: Rupees Sixty Seven Thousand Eighty One Only
+
+| Taxable Value   |   56,848.14 |
+|-----------------|-------------|
+|                 |    5,116.33 |
+| CGST @ 9%       |    5,116.33 |
+| SGST @ 9%       |        0.20 |
+| Round Off       |   67,081.00 |
+| Total (Rs.)     |             |
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory
+
+## TAX INVOICE

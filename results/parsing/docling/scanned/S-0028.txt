@@ -1,0 +1,42 @@
+## TAX INVOICE
+
+## Sri Lakshmi Electricals
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+
+GSTIN:29FTRPR1424S2ZH
+
+State: Karnataka (Code 29)
+
+Bill To:
+
+Shree Agencies
+
+No. 207, Market Street, Kochi, Kerala - 686572
+
+GSTIN:32BXOPW5155G3Z0
+
+State: Kerala (Code 32)
+
+Invoice No: SLE/25-26/028
+
+Invoice Date: 08-Sep-2025
+
+Place of Supply: Kerala (32)
+
+|   S.No | Description of Goods / Services   |   HSN/SAC |   Qty | Unit   |   Rate (Rs.) |   Amount (Rs.) |
+|--------|-----------------------------------|-----------|-------|--------|--------------|----------------|
+|      1 | LED Tube Light 20W                |  94054900 |    26 | Nos    |       299.26 |       7,780.76 |
+|      2 | LED Bulb 9W                       |  85395000 |   162 | Nos    |       111.21 |      18,016.02 |
+
+| Taxable Value   |   25,796.78 |
+|-----------------|-------------|
+| IGST @ 18%      |    4,643.42 |
+| Round Off       |       -0.20 |
+| Total (Rs.)     |   30,440.00 |
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory
+
+Amount in words: Rupees Thirty Thousand Four Hundred Forty Only

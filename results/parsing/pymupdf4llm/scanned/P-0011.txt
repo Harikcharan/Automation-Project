@@ -1,0 +1,19 @@
+INVOICE Tax Invoice (Original for Recipient) 
+
+Surya Distributors No. 179, Nehru Street, Mangaluru, Karnataka - 567973 GSTIN 29EFBFX8883B3ZB 
+
+Billed To Sri Lakshmi Electricals No. 7, Industrial Area, Bengaluru, Karnataka - 564012\| GSTIN: 29FTRPR1424S27H State: Karnataka (Code 29) 
+
+Invoice # SD/184 Invoice Date 14/05/2025] Place of Supply Karnataka (29)\| Supplier State Karnataka (29)\| 
+
+|#] <br>1]<br>2]<br>3\|<br><br>|Item<br>LED Bulb 9W<br>Copper Wire 1.5 sq mm 90m <br>MCB 32A Single Pole\|<br>|HSN<br>85395000<br> <sup>85444999\|</sup><br>85362010\|<br>|Qty\| <br>92 \|<br>33\|<br>12 \||Rate<br>72.10<br>1,102.80 \|<br>141.54\||Taxable\|<br>6,633.20<br>36,392.40<br>1,698.48|GST% <br>18%\|<br>18% <br>18%|CGST\|<br>596.99<br> 3,275.32<br>152.86|SGST<br>596.99<br>3,275.32<br>152.86|IGST\|<br>0.00<br>0.00<br>0.00|Total<br>7,827.18<br>42,943.04<br>2,004.20|
+|---|---|---|---|---|---|---|---|---|---|---|
+|4]<br>|LED Tube Light 20w\||94054900 \||48|209.12|10,037.76|18%|903.40\||903.40\||0.00|11,844.56|
+|||||||Sub To<br>CGST<br>SGST<br>IGST\|<br>Roundi<br>Grand|tal (Taxa<br>ng<br>Total (IN|ble)<br>R)|6|54,761.84,<br>4,928.57\|<br>4,928.57\|<br>0.00<br>0.02\|<br>4,619.00]|
+
+
+
+# In words: Rupees Sixty Four Thousand Six Hundred Nineteen Oniy\| 
+
+Thank you for your business. This is a computer-generated invoice.\| 
+

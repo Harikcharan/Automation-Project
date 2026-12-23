@@ -1,0 +1,26 @@
+TAXINVOICE
+No.7,IndustrialArea,Bengaluru,Karnataka-564012 Sri Lakshmi Electricals
+GSTIN:29FTRPR1424S2ZH
+State:Karnataka(Code 29) InvoiceNo:SLE/25-26/024
+Bill To: InvoiceDate:15-Aug-2025
+Arjun Patel Placeof Supply:Kanataka(29)
+Bengaluru,Karnataka
+GSTIN:Unregistered
+State:Kamataka(Code 29） Unit Rate(Rs.) Amount(Rs.)
+HSN/SAC Qty 22,529.44
+ON'S Description of Goods/Services 76 Nos 296.44
+94054900 15,172.80
+LEDTubeLight20W 20 Nos 758.64
+85131010 92.90 15,607.20
+2 Solar Lantern 85395000 168 Nos
+3 LEDBulb9W 53,309.44
+TaxableValue 379.32
+CGST@2.5% 379.32
+SGST@2.5% 3,432.30
+CGST@9% 3,432.30
+SGST@9% 0.32
+RoundOff 60,933.00
+Total(Rs.)
+Amountin words:RupeesSixtyThousand Nine HundredThirtyThree Only
+For Sri LakshmiElectricals
+AuthorisedSignatory

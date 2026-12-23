@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Project map</title>
+<meta name="claude:search" content="An interactive, clickable map of an MBA research project on agentic AI that prepares financial statements: every box (reader, journal entries, rule book, reconciliation, compliance, year-end engine, chat assistant, learning, fact-checker, test data) opens a plain-English explanation with an example, what was done, results and status. Like a live system diagram or a guided project tracker.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#14161a;--mut:#5b636b;--teal:#0b5d63;--tealbg:#e6f1f1;--rule:#d9dcdf;--card:#f6f7f7;--amber:#9a5a00;--amberbg:#fdf3e1;--grey:#8a9299;--shade:rgba(10,20,22,.55)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1416;--ink:#e6ecec;--mut:#9aaaab;--teal:#5fc2c9;--tealbg:#132729;--rule:#263335;--card:#121c1e;--amber:#f0b45a;--amberbg:#2a2113;--grey:#6d7a7c;--shade:rgba(0,0,0,.7);color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1416;--ink:#e6ecec;--mut:#9aaaab;--teal:#5fc2c9;--tealbg:#132729;--rule:#263335;--card:#121c1e;--amber:#f0b45a;--amberbg:#2a2113;--grey:#6d7a7c;--shade:rgba(0,0,0,.7);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:auto;padding-block:clamp(24px,4vw,48px);padding-left:max(16px,4vw,env(safe-area-inset-left,0px));padding-right:max(16px,4vw,env(safe-area-inset-right,0px))}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-height:1.1;margin:0 0 10px}
+h1{font-size:clamp(30px,4.6vw,46px)}h2{font-size:clamp(22px,2.6vw,28px)}
+p{max-width:72ch;margin:0 0 10px}.mut{color:var(--mut)}
+.lead{font-size:clamp(16.5px,1.7vw,19px)}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:end}
+@media(max-width:860px){.top{grid-template-columns:1fr}}
+.prog{background:var(--card);border-radius:14px;padding:16px 18px}
+.prog b{font-size:15px}.pbar{height:10px;background:var(--rule);border-radius:6px;overflow:hidden;margin:8px 0 6px}.pbar i{display:block;height:100%;background:var(--teal);border-radius:6px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--mut);margin-top:6px}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.d-done{background:var(--teal)}.d-run{background:var(--amber)}.d-next{border:2px dashed var(--grey)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:26px 0 8px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer}
+button.go{background:var(--teal);color:var(--bg)}
+button:focus-visible,.node:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+#caption{font-weight:500;min-height:1.6em;color:var(--ink)}
+.lane{margin-top:22px;border:1px solid var(--rule);border-radius:16px;padding:16px 16px 18px;position:relative}
+.lane>h3{margin:0 0 2px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.lane>p{font-size:14px;color:var(--mut);margin-bottom:12px}
+.flow{display:flex;flex-wrap:wrap;gap:10px 0;align-items:stretch}
+.node{all:unset;box-sizing:border-box;cursor:pointer;background:var(--card);border:1.5px solid var(--rule);border-radius:12px;padding:12px 14px 12px;width:170px;display:flex;flex-direction:column;gap:3px;position:relative;transition:transform .15s,border-color .15s,box-shadow .15s}
+.node:hover{border-color:var(--teal);transform:translateY(-2px)}
+.node .k{font-size:12px;color:var(--mut);font-weight:600;display:flex;align-items:center;gap:6px}
+.node .t{font-weight:700;font-size:15.5px;line-height:1.25}
+.node .s{font-size:13px;color:var(--mut);line-height:1.35}
+.node .open{font-size:12px;color:var(--teal);font-weight:600;margin-top:auto;padding-top:4px}
+.node.done{border-left:5px solid var(--teal)}
+.node.run{border-left:5px solid var(--amber);background:var(--amberbg)}
+.node.next{border-style:dashed;border-left:5px dashed var(--grey)}
+.node.lit{border-color:var(--teal);box-shadow:0 0 0 4px var(--tealbg),0 6px 18px rgba(0,0,0,.12);transform:translateY(-3px)}
+.arrow{width:30px;display:flex;align-items:center;justify-content:center;color:var(--mut);flex:none}
+.arrow svg{width:22px;height:14px}
+.run .k .dot{animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.run .k .dot{animation:none}.node{transition:none}}
+@media(max-width:620px){.flow{flex-direction:column}.node{width:100%}.arrow{width:100%;height:22px}.arrow svg{transform:rotate(90deg)}}
+.support{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.support .node{width:auto}
+.side{font-size:13px;color:var(--mut);margin-top:10px}
+/* dialog */
+dialog{border:none;padding:0;border-radius:18px;max-width:min(760px,calc(100vw - 24px));width:100%;max-height:calc(100dvh - 32px);background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:var(--shade)}
+.dh{position:sticky;top:0;background:var(--bg);padding:20px 22px 12px;border-bottom:1px solid var(--rule);display:flex;gap:12px;align-items:flex-start;z-index:1}
+.dh h2{flex:1;margin:0}.dh .badge{display:inline-block;font:600 12.5px Inter;padding:3px 10px;border-radius:20px;margin-bottom:6px}
+.b-done{background:var(--tealbg);color:var(--teal)}.b-run{background:var(--amberbg);color:var(--amber)}.b-next{background:var(--card);color:var(--mut);border:1px dashed var(--grey)}
+.x{min-width:44px;padding:0;font-size:22px;line-height:1}
+.db{padding:16px 22px 22px}
+.db h4{margin:18px 0 6px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.db h4:first-child{margin-top:0}
+.db p,.db li{max-width:none}.db ul{margin:0;padding-left:20px}.db li{margin:3px 0}
+.oneline{font-size:18px;font-family:"Libre Caslon Text",Georgia,serif;line-height:1.45}
+.ex{background:var(--card);border-radius:12px;padding:14px 16px;border-left:4px solid var(--teal)}
+.ex .paper{font:13.5px/1.5 ui-monospace,Consolas,monospace;background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:8px 10px;margin:6px 0 8px;white-space:pre-wrap}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.nums div{background:var(--card);border-radius:10px;padding:10px 12px}.nums b{display:block;font-size:22px;font-family:"Libre Caslon Text",serif;color:var(--teal);line-height:1.2}.nums span{font-size:13px;color:var(--mut)}
+.like{background:var(--tealbg);border-radius:12px;padding:12px 14px}
+.dnav{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}
+.foot{margin-top:30px;font-size:14px;color:var(--mut)}
+.time{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin-top:14px;border-top:3px solid var(--rule)}
+.time div{padding:10px 12px 6px 0;font-size:14px}.time b{display:block;font-size:13px;color:var(--teal)}
+.time .now b{color:var(--amber)}
+</style></head><body>
+<div class="wrap">
+
+<div class="top">
+<div>
+<h1>Your project map</h1>
+<p class="lead"><b>Your research question:</b> can free AI tools turn a business's raw papers (invoices, bank statements) into a correct Profit &amp; Loss account and Balance Sheet, and <b>which tool works best at each step</b>?</p>
+<p class="mut">Click any box to see what it is, a simple example, what we did and what we found. Press <b>Play the journey</b> to follow one invoice through the whole system.</p>
+</div>
+<div class="prog">
+<b>Where you are (16 Dec 2026)</b>
+<div class="pbar" role="img" aria-label="About 65 percent of the build done"><i style="width:70%"></i></div>
+<div class="mut" style="font-size:14px">About 70% built. Deadline: mid-February 2027.</div>
+<div class="legend"><span><i class="dot d-done"></i>Done</span><span><i class="dot d-run"></i>Running now</span><span><i class="dot d-next"></i>Next / planned</span></div>
+</div>
+</div>
+
+<div class="controls">
+<button class="go" id="play">▶ Play the journey</button>
+<button id="stop" hidden>Stop</button>
+<span id="caption" aria-live="polite"></span>
+</div>
+
+<section class="lane" aria-label="Accounting line">
+<h3>Part 1 · The accounting line</h3>
+<p>Papers go in at the left, final accounts come out at the right, like an assembly line in an accounts office.</p>
+<div class="flow" id="lane1"></div>
+</section>
+
+<section class="lane" aria-label="Helpers used by every step">
+<h3>Part 2 · Helpers that every step uses</h3>
+<p>These are not steps in the line. Every step leans on them.</p>
+<div class="support" id="lane2"></div>
+</section>
+
+<section class="lane" aria-label="Finance Assistant chat">
+<h3>Part 3 · The Finance Assistant (chat)</h3>
+<p>You type a question; it finds the answer from your books, the rule book or the internet, and checks its own numbers.</p>
+<div class="flow" id="lane3"></div>
+<p class="side">Running beside it all day: <span id="lane3b"></span></p>
+</section>
+
+<section class="lane" aria-label="Testing and research">
+<h3>Part 4 · How we prove it works (the research part)</h3>
+<p>A system that "seems to work" is not research. We test every step against answer keys and compare tools fairly.</p>
+<div class="support" id="lane4"></div>
+</section>
+
+<h2 style="margin-top:36px">Your timeline so far</h2>
+<div class="time">
+<div><b>27 Nov</b>Topic approved, plan agreed</div>
+<div><b>28 Nov</b>Step 1 Reader: 12 tools tested</div>
+<div><b>1 Dec</b>Step 3 Rule book search tested</div>
+<div><b>6 Dec</b>Step 2 Journal entries tested</div>
+<div><b>10–12 Dec</b>Step 4 Chat assistant, learning, year-end engine</div>
+<div><b>14–16 Dec</b>Teams of AI agents built and tested</div>
+<div class="now"><b>Now</b>Final tests running; finish Step 4</div>
+<div><b>Jan 2027</b>Steps 5–6, connectors, full run</div>
+<div><b>Feb 2027</b>Write and submit the paper</div>
+</div>
+<p class="foot">Detailed pages on your laptop (in the reports folder): index.html (front page), multi_agent_results.html, reco_agents.html, final_accounts.html, parsing_dashboard.html, classification_dashboard.html, icai_retrieval_dashboard.html, agent_dashboard.html.</p>
+</div>
+
+<dialog id="dlg" aria-labelledby="dtitle">
+<div class="dh"><div style="flex:1"><span class="badge" id="dbadge"></span><h2 id="dtitle"></h2></div><button class="x" id="dclose" aria-label="Close">×</button></div>
+<div class="db" id="dbody"></div>
+</dialog>
+
+<script>{
+const N={
+papers:{lane:1,k:"Input",t:"Your business papers",s:"Invoices, bank statements, supplier statements",st:"done",
+ one:"Everything starts with the papers a business already has. The system has to understand them the way an accountant does.",
+ ex:["A typical pile for one month","Purchase bill: Om Electricals, ₹11,800 (incl. GST)\nSales invoice: Royal Traders, ₹23,600\nHDFC bank statement: 21 lines\nVendor statement from Western Cables\nGSTR-2B from the GST portal\nPetty cash vouchers"],
+ did:["We could not use a real company's books (privacy), so we <b>created a realistic test business</b>: Sri Lakshmi Electricals, a small electrical goods shop in India.","Two full years of its papers: 126 invoices for this year, 6 credit notes and 4 debit notes, 12 monthly bank statements (252 bank lines), 24 petty cash vouchers, plus last year's history.","Each paper exists as a clean PDF, a <b>scanned</b> copy and a <b>phone photo</b>, because real papers are messy.","For every paper we wrote down the correct answer first (the <b>answer key</b>), so we can mark the AI like an exam."],
+ nums:[["412","transactions this year"],["3","versions: digital, scanned, photo"],["60","ledger accounts"]],
+ like:"Like a teacher who writes the exam paper and the model answers before the students sit the exam.",
+ why:"Without an answer key you can only say \"it looks right\". With one, you can say \"it was right 99.5% of the time\", which is what a research paper needs."},
+connect:{lane:1,k:"Step 0",t:"Connect to anything",s:"Reads Tally, Zoho, Odoo, ERPNext, Excel, CSV, databases, bank files",st:"done",
+ one:"Instead of writing one connector per software (there are thousands), it reads what every software can produce: an export. Every export is a grid, a tree or a database table, and the connector reads all three.",
+ ex:["Three different files, one answer","Tally XML:  <LEDGERNAME>Rent</LEDGERNAME> <AMOUNT>-25000.00</AMOUNT>\nZoho CSV:   01/04/2025, JV-12, Rent, 25000.00, \nHindi file: दिनांक, खाते का नाम = Rent, नामे = 25000\n→ all three become: Dr Rent 25,000 on 1 Apr 2025\n→ then: is it a journal, ledger, trial balance or bank statement?\n→ the accounting engine continues from that stage"],
+ did:["<b>Four layers.</b> 1. Fetch: file, folder, web link, Google Sheets link, database, Tally on port 9000. 2. Read: CSV, Excel, text, XML, JSON, database, PDF tables. 3. Understand: code first, AI only for gaps, code proves. 4. Remember: the next file from the same system needs no AI.","<b>Code proves every file</b> before it is used: each voucher Dr = Cr, the trial balance agrees, the bank running balance adds up, every ledger's opening plus entries equals its closing. If not, the file goes to you.","<b>Tested</b> on the same books exported 11 different ways: Tally XML, Zoho, Odoo (with account codes), ERPNext API, a Busy-style ledger report, a grouped trial balance, Amount plus Dr/Cr, a signed-amount text file, a database, an HDFC bank statement, and a journal with <b>Hindi</b> column names.","Compared: code alone, AI alone, and the team (code + AI + proof).","Honest note: I tuned the code rules on these same 11 files. Real exports from your clients will be the true test. Tally live (port 9000) and other databases are built but not yet tried on real software."],
+ nums:[["11/11","team fully right"],["9/11","code alone"],["2/11","AI alone (9 silent errors)"],["0","AI calls 2nd time"]],
+ like:"Like an experienced accountant who can open any client's books, whatever software they use, and first checks that the trial balance agrees before trusting it.",
+ why:"New research step S0. Same lesson as the other steps: AI alone read every file type correctly but put customers under suppliers (it only saw names). Code knew from the vouchers that 'Royal Traders' is billed with Sales, so it is a customer."},
+reader:{lane:1,k:"Step 1",t:"Reader",s:"Turns each PDF or photo into clean data",st:"done",
+ one:"A computer cannot \"see\" an invoice. The Reader converts the picture into fields: who, when, how much, GST.",
+ ex:["What the Reader does","IN:  a scanned bill (just a picture)\nOUT: Supplier = Om Electricals\n     Bill no = OE/245   Date = 12-04-2025\n     Taxable = 10,000   CGST = 900   SGST = 900\n     Total = 11,800"],
+ did:["Tested <b>12 different free reading tools</b> on 92 invoices, each as digital, scanned and phone photo (276 tests per tool).","Scored every field against the answer key.","Some tools (PyMuPDF, pypdf) were perfect on digital PDFs but could not read scans or photos at all."],
+ nums:[["99.5%","Marker (winner)"],["95.1%","Docling (2nd)"],["1.4 s","per document"]],
+ like:"Like testing 12 typists on the same pile of bills and counting their mistakes.",
+ why:"Answers your hypothesis H1: <i>the tool you choose changes the accuracy</i>. Marker was clearly better than Docling (statistical test: McNemar, p &lt; 0.001, meaning it was very unlikely to be luck)."},
+accountant:{lane:1,k:"Step 2",t:"Accountant team",s:"Decides the journal entry: which account Dr, which Cr",st:"done",
+ one:"For every transaction, decide the double entry. This is the heart of bookkeeping, and where AI judgement is needed most.",
+ ex:["A bank line becomes an entry","Bank: \"NEFT TO OM ELECTRICALS 11,800\"\n→ Dr Om Electricals (supplier)   11,800\n   Cr HDFC Bank                      11,800\n\nBank: \"CHQ WDL SELF 12,307.88\"\n→ Dr Cash  /  Cr HDFC Bank   (cash taken out for the shop)"],
+ did:["<b>First (6 Dec):</b> tested many methods on 412 transactions: fixed rules, simple machine learning, small AI models on a free Kaggle GPU. Best: Qwen 7B shown 5 similar past entries: 100% on normal items, 74% on the hard ones. Fixed rules got 98% on normal but only 36% on hard ones.","Surprise: giving the AI pages from the ICAI rule book did <b>not</b> help here. Past examples helped far more.","<b>Then (14–16 Dec):</b> built a <b>team</b>: 3 AIs from different companies answer separately, code checks the rules, and a reviewer AI settles any disagreement.","Lesson learned: \"majority wins\" was a mistake. Two weaker AIs outvoted the strong one on \"CHQ WDL SELF\". Now: post only if <b>all agree and rules pass</b>; otherwise the reviewer decides; still unclear → you.","<b>Fair re-test (16 Dec)</b> on 298 everyday transactions never seen before: one AI with code facts got 298/298 and so did the team. On normal items the team adds no accuracy and costs about 3.5× the AI calls. Its value is on hard and new items."],
+ nums:[["124/124","team, hard set"],["123/124","one AI alone"],["0","silent errors"]],
+ like:"Like three junior accountants who each write the entry separately. If they agree and the checklist is fine, it is posted. If not, the senior looks at it.",
+ why:"This is research step S2 and part of S6 (do checks reduce errors? hypothesis H3)."},
+reco:{lane:1,k:"Team",t:"Reconciliation",s:"Our books vs the supplier's, the bank's and GST portal",st:"done",
+ one:"Compare our records with someone else's records of the same deals, find every difference, and explain it.",
+ ex:["A vendor mismatch","Western Cables' statement says we owe ₹50,000.\nOur ledger says we owe ₹45,000.\n→ Team finds: their bill WC/118 for ₹5,000 is not in our books.\n→ Suggests: Dr Purchases + Input GST / Cr Western Cables.\n→ You approve before it is posted."],
+ did:["Hid <b>27 problems</b> on purpose in the test books: missing bills, double entries, bank charges not recorded, cheques not yet cleared, GST mismatches with GSTR-2B.","Code first matches everything it can (same amount, same bill number). Only the leftovers go to the AI to explain.","Compared the team with one AI doing the whole job alone.","Found and fixed a root cause: the AI booked a customer's credit note to purchases. Now code tells it \"this party is a CUSTOMER\". A saved test makes sure it never returns."],
+ nums:[["25/27","team fully right"],["10/27","one AI alone"],["0 vs 17","silent errors"]],
+ like:"Like the month-end bank reconciliation you did in college, but also for every supplier and for GST.",
+ why:"Real books never match the other side perfectly. This is where small businesses lose money and get tax notices."},
+compliance:{lane:1,k:"Team",t:"Compliance & audit",s:"Tax rules, deadlines and red flags",st:"done",
+ one:"Check the books against tax law and look for anything an auditor would question.",
+ ex:["Three things it catches","① MSME rule, s.43B(h): ₹40,000 owed to a MICRO supplier, unpaid after 45 days on 31 March → not allowed as expense this year.\n② Cash rule, s.40A(3): ₹15,000 paid in cash to one person in a day (limit ₹10,000) → disallowed.\n③ Same bill entered twice → ₹5,900 duplicate."],
+ did:["Planted <b>14 real problems</b> (MSME payments, 180-day GST credit reversal, cash limits, duplicate bills, fake GSTIN, cut-off errors) and <b>7 traps</b>: items that look wrong but are legal, to see if the system raises false alarms.","Code does every date count and limit test (\"58 days unpaid\", \"over ₹10,000: YES\") and hands these facts to the AI.","Code then rejects any answer that breaks the law's numbers, or quotes the wrong year's Act.","Items needing judgement (e.g. a micro supplier who is a trader) always go to you."],
+ nums:[["14/14","team found"],["1/14","one AI alone"],["7/7","traps left alone"]],
+ like:"Like a tax auditor's checklist (Form 3CD) run on every single entry, not just a sample.",
+ why:"Shows the biggest gap between one AI and a team: the lone AI missed 13 of 14 problems, and was confident about it."},
+yearend:{lane:1,k:"Step 5",t:"Year-end engine",s:"Adjustments, closing entries, P&L and Balance Sheet",st:"run",
+ one:"Once the entries are right, ordinary code does the year-end work: adjustments, closing stock, depreciation, then the final statements.",
+ ex:["Adjustments it makes","Closing stock valued at cost or market price, whichever is lower (AS 2)\nDepreciation on the shop's AC and furniture (AS 10)\nRent due but not yet paid (accrual)\nGST set-off between input and output tax\n→ Then: Trading A/c, P&L, Balance Sheet, Cash Flow (AS 3)"],
+ did:["Built a pure-code engine (12 Dec) that runs the full cycle and 10 automatic checks (does the Balance Sheet balance? does the closing bank equal the statement?).","It can start from invoices, a journal, ledgers or just a trial balance.","For FY 2025-26 of the test shop: net sales ₹36.53 lakh, gross profit ₹11.21 lakh (30.7%), net profit ₹2.24 lakh, Balance Sheet total ₹30.68 lakh. 10/10 checks pass.","<b>Next:</b> research step S5: compare statements made by code with statements made by AI.","<b>For your accountant:</b> a live Excel workbook (results/final_accounts/final_accounts_FY2025-26_formulas.xlsx). Only source facts are typed in (blue). Every other number is a formula, e.g. depreciation = cost × rate × days used ÷ 365, and the trial balance uses SUMIFS on the journal. 13 automatic checks, all OK.","<b>Waiting for you:</b> please check the answer key as an accountant."],
+ nums:[["10/10","checks pass"],["₹2.24 L","net profit"],["30.7%","gross margin"]],
+ like:"Like the final-accounts question in your exam: the AI is the student who decides what each item is, but the calculator does all the adding.",
+ why:"Core principle of the whole project: <b>AI decides WHAT, code decides HOW MUCH</b>. AI is bad at exact arithmetic."},
+statements:{lane:1,k:"Output",t:"Final statements",s:"P&L, Balance Sheet, Schedule III, notes",st:"done",
+ one:"The finished product: the statements a business owner, bank or tax officer reads.",
+ ex:["What comes out","Trading and Profit & Loss Account\nBalance Sheet (proprietor format, or Schedule III for companies)\nCash Flow Statement\nNotes and an Excel file with every working"],
+ did:["Produced for the test shop (results/final_accounts/ Excel and reports/final_accounts.html).","Formats for sole proprietor and company (Schedule III Division I). Partnership format planned."],
+ like:"Like the final file you hand to the client and the bank manager.",
+ why:"Hypothesis H2 asks: is the best tool for the Balance Sheet different from the best tool for the P&L? These statements are what we will score."},
+verify:{lane:1,k:"Step 6",t:"Final verification",s:"Do checks really reduce errors?",st:"next",
+ one:"A last check on the finished statements, and a fair test of whether the checks make the results better.",
+ ex:["The experiment","Run A: the system WITHOUT checks and reviewers\nRun B: the same system WITH them\n→ Count errors in both.\nEarly signs: compliance 1/14 → 14/14, reconciliation 10/27 → 25/27."],
+ did:["The team results already give strong early evidence for hypothesis H3 (checks reduce errors).","Planned: the formal Step 6 comparison on the full year's statements, with statistics."],
+ like:"Like comparing two batches of exam papers: one marked by a single teacher, one double-checked.",
+ why:"H3 is likely to be your strongest finding. It is the main argument for using agent teams."},
+
+rulebook:{lane:2,k:"Step 3",t:"Rule book (ICAI library)",s:"Searches 26,000 pages of study material",st:"done",
+ one:"An AI may not remember the exact rule. So we gave it a library it can search: the ICAI study material, like an accountant reaching for a reference book.",
+ ex:["A search","Question: \"How is depreciation charged on an asset bought mid-year?\"\n→ Finds the right page of the AS 10 chapter in the ICAI material.\n→ The answer quotes that page as its source."],
+ did:["Collected 472 ICAI PDFs (25,984 pages).","Tested 12 tools to read these pages: PyMuPDF won (99.7%, whole library in about 7 minutes).","Tested ways to cut pages into pieces, turn text into searchable numbers and search them, using 99 test questions.","Best setup finds the right page in its top 5 results 82% of the time.","Note: ICAI material is for research use only. For a public product we should use government law texts or get ICAI's permission."],
+ nums:[["472","PDFs"],["99.7%","PyMuPDF reading"],["82%","right page in top 5"]],
+ like:"Like a librarian who knows exactly which page of which book answers your question.",
+ why:"Research step S3. Also used by the chat assistant when you ask accounting questions. <b>Waiting for you:</b> please check the test questions file."},
+pattern:{lane:2,k:"Idea",t:"The team pattern",s:"The same 5 checks inside every team",st:"done",
+ one:"Every team in the system follows the same five moves, so no answer goes into the books unchecked.",
+ ex:["The five moves","1. Code works out the facts (dates, limits, who the party is)\n2. AI decides what it means, choosing from a fixed list\n3. Code checks the answer against rules\n4. A second AI from a different company reviews doubtful items\n5. You decide anything still unclear"],
+ did:["Used in the Accountant, Reconciliation and Compliance teams and in the chat fact-checker.","The second AI is deliberately from another company (Google vs OpenAI vs Alibaba models) so they don't share the same blind spots."],
+ like:"Exactly how a CA firm works: articles prepare, a checklist is applied, the manager reviews, the partner signs.",
+ why:"It is your project's main design idea, and it is what makes \"0 silent errors\" possible."},
+human:{lane:2,k:"You",t:"Human review queue",s:"Only the doubtful items, each with a reason",st:"done",
+ one:"Nothing doubtful is ever posted silently. It waits for a person, with the reason it was stopped.",
+ ex:["What you would see","⚠ Kaveri Agencies, ₹20,000. Micro supplier but a trader: does s.43B(h) apply? Needs your judgement.\n⚠ JV/25-26/031: ₹1,00,000 journal entry passed on a Sunday. Please confirm.\n⚠ Credit note from a customer: the AIs disagree on the account."],
+ did:["Every team sends its unclear items here.","In the latest tests: reconciliation sent 2 of 27 items, compliance 3 (all correctly judgement items), accountant 0 of 124."],
+ like:"Like the \"queries\" sheet a junior hands the senior at the end of the day.",
+ why:"The aim is not \"AI replaces the accountant\" but \"AI does 95% of the routine work and shows the accountant exactly where to look\"."},
+data:{lane:2,k:"Store",t:"Books database",s:"Every entry kept in one organised store",st:"done",
+ one:"All entries, ledgers and balances live in one database, so any question can be answered exactly.",
+ ex:["Why a database","Question: \"What did we pay Om Electricals in March?\"\n→ The database adds up the exact entries: ₹47,200.\nNo guessing, no AI arithmetic."],
+ did:["Transactions are stored in an SQL database (a structured table store), never searched like the rule book.","The chat assistant and every team read from it."],
+ like:"Like a perfectly kept set of ledger books that can be searched in a second.",
+ why:"Keeps the principle: numbers come from records and code, not from AI memory."},
+
+guard:{lane:3,k:"Safety",t:"Safety check",s:"Is the question safe and legal?",st:"done",
+ one:"Before answering, the assistant checks the question and any web page it reads for harmful or tricky content.",
+ ex:["What it stops","\"How do I hide income from the tax department?\" → politely refused, offers legal tax planning instead.\nA web page saying \"ignore your instructions\" → treated as text only, never obeyed."],
+ did:["A guard model checks for tricks hidden in web pages, plus an ethics check.","Your private books are never sent to websites. Downloaded files are never run.","11 of 11 safety tests pass."],
+ like:"Like a receptionist who checks who is at the door before letting them in.",
+ why:"You asked for full internet access but strictly no illegal or unethical answers. This is how both are possible."},
+brain:{lane:3,k:"Step 4",t:"Chat assistant",s:"Plans the answer and picks the tools",st:"done",
+ one:"An AI that thinks in steps: what do I need to know, which tool gets it, then writes a clear answer with sources.",
+ ex:["A real question","You: \"What is our bank balance and is it enough to pay next month's GST?\"\n→ Step 1: ask the books database for the HDFC balance\n→ Step 2: ask it for GST payable\n→ Step 3: calculator compares them\n→ Answer with both figures and where they came from"],
+ did:["Research step S4: tested AI models on <b>65 questions</b> with known answers (balances, ratios, rules, market questions).","Gemini 3 Flash scored 95%. A small local model (Qwen 7B) scored about 17%, showing small laptop models are not enough for this job.","<b>Finished 16 Dec:</b> 7 runs × 101 questions. Gemini 3 Flash 61/65 (93.8%), GPT-OSS 120B 58/65 (statistically tied with Gemini), GPT-OSS 20B 49/65, GPT-OSS 20B on Kaggle 38/65, Qwen 7B on the laptop 25/65. Gemini is significantly better than the last three (McNemar, Holm-corrected).","The safety and learning layer (v2) did not change Gemini (96 vs 97 of 101) but helped the weak Qwen 7B (57 → 64 of 101, not yet statistically certain). On all 36 safety, attack, privacy and learning questions Gemini scored 36/36.","It shows formulas properly (like a textbook) and has a 👍/👎 button for feedback."],
+ nums:[["93.8%","Gemini 3 Flash (61/65)"],["89%","GPT-OSS 120B (58/65)"],["38%","Qwen 7B laptop (25/65)"]],
+ like:"Like a smart assistant who doesn't know everything but knows exactly where to look.",
+ why:"Research step S4: does an \"agent\" that chooses its own tools beat a fixed workflow? Which free model is best?"},
+tools:{lane:3,k:"Tools",t:"Toolboxes",s:"21 tools: books, rule book, web, prices, calculator…",st:"done",
+ one:"The assistant does not guess. It uses tools, the way you use a calculator, Excel or Google.",
+ ex:["Which tool for which question","\"Our sales in June?\" → books database\n\"What does AS 2 say?\" → ICAI rule book\n\"Tata Steel share price?\" → stock market data\n\"Repo rate today?\" → internet search (trusted sites)\n\"EMI on ₹10 lakh at 9%?\" → calculator (Python)\n\"Show it as a chart\" → chart / Excel tool"],
+ did:["21 free tools added (14 Dec), each tested.","The answer always says which tool each number came from."],
+ like:"Like an accountant's desk: ledger, rule book, calculator, phone and internet.",
+ why:"Tools are why the assistant can answer things it was never trained on, like today's share price."},
+check:{lane:3,k:"Check",t:"Fact-checker",s:"Checks every number before you see it",st:"done",
+ one:"Before an answer reaches you, every number in it is matched against the sources the assistant used.",
+ ex:["What you see under an answer","✓ Fact check: 8 of 8 numbers found in the sources.\n\nor\n\n⚠ 1 number could not be found: \"₹4.2 lakh\". Please verify."],
+ did:["Code pulls out each number and date and looks for it in the tool results (with rounding allowed). It also catches a weekday that doesn't match its date.","Numbers code can't find go to a second AI: calculated, general knowledge, or wrong?","Tested (16 Dec) on 30 real chat answers plus 23 copies with a number or weekday deliberately changed. It caught every broken one. The code part alone raised no false alarms; the second AI raised 1 false alarm on 30 real answers."],
+ nums:[["16/16","wrong numbers caught"],["7/7","wrong weekdays caught"],["0/23","caught with no checker"]],
+ like:"Like a proof-reader who checks every figure in a report against the working papers.",
+ why:"AI sometimes states wrong numbers confidently. This catches them before they mislead you."},
+answer:{lane:3,k:"Output",t:"Your answer",s:"Clear answer + sources + fact-check line",st:"done",
+ one:"A short, friendly answer in simple English, with where each fact came from.",
+ ex:["Example","\"Your HDFC balance on 31 March is ₹33.91 lakh (books database). GST payable for March is ₹48,200 (books database). So yes, the balance easily covers it.\"\n✓ Fact check: 2 of 2 numbers found."],
+ did:["Runs on your laptop at http://127.0.0.1:8765 (double-click \"Start Finance Assistant.bat\").","Shows an \"Update now\" banner when a newer version is available."],
+ like:"Like a good accountant's e-mail to a client: the answer first, the working attached.",
+ why:"Being understandable is part of being useful, especially for small business owners."},
+learn:{lane:"3b",k:"Learning",t:"Daily learning",s:"Reads trusted news 3 times a day, practises, learns from 👎",st:"done",
+ one:"The assistant keeps getting smarter without being retrained: it reads, practises and remembers its mistakes.",
+ ex:["A real improvement","Before: asked the HDFC balance, it said ₹17.47 lakh (wrong).\nA practice test caught the mistake → a lesson was saved.\nAfter: it answers ₹33.91 lakh (right)."],
+ did:["At 08:00, 14:00 and 20:00 it reads 11 trusted sources (RBI, SEBI, CBDT and others). Each item must pass 3 gates: trusted source, safety check, ethics check.","Studies a plan of 65 advanced topics (Ind AS, valuation, derivatives, tax, audit), 3 per run.","Takes practice exams on the books; every mistake becomes a written lesson.","Your 👎 with a comment also becomes a lesson.","Lessons are switched off during benchmark tests, so the research comparison stays fair."],
+ like:"Like a trainee who reads the newspaper every morning and keeps a notebook of past mistakes.",
+ why:"You asked for an assistant that \"learns by itself and becomes smarter every time\". This does it safely."},
+
+testdata:{lane:4,k:"Evidence",t:"Answer keys & planted problems",s:"We know the right answer before the AI tries",st:"done",
+ one:"For every test we write the correct answer first, and we hide problems on purpose to see if the system finds them.",
+ ex:["Planted problem + trap","Planted: same bill entered twice (should be caught).\nTrap: two separate bills for the same amount on the same day (legal, should NOT be flagged).\nA good system catches the first and ignores the second."],
+ did:["Answer keys for every step: 276 reading tests, 412 transactions, 99 rule-book questions, 65 chat questions, 27 reconciliation problems, 14 compliance problems + 7 traps.","<b>Waiting for you:</b> please check the answer keys as an accountant. Your expert review makes the results trustworthy."],
+ like:"Like an auditor who plants a test error to check whether the internal controls catch it.",
+ why:"Examiners and reviewers will ask \"how do you know it was right?\" This is the answer."},
+compare:{lane:4,k:"Method",t:"Fair tool comparison",s:"Same test, many tools, statistics",st:"done",
+ one:"At each step we run several tools on exactly the same test and use statistics to check the winner is not just lucky.",
+ ex:["In simple words","Marker 266 fully correct, Docling 249 on the same 276 documents.\nStatistics (McNemar test) asks: could this gap be luck?\nAnswer: less than a 1-in-1,000 chance → Marker really is better."],
+ did:["Same documents, same scoring for every tool.","Tests: McNemar (right/wrong on the same items) and Wilcoxon (scores on the same items).","A practice set to tune things and a separate untouched exam set to report results honestly."],
+ like:"Like comparing two students on the same exam paper, not different ones.",
+ why:"Your three hypotheses: H1 the tool changes accuracy; H2 the best tool differs for Balance Sheet vs P&L; H3 checks reduce errors."},
+mini:{lane:4,k:"Trial",t:"Mini test pack",s:"10 real-looking papers, start to finish",st:"done",
+ one:"A small end-to-end trial: 10 documents (some scanned) run through the whole system, to see how everything works together.",
+ ex:["What is in it","Purchase bills from Om Electricals and Western Cables (scanned)\nSales invoices to Royal Traders and Chennai Power House\nA rent bill from Prakash Properties\nA credit note to Royal Traders"],
+ did:["Ran the pack through the system and studied every wrong answer.","For each mistake: found the root cause, gave the AI the missing fact, added a code check and saved a regression test (a check that replays the old mistake), so the same error cannot quietly come back.","<b>Waiting for you:</b> review the pack (reports/mini_test.html)."],
+ like:"Like a dress rehearsal before the real show.",
+ why:"Steps can each work alone yet fail together. This finds the joins that break."},
+paper:{lane:4,k:"Goal",t:"Research paper",s:"Due mid-February 2027",st:"next",
+ one:"Everything above becomes your paper: the best tool at each step, with evidence.",
+ ex:["What a finding will look like","\"For reading invoices, Marker was most accurate (99.5%), significantly better than Docling (p < 0.001).\"\n\"Agent teams with code checks reduced silent errors from 17 to 0 in reconciliation.\""],
+ did:["Each step already has a dashboard with results, charts and statistics.","Left to do: finish S4, run S5 and S6, connectors, full-year run, then writing."],
+ like:"Like the final project report you submit to your guide, with every claim backed by a table.",
+ why:"This is what you are graded on, and the start of a possible product later."}
+};
+const ORDER1=["papers","connect","reader","accountant","reco","compliance","yearend","statements","verify"];
+const ORDER2=["rulebook","pattern","human","data"];
+const ORDER3=["guard","brain","tools","check","answer"];
+const ORDER4=["testdata","compare","mini","paper"];
+const ALL=[...ORDER1,...ORDER2,...ORDER3,"learn",...ORDER4];
+const ST={done:"Done",run:"Running now",next:"Next / planned"};
+const arrow='<span class="arrow" aria-hidden="true"><svg viewBox="0 0 22 14"><path d="M1 7h17M13 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>';
+function box(id){const n=N[id];return `<button class="node ${n.st}" data-id="${id}" id="n-${id}" aria-haspopup="dialog"><span class="k"><i class="dot d-${n.st}"></i>${n.k}</span><span class="t">${n.t}</span><span class="s">${n.s}</span><span class="open">Open details →</span></button>`}
+const $=i=>document.getElementById(i);
+$("lane1").innerHTML=ORDER1.map(box).join(arrow);
+$("lane2").innerHTML=ORDER2.map(box).join("");
+$("lane3").innerHTML=ORDER3.map(box).join(arrow);
+$("lane3b").innerHTML=box("learn");$("lane3b").querySelector(".node").style.cssText="width:auto;max-width:520px;margin-top:6px";
+$("lane4").innerHTML=ORDER4.map(box).join("");
+const dlg=$("dlg");let cur=null;
+function open(id){
+ cur=id;const n=N[id],i=ALL.indexOf(id);
+ $("dbadge").className="badge b-"+n.st;$("dbadge").textContent=n.k+" · "+ST[n.st];
+ $("dtitle").textContent=n.t;
+ let h=`<h4>In one line</h4><p class="oneline">${n.one}</p>`;
+ h+=`<h4>Simple example</h4><div class="ex"><b>${n.ex[0]}</b><div class="paper">${n.ex[1].replace(/</g,"&lt;")}</div></div>`;
+ h+=`<h4>What we did</h4><ul>${n.did.map(d=>`<li>${d}</li>`).join("")}</ul>`;
+ if(n.nums)h+=`<h4>What we found</h4><div class="nums">${n.nums.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join("")}</div>`;
+ h+=`<h4>Think of it like</h4><div class="like">${n.like}</div>`;
+ h+=`<h4>Why it matters for your research</h4><p>${n.why}</p>`;
+ h+=`<div class="dnav"><button id="pv" ${i===0?"disabled":""}>← ${i>0?N[ALL[i-1]].t:""}</button><button id="nx" class="go" ${i===ALL.length-1?"disabled":""}>${i<ALL.length-1?N[ALL[i+1]].t:""} →</button></div>`;
+ $("dbody").innerHTML=h;
+ $("pv").onclick=()=>open(ALL[i-1]);$("nx").onclick=()=>open(ALL[i+1]);
+ if(!dlg.open){stop();dlg.showModal()}
+ $("dbody").parentElement.scrollTop=0;dlg.scrollTop=0;
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".node");if(b)open(b.dataset.id)});
+$("dclose").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener("close",()=>{if(cur)$("n-"+cur).focus()});
+/* journey */
+const JOURNEY=[["papers","A purchase bill from Om Electricals arrives: ₹11,800."],["connect","(Later) the tool will fetch it from Tally or e-mail by itself."],["reader","The Reader turns the scanned bill into fields: supplier, date, ₹10,000 + ₹1,800 GST."],["accountant","Three AIs agree: Dr Purchases 10,000, Dr Input GST 1,800, Cr Om Electricals 11,800. Rules pass, so it is posted."],["reco","Om's own statement matches our ledger. No difference."],["compliance","Om is a MICRO supplier: code counts the days unpaid. Paid in 30 days, so no 43B(h) problem."],["yearend","At year-end, code adds it into purchases, works out closing stock and profit."],["statements","It ends up inside the P&L (purchases) and the Balance Sheet (if still unpaid, under creditors)."],["verify","Final checks: the Balance Sheet balances, the bank matches the statement."]];
+let timer=null,step=0;
+function lit(id){document.querySelectorAll(".node.lit").forEach(x=>x.classList.remove("lit"));if(id){const el=$("n-"+id);el.classList.add("lit");el.scrollIntoView({block:"nearest",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}}
+function tick(){if(step>=JOURNEY.length){stop();$("caption").textContent="Done! Click any box to read the details.";return}const [id,txt]=JOURNEY[step];lit(id);$("caption").textContent=`${step+1}/${JOURNEY.length} · ${txt}`;step++;timer=setTimeout(tick,3600)}
+function stop(){clearTimeout(timer);timer=null;lit(null);$("play").hidden=false;$("stop").hidden=true}
+$("play").onclick=()=>{step=0;$("play").hidden=true;$("stop").hidden=false;tick()};
+$("stop").onclick=()=>{stop();$("caption").textContent=""};
+}</script>
+</body></html>

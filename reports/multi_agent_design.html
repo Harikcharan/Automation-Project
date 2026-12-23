@@ -1,0 +1,95 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multi-Agent Design</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d232b;--mut:#5b6573;--line:#dfdbd2;--acc:#1f5f8b;--ok:#2f7d4f;--warn:#a5631b;--card:#fff}
+body{background:var(--bg);color:var(--fg);font:15px/1.55 "Segoe UI",system-ui,sans-serif;margin:0;padding:28px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+main{max-width:1040px;margin:auto}h1{font-size:28px;margin:0 0 4px}h2{font-size:20px;margin:34px 0 10px;border-bottom:2px solid var(--line);padding-bottom:4px}
+.sub{color:var(--mut)}table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card)}th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+th{background:#f0ede6}.wrap{overflow-x:auto}.box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);padding:12px 16px;border-radius:6px;margin:12px 0}
+.flow{font-family:Consolas,monospace;font-size:13px;background:#13202c;color:#e8eef4;padding:16px;border-radius:8px;overflow-x:auto;white-space:pre;line-height:1.45}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:10px;background:#e7eef5;color:var(--acc);margin-right:4px}.code{background:#e6f2ea;color:var(--ok)}.ai{background:#fbefe2;color:var(--warn)}
+</style></head><body><main>
+<h1>Multi-Agent Design: Finance Tool</h1>
+<p class="sub">Study brief, 14 Dec 2026. Built on two research notes: <a href="research_notes/accounting_problems_catalogue.md">60 accounting problems</a> and <a href="research_notes/tools_apis_multiagent.md">free APIs, API Setu, multi-agent research</a>.</p>
+
+<div class="box"><b>Main idea.</b> One AI doing everything makes silent mistakes. So each job gets a <b>maker</b> agent, every answer is
+checked by <b>code rules</b> (exact, never tired), a <b>different AI</b> reviews only the doubtful cases, and anything still uncertain goes to
+the <b>human review queue</b>. Research: an AI checking its own work can turn right answers wrong; an <i>independent</i> checker lifted a
+reconciliation task from 60% to 90%. Majority voting gives most of the benefit of "debate" for fewer AI calls.</div>
+
+<h2>1. The accounting team (pipeline)</h2>
+<div class="flow">Connect / Upload
+   |
+ [Reader agent] ---- code check: GST maths, GSTIN check digit, totals ------------------+
+   |                                                                                   |
+ [Accountant agent] - code check: allowed accounts for the doc type (added 14 Dec)      |  any failure
+   |   doubtful? -> 3 answers vote -> still split? -> [Reviewer agent, other provider]  +--> HUMAN REVIEW
+   |                                                                                   |     QUEUE
+ Journal -> Ledgers -> Trial balance (code: Dr = Cr)                                    |
+   |                                                                                   |
+ [Bank reco agent]   [GST reco agent]   [Party reco agent]   &lt;- code matches, AI explains |
+   |                                                                                   |
+ [Compliance agent]: date rules (ITC 180 days, MSME 45 days, s.16(4), PF/ESI, new IT Act sections)
+   |
+ [Year-end agent] -> adjustments (code calculates) -> Statements (code)
+   |
+ [Auditor agent, independent]: duplicates, fake GSTINs, unusual entries, 10 statement checks --+</div>
+
+<div class="wrap"><table>
+<tr><th>Agent</th><th>Job</th><th>AI decides</th><th>Code checks / calculates</th></tr>
+<tr><td>Reader</td><td>Read invoices, notes, bank lines</td><td>fields from messy scans</td><td>GST = rate x taxable, totals add up, GSTIN check digit</td></tr>
+<tr><td>Accountant (maker)</td><td>Choose the account, ITC, cash/credit</td><td>WHAT account</td><td>allowed accounts per document type; entry written by code (HOW MUCH)</td></tr>
+<tr><td>Reviewer (checker)</td><td>Second opinion on doubtful entries only</td><td>agree / disagree + reason</td><td>runs only when votes split or a rule fails; uses a different AI provider</td></tr>
+<tr><td><b>Party reco</b> (your vendor-books question)</td><td>Our ledger vs the vendor's / customer's statement</td><td>explain each difference, propose the correcting entry</td><td>match by invoice no., amount, date (+/- days), GSTIN; list unmatched both sides</td></tr>
+<tr><td>GST reco</td><td>Purchase register vs GSTR-2B / IMS</td><td>reason (supplier not filed, wrong GSTIN, IGST vs CGST/SGST)</td><td>match; ITC at risk; 180-day and s.16(4) dates</td></tr>
+<tr><td>Bank reco</td><td>Books vs bank statement</td><td>identify UPI/NEFT party from narration</td><td>BRS: cheques not presented, not credited, charges, interest</td></tr>
+<tr><td>Compliance</td><td>Date-based law</td><td>which rule applies</td><td>due dates; section numbers by transaction date (old vs new IT Act)</td></tr>
+<tr><td>Year-end</td><td>Depreciation, stock, accruals, provisions</td><td>judgement flags (obsolete stock, capital vs revenue)</td><td>all amounts (engine already built)</td></tr>
+<tr><td>Auditor</td><td>Independent final check</td><td>explain anomalies</td><td>duplicates, round amounts, weekend entries, 10 checks</td></tr>
+</table></div>
+
+<div class="box"><b>Example: vendor's books differ from ours.</b> Kaveri Agencies' statement says we owe Rs 1,32,504; our books say Rs 1,20,704.
+The party-reco agent matches line by line and finds: (1) their invoice KA/771 Rs 11,800 is not in our books -> missing purchase or invoice
+sent to the wrong party: ask for the copy; (2) our payment of Rs 50,000 on 30 Mar is not in their statement -> payment in transit (timing,
+no entry). Result: a reconciliation statement + a draft entry for (1), waiting for your approval. It never changes the books by itself.</div>
+
+<h2>2. The chatbot team</h2>
+<div class="wrap"><table>
+<tr><th>Step</th><th>Status</th></tr>
+<tr><td>Router opens the right toolbox (market, economy, India/government, calculators, reports)</td><td><span class="tag code">built today</span> 21 new tools, 26/26 tests pass</td></tr>
+<tr><td>Specialist works with a small tool set (fewer tokens, fewer wrong tool choices)</td><td><span class="tag code">built today</span></td></tr>
+<tr><td><b>Verifier agent</b>: checks every number and date in the answer against the tool results before you see it</td><td><span class="tag ai">next</span> would have caught today's "Friday" mistake by itself</td></tr>
+</table></div>
+
+<h2>3. How we prove it is better (research)</h2>
+<p>Same test set, two systems: <b>single agent</b> vs <b>multi-agent</b>. The test set gets problems planted on purpose from the 60-problem
+catalogue (vendor mismatches, GSTR-2B gaps, bank reconciling items, errors that do not affect the trial balance, duplicates, fake GSTINs).</p>
+<div class="wrap"><table>
+<tr><th>Measure</th><th>Meaning</th></tr>
+<tr><td>Correct automatically</td><td>entries / matches right without a human</td></tr>
+<tr><td>Problems detected</td><td>planted problems the system found (recall)</td></tr>
+<tr><td>False alarms</td><td>flags that were not real problems</td></tr>
+<tr><td><b>Silent errors</b></td><td>wrong and not flagged - the number that matters most; target near 0</td></tr>
+<tr><td>Cost</td><td>AI calls and seconds per document (free-tier limits are real)</td></tr>
+</table></div>
+
+<h2>4. Build order</h2>
+<div class="wrap"><table>
+<tr><th>#</th><th>Piece</th><th>Why first</th></tr>
+<tr><td>1</td><td>Test data with planted problems: vendor statements, GSTR-2B file, bank statement with reconciling items</td><td>needed to measure anything</td></tr>
+<tr><td>2</td><td>Party, GST and bank reconciliation agents</td><td>your main question; biggest gap today</td></tr>
+<tr><td>3</td><td>Reviewer + voting for the accountant agent</td><td>reduces wrong entries</td></tr>
+<tr><td>4</td><td>Compliance + auditor agents</td><td>date rules and fraud checks</td></tr>
+<tr><td>5</td><td>Chatbot verifier agent</td><td>stops wrong numbers/dates in chat</td></tr>
+<tr><td>6</td><td>Single vs multi-agent evaluation, human review, dashboard</td><td>the research result</td></tr>
+</table></div>
+
+<h2>5. Honest limits</h2>
+<ul>
+<li><b>API Setu</b> needs an organisation (PAN, GST, incorporation, authority letter) and per-API approval; GST/Income-tax APIs only via approved
+providers. We use data.gov.in (free key) and any open API now; API Setu keys can plug into the same tool later.</li>
+<li>Real GSTR-2B and vendor statements cannot be downloaded without a GST login: the tool will read the files you export (JSON/Excel), and tests use synthetic ones.</li>
+<li>Judgement items (obsolete stock, provisions, impairment, capital vs revenue) stay with a human: the agents flag them, they do not decide them.</li>
+<li>More agents = more AI calls. Reviewers run only on doubtful cases to stay inside the free limits.</li>
+</ul>
+</main></body></html>

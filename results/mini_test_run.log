@@ -1,0 +1,38 @@
+﻿1. Making 10 documents ...
+2. S1 - Marker reads the documents ...
+3. S2 - Qwen 2.5 7B decides the accounts ...
+4. Books, adjustments and statements ...
+5. Evaluation pack ...
+{
+ "s1_fields": [
+  89,
+  90
+ ],
+ "s1_items": [
+  10,
+  10
+ ],
+ "s2_decisions": [
+  8,
+  10
+ ],
+ "s2_entries": [
+  8,
+  10
+ ],
+ "final": [
+  31,
+  34
+ ],
+ "checks_ai": [
+  10,
+  10
+ ],
+ "checks_key": [
+  10,
+  10
+ ],
+ "marker_seconds": 125.9,
+ "s2_seconds": 913.7,
+ "total_seconds": 2.4
+}

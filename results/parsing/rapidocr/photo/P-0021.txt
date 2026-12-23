@@ -1,0 +1,20 @@
+Skyline Broadband Pvt Ltd
+No.118MarketStreet,Hubballi,Kanataka56188 GSTIN29LZZFC8808G3ZX INVOICE
+TaxInvoice Original for Recipient）
+Billed To
+Sri Lakshmi Electricals Invoice#SBP/308
+No.7,IndustrialArea,Bengaluru,Kamataka-564012 InvoiceDate04/07/2025
+GSTIN:29FTRPR1424S2ZH Placeof Supply Kanataka(29)
+State:Karmataka(Code 29) Supplier State Kamataka(29)
+Item HSN Qty Rate Taxable
+GST% CGST SGST IGST Total
+Broadband Intermet Charges 998422 1,316.84 1,316.84 18% 118.52
+118.52 0.00 1,553.88
+SubTotal (Taxable) 1,316.84
+CGST 118.52
+SGST 118.52
+IGST 0.00
+Rounding 0.12
+Grand Total(INR) 1,554.00
+Inwords:RupeesOneThousandFiveHundredFityFourOnly
+Thank you foryour business.This isa computer-generated invoice.

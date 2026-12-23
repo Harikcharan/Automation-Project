@@ -1,0 +1,21 @@
+TAX INVOICE
+Sri LakshmiElectricals
+No.7,IndustrialArea,Bengaluru,Karnataka-564012
+GSTIN:29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+Bill To: InvoiceNo:SLE/25-26/021
+Shree Agencies InvoiceDate:09-Aug-2025
+No.207,MarketStreet,Kochi,Kerala-686572 Place of Supply: Kerala (32)
+GSTIN:32BXOPW5155G3Z0
+State:Kerala (Code 32)
+S.No Description of Goods/Services HSN/SAC Qty Unit Rate (Rs.) Amount (Rs.)
+1 Copper Wire 1.5 sq mm 90m 85444999 13 Coil 1,492.00 19,396.00
+2 LED Bulb 9W 85395000 200 Nos 103.76 20,752.00
+3 ModularSwitch6A 85365090 114 Nos 53.62 6,112.68
+TaxableValue 46,260.68
+IGST @ 18% 8,326.92
+Round Off 0.40
+Total (Rs.) 54,588.00
+Amount inwords:Rupees FiftyFour Thousand Five Hundred Eighty Eight Only
+ForSri Lakshmi Electricals
+AuthorisedSignatory

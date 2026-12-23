@@ -1,0 +1,21 @@
+# TAX INVOICE) 
+
+|Sri Lakshmi Electricals}<br>No. 7, Industrial Area, Bengaluru, Karnataka - 564012<br>GSTIN: 29FTRPR1424S2ZH\|<br>State: Karnataka (Code 29)\||||||
+|---|---|---|---|---|
+|Bill To:<br>National Power Solutions\|<br>No. 181, Main Road, Mysuru, Karnataka - 560750)<br>GSTIN: 29FHCCH1654M2ZQ\|<br>State: Karnataka (Code 29)\|||Invoice No: SL<br>Invoice Date:<br>Place of Suppl|E/25-26/012<br>21-Jun-2025<br>y: Karnataka (29)||
+|S.No<br>Description of Goods / Services\||HSN/SAC\||Qty<br>Unit.|Rate (Rs.)|Amount (Rs.)|
+|1<br>MCB 382A Single Pole\||85362010|53\|<br>Nos|192.74|10,215.22|
+|||Taxable Value||10,215.22]|
+|||CGST @ 9%\|||919.37\||
+|||SGST @ 9%||919.37)|
+|||Round Off||0.04|
+|||Total (Rs.),||12,054.00|
+
+
+
+Amount in words: Rupees Twelve Thousand Fifty Four Only] 
+
+For Sri Lakshmi Electricals 
+
+Authorised Signatory! 
+

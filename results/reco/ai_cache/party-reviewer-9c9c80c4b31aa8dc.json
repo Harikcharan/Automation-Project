@@ -1,0 +1,16 @@
+{
+ "data": [
+  {
+   "item": 4,
+   "reason": "missing_in_their_books",
+   "who_corrects": "them",
+   "action": "Om Distributors must record the invoice SLE/25-26/043 for Rs 36,102.00.",
+   "entry": [],
+   "confidence": 0.98
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 4,\n    \"reason\": \"missing_in_their_books\",\n    \"who_corrects\": \"them\",\n    \"action\": \"Om Distributors must record the invoice SLE/25-26/043 for Rs 36,102.00.\",\n    \"entry\": [],\n    \"confidence\": 0.98\n  }\n]",
+ "provider": "groq",
+ "seconds": 24.0,
+ "tokens": 1561
+}

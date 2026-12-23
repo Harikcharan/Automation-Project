@@ -1,0 +1,17 @@
+KSRao&Associates
+No.130,GandhiNagar,Hubball,Kamataka-564114 GSTIN:29CLHFA5464Y1ZL
+GSTBILL
+Dated:2025-07-05
+Bill No:KSR/368
+M/sSrLakshmiElctricalo.7ndustalreaBengaluruKamataka5642 State Code:29
+PartyGSTIN:29FTRPR1424S2ZH
+Rate Amount(Rs)
+Qty
+Particulars 1Qtr 6000.00 6000.00
+Accounting andTaxFilingFees（HSN998222) Total 6000.00
+Add:CGST9% 540.00
+Add:SGST9% 540.00
+Less/Add:R/O 0.00
+Grand Total 7080.00
+RupeesSevenThousand Eighty Only
+Receiver's Signature forKSRao&Associates

@@ -1,0 +1,1180 @@
+﻿
+======================================================================
+ pymupdf
+======================================================================
+
+[pymupdf] parsing 92 invoices x 3 versions = 276 documents
+
+[pymupdf] field accuracy (share of invoice fields read correctly):
+   digital  100.0%   fully-correct invoices: 92/92   avg 0.07 s/doc
+   scanned    0.0%   fully-correct invoices: 0/92   avg 0.03 s/doc
+   photo      0.0%   fully-correct invoices: 0/92   avg - s/doc
+   all       33.3%   fully-correct invoices: 92/276   avg 0.05 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\pymupdf
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ pdfplumber
+======================================================================
+
+[pdfplumber] parsing 92 invoices x 3 versions = 276 documents
+
+[pdfplumber] field accuracy (share of invoice fields read correctly):
+   digital   96.3%   fully-correct invoices: 66/92   avg 0.13 s/doc
+   scanned    0.0%   fully-correct invoices: 0/92   avg 0.007 s/doc
+   photo      0.0%   fully-correct invoices: 0/92   avg - s/doc
+   all       32.1%   fully-correct invoices: 66/276   avg 0.068 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\pdfplumber
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ pypdf
+======================================================================
+
+[pypdf] parsing 92 invoices x 3 versions = 276 documents
+
+[pypdf] field accuracy (share of invoice fields read correctly):
+   digital  100.0%   fully-correct invoices: 92/92   avg 0.014 s/doc
+   scanned    0.0%   fully-correct invoices: 0/92   avg 0.002 s/doc
+   photo      0.0%   fully-correct invoices: 0/92   avg - s/doc
+   all       33.3%   fully-correct invoices: 92/276   avg 0.008 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\pypdf
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ pdfminer
+======================================================================
+
+[pdfminer] parsing 92 invoices x 3 versions = 276 documents
+
+[pdfminer] field accuracy (share of invoice fields read correctly):
+   digital   56.9%   fully-correct invoices: 0/92   avg 0.051 s/doc
+   scanned    0.0%   fully-correct invoices: 0/92   avg 0.003 s/doc
+   photo      0.0%   fully-correct invoices: 0/92   avg - s/doc
+   all       19.0%   fully-correct invoices: 0/276   avg 0.027 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\pdfminer
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ pymupdf4llm
+======================================================================
+
+[pymupdf4llm] parsing 92 invoices x 3 versions = 276 documents
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+  30/276 documents
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+  60/276 documents
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+.\.venv\Scripts\python : Image too small to scale!! (2x36 vs min width of 3)
+At line:1 char:302
++ ... tch {} } }; .\.venv\Scripts\python -u scripts\parsing\run_all.py --no ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Image too small...min width of 3):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Line cannot be recognized!!
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+  90/276 documents
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+  120/276 documents
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+  150/276 documents
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+  180/276 documents
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+  210/276 documents
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+  240/276 documents
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+  270/276 documents
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+
+=== Document parser messages ===
+Using RapidOCR & Tesseract for OCR processing.
+OCR on page.number=0/1.
+  276/276 documents
+
+[pymupdf4llm] field accuracy (share of invoice fields read correctly):
+   digital   84.0%   fully-correct invoices: 34/92   avg 4.915 s/doc
+   scanned   63.0%   fully-correct invoices: 6/92   avg 24.534 s/doc
+   photo     31.5%   fully-correct invoices: 1/92   avg 28.298 s/doc
+   all       59.5%   fully-correct invoices: 41/276   avg 19.183 s/doc
+
+Outputs saved in D:\Empirical_Research\Automation Project\results\parsing\pymupdf4llm
+Rebuild the dashboard with:  .venv/Scripts/python scripts/parsing/dashboard.py
+
+======================================================================
+ tesseract
+======================================================================
+
+======================================================================
+ unstructured
+======================================================================

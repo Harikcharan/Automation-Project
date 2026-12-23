@@ -1,0 +1,28 @@
+{
+ "data": [
+  {
+   "refs": "KA/889, -11800.0",
+   "party": "Kaveri Agencies",
+   "reason": "missing_in_our_books",
+   "who_corrects": "us",
+   "action": "Record invoice KA/889 for Rs. 11,800.00 in our books.",
+   "entry": [
+    [
+     "Kaveri Agencies",
+     11800.0,
+     0.0
+    ],
+    [
+     "Sales",
+     0.0,
+     11800.0
+    ]
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "raw": "[\n  {\n    \"refs\": \"KA/889, -11800.0\",\n    \"party\": \"Kaveri Agencies\",\n    \"reason\": \"missing_in_our_books\",\n    \"who_corrects\": \"us\",\n    \"action\": \"Record invoice KA/889 for Rs. 11,800.00 in our books.\",\n    \"entry\": [\n      [\"Kaveri Agencies\", 11800.0, 0.0],\n      [\"Sales\", 0.0, 11800.0]\n    ],\n    \"confidence\": 1.0\n  }\n]",
+ "provider": "gemini",
+ "seconds": 1.7,
+ "tokens": 1867
+}

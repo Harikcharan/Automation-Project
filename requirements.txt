@@ -1,0 +1,4 @@
+# Free Python tools used by this project (install with: .venv/Scripts/python -m pip install -r requirements.txt)
+reportlab      # creates the synthetic invoice PDFs
+pymupdf        # reads PDFs / turns pages into images (also a parsing candidate in S1)
+pillow         # image effects for scanned / photo versions

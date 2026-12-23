@@ -1,0 +1,22 @@
+QuickFixServices
+No.241,StationRoad,Bengaluru,Kamataka-564333 INVOICE
+GSTIN29XTEFJ9909G3Z7
+Tax Invoice(Original forRecipient)
+BilledTo
+Sri Lakshmi Electricals Invoice#QFS/318
+No.7,IndustrialArea,Bengaluru,Karnataka-564012 InvoiceDate26/02/2026
+GSTIN:29FTRPR1424S2ZH Place of Supply Karnataka(29)
+State:Karnataka(Code29) SupplierStateKarnataka(29)
+# Item HSN
+Qty Rate Taxable GST% CGST SGST IGST
+1 Total
+ShopElectrical Repairs 998719 1 2,787.50 2,787.50 18% 250.88
+250.88 0.00 3,289.26
+SubTotal (Taxable) 2,787.50
+CGST 250.88
+SGST 250.88
+IGST 0.00
+Rounding -0.26
+Grand Total (INR) 3,289.00
+Inwords:RupeesThreeThousandTwoHundredEightyNineOnly
+Thankyou foryourbusiness.Thisisa computer-generated invoice.

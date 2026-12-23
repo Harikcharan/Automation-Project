@@ -1,0 +1,86 @@
+TAX INVOICE
+
+Sri Lakshmi Electricals
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012
+GSTIN: 29FTRPR1424S2ZH
+State: Karnataka (Code 29)
+
+Bill To:
+Sai Power Solutions
+No. 2, Main Road, Mysuru, Karnataka - 560964
+GSTIN: 29BAIFQ3899I3ZB
+State: Karnataka (Code 29)
+
+Invoice No: SLE/25-26/056
+Invoice Date: 09-Mar-2026
+Place of Supply: Karnataka (29)
+
+S.No
+
+Description of Goods / Services
+
+HSN/SAC
+
+Qty
+
+Unit
+
+Rate (Rs.)
+
+Amount (Rs.)
+
+1
+
+2
+
+Extension Board 4-Socket
+
+Copper Wire 1.5 sq mm 90m
+
+85366990
+
+85444999
+
+16
+
+30
+
+Nos
+
+Coil
+
+350.35
+
+1,529.43
+
+5,605.60
+
+45,882.90
+
+Taxable Value
+
+CGST @ 9%
+
+SGST @ 9%
+
+Round Off
+
+Total (Rs.)
+
+51,488.50
+
+4,633.96
+
+4,633.96
+
+-0.42
+
+60,756.00
+
+Amount in words: Rupees Sixty Thousand Seven Hundred Fifty Six Only
+
+For Sri Lakshmi Electricals
+
+Authorised Signatory
+
+

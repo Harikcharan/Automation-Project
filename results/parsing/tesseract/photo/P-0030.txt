@@ -1,0 +1,23 @@
+Billed To Invoice # PP/3S7
+
+Sri Lakshmi Electricals: Invoice Date 05/09/2025
+
+No. 7, Industrial Area, Bengaluru, Karnataka - 564012 Place of Supply Kamataka (29)
+
+GSTIN: 29FTRPR1424S2ZH ‘Supplier State Karnataka (29)
+
+State: Karnataka (Code 29)
+
+oe fem HSN ‘Oty Rate ‘Taxable ast cast ‘sost ‘ost ‘Total
+
+1 gnop Rent sor2t2 1 2500000 28,000.00 18% © 225000 2,250.00 0.00 29,800.00
+Sub Total (Taxable) 25,000.00
+cGSsT 2,250.00
+SGST 2,250.00
+\GsT 0.00
+Rounding 0.00
+Grand Total (INR) 29,500.00
+
+In words: Rupees Twenty Nine Thousand Five Hundred Only
+
+‘Thank you for your business. This is a computer-generated invoice,

@@ -1,0 +1,18 @@
+Sri Ganesh Traders (sole proprietor), Bengaluru - information for the year ended 31 March 2026
+
+Opening balances on 1 April 2025:
+  Bank A/c Rs 1,50,000 | Cash Rs 20,000 | Capital: the balancing figure
+  Stock: 10 Ceiling Fans @ Rs 1,400; 100 LED Bulbs @ Rs 60; 5 coils Copper Wire @ Rs 1,100; 20 MCBs @ Rs 125
+
+During the year: only the 10 documents in folder 1_documents (no payments or receipts other than the cash sale).
+
+Year-end information (31 March 2026):
+  1. Physical stock agrees with the stock register. Value stock at weighted average cost (AS 2).
+     2 Ceiling Fans are damaged and can be sold for only Rs 800 each.
+  2. The owner took 2 Ceiling Fans home for personal use (record at cost).
+  3. Depreciation on the laptop: 40% written down value, for the months it was used (bought 1 Aug 2025 -> 8 months).
+  4. The shop rent invoice covers 1 Oct 2025 to 30 Sep 2026 (12 months) - the part after 31 March 2026 is prepaid.
+  5. Audit fee for the year Rs 10,000 is payable.
+  6. Create a provision for doubtful debts at 5% of debtors.
+  7. Set off GST input tax credit against output tax (CGST Act s.49); show any balance.
+Prepare: journal, ledgers, trial balance, adjustments, Trading A/c, Profit & Loss A/c and Balance Sheet as at 31 March 2026.

@@ -1,0 +1,29 @@
+TAX INVOICE. 
+
+Sri Lakshmi Electricals No. 7, Industrial Area, Bengaluru, Karnataka - 564012 GSTIN: 29FTRPR1424S2ZH State: Karnataka (Code 29) 
+
+|Bill To<br>Classi<br>No. 54<br>GSTIN<br>State:|:\|<br>c Sales Corporation<br>, Industrial Area, Hubballi, Karnataka - 561 169]<br>: 29QNGC0621613ZY<br>Karnataka (Code 29)||Invo<br>Invo<br>Plac|ice No: SL<br>ice Date: 0<br>e of Suppl|E/25-26/020<br>6-Aug-2025\|<br>y: Karnataka (29),||
+|---|---|---|---|---|---|---|
+|S.No\||Description of Goods /Services|HSN/SAC.|Qty\||Unit|Rate (Rs.)|Amount (Rs.)|
+|1|Solar Lantern|85131010\||3]|Nos|<br>652.98|<br>1,958.94|
+|2|Modular Switch 6A|85365090,|227|Nos|76.13\||17,281.51|
+|3\||Extension Board 4-Socket|85366990 \||21]|Nos.|392.87|8,250.27|
+|4|Copper Wire 1.5 sq mm90m\||85444999\||24\||Coil|1,562.97|37,511.28\||
+|5]|MCB 32A Single Pole\||85362010|72\||Nos|194.38\||13,995.36|
+|6|LED Bulb 9W\||85395000 \|||Nos.|104.26|20,852.00|
+||||Taxable|Value||99,849.36\||
+||||CGST@|2.5%||48.97\||
+||||SGST @|2.5%\|||48.97|
+||||<br>CGST @|<br>9%||8,810.14\||
+||||SGST @|9%||8,810.14\||
+||||Round|Off||0.42|
+||||Total(R|s.)||1,17,568.00|
+
+
+
+# Amount in words: Rupees One Lakh Seventeen Thousand Five Hundred Sixty Eight Only\| 
+
+For Sri Lakshmi Electricals 
+
+Authorised Signatory 
+

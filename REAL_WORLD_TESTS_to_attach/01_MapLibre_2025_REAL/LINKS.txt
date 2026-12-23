@@ -1,0 +1,13 @@
+MapLibre 2025 - REAL public ledger (paste ONE of these links into the workspace)
+
+Full year 2025 (CSV download, 417 transactions):
+https://rest.opencollective.com/v2/maplibre/transactions.csv?dateFrom=2025-01-01&dateTo=2025-12-31T23:59:59&limit=10000
+
+Web page (the same ledger as people see it):
+https://opencollective.com/maplibre/transactions
+
+One quarter only (Oct-Dec 2025):
+https://rest.opencollective.com/v2/maplibre/transactions.csv?dateFrom=2025-10-01&dateTo=2025-12-31T23:59:59&limit=10000
+
+Ask the workspace: "Prepare the income and expenditure account (receipts and payments) for 2025 and the closing balance."
+The same data as a file: attach_files/maplibre_transactions_2025.csv

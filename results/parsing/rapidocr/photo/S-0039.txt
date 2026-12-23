@@ -1,0 +1,30 @@
+TAXINVOICE
+Sri Lakshmi Electricals
+No.7,IndustrialArea,Bengaluru,Karnataka-564012 GSTIN:29FTRPR1424S2ZH
+State:Kamataka（Code 29)
+Bill To:
+Anil Reddy InvoiceNo:SLE/25-26/039
+Bengaluru,Karnataka Invoice Date:28-Oct-2025
+GSTIN:Unregistered Place of Supply:Kamataka (29)
+State:Kamataka (Code 29)
+S.No DescriptionofGoods/Services
+Ceiling Fan1200mm HSN/SAC Qty Unit Rate(Rs.)
+84145110 11 Amount(Rs.)
+2 LEDBulb9W Nos 2,242.10
+85395000 24,663.10
+3 111 Nos 107.74
+Copper Wire1.5 sqmm90m 85444999 11,959.14
+Solar Lantern 22 Coil 1,733.55
+85131010 38,138.10
+28 Nos 736.77
+20,629.56
+TaxableValue 95,389.90
+CGST@2.5% 515.74
+SGST@2.5% 515.74
+CGST@9% 6.728.43
+SGST@9% 6,728.43
+RoundOff
+Total(Rs.) -0.24
+Amountin words:RupeesOneLakhNine ThousandEightHundredSeventy EightOnly 1,09,878.00
+For Sri Lakshmi Electricals
+Authorised Signatory

@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "item": 0,
+   "account": "Skyline Broadband Pvt Ltd",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 1,
+   "account": "Sales Returns",
+   "itc": null,
+   "cash": false
+  },
+  {
+   "item": 2,
+   "account": "Ganesh Electric Stores",
+   "itc": null,
+   "cash": null
+  },
+  {
+   "item": 3,
+   "account": "Purchases",
+   "itc": true,
+   "cash": null
+  }
+ ],
+ "raw": "[\n  {\n    \"item\": 0,\n    \"account\": \"Skyline Broadband Pvt Ltd\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 1,\n    \"account\": \"Sales Returns\",\n    \"itc\": null,\n    \"cash\": false\n  },\n  {\n    \"item\": 2,\n    \"account\": \"Ganesh Electric Stores\",\n    \"itc\": null,\n    \"cash\": null\n  },\n  {\n    \"item\": 3,\n    \"account\": \"Purchases\",\n    \"itc\": true,\n    \"cash\": null\n  }\n]",
+ "error": "",
+ "provider": "gemini",
+ "seconds": 2.2,
+ "tokens": 3373
+}

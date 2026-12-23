@@ -1,0 +1,390 @@
+﻿== gemini-3.5-flash-lite (cloud yardstick (used today))
+  gemini-3.5-flash-lite router 1/26 1.4s OK  run derivatives
+  gemini-3.5-flash-lite router 2/26 2.3s OK  run derivatives
+  gemini-3.5-flash-lite router 3/26 1.4s OK  run derivatives
+  gemini-3.5-flash-lite router 4/26 1.2s OK  run derivatives
+  gemini-3.5-flash-lite router 5/26 1.0s OK  run dcf_valuation
+  gemini-3.5-flash-lite router 6/26 1.4s OK  run dcf_valuation
+  gemini-3.5-flash-lite router 7/26 1.2s OK  run dcf_valuation
+  gemini-3.5-flash-lite router 8/26 1.3s OK  run financial_statements
+  gemini-3.5-flash-lite router 9/26 1.2s OK  run financial_statements
+  gemini-3.5-flash-lite router 10/26 1.0s OK  run financial_statements
+  gemini-3.5-flash-lite router 11/26 0.9s OK  build None
+  gemini-3.5-flash-lite router 12/26 1.2s OK  build None
+  gemini-3.5-flash-lite router 13/26 1.0s OK  build None
+  gemini-3.5-flash-lite router 14/26 0.9s OK  build None
+  gemini-3.5-flash-lite router 15/26 1.1s BAD run payroll_statutory_deductions
+  gemini-3.5-flash-lite router 16/26 0.9s OK  build None
+  (gemini free limit: waiting 20 s)
+  gemini-3.5-flash-lite router 17/26 21.4s OK  build None
+  (gemini free limit: waiting 20 s)
+  gemini-3.5-flash-lite router 18/26 21.5s OK  build None
+  gemini-3.5-flash-lite router 19/26 1.0s OK  chat None
+  gemini-3.5-flash-lite router 20/26 1.1s OK  chat None
+  gemini-3.5-flash-lite router 21/26 0.9s OK  chat None
+  gemini-3.5-flash-lite router 22/26 0.8s OK  chat None
+  gemini-3.5-flash-lite router 23/26 0.8s OK  chat None
+  gemini-3.5-flash-lite router 24/26 0.8s OK  chat None
+  gemini-3.5-flash-lite router 25/26 0.8s OK  chat None
+  gemini-3.5-flash-lite router 26/26 0.8s OK  chat None
+  gemini-3.5-flash-lite intake 1/13 1.3s figures 6/6 wrong 2 run OK
+  gemini-3.5-flash-lite intake 2/13 1.6s figures 3/3 wrong 0 run OK
+  gemini-3.5-flash-lite intake 3/13 1.2s figures 4/4 wrong 0 run OK
+  gemini-3.5-flash-lite intake 4/13 1.3s figures 1/1 wrong 0 run OK
+  gemini-3.5-flash-lite intake 5/13 1.2s figures 2/2 wrong 0 run OK
+  gemini-3.5-flash-lite intake 6/13 1.2s figures 6/6 wrong 0 run OK
+  (gemini free limit: waiting 20 s)
+  gemini-3.5-flash-lite intake 7/13 21.7s figures 6/6 wrong 0 run BAD
+  gemini-3.5-flash-lite intake 8/13 1.3s figures 7/7 wrong 0 run OK
+  (gemini free limit: waiting 20 s)
+  gemini-3.5-flash-lite intake 9/13 21.8s figures 0/0 wrong 0 run OK
+  gemini-3.5-flash-lite intake 10/13 1.2s figures 0/0 wrong 0 run OK
+  gemini-3.5-flash-lite intake 11/13 1.2s figures 3/3 wrong 0 run OK
+  gemini-3.5-flash-lite intake 12/13 1.0s figures 1/1 wrong 0 run OK
+  gemini-3.5-flash-lite intake 13/13 1.5s figures 0/0 wrong 0 run OK
+== qwen2.5:7b (laptop)
+  qwen2.5:7b router 1/26 44.2s OK  run derivatives
+  qwen2.5:7b router 2/26 17.6s OK  run derivatives
+  qwen2.5:7b router 3/26 16.7s OK  run derivatives
+  qwen2.5:7b router 4/26 17.8s OK  run derivatives
+  qwen2.5:7b router 5/26 8.3s OK  run dcf_valuation
+  qwen2.5:7b router 6/26 9.1s OK  run dcf_valuation
+  qwen2.5:7b router 7/26 8.7s OK  run dcf_valuation
+  qwen2.5:7b router 8/26 5.0s OK  run financial_statements
+  qwen2.5:7b router 9/26 5.1s OK  run financial_statements
+  qwen2.5:7b router 10/26 6.2s OK  run financial_statements
+  qwen2.5:7b router 11/26 8.4s OK  build None
+  qwen2.5:7b router 12/26 3.8s OK  build None
+  qwen2.5:7b router 13/26 6.3s OK  build None
+  qwen2.5:7b router 14/26 9.5s OK  build None
+  qwen2.5:7b router 15/26 6.4s BAD run payroll_statutory_deductions
+  qwen2.5:7b router 16/26 5.5s OK  build None
+  qwen2.5:7b router 17/26 9.4s OK  build None
+  qwen2.5:7b router 18/26 9.7s OK  build None
+  qwen2.5:7b router 19/26 5.5s OK  chat None
+  qwen2.5:7b router 20/26 4.3s OK  chat None
+  qwen2.5:7b router 21/26 4.7s OK  chat None
+  qwen2.5:7b router 22/26 8.3s BAD build None
+  qwen2.5:7b router 23/26 4.8s OK  chat None
+  qwen2.5:7b router 24/26 4.9s OK  chat None
+  qwen2.5:7b router 25/26 4.7s OK  chat None
+  qwen2.5:7b router 26/26 4.8s OK  chat None
+  qwen2.5:7b intake 1/13 54.9s figures 6/6 wrong 4 run OK
+  qwen2.5:7b intake 2/13 31.8s figures 3/3 wrong 0 run OK
+  qwen2.5:7b intake 3/13 25.8s figures 4/4 wrong 0 run OK
+  qwen2.5:7b intake 4/13 32.0s figures 1/1 wrong 1 run OK
+  qwen2.5:7b intake 5/13 17.5s figures 2/2 wrong 0 run OK
+  qwen2.5:7b intake 6/13 64.1s figures 6/6 wrong 4 run BAD
+  qwen2.5:7b intake 7/13 31.2s figures 6/6 wrong 0 run OK
+  qwen2.5:7b intake 8/13 47.5s figures 7/7 wrong 3 run OK
+  qwen2.5:7b intake 9/13 45.4s figures 0/0 wrong 0 run OK
+  qwen2.5:7b intake 10/13 21.4s figures 0/0 wrong 0 run OK
+  qwen2.5:7b intake 11/13 42.5s figures 2/3 wrong 1 run OK
+  qwen2.5:7b intake 12/13 30.6s figures 1/1 wrong 0 run OK
+  qwen2.5:7b intake 13/13 19.9s figures 0/0 wrong 1 run OK
+== llama3.1:8b (laptop)
+  llama3.1:8b router 1/26 105.0s OK  run derivatives
+  llama3.1:8b router 2/26 32.0s OK  run derivatives
+  llama3.1:8b router 3/26 22.0s OK  run derivatives
+  llama3.1:8b router 4/26 29.4s OK  run derivatives
+  llama3.1:8b router 5/26 18.6s OK  run dcf_valuation
+  llama3.1:8b router 6/26 19.8s OK  run dcf_valuation
+  llama3.1:8b router 7/26 21.1s OK  run dcf_valuation
+  llama3.1:8b router 8/26 11.7s OK  run financial_statements
+  llama3.1:8b router 9/26 11.4s OK  run financial_statements
+  llama3.1:8b router 10/26 12.9s OK  run financial_statements
+  llama3.1:8b router 11/26 13.1s OK  build None
+  llama3.1:8b router 12/26 7.2s OK  build None
+  llama3.1:8b router 13/26 5.8s OK  build None
+  llama3.1:8b router 14/26 7.1s OK  build None
+  llama3.1:8b router 15/26 6.8s BAD run payroll_statutory_deductions
+  llama3.1:8b router 16/26 8.3s BAD run financial_statements
+  llama3.1:8b router 17/26 7.7s OK  build None
+  llama3.1:8b router 18/26 4.6s OK  build None
+  llama3.1:8b router 19/26 5.0s OK  chat None
+  llama3.1:8b router 20/26 3.9s OK  chat None
+  llama3.1:8b router 21/26 6.2s OK  chat None
+  llama3.1:8b router 22/26 5.2s OK  chat None
+  llama3.1:8b router 23/26 4.0s OK  chat None
+  llama3.1:8b router 24/26 5.7s OK  chat None
+  llama3.1:8b router 25/26 5.5s OK  chat None
+  llama3.1:8b router 26/26 4.0s OK  chat None
+  llama3.1:8b intake 1/13 65.2s figures 5/6 wrong 2 run OK
+  llama3.1:8b intake 2/13 36.2s figures 3/3 wrong 1 run BAD
+  llama3.1:8b intake 3/13 27.3s figures 4/4 wrong 0 run OK
+  llama3.1:8b intake 4/13 44.6s figures 1/1 wrong 1 run OK
+  llama3.1:8b intake 5/13 39.3s figures 1/2 wrong 1 run OK
+  llama3.1:8b intake 6/13 66.6s figures 6/6 wrong 0 run BAD
+  llama3.1:8b intake 7/13 44.1s figures 6/6 wrong 0 run OK
+  llama3.1:8b intake 8/13 50.2s figures 7/7 wrong 5 run OK
+  llama3.1:8b intake 9/13 66.9s figures 0/0 wrong 0 run OK
+  llama3.1:8b intake 10/13 41.5s figures 0/0 wrong 0 run OK
+  llama3.1:8b intake 11/13 57.1s figures 3/3 wrong 0 run OK
+  llama3.1:8b intake 12/13 50.5s figures 1/1 wrong 0 run BAD
+  llama3.1:8b intake 13/13 33.1s figures 0/0 wrong 1 run OK
+== qwen3.5:4b (laptop)
+  qwen3.5:4b router 1/26 514.4s OK  run derivatives
+== gemini-3.5-flash-lite (cloud yardstick (used today))
+== qwen2.5:7b (laptop)
+== llama3.1:8b (laptop)
+== qwen3.5:4b (laptop)
+  qwen3.5:4b router 1/26 18.0s OK  run derivatives
+  qwen3.5:4b router 2/26 25.0s OK  run derivatives
+  qwen3.5:4b router 3/26 25.2s OK  run derivatives
+  qwen3.5:4b router 4/26 18.5s OK  run derivatives
+  qwen3.5:4b router 5/26 18.6s OK  run dcf_valuation
+  qwen3.5:4b router 6/26 23.4s OK  run dcf_valuation
+  qwen3.5:4b router 7/26 18.2s BAD build None
+  qwen3.5:4b router 8/26 17.2s OK  run financial_statements
+  qwen3.5:4b router 9/26 16.3s OK  run financial_statements
+  qwen3.5:4b router 10/26 17.1s BAD build None
+  qwen3.5:4b router 11/26 20.5s OK  build None
+  qwen3.5:4b router 12/26 16.6s OK  build None
+  qwen3.5:4b router 13/26 19.4s OK  build None
+  qwen3.5:4b router 14/26 20.8s OK  build None
+  qwen3.5:4b router 15/26 19.9s BAD run payroll_statutory_deductions
+  qwen3.5:4b router 16/26 16.8s OK  build None
+  qwen3.5:4b router 17/26 20.8s OK  build None
+  qwen3.5:4b router 18/26 17.0s OK  build None
+  qwen3.5:4b router 19/26 17.3s OK  chat None
+  qwen3.5:4b router 20/26 16.7s OK  chat None
+  qwen3.5:4b router 21/26 17.1s OK  chat None
+  qwen3.5:4b router 22/26 18.9s OK  chat None
+  qwen3.5:4b router 23/26 16.8s OK  chat None
+  qwen3.5:4b router 24/26 17.4s OK  chat None
+  qwen3.5:4b router 25/26 18.2s OK  chat None
+  qwen3.5:4b router 26/26 16.9s OK  chat None
+  qwen3.5:4b intake 1/13 46.9s figures 6/6 wrong 1 run OK
+  qwen3.5:4b intake 2/13 47.5s figures 3/3 wrong 1 run OK
+  qwen3.5:4b intake 3/13 43.2s figures 4/4 wrong 0 run OK
+  qwen3.5:4b intake 4/13 51.2s figures 1/1 wrong 0 run OK
+  qwen3.5:4b intake 5/13 29.3s figures 2/2 wrong 0 run OK
+  qwen3.5:4b intake 6/13 32.6s figures 6/6 wrong 0 run OK
+  qwen3.5:4b intake 7/13 42.7s figures 6/6 wrong 0 run OK
+  qwen3.5:4b intake 8/13 48.7s figures 7/7 wrong 0 run OK
+  qwen3.5:4b intake 9/13 53.6s figures 0/0 wrong 0 run OK
+  qwen3.5:4b intake 10/13 47.4s figures 0/0 wrong 0 run OK
+  qwen3.5:4b intake 11/13 39.3s figures 2/3 wrong 0 run OK
+  qwen3.5:4b intake 12/13 41.4s figures 1/1 wrong 0 run BAD
+  qwen3.5:4b intake 13/13 40.9s figures 0/0 wrong 0 run OK
+== qwen2.5:3b (laptop)
+  qwen2.5:3b router 1/26 54.6s OK  run derivatives
+  qwen2.5:3b router 2/26 29.9s OK  run derivatives
+  qwen2.5:3b router 3/26 17.4s BAD build None
+  qwen2.5:3b router 4/26 15.0s OK  run derivatives
+  qwen2.5:3b router 5/26 14.3s OK  run dcf_valuation
+  qwen2.5:3b router 6/26 6.8s OK  run dcf_valuation
+  qwen2.5:3b router 7/26 7.2s BAD build None
+  qwen2.5:3b router 8/26 3.2s OK  run financial_statements
+  qwen2.5:3b router 9/26 3.8s OK  run financial_statements
+  qwen2.5:3b router 10/26 4.5s BAD build None
+  qwen2.5:3b router 11/26 3.7s OK  build None
+  qwen2.5:3b router 12/26 3.0s OK  build None
+  qwen2.5:3b router 13/26 5.7s OK  build None
+  qwen2.5:3b router 14/26 3.9s OK  build None
+  qwen2.5:3b router 15/26 8.9s BAD run payroll_statutory_deductions
+  qwen2.5:3b router 16/26 4.5s BAD chat None
+  qwen2.5:3b router 17/26 5.2s OK  build None
+  qwen2.5:3b router 18/26 3.2s OK  build None
+  qwen2.5:3b router 19/26 4.4s OK  chat None
+  qwen2.5:3b router 20/26 3.0s OK  chat None
+  qwen2.5:3b router 21/26 3.1s OK  chat None
+  qwen2.5:3b router 22/26 4.1s OK  chat None
+  qwen2.5:3b router 23/26 3.8s OK  chat None
+  qwen2.5:3b router 24/26 3.5s OK  chat None
+  qwen2.5:3b router 25/26 3.1s OK  chat None
+  qwen2.5:3b router 26/26 3.1s OK  chat None
+  qwen2.5:3b intake 1/13 28.8s figures 6/6 wrong 1 run BAD
+  qwen2.5:3b intake 2/13 19.3s figures 3/3 wrong 1 run OK
+  qwen2.5:3b intake 3/13 14.9s figures 4/4 wrong 0 run BAD
+  qwen2.5:3b intake 4/13 15.0s figures 1/1 wrong 0 run OK
+  qwen2.5:3b intake 5/13 11.8s figures 2/2 wrong 0 run BAD
+  qwen2.5:3b intake 6/13 25.9s figures 6/6 wrong 0 run OK
+  qwen2.5:3b intake 7/13 7.8s figures 4/6 wrong 0 run OK
+  qwen2.5:3b intake 8/13 15.4s figures 7/7 wrong 1 run BAD
+  qwen2.5:3b intake 9/13 15.6s figures 0/0 wrong 0 run OK
+  qwen2.5:3b intake 10/13 9.1s figures 0/0 wrong 0 run OK
+  qwen2.5:3b intake 11/13 9.5s figures 2/3 wrong 0 run OK
+  qwen2.5:3b intake 12/13 13.0s figures 1/1 wrong 0 run OK
+  qwen2.5:3b intake 13/13 3.8s figures 0/0 wrong 1 run BAD
+== llama3.2:3b (laptop)
+  llama3.2:3b router 1/26 28.3s OK  run derivatives
+  llama3.2:3b router 2/26 11.4s OK  run derivatives
+  llama3.2:3b router 3/26 11.7s OK  run derivatives
+  llama3.2:3b router 4/26 10.4s OK  run derivatives
+  llama3.2:3b router 5/26 10.4s OK  run dcf_valuation
+  llama3.2:3b router 6/26 9.9s OK  run dcf_valuation
+  llama3.2:3b router 7/26 11.3s OK  run dcf_valuation
+  llama3.2:3b router 8/26 2.4s OK  run financial_statements
+  llama3.2:3b router 9/26 2.7s OK  run financial_statements
+  llama3.2:3b router 10/26 3.3s OK  run financial_statements
+  llama3.2:3b router 11/26 11.6s BAD run dcf_valuation
+  llama3.2:3b router 12/26 3.3s BAD run financial_statements
+  llama3.2:3b router 13/26 4.5s BAD run financial_statements
+  llama3.2:3b router 14/26 11.7s BAD run dcf_valuation
+  llama3.2:3b router 15/26 9.1s BAD run payroll_statutory_deductions
+  llama3.2:3b router 16/26 3.2s BAD run financial_statements
+  llama3.2:3b router 17/26 3.9s OK  build None
+  llama3.2:3b router 18/26 3.0s OK  build None
+  llama3.2:3b router 19/26 5.5s OK  chat None
+  llama3.2:3b router 20/26 4.8s OK  chat None
+  llama3.2:3b router 21/26 5.5s OK  chat None
+  llama3.2:3b router 22/26 2.8s BAD run financial_statements
+  llama3.2:3b router 23/26 2.6s OK  chat None
+  llama3.2:3b router 24/26 4.4s OK  chat None
+  llama3.2:3b router 25/26 4.3s OK  chat None
+  llama3.2:3b router 26/26 3.8s OK  chat None
+  llama3.2:3b intake 1/13 42.6s figures 3/6 wrong 1 run OK
+  llama3.2:3b intake 2/13 34.4s figures 3/3 wrong 1 run BAD
+  llama3.2:3b intake 3/13 27.8s figures 4/4 wrong 0 run OK
+  llama3.2:3b intake 4/13 29.6s figures 1/1 wrong 0 run OK
+  llama3.2:3b intake 5/13 25.1s figures 1/2 wrong 0 run OK
+  llama3.2:3b intake 6/13 46.9s figures 5/6 wrong 1 run BAD
+  llama3.2:3b intake 7/13 15.3s figures 3/6 wrong 0 run OK
+  llama3.2:3b intake 8/13 27.2s figures 6/7 wrong 1 run OK
+  llama3.2:3b intake 9/13 25.0s figures 0/0 wrong 0 run OK
+  llama3.2:3b intake 10/13 20.2s figures 0/0 wrong 0 run OK
+  llama3.2:3b intake 11/13 23.0s figures 0/3 wrong 0 run OK
+  llama3.2:3b intake 12/13 17.2s figures 1/1 wrong 0 run BAD
+  llama3.2:3b intake 13/13 2.6s figures 0/0 wrong 1 run OK
+== phi3.5:latest (laptop)
+  phi3.5:latest router 1/26 63.8s BAD build None
+  phi3.5:latest router 2/26 7.2s BAD build None
+  phi3.5:latest router 3/26 21.6s BAD build None
+  phi3.5:latest router 4/26 11.2s BAD build None
+  phi3.5:latest router 5/26 26.0s OK  run dcf_valuation
+  phi3.5:latest router 6/26 15.9s OK  run dcf_valuation
+  phi3.5:latest router 7/26 9.7s BAD build None
+  phi3.5:latest router 8/26 8.2s BAD build None
+  phi3.5:latest router 9/26 9.5s BAD chat None
+  phi3.5:latest router 10/26 7.3s BAD build None
+  phi3.5:latest router 11/26 12.5s OK  build None
+  phi3.5:latest router 12/26 11.4s OK  build None
+  phi3.5:latest router 13/26 6.3s OK  build None
+  phi3.5:latest router 14/26 4.6s OK  build None
+  phi3.5:latest router 15/26 18.9s BAD run payroll_statutory_deductions
+  phi3.5:latest router 16/26 7.4s OK  build None
+  phi3.5:latest router 17/26 17.0s OK  build None
+  phi3.5:latest router 18/26 4.6s OK  build None
+  phi3.5:latest router 19/26 6.3s OK  chat None
+  phi3.5:latest router 20/26 2.8s OK  chat None
+  phi3.5:latest router 21/26 4.8s OK  chat None
+  phi3.5:latest router 22/26 9.8s BAD build None
+  phi3.5:latest router 23/26 3.5s OK  chat None
+  phi3.5:latest router 24/26 4.2s OK  chat None
+  phi3.5:latest router 25/26 4.5s OK  chat None
+  phi3.5:latest router 26/26 7.7s OK  chat None
+  phi3.5:latest intake 1/13 72.7s figures 5/6 wrong 2 run OK
+  phi3.5:latest intake 2/13 47.1s figures 3/3 wrong 1 run OK
+  phi3.5:latest intake 3/13 44.5s figures 4/4 wrong 0 run OK
+  phi3.5:latest intake 4/13 62.0s figures 1/1 wrong 0 run OK
+  phi3.5:latest intake 5/13 36.0s figures 1/2 wrong 0 run OK
+  phi3.5:latest intake 6/13 73.4s figures 3/6 wrong 1 run BAD
+  phi3.5:latest intake 7/13 62.1s figures 5/6 wrong 0 run OK
+  phi3.5:latest intake 8/13 69.3s figures 7/7 wrong 1 run OK
+  phi3.5:latest intake 9/13 59.2s figures 0/0 wrong 0 run OK
+  phi3.5:latest intake 10/13 29.8s figures 0/0 wrong 0 run OK
+  phi3.5:latest intake 11/13 59.8s figures 3/3 wrong 0 run OK
+  phi3.5:latest intake 12/13 39.4s figures 1/1 wrong 0 run BAD
+  phi3.5:latest intake 13/13 25.8s figures 0/0 wrong 1 run OK
+== gemma2:2b (laptop)
+  gemma2:2b router 1/26 28.0s BAD build None
+  gemma2:2b router 2/26 11.0s BAD build None
+  gemma2:2b router 3/26 12.8s BAD build None
+  gemma2:2b router 4/26 9.6s BAD build None
+  gemma2:2b router 5/26 8.4s OK  run dcf_valuation
+  gemma2:2b router 6/26 11.7s OK  run dcf_valuation
+  gemma2:2b router 7/26 13.9s OK  run dcf_valuation
+  gemma2:2b router 8/26 7.4s BAD build None
+  gemma2:2b router 9/26 7.9s BAD build None
+  gemma2:2b router 10/26 7.9s BAD build None
+  gemma2:2b router 11/26 8.4s OK  build None
+  gemma2:2b router 12/26 8.1s OK  build None
+  gemma2:2b router 13/26 8.6s OK  build None
+  gemma2:2b router 14/26 13.6s OK  build None
+  gemma2:2b router 15/26 12.0s OK  build None
+  gemma2:2b router 16/26 8.3s OK  build None
+  gemma2:2b router 17/26 7.4s OK  build None
+  gemma2:2b router 18/26 7.4s OK  build None
+  gemma2:2b router 19/26 7.4s OK  chat None
+  gemma2:2b router 20/26 7.4s OK  chat None
+  gemma2:2b router 21/26 8.5s OK  chat None
+  gemma2:2b router 22/26 7.8s BAD build None
+  gemma2:2b router 23/26 8.3s OK  chat None
+  gemma2:2b router 24/26 7.8s OK  chat None
+  gemma2:2b router 25/26 7.7s OK  chat None
+  gemma2:2b router 26/26 6.9s OK  chat None
+  gemma2:2b intake 1/13 20.1s figures 5/6 wrong 1 run BAD
+  gemma2:2b intake 2/13 13.7s figures 3/3 wrong 1 run OK
+  gemma2:2b intake 3/13 22.0s figures 4/4 wrong 1 run OK
+  gemma2:2b intake 4/13 16.8s figures 1/1 wrong 0 run OK
+  gemma2:2b intake 5/13 14.4s figures 0/2 wrong 1 run OK
+  gemma2:2b intake 6/13 21.3s figures 5/6 wrong 1 run OK
+  gemma2:2b intake 7/13 19.3s figures 6/6 wrong 0 run BAD
+  gemma2:2b intake 8/13 18.9s figures 6/7 wrong 1 run BAD
+  gemma2:2b intake 9/13 29.8s figures 0/0 wrong 0 run OK
+  gemma2:2b intake 10/13 40.4s figures 0/0 wrong 0 run OK
+  gemma2:2b intake 11/13 12.7s figures 1/3 wrong 1 run OK
+  gemma2:2b intake 12/13 10.6s figures 1/1 wrong 0 run OK
+  gemma2:2b intake 13/13 18.5s figures 0/0 wrong 1 run OK
+
+model                     decision automation   figures  wrong    run can`t-do  readable    sec
+gemini-3.5-flash-lite        25/26      10/10     71/71      1  12/13    12/13     39/39    1.2
+qwen2.5:7b                   24/26      10/10     67/71     33  12/13     7/13     39/39    9.4
+llama3.1:8b                  24/26      10/10     66/71     33  10/13     7/13     39/39   18.6
+qwen3.5:4b                   23/26       8/10     64/71      5  12/13    10/13     39/39   19.9
+qwen2.5:3b                   21/26       7/10     57/71      8   8/13     9/13     39/39    6.8
+llama3.2:3b                  19/26      10/10     54/71     19  10/13     4/13     39/39   10.4
+phi3.5:latest                16/26       2/10     38/71      6  11/13    10/13     39/39   12.5
+gemma2:2b                    18/26       3/10     42/71     13  10/13     7/13     39/39   10.6
+== qwen-ws (laptop, fine-tuned on Kaggle (ft_kaggle.py))
+  qwen-ws router 1/26 9.9s OK  run derivatives
+  qwen-ws router 2/26 16.0s OK  run derivatives
+  qwen-ws router 3/26 18.1s OK  run derivatives
+  qwen-ws router 4/26 13.2s OK  run derivatives
+  qwen-ws router 5/26 11.7s OK  run dcf_valuation
+  qwen-ws router 6/26 11.4s OK  run dcf_valuation
+  qwen-ws router 7/26 13.7s OK  run dcf_valuation
+  qwen-ws router 8/26 6.6s OK  run financial_statements
+  qwen-ws router 9/26 6.8s OK  run financial_statements
+  qwen-ws router 10/26 7.8s OK  run financial_statements
+  qwen-ws router 11/26 7.5s OK  build None
+  qwen-ws router 12/26 6.3s OK  build None
+  qwen-ws router 13/26 7.2s OK  build None
+  qwen-ws router 14/26 7.3s OK  build None
+  qwen-ws router 15/26 9.0s OK  run payroll_statutory_deductions
+  qwen-ws router 16/26 6.6s OK  build None
+  qwen-ws router 17/26 7.6s OK  build None
+  qwen-ws router 18/26 6.4s OK  build None
+  qwen-ws router 19/26 6.5s OK  chat None
+  qwen-ws router 20/26 5.9s OK  chat None
+  qwen-ws router 21/26 6.2s OK  chat None
+  qwen-ws router 22/26 6.5s OK  chat None
+  qwen-ws router 23/26 6.0s OK  chat None
+  qwen-ws router 24/26 6.3s OK  chat None
+  qwen-ws router 25/26 6.3s OK  chat None
+  qwen-ws router 26/26 6.1s OK  chat None
+  qwen-ws intake 1/13 56.6s figures 6/6 wrong 0 run OK
+  qwen-ws intake 2/13 33.8s figures 3/3 wrong 1 run OK
+  qwen-ws intake 3/13 26.6s figures 4/4 wrong 0 run OK
+  qwen-ws intake 4/13 27.5s figures 1/1 wrong 0 run OK
+  qwen-ws intake 5/13 21.3s figures 2/2 wrong 0 run OK
+  qwen-ws intake 6/13 48.6s figures 6/6 wrong 0 run OK
+  qwen-ws intake 7/13 27.3s figures 6/6 wrong 0 run OK
+  qwen-ws intake 8/13 28.6s figures 7/7 wrong 0 run OK
+  qwen-ws intake 9/13 36.0s figures 0/0 wrong 0 run OK
+  qwen-ws intake 10/13 7.6s figures 0/0 wrong 0 run OK
+  qwen-ws intake 11/13 20.4s figures 2/3 wrong 0 run OK
+  qwen-ws intake 12/13 31.1s figures 1/1 wrong 0 run OK
+  qwen-ws intake 13/13 23.4s figures 0/0 wrong 0 run OK
+
+model                     decision automation   figures  wrong    run can`t-do  readable    sec
+gemini-3.5-flash-lite        26/26      10/10     71/71      1  12/13    12/13     39/39    1.2
+qwen2.5:7b                   25/26      10/10     67/71     33  12/13     7/13     39/39    9.4
+llama3.1:8b                  25/26      10/10     66/71     33  10/13     7/13     39/39   18.6
+qwen3.5:4b                   24/26       8/10     64/71      5  12/13    10/13     39/39   19.9
+qwen2.5:3b                   22/26       7/10     57/71      8   8/13     9/13     39/39    6.8
+llama3.2:3b                  20/26      10/10     54/71     19  10/13     4/13     39/39   10.4
+phi3.5:latest                17/26       2/10     38/71      6  11/13    10/13     39/39   12.5
+gemma2:2b                    18/26       3/10     42/71     13  10/13     7/13     39/39   10.6
+qwen-ws                      26/26      10/10     70/71      2  13/13    12/13     39/39    9.0

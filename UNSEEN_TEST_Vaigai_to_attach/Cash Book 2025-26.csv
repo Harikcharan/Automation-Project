@@ -1,0 +1,100 @@
+﻿Dt,Vr No,Head,Details,Cash In,Cash Out,Bal
+01.04.2025,,B/F,Opening cash in drawer,,,36850.00
+07.04.2025,P001,Wages,"Salary Mar-25 - Murugesan 9000, Selvam 9000",,18000.00,18850.00
+15.04.2025,R001,Counter sales (B2C),"Cash sales 01-15 Apr-25; taxable 57,729.00 + GST 10,391.22",68120.22,,86970.22
+17.04.2025,P002,Bank (contra),Cash deposited in Vaanavil Bank,,54000.00,32970.22
+20.04.2025,P003,Revathi (partner),Revathi madam - personal,,5000.00,27970.22
+20.04.2025,P004,Shop exp,Drinking water cans,,500.00,27470.22
+21.04.2025,P005,Shop exp,Auto fare - bank and GST office,,950.00,26520.22
+28.04.2025,R002,Counter sales (B2C),"Cash sales 16-28 Apr-25; taxable 24,455.00 + GST 4,401.90",28856.90,,55377.12
+02.05.2025,P006,Bank (contra),Cash deposited in Vaanavil Bank,,23000.00,32377.12
+07.05.2025,P007,Wages,"Salary Apr-25 - Murugesan 9000, Selvam 9000",,18000.00,14377.12
+07.05.2025,P008,Shop exp,Drinking water cans,,550.00,13827.12
+15.05.2025,R003,Counter sales (B2C),"Cash sales 01-15 May-25; taxable 36,310.00 + GST 6,535.80",42845.80,,56672.92
+17.05.2025,P009,Bank (contra),Cash deposited in Vaanavil Bank,,24000.00,32672.92
+19.05.2025,P010,Revathi (partner),Revathi madam - personal,,5000.00,27672.92
+21.05.2025,P011,Shop exp,Tea & snacks for staff,,1210.00,26462.92
+28.05.2025,R004,Counter sales (B2C),"Cash sales 16-28 May-25; taxable 38,225.00 + GST 6,880.50",45105.50,,71568.42
+02.06.2025,P012,Bank (contra),Cash deposited in Vaanavil Bank,,39000.00,32568.42
+07.06.2025,P013,Wages,"Salary May-25 - Murugesan 9000, Selvam 9000",,18000.00,14568.42
+11.06.2025,P014,Shop exp,Auto fare - bank and GST office,,730.00,13838.42
+15.06.2025,R005,Counter sales (B2C),"Cash sales 01-15 Jun-25; taxable 31,871.00 + GST 5,736.78",37607.78,,51446.20
+15.06.2025,P015,Revathi (partner),Revathi madam - personal,,5000.00,46446.20
+17.06.2025,P016,Bank (contra),Cash deposited in Vaanavil Bank,,14000.00,32446.20
+23.06.2025,P017,Shop exp,Auto fare - bank and GST office,,430.00,32016.20
+28.06.2025,R006,Counter sales (B2C),"Cash sales 16-28 Jun-25; taxable 54,099.00 + GST 9,737.82",63836.82,,95853.02
+02.07.2025,P018,Bank (contra),Cash deposited in Vaanavil Bank,,63000.00,32853.02
+07.07.2025,P019,Wages,"Salary Jun-25 - Murugesan 9000, Selvam 9000",,18000.00,14853.02
+09.07.2025,P020,Shop exp,Drinking water cans,,1180.00,13673.02
+14.07.2025,P021,Shop exp,Tea & snacks for staff,,920.00,12753.02
+15.07.2025,R007,Counter sales (B2C),"Cash sales 01-15 Jul-25; taxable 32,733.00 + GST 5,891.94",38624.94,,51377.96
+17.07.2025,P022,Bank (contra),Cash deposited in Vaanavil Bank,,19000.00,32377.96
+20.07.2025,P023,Revathi (partner),Revathi madam - personal,,5000.00,27377.96
+28.07.2025,R008,Counter sales (B2C),"Cash sales 16-28 Jul-25; taxable 55,321.00 + GST 9,957.78",65278.78,,92656.74
+02.08.2025,P024,Bank (contra),Cash deposited in Vaanavil Bank,,60000.00,32656.74
+07.08.2025,P025,Wages,"Salary Jul-25 - Murugesan 9000, Selvam 9000",,18000.00,14656.74
+12.08.2025,P026,Shop exp,Xerox and spiral binding,,1520.00,13136.74
+14.08.2025,P027,Revathi (partner),Revathi madam - personal,,5000.00,8136.74
+15.08.2025,R009,Counter sales (B2C),"Cash sales 01-15 Aug-25; taxable 28,432.00 + GST 5,117.76",33549.76,,41686.50
+15.08.2025,P028,Shop exp,Cleaning materials and sweeper,,1210.00,40476.50
+22.08.2025,P029,Courier,"Swiftline courier to Kochi, bill SCC/2526/0917",,7611.00,32865.50
+28.08.2025,R010,Counter sales (B2C),"Cash sales 16-28 Aug-25; taxable 27,451.00 + GST 4,941.18",32392.18,,65257.68
+02.09.2025,P030,Bank (contra),Cash deposited in Vaanavil Bank,,33000.00,32257.68
+07.09.2025,P031,Wages,"Salary Aug-25 - Murugesan 9000, Selvam 9000",,18000.00,14257.68
+09.09.2025,P032,Shop exp,Pooja items,,540.00,13717.68
+10.09.2025,P033,Shop exp,Drinking water cans,,1490.00,12227.68
+13.09.2025,P034,Revathi (partner),Revathi madam - personal,,5000.00,7227.68
+15.09.2025,R011,Counter sales (B2C),"Cash sales 01-15 Sep-25; taxable 60,449.00 + GST 10,880.82",71329.82,,78557.50
+17.09.2025,P035,Bank (contra),Cash deposited in Vaanavil Bank,,46000.00,32557.50
+28.09.2025,R012,Counter sales (B2C),"Cash sales 16-28 Sep-25; taxable 43,860.00 + GST 7,894.80",51754.80,,84312.30
+02.10.2025,P036,Bank (contra),Cash deposited in Vaanavil Bank,,52000.00,32312.30
+05.10.2025,P037,Shop exp,Cleaning materials and sweeper,,1060.00,31252.30
+07.10.2025,P038,Wages,"Salary Sep-25 - Murugesan 9000, Selvam 9000",,18000.00,13252.30
+10.10.2025,P039,Shop exp,Tea & snacks for staff,,840.00,12412.30
+15.10.2025,R013,Counter sales (B2C),"Cash sales 01-15 Oct-25; taxable 35,217.00 + GST 6,339.06",41556.06,,53968.36
+17.10.2025,P040,Bank (contra),Cash deposited in Vaanavil Bank,,21000.00,32968.36
+18.10.2025,P041,Revathi (partner),Revathi madam - personal,,5000.00,27968.36
+28.10.2025,R014,Counter sales (B2C),"Cash sales 16-28 Oct-25; taxable 60,556.00 + GST 10,900.08",71456.08,,99424.44
+02.11.2025,P042,Bank (contra),Cash deposited in Vaanavil Bank,,67000.00,32424.44
+04.11.2025,P043,Shop exp,Auto fare - bank and GST office,,1290.00,31134.44
+07.11.2025,P044,Wages,"Salary Oct-25 - Murugesan 9000, Selvam 9000",,18000.00,13134.44
+08.11.2025,P045,Stationery,Sri Lakshmi Stationery - memo CM-0042871,,1945.00,11189.44
+13.11.2025,P046,Revathi (partner),Revathi madam - personal,,5000.00,6189.44
+13.11.2025,P047,Shop exp,Cleaning materials and sweeper,,1310.00,4879.44
+15.11.2025,R015,Counter sales (B2C),"Cash sales 01-15 Nov-25; taxable 72,432.00 + GST 13,037.76",85469.76,,90349.20
+17.11.2025,P048,Bank (contra),Cash deposited in Vaanavil Bank,,58000.00,32349.20
+28.11.2025,R016,Counter sales (B2C),"Cash sales 16-28 Nov-25; taxable 47,210.00 + GST 8,497.80",55707.80,,88057.00
+02.12.2025,P049,Bank (contra),Cash deposited in Vaanavil Bank,,56000.00,32057.00
+03.12.2025,P050,Shop exp,Drinking water cans,,1440.00,30617.00
+07.12.2025,P051,Wages,"Salary Nov-25 - Murugesan 9000, Selvam 9000",,18000.00,12617.00
+15.12.2025,R017,Counter sales (B2C),"Cash sales 01-15 Dec-25; taxable 62,087.00 + GST 11,175.66",73262.66,,85879.66
+17.12.2025,P052,Bank (contra),Cash deposited in Vaanavil Bank,,53000.00,32879.66
+19.12.2025,P053,Revathi (partner),Revathi madam - personal,,5000.00,27879.66
+23.12.2025,P054,Shop exp,Tea & snacks for staff,,650.00,27229.66
+28.12.2025,R018,Counter sales (B2C),"Cash sales 16-28 Dec-25; taxable 56,853.00 + GST 10,233.54",67086.54,,94316.20
+02.01.2026,P055,Bank (contra),Cash deposited in Vaanavil Bank,,62000.00,32316.20
+04.01.2026,P056,Shop exp,Auto fare - bank and GST office,,1370.00,30946.20
+07.01.2026,P057,Wages,"Salary Dec-25 - Murugesan 9000, Selvam 9000",,18000.00,12946.20
+08.01.2026,P058,Shop exp,Tea & snacks for staff,,750.00,12196.20
+15.01.2026,R019,Counter sales (B2C),"Cash sales 01-15 Jan-26; taxable 50,889.00 + GST 9,160.02",60049.02,,72245.22
+16.01.2026,P059,Revathi (partner),Revathi madam - personal,,5000.00,67245.22
+17.01.2026,P060,Bank (contra),Cash deposited in Vaanavil Bank,,35000.00,32245.22
+28.01.2026,R020,Counter sales (B2C),"Cash sales 16-28 Jan-26; taxable 36,253.00 + GST 6,525.54",42778.54,,75023.76
+02.02.2026,P061,Bank (contra),Cash deposited in Vaanavil Bank,,43000.00,32023.76
+07.02.2026,P062,Wages,"Salary Jan-26 - Murugesan 9000, Selvam 9000",,18000.00,14023.76
+11.02.2026,P063,Shop exp,Auto fare - bank and GST office,,1510.00,12513.76
+15.02.2026,R021,Counter sales (B2C),"Cash sales 01-15 Feb-26; taxable 35,640.00 + GST 6,415.20",42055.20,,54568.96
+17.02.2026,P064,Bank (contra),Cash deposited in Vaanavil Bank,,22000.00,32568.96
+18.02.2026,P065,Revathi (partner),Revathi madam - personal,,5000.00,27568.96
+24.02.2026,P066,Shop exp,Xerox and spiral binding,,780.00,26788.96
+28.02.2026,R022,Counter sales (B2C),"Cash sales 16-28 Feb-26; taxable 59,697.00 + GST 10,745.46",70442.46,,97231.42
+02.03.2026,P067,Bank (contra),Cash deposited in Vaanavil Bank,,65000.00,32231.42
+07.03.2026,P068,Wages,"Salary Feb-26 - Murugesan 9000, Selvam 9000",,18000.00,14231.42
+15.03.2026,R023,Counter sales (B2C),"Cash sales 01-15 Mar-26; taxable 46,089.00 + GST 8,296.02",54385.02,,68616.44
+15.03.2026,P069,Shop exp,Drinking water cans,,610.00,68006.44
+16.03.2026,P070,Revathi (partner),Revathi madam - personal,,5000.00,63006.44
+17.03.2026,P071,Bank (contra),Cash deposited in Vaanavil Bank,,31000.00,32006.44
+18.03.2026,P072,Shop exp,Shop light repair (electrician),,1150.00,30856.44
+28.03.2026,R024,Counter sales (B2C),"Cash sales 16-28 Mar-26; taxable 32,734.00 + GST 5,892.12",38626.12,,69482.56
+30.03.2026,P073,Bank (contra),Cash deposited in Vaanavil Bank,,37000.00,32482.56
+31.03.2026,,C/F,Closing cash in drawer,,,32482.56
