@@ -1039,6 +1039,19 @@ finally:
 check("amalgamation: when the card's code asks (method), the AI's wrong 'I need the purchase consideration' is not shown",
       "purchase consideration" not in _r["reply"].lower() and len(_r["questions"]) == 1 and "pooling" in _r["questions"][0], (_r["reply"], _r["questions"]))
 
+# 24 Dec 2026: consolidation card (AS 21) - ICAI Illustrations 8, 10, 11, 12, 13 as gold cases
+import automations.consolidation as CONS
+_cs = CONS.tests()
+check(f"consolidation card: all {len(_cs)} gold tests pass (ICAI AS 21 Illus 8, 10, 11, 12, 13; questions; answers)", all(ok for _, ok, _ in _cs),
+      [n for n, ok, _ in _cs if not ok])
+_reg = AU.registry()
+check("consolidation: in the catalog, trusted, routed from a file name and from 'prepare the consolidated balance sheet'",
+      "consolidation" in _reg and _reg["consolidation"]["trusted"] and W.default_file_card("x/holding_subsidiary.csv", _reg, "") == "consolidation"
+      and W.wants_card_work("prepare the consolidated balance sheet") and W.default_file_card("x/amalgamation_q.csv", _reg, "") == "amalgamation"
+      and W.default_file_card("x/Screenshot_BRS.pdf", _reg, "") == "bank_reconciliation", "")
+check("consolidation: a date typed as 1-7-20X1 is read as July 2001, not cut to '20' (24 Dec bug)",
+      "acquisition date: 1-7-20X1" in CONS._answer_lines("dates", "bought on 1-7-20X1"), CONS._answer_lines("dates", "bought on 1-7-20X1"))
+
 bad = [n for n, ok in RESULTS if not ok]
 print(f"\n{len(RESULTS) - len(bad)}/{len(RESULTS)} passed" + ("" if not bad else ":  FAILED " + "; ".join(bad)))
 sys.exit(1 if bad else 0)

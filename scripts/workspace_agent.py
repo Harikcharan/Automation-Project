@@ -371,6 +371,8 @@ def default_file_card(attachment, reg, message=""):
         return "bank_reconciliation"                              # a bank statement / BRS request goes to the BRS card
     if "amalgamation" in reg and re.search(r"amalgamat|absorption|\bmerger\b|purchase consideration|reali[sz]ation account", hint, re.I):
         return "amalgamation"                                     # 24 Dec: an amalgamation sheet / request goes to the AS 14 card
+    if "consolidation" in reg and re.search(r"consolidat\w* (?:balance sheet|accounts|financial|statement)|\bconsolidat(?:e|ion)\b|subsidiar|minority interest|cost of control|holding company", hint, re.I):
+        return "consolidation"                                    # 24 Dec: a holding + subsidiary problem goes to the AS 21 card
     return "invoice_register" if "invoice_register" in reg and looks_like_invoices(attachment) else "financial_statements"
 
 
@@ -559,7 +561,7 @@ def chat_with_file(message, attachment, limit=16000):
 ACTION_WORDS = re.compile(r"\b(prepare|make|generate|create|run|process|reconcile|do the|do my|build|draft|extract|post|record|"
                           r"convert|register|journali[sz]e|journal entries|book (these|this|them)|brs|bank reconciliation|"
                           r"financial statements|balance sheet|p ?& ?l|profit and loss|read these invoices|"
-                          r"amalgamat\w*|absorption|merger|purchase consideration|reali[sz]ation account)\b", re.I)
+                          r"amalgamat\w*|absorption|merger|purchase consideration|reali[sz]ation account|consolidat\w*|minority interest|cost of control)\b", re.I)
 QUESTION_START = re.compile(r"^\s*(what|why|how|who|when|where|which|explain|tell me|describe|summari[sz]e|is|are|does|did|"
                             r"should|teach|help me understand|what's|whats|can you explain|could you explain)\b", re.I)
 

@@ -35,7 +35,7 @@ CATALOG = [   # (area, title, card id or None if not built yet, one-line descrip
     ("Accounting", "Bank reconciliation", "bank_reconciliation", "Match the bank statement with the cash book and list the differences."),
     ("Accounting", "Depreciation schedule (Companies Act / Income-tax)", None, "Schedule II useful lives and the Income-tax WDV blocks, side by side."),
     ("Accounting", "Lease accounting (Ind AS 116)", None, "Right-of-use asset, lease liability and the yearly entries."),
-    ("Accounting", "Consolidation of group accounts", None, "Combine parent and subsidiaries, remove inter-company items, find minority interest."),
+    ("Accounting", "Consolidated balance sheet (AS 21)", "consolidation", "Combine a holding company and its subsidiary: goodwill or capital reserve, minority interest, pre- and post-acquisition profits, inter-company items."),
     ("Accounting", "Inventory valuation (FIFO / weighted average)", None, "Closing stock by FIFO or weighted average, with NRV check."),
     ("Valuation & modelling", "Company valuation (DCF)", "dcf_valuation", ""),
     ("Valuation & modelling", "Three-statement financial model", None, "Linked P&L, Balance Sheet and Cash Flow forecast for 5 years."),
