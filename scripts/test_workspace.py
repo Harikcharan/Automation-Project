@@ -1052,6 +1052,50 @@ check("consolidation: in the catalog, trusted, routed from a file name and from 
 check("consolidation: a date typed as 1-7-20X1 is read as July 2001, not cut to '20' (24 Dec bug)",
       "acquisition date: 1-7-20X1" in CONS._answer_lines("dates", "bought on 1-7-20X1"), CONS._answer_lines("dates", "bought on 1-7-20X1"))
 
+# 24 Dec 2026 (user's consolidation chat): answers typed while a question was open (page sends rerun=True) were ignored,
+# and the chat said "I need 4 answers" but showed 3
+real_ask = W.ask
+W.ask = lambda *a, **k: ('{"reply": "Thanks.", "inputs": {}, "questions": [], "run": false}', "fake")
+try:
+    _nod = "\n".join(l for l in CONS.SAMPLE.splitlines() if not l.startswith("acquisition date"))
+    _r = W.intake("consolidation", [{"role": "user", "text": _nod}], "My answers:\n1. When were the shares bought? → acquisition date: 1-7-20X1",
+                  {"question": _nod}, rerun=True)
+    _r4 = W.intake("consolidation", [], "holding: H Ltd\nsubsidiary: S Ltd\nh asset: PPE | 1,00,000", {})
+finally:
+    W.ask = real_ask
+check("card chat: a reply typed while the card's question is open is read (rerun) - no repeat of the same question",
+      "acquisition date: 1-7-20X1" in str(_r["inputs"].get("answers")) and not _r["questions"], (_r["inputs"].get("answers"), _r["questions"]))
+_n4 = len(CONS.ask({"question": "holding: H Ltd\nsubsidiary: S Ltd\nh asset: PPE | 1,00,000"}))
+check(f"card chat: all {_n4} of the card's questions are shown (it said 4 and showed 3)", _n4 > 3 and len(_r4["questions"]) == _n4, (_n4, _r4["questions"]))
+
+real_ask = W.ask           # 24 Dec: the router AI sent the user's complete consolidation problem to chat ("need to clarify missing information")
+W.ask = lambda *a, **k: ('{"action": "chat", "card": null, "inputs": {}, "why": "Need to clarify missing information before proceeding"}', "fake")
+try:
+    _rt = W.route(CONS.USER_I11)
+    _rq = W.route("What is the difference between AS 21 and Ind AS 110 for a subsidiary?")
+finally:
+    W.ask = real_ask
+W.ask = lambda *a, **k: (json.dumps({"action": "run", "card": "consolidation", "inputs": {"question": " ".join(CONS.USER_I11.split())[:400]}, "why": "x"}), "fake")
+try:
+    _rf = W.route(CONS.USER_I11)
+finally:
+    W.ask = real_ask
+check("main chat: the card gets the user's exact words, not the AI's copy with the line breaks removed (24 Dec)",
+      _rf["inputs"].get("question") == CONS.USER_I11, str(_rf["inputs"].get("question"))[:120])
+check("main chat: a complete consolidation problem runs the card even when the router AI says 'chat'; a question stays in chat",
+      _rt["action"] == "run" and _rt["card"] == "consolidation" and _rq["action"] == "chat", (_rt["action"], _rt["card"], _rq["action"]))
+
+# 24 Dec 2026: internal reconstruction card - ICAI ch 14 Illustrations 3, 4, 7 as gold cases
+import automations.internal_reconstruction as IRC
+_ir = IRC.tests()
+check(f"internal reconstruction card: all {len(_ir)} gold tests pass (ICAI Illus 3, 4, 7; questions; answers)", all(ok for _, ok, _ in _ir),
+      [n for n, ok, _ in _ir if not ok])
+_reg = AU.registry()
+check("internal reconstruction: in the catalog, trusted, routed from a file name and from 'prepare the reconstruction entries'",
+      "internal_reconstruction" in _reg and _reg["internal_reconstruction"]["trusted"]
+      and W.default_file_card("x/capital_reduction_scheme.csv", _reg, "") == "internal_reconstruction"
+      and W.wants_card_work("prepare the reconstruction entries") and W.default_file_card("x/holding_subsidiary.csv", _reg, "") == "consolidation", "")
+
 bad = [n for n, ok in RESULTS if not ok]
 print(f"\n{len(RESULTS) - len(bad)}/{len(RESULTS)} passed" + ("" if not bad else ":  FAILED " + "; ".join(bad)))
 sys.exit(1 if bad else 0)

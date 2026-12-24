@@ -68,7 +68,8 @@ LABELS = [
     (r"(?:cost of )?investment in (?:s|subsidiary|sub)(?: shares)?|cost of investment", "inv"),
     (r"(?:s |subsidiary )?revalu(?:e|ation)", "reval"), (r"mutual (?:owings?|debts?|balances?)|inter-?company balance", "mutual"),
     (r"unreali[sz]ed profit", "unreal"), (r"pre-?acquisition dividends?", "pdiv"),
-    (r"(?:s|subsidiary) reserves? at acquisition", "spre"),
+    (r"(?:s|subsidiary) reserves? at acquisition", "spre"), (r"read from your words", "words"),
+    (r"words fact", "wfact"), (r"check note", "wq"), (r"control note", "board"),
 ]
 LINE_RE = re.compile(r"^\s*([A-Za-z][A-Za-z &'\-]{1,48}?)\s*:\s*(.*)$")
 AMT = r"([\d,]+(?:\.\d+)?)"
@@ -151,7 +152,8 @@ def _labelled(line):
 def _parse(text):
     F = {"hname": "", "sname": "", "bs": None, "acq": None, "acq_raw": "", "cap": {"h": None, "s": None}, "face": {"h": None, "s": None},
          "pref": [], "res": {"h": [], "s": []}, "liab": {"h": [], "s": []}, "asset": {"h": [], "s": []}, "cost": None, "held": None,
-         "held_pct": None, "reval": [], "mutual": [], "unreal": [], "pdiv": 0.0, "pdiv_in_pl": False, "spre": {}, "notes": [], "n": 0}
+         "held_pct": None, "reval": [], "mutual": [], "unreal": [], "pdiv": 0.0, "pdiv_in_pl": False, "spre": {}, "notes": [], "n": 0,
+         "facts": [], "wq": [], "board": False}
 
     def put(lst, item):
         k = _norm(item["name"])
@@ -172,7 +174,16 @@ def _parse(text):
         F["n"] += 1
         P = [p.strip() for p in raw.split("|")]
         bad = lambda: F["notes"].append(f"Line not used (amount not readable): “{line[:80]}”.")   # noqa: E731
-        if k in ("hname", "sname"):
+        if k == "words":
+            F["words"] = True
+            F["n"] -= 1
+        elif k in ("wfact", "wq", "board"):                        # notes from the plain-words reader
+            F["n"] -= 1
+            if k == "board":
+                F["board"] = True
+            else:
+                F["facts" if k == "wfact" else "wq"].append(raw)
+        elif k in ("hname", "sname"):
             F[k] = P[0]
         elif k == "bsdate":
             F["bs"] = _date(raw)
@@ -214,7 +225,7 @@ def _parse(text):
                     continue
             it = {"name": P[0], "amt": _amt(P[1]), "pre": None, "opening": None}
             for x in P[2:]:
-                mm = re.fullmatch(r"(at acquisition|pre(?:-?acquisition)?|on acquisition|opening|b/?f|brought forward)\s*(?:rs\.?|₹)?\s*(\(?[\d,]+(?:\.\d+)?\)?)", x.strip(), re.I)
+                mm = re.fullmatch(r"(at acquisition|pre(?:-?acquisition)?|on acquisition|opening|b/?f|brought forward)\s*(?:rs\.?|₹)?\s*(-?\(?[\d,]+(?:\.\d+)?\)?)", x.strip(), re.I)
                 if mm and k == "res":
                     if mm.group(1).lower().startswith(("open", "b", "brought")):
                         it["opening"] = _amt(mm.group(2))
@@ -275,10 +286,389 @@ def _parse(text):
                 bad()
                 continue
             F["spre"][_norm(P[0])] = _amt(P[1])
+    if F.get("words"):                                        # the plain-words lines were turned into card lines: no noise about them
+        F["notes"] = [n for n in F["notes"] if "label not known" not in n]
     for r in F["res"]["s"]:                                   # answers given as "s reserve at acquisition: X | N"
         if _norm(r["name"]) in F["spre"]:
             r["pre"] = F["spre"][_norm(r["name"])]
     return F
+
+
+# ---------------------------------------------------------------- a problem written in plain words
+WORDS_MARK = "read from your words: yes"
+SENT = r"(?:[^.\n]|(?<=Ltd)\.|(?<=Co)\.|(?<=Rs)\.|(?<=\d)\.(?=\d))*?"   # within one sentence; "Q Ltd." and "Rs." do not end it
+ITEM_RE = re.compile(r"^\s*(?:[-*•]|\d+[.)]|\([a-z]\))?\s*\**\s*(.+?)\s*\**\s*(?::|\s[-–—]\s|=)\s*\**\s*(?:₹|rs\.?|inr)?\s*(\(?[\d,]+(?:\.\d+)?\)?)\s*(?:/-)?\s*\**\s*\.?\s*$", re.I)
+
+
+QUAL_RX = r"\b(opening|closing|b/?f|brought forward|at (?:the )?(?:date of )?acquisition|on acquisition|pre-?acquisition)\b"
+DR_RX = r"\(\s*dr\.?\s*\)|\bdebit balance\b|\(\s*debit\s*\)|\bdr\.?\s*$"
+MONEY = r"(?:₹|rs\.?|inr)\s*(\(?[\d,]+(?:\.\d+)?\)?)"
+
+
+def _g(v):
+    """2,00,000 -> '200000', 10.8 -> '10.8' (never '1e+06')."""
+    return f"{float(v):.2f}".rstrip("0").rstrip(".")
+
+
+def _sentences(t):
+    """Sentences of a note; 'Shiv Ltd.' 'Rs.' and '1.4.20X1' do not end one."""
+    return [s.strip(" -*•\t") for s in re.split(r"\n+|(?<!Ltd)(?<!Rs)(?<!Co)(?<!No)(?<!\bp\.a)\.(?=\s)", t) if s.strip(" -*•\t")]
+
+
+def _money(s):
+    """Amounts in a sentence: those written with ₹/Rs first, else numbers like 25,000 (never a date or a %)."""
+    a = [_amt(x) for x in re.findall(MONEY, s, re.I)]
+    if not a:
+        a = [_amt(x) for x in re.findall(r"(?<![\d./\-])(\d{1,3}(?:,\d{2,3})+|\d{4,})(?![\d./\-%]|\s*%)", s)]
+    return [x for x in a if x is not None]
+
+
+def _split_label(label):
+    """'Profit and Loss Account (Opening, 1st April 20X1)' -> ('Profit and Loss Account', 'opening');
+    'P&L a/c (Dr.)' -> ('P&L a/c', None) with the debit sign handled by the caller."""
+    lab = re.sub(DR_RX, " ", label, flags=re.I)
+    m = re.search(QUAL_RX, lab, re.I)
+    qual = m.group(1).lower() if m else None
+    if m:
+        before = lab[:m.start()]
+        base = before if before.strip(" -–(,:") else lab[m.end():]
+    else:
+        base = lab
+    base = re.sub(r"\([^)]*\)", " ", base)                                  # '(1-4-20X1)', '(Rs 10 each)'
+    base = re.sub(r"\s+", " ", re.sub(r"[(),]", " ", base)).strip(" -–:")
+    return base or label.strip(), qual
+
+
+def _markdown_tables(t):
+    """'| Particulars | A Ltd (₹) | B Ltd (₹) |' tables -> 'particulars: A Ltd | B Ltd' and 'label: 6,00,000 | 4,00,000' lines."""
+    out, in_table = [], False
+    for raw in t.splitlines():
+        s = raw.strip()
+        if s.startswith("|") and s.endswith("|") and s.count("|") >= 3:
+            cells = [c.strip().strip("*").strip() for c in s.strip("|").split("|")]
+            if all(re.fullmatch(r":?-{2,}:?|", c) for c in cells):
+                continue
+            if not in_table:
+                in_table = True
+                out.append("particulars: " + " | ".join(re.sub(r"\(\s*(?:₹|rs\.?|inr)\s*\)", "", c).strip() for c in cells[1:3]))
+                continue
+            vals = [(re.sub(r"(?:₹|rs\.?|inr)", "", c, flags=re.I).strip() or "-") for c in (cells[1:3] + ["", ""])[:2]]
+            out.append(cells[0] + ": " + " | ".join(vals))
+            continue
+        if in_table:
+            out.append("end table")
+            in_table = False
+        out.append(raw)
+    return "\n".join(out)
+
+
+def _from_words(text):
+    """24 Dec (user typed Illus 11 in plain English and the card asked for figures that were right there):
+    '**1. Balance Sheet of H Ltd.** / - Equity Share Capital: ₹1,50,000 / ...' -> the card's own lines.
+    Later the same day (test sets): side-by-side tables (Excel or markdown), notes written as sentences (mutual owing,
+    goods in stock bought from the other company, revaluation, reserves unchanged or at acquisition), '(Dr.)' balances,
+    face value inside a label. Only figures written in the text are used; whatever is not found is still asked by the card."""
+    t = _markdown_tables(str(text or ""))
+    low = t.lower()
+    facts = []
+    name = r"((?:[A-Z][\w&\-]*\.?\s+){1,3}?(?:Ltd|Limited|LLP|Inc|Corp)\b\.?)"     # only capitalised words right before Ltd
+    hm = re.search(name + r"\s*\(\s*(?i:the\s+)?(?i:holding|parent)", t) or re.search(r"(?i:holding|parent) (?i:company|co\.?)[,:]?\s+" + name, t)
+    sm = re.search(name + r"\s*\(\s*(?i:the\s+)?(?i:subsidiary)", t) or re.search(r"(?i:subsidiary)(?: (?i:company|co\.?))?[,:]?\s+" + name, t)
+    pair = re.search(name + r"\s*(?i:holds|has acquired|acquired|bought|purchased|owns)\s+[\d,]+\s+(?:(?i:fully paid)\s+)?(?:(?i:equity)\s+)?(?i:shares)\s+(?i:of|in)\s+" + name, t)
+    clean = lambda n: re.sub(r"^(?:(?:Consolidated|Consolidation|Balance|Sheet|Prepare|Of|The|And|Notes?)\s+)+", "", n.strip().rstrip("."))   # noqa: E731
+    hname = clean(hm.group(1)) if hm else (clean(pair.group(1)) if pair else "")
+    sname = clean(sm.group(1)) if sm else (clean(pair.group(2)) if pair else "")
+    stem = lambda n: re.sub(r"[^a-z0-9]", "", n.lower().replace("limited", "ltd").rstrip("."))   # noqa: E731
+    squash = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())   # noqa: E731
+    RESET = r"additional information|other information|\btasks?\b|instructions|notes?\b|calculate|working|solution|required|invoice|closing stock|stock statement|adjustments?"
+    who, seen, cols = None, set(), None
+    items = {"h": [], "s": []}
+    for raw in t.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        l2 = line.lower()
+        mh = re.match(r"particulars\s*:\s*([^|]*)\|\s*([^|]*)$", line, re.I)
+        if mh:                                                   # two balance sheets side by side
+            heads = [mh.group(1).strip(), mh.group(2).strip()]
+            cols = []
+            for i, hd in enumerate(heads):
+                k = squash(hd)
+                cols.append("s" if (sname and stem(sname) in k) or "subsidiar" in k else "h" if (hname and stem(hname) in k) or "holding" in k
+                            else None)
+            if cols[0] is None and cols[1] is None:
+                cols = ["h", "s"]
+            elif None in cols:
+                cols[cols.index(None)] = "s" if "h" in cols else "h"
+            if not hname and re.search(r"ltd|limited", heads[cols.index("h")], re.I):
+                hname = heads[cols.index("h")]
+            if not sname and re.search(r"ltd|limited", heads[cols.index("s")], re.I):
+                sname = heads[cols.index("s")]
+            who = None
+            continue
+        if cols is not None:
+            if l2 == "end table":
+                cols = None
+                continue
+            mr = re.match(r"(.+?)\s*:\s*([^|]*)\|\s*([^|]*)$", line)
+            if mr:
+                label = mr.group(1).strip(" *-")
+                if not re.fullmatch(r"(?:grand )?total.*", label, re.I):
+                    for i in (0, 1):
+                        v = _amt(mr.group(i + 2))
+                        if v is not None:
+                            items[cols[i]].append((label, v))
+                continue
+            if ":" in line:                                      # a line that is not a table row ends the table
+                cols = None
+            else:
+                continue                                         # a heading inside the table ("Assets")
+        if l2 == "end table":
+            continue
+        m = ITEM_RE.match(line)
+        if not m or re.search(r"balance sheet of|^\W*(?:\d+[.)]\s*)?\W*(?:additional|other) information|^\W*(?:\d+[.)]\s*)?\W*tasks?\b", line, re.I):
+            if m is None or "balance sheet of" in l2:
+                if re.search(RESET, l2) and "balance sheet" not in l2:
+                    who = None
+                    continue
+                hit = None
+                heading = "balance sheet" in l2 or len(l2.split()) <= 6
+                if heading and ("subsidiar" in l2 or (sname and stem(sname) in squash(l2))):
+                    hit = "s"
+                elif heading and ("holding" in l2 or "parent" in l2 or (hname and stem(hname) in squash(l2))):
+                    hit = "h"
+                elif "balance sheet" in l2:
+                    hit = "h" if "h" not in seen else "s"
+                if hit:
+                    who = hit
+                    seen.add(hit)
+                elif len(l2.split()) >= 8:                       # a sentence ends the list of items
+                    who = None
+                continue
+        if who is None or not m:
+            continue
+        label, v = m.group(1).strip(" *-"), _amt(m.group(2))
+        if v is None or re.fullmatch(r"(?:grand )?total.*", label, re.I):
+            continue
+        items[who].append((label, v))
+
+    out = []
+    if hname:
+        out.append(f"holding: {hname}")
+    if sname:
+        out.append(f"subsidiary: {sname}")
+    res_of = {"h": {}, "s": {}}
+    names = {"h": {"asset": [], "liab": []}, "s": {"asset": [], "liab": []}}
+    for w in ("h", "s"):
+        res = res_of[w]
+        for label, v in items[w]:
+            lo = label.lower()
+            base, qual = _split_label(label)
+            if re.search(DR_RX, label, re.I) and v > 0:            # 'P&L a/c (Dr.) 5' is a debit balance
+                v = -v
+            if re.search(r"investment in|shares in", lo) and (w == "h") and (re.search(r"subsidiar|\bs\b", lo) or (sname and stem(sname)[:3] in squash(lo)) or "ltd" in lo):
+                out.append(f"investment in s: {_g(v)}")
+            elif re.search(r"preference", lo) and re.search(r"capital|shares", lo):
+                out.append(f"{w} pref capital: {base} | {_g(v)}")
+            elif re.search(r"share capital|equity capital|capital", lo) and not re.search(r"reserve|work", lo):
+                out.append(f"{w} capital: {_g(v)}")
+            elif re.search(r"reserve|profit|p\s*&\s*l|surplus|retained", lo):
+                k = _norm(base)
+                r = res.setdefault(k, {"name": base, "amt": None, "opening": None, "pre": None})
+                if qual and qual.startswith(("open", "b")):
+                    r["opening"] = v
+                elif qual and qual != "closing":
+                    r["pre"] = v
+                else:
+                    r["amt"] = v
+            elif re.search(r"payable|creditor|borrow|loan|debenture|provision|liabilit|overdraft|outstanding|bills? payable|due to", lo):
+                out.append(f"{w} liability: {label} | {_g(v)}")
+                names[w]["liab"].append(label)
+            else:
+                out.append(f"{w} asset: {label} | {_g(v)}")
+                names[w]["asset"].append(label)
+
+    sents = _sentences(t)
+
+    def co_of(s, after=None):
+        """Which company a phrase names: 'h', 's' or None."""
+        k = squash(s)
+        if sname and stem(sname) in k or re.search(r"\bsubsidiar", s, re.I):
+            return "s"
+        if hname and stem(hname) in k or re.search(r"\bholding\b|\bparent\b", s, re.I):
+            return "h"
+        return None
+
+    # a reserve of S that did not change in the year, or its balance on the acquisition date
+    for r in res_of["s"].values():
+        key = PL if re.search(PL, r["name"], re.I) else re.escape(re.sub(r"\s*(?:account|a/c)\s*$", "", r["name"], flags=re.I).lower())
+        for s in sents:
+            sl = s.lower()
+            km = re.search(key, sl)
+            if not km:
+                continue
+            if r["opening"] is None and re.search(r"not changed|no change|unchanged|remained (?:the )?same|same throughout|did not change", sl):
+                r["opening"] = r["amt"]
+                facts.append(f"{r['name']} did not change during the year")
+            elif r["pre"] is None and r["opening"] is None and re.search(r"acqui|bought|purchased", sl) and \
+                    re.search(r"\bwhen\b|on that date|at that time|on the date|at the date|at acquisition|on acquisition|on which", sl):
+                rest = s[km.end():km.end() + 80]
+                mm = re.search(r"(?:₹|rs\.?|inr)?\s*(\(?\d[\d,]*(?:\.\d+)?\)?)(?![\d./\-%])", rest, re.I)
+                if mm and not re.search(DATE_RX, rest[:mm.end() + 6]):
+                    v = _amt(mm.group(1))
+                    if v is not None:
+                        if re.search(r"debit|\bdr\b|loss", rest[:mm.start()], re.I) and v > 0:
+                            v = -v
+                        r["pre"] = v
+                        facts.append(f"{r['name']} on the acquisition date: {_m(v)}")
+    for w in ("h", "s"):
+        for r in res_of[w].values():
+            if r["amt"] is None:
+                continue
+            extra = f" | opening {_g(r['opening'])}" if r["opening"] is not None else f" | at acquisition {_g(r['pre'])}" if r["pre"] is not None else ""
+            out.append(f"{w} reserve: {r['name']} | {_g(r['amt'])}{extra}")
+
+    # revaluation of an asset of S on the acquisition date
+    def s_asset(phrase):
+        words = set(re.findall(r"[a-z]{3,}", phrase.lower())) - {"the", "and", "date", "acquisition", "value", "book", "was", "were", "revalued", "ltd"}
+        best = max(names["s"]["asset"], key=lambda a: len(words & set(re.findall(r"[a-z]{3,}", a.lower()))), default=None)
+        return best if best and words & set(re.findall(r"[a-z]{3,}", best.lower())) else None
+    for s in sents:
+        if not re.search(r"revalu|fair value|market value|valued at|taken at", s, re.I):
+            continue
+        A_ = r"(?:₹|rs\.?|inr)?\s*(\d[\d,]*(?:\.\d+)?)"
+        m1 = re.search(r"(.+?)\(?\s*(?:book value|carrying (?:amount|value)|w\.?d\.?v\.?)\s*(?:of|:)?\s*" + A_ + r"\s*\)?\s*(?:was|were|is|are|has been|had been)?\s*(?:re-?valued|valued|taken|considered)\s*(?:at|to|as)\s*" + A_, s, re.I)
+        m2 = re.search(r"(.+?)\s*(?:was|were|is|are|has been)\s*re-?valued\s*from\s*" + A_ + r"\s*to\s*" + A_, s, re.I)
+        m3 = re.search(r"(?:fair|market) value of\s*(.+?)\s*(?:was|is|were)\s*" + A_ + r"\s*(?:as )?against\s*(?:its|a|the)?\s*book value\s*(?:of)?\s*" + A_, s, re.I)
+        hit = m1 or m2
+        if hit:
+            phrase, book, fair = hit.group(1), _amt(hit.group(2)), _amt(hit.group(3))
+        elif m3:
+            phrase, fair, book = m3.group(1), _amt(m3.group(2)), _amt(m3.group(3))
+        else:
+            continue
+        a = s_asset(phrase)
+        if a is None or book is None or fair is None:
+            continue
+        word = re.findall(r"[a-z]{3,}", a.lower())[0]
+        rate = next((mr.group(1) for x in sents if re.search(r"depreciat", x, re.I) and word in x.lower()
+                     for mr in [re.search(r"([\d.]+)\s*%", x)] if mr), None)
+        out.append(f"revalue: {a} | {_g(book)} | {_g(fair)}" + (f" | {rate}%" if rate else ""))
+        facts.append(f"{a} revalued from {_m(book)} to {_m(fair)}" + (f", depreciation {rate}% a year" if rate else ""))
+
+    # goods still in stock that one company bought from the other: the profit in them is unrealised
+    STOCK = r"inventor|stock|unsold|remain(?:ed|ing)? (?:in hand|unsold)"
+    MARGIN = [(r"cost\s*plus\s*([\d.]+)\s*%|([\d.]+)\s*%\s*(?:above|over|on|of)\s*cost|mark-?up of\s*([\d.]+)\s*%", "cost"),
+              (r"([\d.]+)\s*%\s*(?:gross\s+)?(?:profit|margin)?\s*on\s*(?:the\s+)?(?:sales?|selling price|sale price|invoice price|turnover)|"
+               r"(?:profit|margin) of\s*([\d.]+)\s*%\s*on\s*(?:sales?|selling price)", "sales")]
+
+    def margin(s):
+        for rx, basis in MARGIN:
+            mm = re.search(rx, s, re.I)
+            if mm:
+                p = float(next(g for g in mm.groups() if g)) / 100
+                return (p / (1 + p) if basis == "cost" else p), mm.group(0)
+        return None
+    stock_seen = set()
+    for i, s in enumerate(sents):
+        if not re.search(STOCK, s, re.I) or not re.search(r"bought|purchased|from|supplied|sold by", s, re.I):
+            continue
+        ms = re.search(r"(?:bought|purchased|supplied|received|acquired)\s+from\s+(.+?)(?:\s+(?:for|at|of|under|worth|which|costing)\b|[,:(]|$)", s, re.I) or \
+            re.search(r"sold by\s+(.+?)(?:\s+(?:for|at|of)\b|[,:(]|$)", s, re.I)
+        seller = co_of(ms.group(1)) if ms else None
+        amts = _money(s)
+        if seller is None or not amts:
+            continue
+        buyer = "h" if seller == "s" else "s"
+        mg = margin(s) or next((margin(x) for x in sents[i + 1:i + 3] if margin(x)), None) or next((margin(x) for x in sents if margin(x)), None)
+        if (amts[0], seller) in stock_seen:
+            continue
+        stock_seen.add((amts[0], seller))
+        if mg is None:
+            out.append(f"check note: I saw goods of {_g(amts[0])} in stock bought from the {'subsidiary' if seller == 's' else 'holding company'}, "
+                       "but not the profit rate. How much of it is unrealised profit? Reply like: unrealised profit: 4,000 | sold by "
+                       + seller)
+            continue
+        up = round(amts[0] * mg[0], 2)
+        where = next((a for a in names[buyer]["asset"] if re.search(r"inventor|stock", a, re.I)), "")
+        out.append(f"unrealised profit: {_g(up)} | sold by {seller}" + (f" | {where}" if where else ""))
+        facts.append(f"goods of {_m(amts[0])} in stock bought from the {'subsidiary' if seller == 's' else 'holding company'} at {mg[1]}: "
+                     f"unrealised profit {_m(up)}")
+
+    # amounts one company owes the other
+    owe_seen = set()
+    for s in sents:
+        sl = s.lower()
+        if re.search(STOCK, sl) and not re.search(r"\bowe", sl):
+            continue
+        if not re.search(r"\bowes?\b|\bowing\b|due (?:from|to|by)|accepted by|payable to|receivable from|inter-?company|mutual", sl):
+            continue
+        amts = _money(s)
+        if not amts:
+            continue
+        bills = bool(re.search(r"\bbills?\b", sl))
+        arx = r"bills? receiv" if bills else r"receiv|debtor"
+        lrx = r"bills? pay" if bills else r"payable|creditor"
+        a = next((x for w in ("h", "s") for x in names[w]["asset"] if re.search(arx, x, re.I) and (bills or not re.search(r"bill", x, re.I))), None)
+        lb = next((x for w in ("h", "s") for x in names[w]["liab"] if re.search(lrx, x, re.I) and (bills or not re.search(r"bill", x, re.I))), None)
+        key = (amts[0], bills)
+        if key in owe_seen:
+            continue
+        owe_seen.add(key)
+        out.append(f"mutual owing: {_g(amts[0])} | {a or ''} | {lb or ''}")
+        facts.append(f"{'bills' if bills else 'amount'} of {_m(amts[0])} owed between the two companies")
+
+    D = r"(\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}\.?,?\s+" + YR + r"|\d{1,2}\s*[-./]\s*\d{1,2}\s*[-./]\s*" + YR + r")"
+    acq_txt = None
+    m = re.search(r"since (?:its )?incorporation", low)
+    if m:
+        out.append("acquisition date: since incorporation")
+    else:
+        m = re.search(r"acquisition date\s*[:\-]?\s*" + D, t, re.I) or re.search(r"(?:acquired|purchased|bought)" + SENT + r"\bon\s+" + D, t, re.I)
+        if m:
+            acq_txt = m.group(1)
+            out.append(f"acquisition date: {acq_txt}")
+    m = re.search(r"(?:consolidation|balance sheet|reporting) date\s*[:\-]?\s*" + D, t, re.I) or re.search(r"\bas (?:at|on)\s+" + D, t, re.I) \
+        or re.search(r"(?:year|period) end(?:ed|ing)?\s*(?:on)?\s*" + D, t, re.I)
+    bs_txt = m.group(1) if m else None
+    if not bs_txt:                                               # a date in the heading ('... Lata Ltd (subsidiary), 31.03.20X3')
+        for ln in [x for x in t.splitlines() if x.strip()][:3]:
+            dm = re.search(D, ln)
+            if dm and dm.group(1) != acq_txt and not re.search(r"acqui|bought|purchased", ln, re.I):
+                bs_txt = dm.group(1)
+                break
+    if bs_txt:
+        out.append(f"balance sheet date: {bs_txt}")
+    held = re.search(r"([\d,]+)\s+out of\s+([\d,]+)\s+(?:equity\s+)?shares", t, re.I) or \
+        re.search(r"(?:acquired|purchased|bought|holds?|holding|owns)\s*:?\s+([\d,]+)\s+(?:fully paid\s+)?(?:equity\s+)?shares", t, re.I) or \
+        re.search(r"investment in[^\n:=]*?\(\s*([\d,]+)\s*(?:fully paid\s+)?(?:equity\s+)?shares", t, re.I)
+    pct = re.search(r"(?:acquired|purchased|bought|holds?)\s+([\d.]+)\s*%", t, re.I)
+    face = re.search(r"face value\s*(?:of\s*)?(?:₹|rs\.?)?\s*(\d+(?:\.\d+)?)|(?:₹|rs\.?)\s*(\d+(?:\.\d+)?)\s*each|shares of\s*(?:₹|rs\.?)\s*(\d+(?:\.\d+)?)", t, re.I)
+    cost = re.search(r"(?:total )?(?:investment|cost of (?:the )?(?:investment|shares)|at a cost|paid|consideration)" + SENT + r"(?:₹|rs\.?)\s*([\d,]+(?:\.\d+)?)", t, re.I) or \
+        re.search(r"\bshares\b" + SENT + r"\bfor\s*(?:₹|rs\.?)\s*([\d,]+(?:\.\d+)?)", t, re.I)
+    fv = next((g for g in face.groups() if g), None) if face else None
+    if fv:
+        out = [l + f" | {fv}" if re.match(r"[hs] capital: [\d.]+$", l) else l for l in out]
+    inv = next((l for l in out if l.startswith("investment in s:")), None)
+    if inv is None and cost:
+        inv = f"investment in s: {cost.group(1)}"
+        out.append(inv)
+    # the subsidiary's number of shares written in its capital line ('Equity share capital (4,00,000 shares of Rs 10)'):
+    # with figures in lakhs, capital / face value would not give the number of shares, so the % is worked out here
+    s_sh = next((_amt(mm.group(1)) for lab, _ in items["s"] if re.search(r"capital", lab, re.I) and not re.search(r"preference", lab, re.I)
+                 for mm in [re.search(r"([\d,]{3,})\s*(?:fully paid\s+)?(?:equity\s+)?shares", lab, re.I)] if mm), None)
+    if inv and held and s_sh and _amt(held.group(1)):
+        p = _amt(held.group(1)) / s_sh * 100
+        out[out.index(inv)] = inv + f" | {_g(p)}%"
+        facts.append(f"{held.group(1)} of the subsidiary's {_m(s_sh)} shares are held: {_m(p)}%")
+    elif inv and (held or pct):
+        out[out.index(inv)] = inv + (f" | {held.group(1)} shares" if held else f" | {pct.group(1)}%")
+    if re.search(r"control\w*\s+(?:over\s+)?(?:the\s+)?(?:composition of\s+)?(?:its\s+|the\s+)?board", low):
+        out.append("control note: board")
+        facts.append("the holding company controls the board of directors")
+    if len(out) < 4:
+        return ""
+    return "\n".join([WORDS_MARK] + out + [f"words fact: {f}" for f in facts])
 
 
 # ---------------------------------------------------------------- analysis
@@ -349,8 +739,16 @@ def _analyse(text):
             Q.append((f"pre_{_norm(r['name'])}", f"How much was the subsidiary's {r['name']} on the acquisition date? Reply like: "
                                                  f"s reserve at acquisition: {r['name']} | 25,000"))
     if need_date or (F["reval"] and not (isinstance(acq, date) and bs)) or (F["acq"] is None and not F["res"]["s"]):
-        Q.append(("dates", "When were the shares bought, and what is the balance sheet date? Reply like:\nacquisition date: 1-7-2024\n"
-                           "balance sheet date: 31-3-2025\n(or 'acquisition date: since incorporation')"))
+        if bs and F["acq"] is None:                            # only the acquisition date is missing: ask just that
+            Q.append(("dates", f"On what date did {F['hname'] or 'the holding company'} buy the shares of {F['sname'] or 'the subsidiary'}? "
+                               "(needed to split its profits into before and after acquisition) Reply like: acquisition date: 1-7-2024 "
+                               "(or 'acquisition date: since incorporation')"))
+        else:
+            Q.append(("dates", "When were the shares bought, and what is the balance sheet date? Reply like:\nacquisition date: 1-7-2024\n"
+                               "balance sheet date: 31-3-2025\n(or 'acquisition date: since incorporation')"))
+    if F["wq"] and not F["unreal"]:
+        Q.append((f"unreal_rate_{F['wq'][0][-1]}", F["wq"][0]))        # the note ends with the seller: 'sold by s'
+
     for u in F["unreal"]:
         if u["by"] is None:
             Q.append(("unreal_by", f"Who sold the goods with the unrealised profit of {_m(u['amt'])}: the holding company (h) or the subsidiary (s)? "
@@ -364,7 +762,10 @@ def _analyse(text):
     if not 0 < hp <= 1:
         return {"F": F, "A": A, "R": None, "Q": [("holding", f"The holding comes to {hp * 100:.2f}% of the subsidiary's shares, which is not possible. "
                                                              "Please check the shares held and the subsidiary's capital.")]}
-    if hp <= 0.5:
+    if hp <= 0.5 and F["board"]:
+        A.append(f"The holding is only {hp * 100:.2f}%, but the problem says the holding company controls the board of directors. "
+                 "Under AS 21 control of the board makes it a subsidiary, so it is consolidated.")
+    elif hp <= 0.5:
         A.append(f"Warning: the holding is {hp * 100:.2f}% (not more than half). AS 21 consolidates only when there is control "
                  "(for example, control of the board). Consolidated as asked.")
     return _compute(F, A, hp, acq, end)
@@ -534,16 +935,33 @@ def _source_text(inputs):
                 rows = list(csv.reader(fh))
         else:
             rows = BD.sheet_rows(path)
-        out = []
+        out, table = [], 0
+
+        def cell(v):
+            if isinstance(v, float) and v.is_integer():
+                v = int(v)
+            s = str(v).strip()
+            return "" if s.lower() in ("nan", "none") else s
         for r in rows:
-            cells = []
-            for v in r:
-                if isinstance(v, float) and v.is_integer():
-                    v = int(v)
-                s = str(v).strip()
-                if s and s.lower() != "nan":
-                    cells.append(s)
-            if not cells or cells[0].lower() in ("line", "label", "particulars"):
+            full = [cell(v) for v in r]
+            cells = [c for c in full if c]
+            first = full[0].lower() if full else ""
+            if cells and first in ("particulars", "particular", "items", "item", "details") and len(cells) >= 3 \
+                    and not any(_amt(c) is not None for c in cells[1:]):
+                # 24 Dec: two balance sheets side by side ("Particulars | Mehta Ltd | Nair Ltd"): keep the columns
+                table = len(full[1:])
+                out.append("particulars: " + " | ".join(full[1:3]))
+                continue
+            if cells and first in ("line", "label", "particulars", "item", "items"):
+                if table:
+                    out.append("end table")
+                table = 0
+                continue
+            if table and full and full[0]:
+                vals = (full[1:3] + ["", ""])[:2]
+                out.append(full[0].rstrip(":") + ": " + " | ".join(v or "-" for v in vals) if any(vals) else full[0])
+                continue
+            if not cells:
                 continue
             out.append(cells[0].rstrip(":") + ": " + " | ".join(cells[1:]) if len(cells) > 1 else cells[0])
         return "\n".join(out)
@@ -564,6 +982,8 @@ def _answer_lines(qid, txt):
         return [f"s capital: | {_amt(re.sub(r'(?i)each|per share', '', one))}"]
     if qid == "holding":
         return [f"investment in s: {{cost}} | {one}"]
+    if qid.startswith("unreal_rate") and _amt(one) is not None:  # a plain amount for the unrealised profit in stock
+        return [f"unrealised profit: {one} | sold by {qid[-1]}"]
     if qid == "unreal_by":
         who = "s" if re.search(r"\bs\b|subsidiary|upstream", one.lower()) else "h"
         return ["unrealised profit by: " + who]
@@ -593,6 +1013,10 @@ def _answers(inputs):
 
 def _full_text(inputs):
     base = "\n".join(p for p in (_source_text(inputs), str(inputs.get("question") or "")) if p and p.strip())
+    if base.strip() and not re.search(r"(?im)^\s*(?:h|s|holding|subsidiary|parent|sub)\s+(?:assets?|liabilit\w*|capital|reserves?)\s*:", base):
+        words = _from_words(base)
+        if words:
+            base = words + "\n" + base                    # the user's own labelled lines and answers come later and win
     extra = []
     for qid, a in _answers(inputs).items():
         extra += _split_lines(a) if qid == "_text" else _answer_lines(qid, a)
@@ -802,6 +1226,14 @@ def run(inputs, outdir):
     A = list(X["A"])
     if sample:
         A.insert(0, "No problem was given, so this is a worked sample (ICAI style: H Ltd and S Ltd). Type your own problem in the same format.")
+    if WORDS_MARK in text:                                  # show what was read from the user's words, so a misreading is easy to spot
+        got = [l for l in text.split(WORDS_MARK, 1)[1].strip().splitlines() if LINE_RE.match(l)]
+        got = got[:next((i for i, l in enumerate(got) if not _labelled(l) or l.lstrip().startswith(("-", "*", "#"))), len(got))]
+        facts = [l.split(":", 1)[1].strip() for l in got if l.startswith("words fact:")]
+        got = [l for l in got if not l.startswith(("words fact:", "check note:", "control note:"))]
+        if facts:
+            A.insert(0, "From the notes in your text I used: " + "; ".join(facts) + ".")
+        A.insert(0, "I read these facts from your text (tell me if any is wrong): " + "; ".join(got))
     A.append("AS 21 applies to companies that do not follow Ind AS; under Ind AS, consolidation follows Ind AS 110.")
     if X["Q"]:
         qtext = [q for _, q in X["Q"]]
@@ -924,6 +1356,26 @@ s asset: Trade receivables | 4,080
 s asset: Cash and bank | 400"""
 
 
+# 24 Dec: the user's own chat (Illus 11 typed in plain English) - the card asked for figures that were in the text
+USER_I11 = "I want to prepare a Consolidated Balance Sheet of H Ltd. (Holding Company) and S Ltd. (Subsidiary Company) as at 31 March 20X2, following Accounting Standard AS 21.\n\nH Ltd. acquired 8,000 equity shares of S Ltd. on 1 July 20X1. Each share has a face value of ₹10. The total investment recorded by H Ltd. is ₹1,26,000.\n\n**1. Balance Sheet of H Ltd.**\n\n- Equity Share Capital: ₹1,50,000\n- General Reserve / Profit and Loss Balance: ₹50,000\n- Trade Payables: ₹1,00,000\n- Property, Plant and Equipment: ₹1,00,000\n- Current Assets: ₹74,000\n- Investment in S Ltd.: ₹1,26,000\n\n**2. Balance Sheet of S Ltd.**\n\n- Equity Share Capital: ₹1,00,000\n- Profit and Loss Balance (Closing): ₹40,000\n- Profit and Loss Balance (Opening): ₹30,000\n- Trade Payables: ₹60,000\n- Property, Plant and Equipment: ₹1,30,000\n- Current Assets: ₹70,000\n\n**3. Additional Information**\n\n- Acquisition date: 1 July 20X1.\n- Consolidation date: 31 March 20X2.\n- H Ltd. acquired 8,000 out of 10,000 equity shares of S Ltd.\n- Assume the subsidiary's profits accrued evenly throughout the year, unless further information is required.\n- No information has been provided about asset revaluation, intercompany balances, unrealised profits, dividends or contingent liabilities.\n\n**4. Tasks**\n\nPrepare the Consolidated Balance Sheet as per AS 21.\n\nCalculate:\n1. Holding company's percentage of ownership.\n2. Pre-acquisition and post-acquisition profits.\n3. Goodwill or Capital Reserve on consolidation.\n4. Minority Interest (Non-controlling Int\n"
+
+I10_WORDS = """Prepare the consolidated balance sheet of P Ltd. (holding company) and Q Ltd. (subsidiary) as at 31st March, 20X1.
+P Ltd. acquired 20,000 equity shares of Q Ltd. on 31st March, 20X1 at a cost of Rs 2,20,000. Shares of Rs 10 each.
+Balance Sheet of P Ltd.
+Share capital - 5,00,000
+Profit and loss account - 2,00,000
+Trade payables - 1,75,000
+PPE - 5,00,000
+Investment in Q Ltd. - 2,20,000
+Current assets - 1,55,000
+Balance Sheet of Q Ltd.
+Share capital - 2,50,000
+Profit and loss account - 1,00,000
+Trade payables - 50,000
+PPE - 3,00,000
+Current assets - 1,00,000"""
+
+
 def tests():
     import csv
     import tempfile
@@ -991,6 +1443,22 @@ def tests():
     N = r["numbers"]
     chk("I8 pre 1,800; post 790; MI 2,897.5; capital reserve 787.5", near(N.get("pre_acquisition"), 1800) and near(N["post_acquisition"], 790)
         and near(N["minority_interest"], 2897.5) and near(N["capital_reserve"], 787.5) and allok(r), str(N))
+    # a problem written in plain words (24 Dec: user's chat)
+    r = run({"question": USER_I11}, tmp)
+    N = r["numbers"]
+    chk("user's plain-English Illus 11: no questions; goodwill 20,000; MI 28,000; reserves 56,000; total 3,94,000",
+        not r.get("questions") and near(N.get("goodwill"), 20000) and near(N.get("minority_interest"), 28000) and near(N.get("reserves_and_surplus"), 56000)
+        and near(N.get("consolidated_total"), 394000) and allok(r), (r.get("questions"), N))
+    chk("plain words: names H Ltd / S Ltd read; what was read is listed for the user", r["summary"].startswith("Consolidated balance sheet of H Ltd and its subsidiary S Ltd")
+        and r["assumptions"][0].startswith("I read these facts from your text"), r["summary"][:90])
+    r = run({"question": I10_WORDS}, tmp)
+    chk("Illus 10 written another way (Rs, ' - ' separators, 'at a cost of'): capital reserve 60,000; total 10,55,000",
+        near(r["numbers"].get("capital_reserve"), 60000) and near(r["numbers"].get("consolidated_total"), 1055000), (r.get("questions"), r["numbers"]))
+    miss = USER_I11.replace("- Profit and Loss Balance (Opening): ₹30,000\n", "")
+    r = run({"question": miss}, tmp)
+    chk("plain words with the opening balance missing: asks only for that (not for capital or investment)",
+        len(r.get("questions") or []) == 1 and "acquisition date" in r["questions"][0], r.get("questions"))
+
     # questions, answers and guards
     nodate = "\n".join(l for l in SAMPLE.splitlines() if not l.startswith("acquisition date"))
     r = run({"question": nodate}, tmp)
@@ -1038,6 +1506,45 @@ def tests():
             w.writerow([lab] + [x.strip() for x in rest.split("|")])
     r = run({"source": str(p)}, tmp)
     chk("CSV source gives the same I12 answer", near(r["numbers"].get("consolidated_total"), 1380000), r["summary"][:150])
+    # 24 Dec test sets: 10 problems in different formats (plain English, Excel side by side, CSV, half-finished work,
+    # lakhs with a debit balance, markdown table, invoices, not tallying, 40% with board control, Excel lines)
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import _consolidation_testsets as TS
+    ts = tmp / "sets"
+    EXP = TS.build(ts)
+    KEYS = ("goodwill", "capital_reserve", "minority_interest", "reserves_and_surplus", "consolidated_total")
+    for nm, e in EXP.items():
+        p = ts / nm
+        if nm.startswith("07_"):
+            inp = {"question": "\n\n".join(f.read_text(encoding="utf-8") for f in [p] + sorted(x for x in p.parent.iterdir() if x != p))}
+        elif p.suffix in (".txt", ".md"):
+            inp = {"question": p.read_text(encoding="utf-8")}
+        else:
+            inp = {"source": str(p), "question": "Prepare the consolidated balance sheet"}
+        r = run(inp, tmp / "o")
+        if "expect_question" in e:
+            qs = r.get("qcard") or []
+            ok = bool(qs) and (e["expect_question"].split()[-1] in " ".join(q["text"] for q in qs).lower()
+                               or (e["expect_question"] == "acquisition date" and qs[0]["id"] == "dates"))
+            if ok and "after_answer" in e:
+                r = run(dict(inp, answers=json.dumps({qs[0]["id"]: e["after_answer"]})), tmp / "o")
+                ok = not r.get("questions") and all(near(r["numbers"].get(k), e[k]) for k in KEYS if k in e)
+            chk(f"test set {nm}: asks ({e['expect_question']})", ok and len(qs) == 1, [q["text"][:80] for q in qs])
+        else:
+            bad = [(k, (r.get("numbers") or {}).get(k), e[k]) for k in KEYS if k in e and not (r.get("numbers") or {}).get(k) is not None
+                   or k in e and abs(((r.get("numbers") or {}).get(k) or 0) - e[k]) > 0.05]
+            if "expect_warning" in e and not any(e["expect_warning"] in a.lower() for a in r.get("assumptions") or []):
+                bad.append("no control note")
+            if nm.startswith("07_"):                                # the same stock without its profit rate: ask, then a plain amount
+                r2 = run({"question": inp["question"].replace("Price basis: cost plus 20%", "")}, tmp / "o")
+                q2 = r2.get("qcard") or []
+                r3 = run({"question": inp["question"].replace("Price basis: cost plus 20%", ""),
+                          "answers": json.dumps({q2[0]["id"]: "4,000"})}, tmp / "o") if q2 else {}
+                chk("stock bought from S with no profit rate -> asks; '4,000' finishes it",
+                    len(q2) == 1 and q2[0]["id"] == "unreal_rate_s" and near((r3.get("numbers") or {}).get("consolidated_total"), e["consolidated_total"]),
+                    [q["text"][:90] for q in q2] + [r3.get("questions")])
+            chk(f"test set {nm}", not r.get("questions") and not bad and all(c["pass"] for c in r.get("checks") or []),
+                bad or r.get("questions"))
     return out
 
 

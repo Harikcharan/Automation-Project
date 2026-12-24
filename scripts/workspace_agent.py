@@ -367,13 +367,28 @@ def looks_like_invoices(path):
 
 def default_file_card(attachment, reg, message=""):
     hint = re.sub(r"[_\-.]+", " ", Path(str(attachment)).name) + " " + (message or "")   # 23 Dec: "Screenshot_BRS.pdf" -> "Screenshot BRS pdf" so \bbrs\b matches
+    return card_hint(hint, reg) or ("invoice_register" if "invoice_register" in reg and looks_like_invoices(attachment) else "financial_statements")
+
+
+def copy_of(ai_text, message):
+    """24 Dec: the AI passed the user's problem on with the line breaks removed, so the card could not read the balance sheets.
+    True when the AI's text is just (part of) the user's message re-typed: then the user's exact words are used."""
+    na = re.sub(r"[\W_]+", " ", str(ai_text or "")).lower().strip()
+    nm = re.sub(r"[\W_]+", " ", str(message or "")).lower().strip()
+    return bool(na) and len(na) >= 20 and (na in nm or nm.startswith(na[:150]))
+
+
+def card_hint(hint, reg):
+    """The accounting card a file name or a message names by its topic (BRS, amalgamation, consolidation, reconstruction), or None."""
     if "bank_reconciliation" in reg and re.search(r"reconcil|\bbrs\b|pass ?book|bank statement|bank_statement", hint, re.I):
         return "bank_reconciliation"                              # a bank statement / BRS request goes to the BRS card
     if "amalgamation" in reg and re.search(r"amalgamat|absorption|\bmerger\b|purchase consideration|reali[sz]ation account", hint, re.I):
         return "amalgamation"                                     # 24 Dec: an amalgamation sheet / request goes to the AS 14 card
     if "consolidation" in reg and re.search(r"consolidat\w* (?:balance sheet|accounts|financial|statement)|\bconsolidat(?:e|ion)\b|subsidiar|minority interest|cost of control|holding company", hint, re.I):
         return "consolidation"                                    # 24 Dec: a holding + subsidiary problem goes to the AS 21 card
-    return "invoice_register" if "invoice_register" in reg and looks_like_invoices(attachment) else "financial_statements"
+    if "internal_reconstruction" in reg and re.search(r"reconstruct|capital reduction|reduction of (?:share )?capital", hint, re.I):
+        return "internal_reconstruction"                          # 24 Dec: a capital reduction scheme goes to the reconstruction card
+    return None
 
 
 _PAGES = {}                                                       # (path, mtime) -> [page text]; big reports are read once
@@ -561,7 +576,7 @@ def chat_with_file(message, attachment, limit=16000):
 ACTION_WORDS = re.compile(r"\b(prepare|make|generate|create|run|process|reconcile|do the|do my|build|draft|extract|post|record|"
                           r"convert|register|journali[sz]e|journal entries|book (these|this|them)|brs|bank reconciliation|"
                           r"financial statements|balance sheet|p ?& ?l|profit and loss|read these invoices|"
-                          r"amalgamat\w*|absorption|merger|purchase consideration|reali[sz]ation account|consolidat\w*|minority interest|cost of control)\b", re.I)
+                          r"amalgamat\w*|absorption|merger|purchase consideration|reali[sz]ation account|consolidat\w*|minority interest|cost of control|reconstruct\w*|capital reduction)\b", re.I)
 QUESTION_START = re.compile(r"^\s*(what|why|how|who|when|where|which|explain|tell me|describe|summari[sz]e|is|are|does|did|"
                             r"should|teach|help me understand|what's|whats|can you explain|could you explain)\b", re.I)
 
@@ -674,6 +689,14 @@ def route(message, attachment=None, brain="ws_router", history=None):
         action, card = "run", card if card in reg and any(i["type"] == "file" for i in reg[card]["inputs"]) else default_file_card(attachment, reg, message)
         if kind == "books" and card == "invoice_register":        # accounts (e.g. a trial balance PDF) never go to the invoice card
             card = default_file_card(attachment, reg, message)
+    if action == "chat" and not attachment and wants_card_work(message):
+        # 24 Dec (user typed a full consolidation problem in the main chat; the router AI said "need to clarify missing
+        # information" and the tutor asked for figures that were all there): when the message names a card's topic and that
+        # card's own code finds every fact it needs, the card runs. Code checks the facts; the AI does not overrule it.
+        c = card_hint(message, reg)
+        if c and card_ready(c, {"question": message}):
+            action, card = "run", c
+            r["why"] = f"the '{reg[c]['title']}' card's own code found every figure it needs in your message"
     if action == "run" and card not in reg:                       # code check: the AI named a card that does not exist
         action = "chat"
     inputs, problems = ({}, [])
@@ -681,8 +704,9 @@ def route(message, attachment=None, brain="ws_router", history=None):
         inputs, problems = clean_inputs(reg[card], r.get("inputs"))
         inputs, dropped = ground_inputs(reg[card], inputs, message)   # code guard: no figure the user did not write
         problems += [f"{k}: {v} was not in your message, so the default is used" for k, v in dropped.items()]
-        if any(i["name"] == "question" for i in reg[card]["inputs"]) and not str(inputs.get("question") or "").strip() and len(message.split()) >= 6:
-            inputs["question"] = message                          # a card that reads typed questions gets the user's own words
+        if any(i["name"] == "question" for i in reg[card]["inputs"]) and len(message.split()) >= 6 \
+                and (not str(inputs.get("question") or "").strip() or copy_of(inputs.get("question"), message)):
+            inputs["question"] = message                          # a card that reads typed questions gets the user's own words (not the AI's flattened copy)
         if attachment:
             fi = next(i["name"] for i in reg[card]["inputs"] if i["type"] == "file")
             inputs[fi] = str(attachment)
@@ -840,10 +864,12 @@ def intake(card_id, history, message, current=None, attachment=None, brain="ws_r
             got[file_in] = m.group(1).rstrip(".,)")
     picked = letter_answer(meta, history, message) or choice_answers(meta, message)   # "B" / "Partnership firm" -> the choice
     got.update(picked)
-    if any(i["name"] == "question" for i in meta["inputs"]) and not str(current.get("question") or got.get("question") or "").strip() \
-            and len((message or "").split()) >= 6 and not rerun:
-        got["question"] = message                                 # the typed problem itself is the card's input
-    typed = None if rerun or picked else card_typed_answers(card_id, dict(current), message)   # typed answers to the card's questions
+    if any(i["name"] == "question" for i in meta["inputs"]) and len((message or "").split()) >= 6 and not rerun \
+            and (not str(current.get("question") or got.get("question") or "").strip() or copy_of(got.get("question"), message)):
+        got["question"] = message                                 # the typed problem itself is the card's input (the user's exact words)
+    # 24 Dec (user's consolidation chat): with a question open the page sends rerun=True, and the reply "My answers: 1. ... -> h capital: ..."
+    # was never read, so the card asked the same questions again. A reply to open questions is read whether or not it is a rerun.
+    typed = None if picked else card_typed_answers(card_id, dict(current), message)   # typed answers to the card's questions
     if typed:
         got.pop("question", None)                                 # an answer is not a new question
         got["answers"] = typed
@@ -888,7 +914,7 @@ def intake(card_id, history, message, current=None, attachment=None, brain="ws_r
                                                  r"(business|firm|entity)('s)? name|name of (the|your) (business|firm)", q, re.I)]  # the name is read
         if facts.get("business_name") and re.search(r"name of (the|your) (business|firm)|business name", reply, re.I) and re.search(r"\?", reply):
             reply = "I read your folder: " + "; ".join(f"{k} = {v}" for k, v in facts.items()) + ". Press Run, or add any year-end details first."
-    res = {"inputs": current, "changed": sorted(got), "questions": ([q for q, _ in code_q] + ai_q)[:3],
+    res = {"inputs": current, "changed": sorted(got), "questions": ([q for q, _ in code_q] + ai_q)[:max(3, len(code_q))],   # every question the card's code asks is shown (it said "4 answers" and showed 3)
            "extras": [str(x) for x in (r.get("extras") or [])][:5], "run": go and (not code_q or bool(re.search(r"\b(run|go ahead|proceed|anyway)\b", message or "", re.I))), "reply": reply, "problems": problems, "provider": prov}
     log("intake", card=card_id, message=message[:300], changed=res["changed"], run=res["run"], extras=res["extras"])
     return res

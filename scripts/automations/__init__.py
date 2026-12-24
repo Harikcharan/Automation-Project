@@ -33,6 +33,7 @@ AREAS = {   # menu areas: one line each, shown at the top of the area's dashboar
 CATALOG = [   # (area, title, card id or None if not built yet, one-line description)
     ("Accounting", "Financial statements (journal to Balance Sheet)", "financial_statements", ""),
     ("Accounting", "Bank reconciliation", "bank_reconciliation", "Match the bank statement with the cash book and list the differences."),
+    ("Accounting", "Internal reconstruction (capital reduction)", "internal_reconstruction", "Reduce share capital, settle creditors, write off losses: journal entries, capital reduction account and the new balance sheet."),
     ("Accounting", "Depreciation schedule (Companies Act / Income-tax)", None, "Schedule II useful lives and the Income-tax WDV blocks, side by side."),
     ("Accounting", "Lease accounting (Ind AS 116)", None, "Right-of-use asset, lease liability and the yearly entries."),
     ("Accounting", "Consolidated balance sheet (AS 21)", "consolidation", "Combine a holding company and its subsidiary: goodwill or capital reserve, minority interest, pre- and post-acquisition profits, inter-company items."),
