@@ -44,6 +44,7 @@ CATALOG = [   # (area, title, card id or None if not built yet, one-line descrip
     ("Treasury & derivatives", "Options and forwards (pricing, Greeks, Ind AS 109 entry)", "derivatives", ""),
     ("Treasury & derivatives", "Loan amortisation schedule", None, "EMI, interest and principal for every month, with the yearly split."),
     ("Treasury & derivatives", "Interest rate swap valuation", None, "Value a fixed-for-floating swap and its accounting entry."),
+    ("Mergers & acquisitions", "Amalgamation of companies (AS 14)", "amalgamation", "Purchase consideration, realisation account, shareholders' accounts and the transferee's entries by purchase or pooling method."),
     ("Mergers & acquisitions", "Purchase price allocation and goodwill (Ind AS 103)", None, "Fair value the net assets acquired and find goodwill or bargain purchase."),
     ("Mergers & acquisitions", "Accretion / dilution (EPS impact)", None, "How a deal changes the buyer's earnings per share."),
     ("Mergers & acquisitions", "Share swap ratio", None, "Exchange ratio from the value per share of both companies."),

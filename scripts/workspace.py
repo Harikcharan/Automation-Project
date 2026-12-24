@@ -31,11 +31,30 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import agent_chat as AC          # noqa: E402  (chat job, start-up self-check, file routes)
 import automations as AU         # noqa: E402
 import workspace_agent as W      # noqa: E402
+import media_tools as M          # noqa: E402  (audio/video transcripts, picture/screen reading, image/chart/video making)
 
 PORT = 8770
 JOBS = AC.JOBS
 WORK_LOCK = threading.Lock()                       # one automation run or build at a time (free AI plans, one user)
-UPLOAD_TYPES = {".csv", ".tsv", ".txt", ".xlsx", ".xls", ".xml", ".json", ".pdf", ".db", ".sqlite", ".jpg", ".jpeg", ".png", ".zip"}
+UPLOAD_TYPES = {".csv", ".tsv", ".txt", ".xlsx", ".xls", ".xml", ".json", ".pdf", ".db", ".sqlite", ".jpg", ".jpeg", ".png",
+                ".webp", ".gif", ".zip", *M.MEDIA_TYPES}
+PICTURE_TYPES = (".png", ".jpg", ".jpeg", ".webp", ".gif")
+INVOICE_WORDS = re.compile(r"\b(invoices?|bills?|gst|tax invoice|purchase|vendor|supplier)\b", re.I)
+
+
+def is_screen(attachment):
+    """A grab from the Share screen button. Saved uploads get a time stamp in front, so look for '-screen-' or a leading 'screen-'."""
+    n = Path(str(attachment or "")).name.lower()
+    return n.startswith("screen-") or "-screen-" in n
+
+
+def wants_vision(message, attachment):
+    """A picture or a screen grab that is not a pile of invoices: let the vision model look at it and explain it."""
+    if not attachment or not str(attachment).lower().endswith(PICTURE_TYPES):
+        return False
+    if is_screen(attachment):
+        return True
+    return not INVOICE_WORDS.search(message or "")
 
 
 def public_cards():
@@ -214,6 +233,17 @@ def message_job(jid, message, history, attachment):
         url = W.learn_link(message)
         if url:
             return learn_job(job, url, message)
+        if attachment and M.is_media(attachment):                       # video / audio: turn the speech into text first
+            job["steps"].append("Listening to your recording")
+            M.transcribe(attachment, job["steps"].append)
+            attachment = attachment + ".transcript.txt"                 # from here on the chat reads the transcript
+            message = (f"{message}\n\n(The attached file is the word-for-word transcript of the user's recording. "
+                       "Answer from it; if they only asked to explain it, give a clear summary with the key points.)")
+        elif wants_vision(message, attachment):                         # picture / screen grab: the vision model looks at it
+            return vision_job(job, message, attachment, history)
+        kind = M.wants_generation(message)                              # "make an image / chart / video of ..."
+        if kind:
+            return make_job(job, kind, message, attachment, history)
         r = W.route(message, attachment, history=history)
         job["route"] = r
         if r["action"] == "chat":
@@ -232,8 +262,46 @@ def message_job(jid, message, history, attachment):
         job["steps"].append("No card does this yet: Finance Assistant will answer it")
         AC.run_job(jid, W.chat_prompt(message, attachment), history)
         job["kind"] = "chat"
+    except M.MediaError as e:                                           # an honest, plain answer instead of an error box
+        media_answer(job, str(e), status="warn")
     except Exception as e:
         fail(job, e)
+
+
+def media_answer(job, answer, run_id=None, charts=(), files=(), providers=(), status="ok", line="", t0=None):
+    finish(job, "chat", {"answer": answer, "run_id": run_id, "charts": list(charts), "files": list(files),
+                         "seconds": round(time.time() - (t0 or job.get("t0") or time.time()), 1),
+                         "check": {"status": status, "line": line or ("done" if status == "ok" else "could not finish")},
+                         "refused": False, "providers": list(providers), "notes": [], "trace": []})
+
+
+def vision_job(job, message, attachment, history):
+    t0 = time.time()
+    screen = is_screen(attachment)
+    job["steps"].append("Looking at your screen" if screen else "Looking at your picture")
+    text, prov = M.describe_image(attachment, question=message, history=history)
+    media_answer(job, text, providers=[prov], line=f"read by {prov}", t0=t0)
+
+
+def make_job(job, kind, message, attachment, history):
+    t0 = time.time()
+    if kind == "image":
+        job["steps"].append("Drawing your picture (free image service)")
+        res = M.make_image(message, job["steps"].append)
+        answer = "Here is the picture I made for you. Ask me to change anything (style, colours, what is in it)."
+    elif kind == "chart":
+        job["steps"].append("Working out the numbers and drawing the chart")
+        res = M.make_chart(message, attachment, history)
+        answer = "Here is your chart. Ask me if you want a different chart type, colours or figures."
+    else:
+        res = M.make_video(message, job["steps"].append)
+        answer = (f"Here is your short video \"{res.get('title', 'video')}\" ({res.get('seconds_long', '?')} seconds, "
+                  f"{len(res.get('scenes', []))} scenes). It is a slideshow-style explainer made from free AI pictures, "
+                  "with captions.")
+        if res.get("missed"):
+            answer += f" {res['missed']} scene picture(s) could not be fetched, so plain title cards were used there."
+    media_answer(job, answer, run_id=res["run_id"], charts=res.get("charts", []), files=res.get("files", []),
+                 providers=[res["provider"]] if res.get("provider") else [], line=f"{kind} made", t0=t0)
 
 
 class H(AC.H):
@@ -297,7 +365,7 @@ class H(AC.H):
                 return self.send(400, {"error": "empty"})
             jid = uuid.uuid4().hex[:12]
             JOBS[jid] = {"steps": [], "done": False, "started": time.time()}
-            threading.Thread(target=message_job, args=(jid, q or ("Explain this document" if att and W.doc_kind(att) == "other" else "Read these invoices" if att and W.looks_like_invoices(att) else "Prepare the financial statements from this file"),
+            threading.Thread(target=message_job, args=(jid, q or ("Explain this recording" if att and M.is_media(att) else "Explain what is on this screen" if att and is_screen(att) else "Explain this document" if att and W.doc_kind(att) == "other" else "Read these invoices" if att and W.looks_like_invoices(att) else "Prepare the financial statements from this file"),
                                                                        b.get("history") or [], att), daemon=True).start()
             return self.send(200, {"job": jid})
         if p == "/api/card_message":                                   # the chat inside one automation
@@ -341,8 +409,9 @@ class H(AC.H):
             n = int(self.headers.get("Content-Length", 0) or 0)
             if Path(name).suffix.lower() not in UPLOAD_TYPES:
                 return self.send(400, {"error": f"File type not supported. Use one of: {', '.join(sorted(UPLOAD_TYPES))}"})
-            if n > 50 * 1024 * 1024:
-                return self.send(400, {"error": "File is larger than 50 MB"})
+            cap = 200 if M.is_media(name) else 50                     # recordings are big; everything else stays at 50 MB
+            if n > cap * 1024 * 1024:
+                return self.send(400, {"error": f"File is larger than {cap} MB"})
             batch = self.headers.get("X-Batch", "")
             if batch:                                    # several files / a whole folder: kept together in one folder
                 if not re.fullmatch(r"\d{8}-\d{6}-[a-z0-9]{4,12}", batch):

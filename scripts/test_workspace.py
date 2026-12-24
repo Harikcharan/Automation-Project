@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import automations as AU        # noqa: E402
 import workspace_agent as W     # noqa: E402
+W.OCR = lambda png: ""           # tests never read scanned pages over the internet; the scan test below fakes the reader
 
 RESULTS = []
 
@@ -249,6 +250,7 @@ if _fpa.exists():
     check("amounts: '2 016,51 €', '1.011,94', '1915.7542' read right; a page-break copy '€1 044 00' is not an amount",
           _RB.money("2 016,51 €") == 2016.51 and _RB.money("1.011,94") == 1011.94 and _RB.money("1915.7542") == 1915.7542 and not _RB.is_amount("€1 044 00"))
 check("a books file still goes to the statements card", W.default_file_card(Path("books.xlsx"), AU.registry()) == "financial_statements")
+check("a BRS screenshot file goes to the BRS card (underscore in name)", W.default_file_card(Path("Screenshot_BRS.pdf"), AU.registry()) == "bank_reconciliation" and W.default_file_card(Path("hdfc-pass-book.pdf"), AU.registry()) == "bank_reconciliation")
 
 for cid in AU.registry():
     if not AU.registry()[cid]["trusted"]:
@@ -795,6 +797,42 @@ with tempfile.TemporaryDirectory() as _d:
     _cq = W.chat_with_file("Explain this document", _guide)
     check("chat with file: the file's text is given to chat", "ATTACHED FILE: Setup_Guide.pdf" in _cq and "install Node.js" in _cq, _cq[:200])
     check("chat with file: no file text -> question unchanged", W.chat_with_file("hello", None) == "hello")
+
+# ---- 23 Dec: a screenshot saved as PDF was refused ("I can't read it... run OCR"). Its page pictures must be read ----
+import io as _io
+from PIL import Image as _Img, ImageDraw as _Draw
+with tempfile.TemporaryDirectory() as _d:
+    _png = _Img.new("RGB", (900, 400), "white")
+    _Draw.Draw(_png).text((30, 30), "Bank statement screenshot", fill="black")
+    _buf = _io.BytesIO(); _png.save(_buf, "PNG")
+    _scan = Path(_d) / "Screenshot_statement.pdf"
+    _doc = _pm.open(); _pg = _doc.new_page(width=900, height=400)
+    _pg.insert_image(_pg.rect, stream=_buf.getvalue())           # a picture only - no text layer
+    _doc.save(str(_scan)); _doc.close()
+    _seen = []
+    _old_ocr = W.OCR
+    W.OCR = lambda png: (_seen.append(Path(png).suffix) or
+                         "ABC Bank | Statement of account | 1 Apr 2026 to 30 Apr 2026\nBalance as per pass book | 2,00,300 Cr\n"
+                         "Cheque issued not presented | 45,000\nCheque deposited not credited | 32,000")
+    try:
+        W._PAGES.clear(); W._KIND.clear()
+        check("scanned PDF: the page has no text layer", not W.file_text(_scan).strip())
+        _pages = W.file_pages(_scan)
+        check("scanned PDF: the page picture is read", _pages and "2,00,300" in _pages[0] and W.SCAN_NOTE.strip() in _pages[0], _pages[:1])
+        check("scanned PDF: the reader got a page picture (png)", _seen[:1] == [".png"], _seen)
+        _cq = W.chat_with_file("What is the pass book balance?", _scan)
+        check("scanned PDF: chat gets the read text, not a refusal", "2,00,300" in _cq and "run OCR" not in _cq, _cq[:300])
+        _n = len(_seen); W._PAGES.clear()
+        W.file_pages(_scan)
+        check("scanned PDF: the same scan is not read twice (disk cache)", len(_seen) == _n, (_n, len(_seen)))
+        W.OCR = lambda png: ""
+        _scan2 = Path(_d) / "Blank_scan.pdf"
+        _doc = _pm.open(); _doc.new_page(); _doc.save(str(_scan2)); _doc.close()
+        _cq = W.chat_with_file("What is this?", _scan2)
+        check("unreadable scan: chat asks for a clearer copy and never says 'run OCR yourself'",
+              "clearer copy" in _cq and "Do NOT tell them to run OCR" in _cq, _cq[:300])
+    finally:
+        W.OCR = _old_ocr; W._PAGES.clear(); W._KIND.clear()
     try:
         W.ask = lambda *a, **k: ('{"action": "run", "card": "invoice_register", "inputs": {}, "why": "file attached"}', "fake")
         _r = W.route("Explain this document", str(_guide))
@@ -943,6 +981,63 @@ check("learning: the note writer is told to keep lessons and worked examples, no
 _wp = (Path(__file__).resolve().parent / "workspace_page.html").read_text(encoding="utf-8")
 check("learning: chat answers have thumbs up / down that reach /api/feedback", "function wireRate" in _wp and "/api/feedback" in _wp)
 check("learning: practice never runs out (old right answers are revised weekly)", "bank used up" in (Path(__file__).resolve().parent / "agent_learn.py").read_text(encoding="utf-8"))
+
+# 23 Dec: the chat as a full assistant - recordings in, pictures / screen grabs read, images / charts / videos made
+import media_tools as _M
+_gen = {"generate an image of a balance sheet poster": "image", "make a bar chart of sales 2023 100, 2024 150": "chart",
+        "create a short video explaining depreciation": "video", "how do I make a chart in Excel?": None,
+        "prepare the chart of accounts": None, "what is a flow chart": None, "make the BRS for ABC": None}
+check("media: 'make an image / chart / video' is spotted; questions and 'chart of accounts' are not",
+      all(_M.wants_generation(k) == v for k, v in _gen.items()), {k: _M.wants_generation(k) for k in _gen})
+check("media: a Share-screen grab is spotted even after the upload adds its time stamp (23 Dec: 'screen-' never matched)",
+      WSV.is_screen("20261223-101010-screen-x.png") and WSV.is_screen("screen-1.png") and not WSV.is_screen("20261223-101010-bill.png"))
+check("media: a screen grab or photo goes to the vision model; a photo of invoices goes to the invoice reader",
+      WSV.wants_vision("what is this?", "a/20261223-101010-screen-x.png") and WSV.wants_vision("explain", "a/x.jpg")
+      and not WSV.wants_vision("read these invoices", "a/x.jpg") and WSV.wants_vision("read these invoices", "a/1-screen-2.png")
+      and not WSV.wants_vision("explain", "a/x.pdf"), "")
+check("media: video and audio uploads are allowed (server and page) with a 200 MB cap",
+      {".mp4", ".mp3", ".wav"} <= WSV.UPLOAD_TYPES and "mp4" in _wp and "mp3" in _wp
+      and "200 if M.is_media" in (Path(__file__).resolve().parent / "workspace.py").read_text(encoding="utf-8"))
+check("media: the page has the Share screen button", 'id="shot"' in _wp and "getDisplayMedia" in _wp)
+
+
+class _FakeResp:
+    def __init__(self, code, text="", content=b"", ctype="application/json"):
+        self.status_code, self.text, self.content, self.headers = code, text, content, {"content-type": ctype}
+
+
+_calls, _waits, _slept = [], [], []
+_png = b"\x89PNG" + b"0" * 5000
+_resps = [_FakeResp(402, '{"code":"FREE_LIMIT","message":"Retry after 7s"}'), _FakeResp(200, content=_png, ctype="image/png")]
+_sv_get, _sv_sleep = _M.requests.get, _M.time.sleep
+_M.requests.get = lambda url, timeout=0: (_calls.append(url), _resps.pop(0))[1]
+_M.time.sleep = _slept.append
+try:
+    _img = _M.fetch_image("a machine", 64, 64, 1, on_wait=_waits.append)
+finally:
+    _M.requests.get, _M.time.sleep = _sv_get, _sv_sleep
+check("media: the free picture service's 'Retry after 7s' is obeyed and the user is told (23 Dec: video scenes went missing)",
+      _img == _png and _slept == [9] and len(_calls) == 2 and _waits and "45 seconds" in _waits[0], (_slept, _waits))
+
+# 24 Dec 2026: amalgamation card (AS 14) - ICAI Illustrations 5, 8, 9, 10 as gold cases
+import automations.amalgamation as AMAL
+_am = AMAL.tests()
+check(f"amalgamation card: all {len(_am)} gold tests pass (ICAI Illus 5, 8, 9, 10; questions; answers)", all(ok for _, ok, _ in _am),
+      [n for n, ok, _ in _am if not ok])
+_reg = AU.registry()
+check("amalgamation: in the catalog, trusted, routed from a file name and from 'prepare the amalgamation'",
+      "amalgamation" in _reg and _reg["amalgamation"]["trusted"] and W.default_file_card("x/amalgamation_q.csv", _reg, "") == "amalgamation"
+      and W.wants_card_work("prepare the amalgamation entries") and not W.wants_card_work("what is amalgamation?")
+      and W.default_file_card("x/Screenshot_BRS.pdf", _reg, "") == "bank_reconciliation", "")
+real_ask = W.ask           # 24 Dec live test: the AI's reply asked for 'the purchase consideration' although it was given; the card asked only the method
+W.ask = lambda *a, **k: ('{"reply": "I will need the purchase consideration and the method. Could you provide them?", "inputs": {}, '
+                         '"questions": ["What is the purchase consideration?"], "run": false}', "fake")
+try:
+    _r = W.intake("amalgamation", [], AMAL.I8_Y, {})
+finally:
+    W.ask = real_ask
+check("amalgamation: when the card's code asks (method), the AI's wrong 'I need the purchase consideration' is not shown",
+      "purchase consideration" not in _r["reply"].lower() and len(_r["questions"]) == 1 and "pooling" in _r["questions"][0], (_r["reply"], _r["questions"]))
 
 bad = [n for n, ok in RESULTS if not ok]
 print(f"\n{len(RESULTS) - len(bad)}/{len(RESULTS)} passed" + ("" if not bad else ":  FAILED " + "; ".join(bad)))

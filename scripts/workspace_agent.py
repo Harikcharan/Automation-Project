@@ -286,8 +286,9 @@ def folder_files(path, cap=20, types=TEXT_FILES):
     return fs[:cap]
 
 
-def file_text(path, max_pages=6, limit=None):
-    """Plain text of a PDF / text file (first pages only). Empty for scans, photos, spreadsheets and folders."""
+def file_text(path, max_pages=6, limit=None, ocr=False):
+    """Plain text of a PDF / text file (first pages only). Empty for photos, spreadsheets and folders.
+    ocr=True: a scanned PDF (no text layer) is read from its page pictures instead of coming back empty."""
     p = Path(str(path))
     if not p.is_file() or p.suffix.lower() not in TEXT_FILES:
         return ""
@@ -296,6 +297,8 @@ def file_text(path, max_pages=6, limit=None):
             import pymupdf
             with pymupdf.open(str(p)) as d:
                 t = "\n".join(d[i].get_text() for i in range(min(max_pages, d.page_count)))
+            if ocr and len(t.strip()) < 200:                       # 23 Dec: a scan / screenshot PDF -> read its pictures
+                t = "\n".join(file_pages(p)[:max_pages])
         else:
             t = p.read_text(encoding="utf-8", errors="replace")
     except Exception:
@@ -303,14 +306,14 @@ def file_text(path, max_pages=6, limit=None):
     return t[:limit] if limit else t
 
 
-def doc_kind(path):
+def doc_kind(path, ocr=True):
     """23 Dec: a setup guide PDF ran the invoice card ('Read 0 of 1 invoices'). Look INSIDE the file:
     'invoice', 'books' (trial balance, ledger, bank statement...), 'other' (a guide, letter, article...),
     or None when there is no readable text (scans, photos, spreadsheets) - then the old rules apply.
     A folder: each readable file is checked; mostly reports / guides -> 'other' (read in chat)."""
     p = Path(str(path))
     if p.is_dir():
-        kinds = [k for k in (doc_kind(f) for f in folder_files(p)) if k]
+        kinds = [k for k in (doc_kind(f, ocr=False) for f in folder_files(p)) if k]   # no picture reading for 20 files
         if not kinds:
             return None
         if "invoice" not in kinds and kinds.count("other") * 2 >= len(kinds):
@@ -320,8 +323,9 @@ def doc_kind(path):
         key = (str(p.resolve()), p.stat().st_mtime)
     except OSError:
         return None
+    key += (ocr,)
     if key not in _KIND:                                          # 23 Dec: one message checks the same file 3 times; read it once
-        _KIND[key] = _doc_kind_file(p)
+        _KIND[key] = _doc_kind_file(p, ocr)
     return _KIND[key]
 
 
@@ -333,8 +337,8 @@ TEXTBOOK_SIGNS = re.compile(r"\b(learning (objectives?|outcomes?)|study material
                             r"test your (knowledge|understanding)|self[- ]assessment|key takeaways|review questions)\b", re.I)
 
 
-def _doc_kind_file(p):
-    t = file_text(p)
+def _doc_kind_file(p, ocr=False):
+    t = file_text(p, ocr=ocr)
     if len(t.strip()) < 200:
         return None
     inv = len({m.group(0).lower() for m in INVOICE_SIGNS.finditer(t)})
@@ -362,9 +366,11 @@ def looks_like_invoices(path):
 
 
 def default_file_card(attachment, reg, message=""):
-    hint = Path(str(attachment)).name + " " + (message or "")
+    hint = re.sub(r"[_\-.]+", " ", Path(str(attachment)).name) + " " + (message or "")   # 23 Dec: "Screenshot_BRS.pdf" -> "Screenshot BRS pdf" so \bbrs\b matches
     if "bank_reconciliation" in reg and re.search(r"reconcil|\bbrs\b|pass ?book|bank statement|bank_statement", hint, re.I):
         return "bank_reconciliation"                              # a bank statement / BRS request goes to the BRS card
+    if "amalgamation" in reg and re.search(r"amalgamat|absorption|\bmerger\b|purchase consideration|reali[sz]ation account", hint, re.I):
+        return "amalgamation"                                     # 24 Dec: an amalgamation sheet / request goes to the AS 14 card
     return "invoice_register" if "invoice_register" in reg and looks_like_invoices(attachment) else "financial_statements"
 
 
@@ -388,6 +394,7 @@ def file_pages(f):
                 import pymupdf
                 with pymupdf.open(str(f)) as d:
                     pages = [pg.get_text() for pg in d]
+                    pages = ocr_scanned_pages(f, d, pages)
             elif f.suffix.lower() in (".xlsx", ".xls", ".xlsm", ".csv"):   # 23 Dec: spreadsheets as readable rows, one 'page' per sheet
                 import pandas as pd
                 sheets = ({"csv": pd.read_csv(f, header=None, dtype=str)} if f.suffix.lower() == ".csv"
@@ -404,6 +411,56 @@ def file_pages(f):
             pages = []
         _PAGES[key] = pages
     return _PAGES[key]
+
+
+SCAN_NOTE = "[read from a picture of this page - a scanned / screenshot page]\n"
+OCR_MAX_PAGES = 10
+OCR = None                                                        # tests swap in a fake reader: OCR(png_path) -> text
+
+
+def ocr_page(png):
+    """Text of one page picture. Uses media_tools (imported here, not at the top: media_tools imports this file)."""
+    if OCR:
+        return OCR(png)
+    import media_tools as M
+    return M.read_page_text(png)
+
+
+def ocr_scanned_pages(f, d, pages):
+    """23 Dec root cause: a screenshot saved as PDF has no text layer, so the chat got nothing and told the user
+    to 'run OCR yourself'. Pages with (almost) no text are drawn as pictures and read. Saved on disk by file
+    content, so the same scan is never read twice."""
+    empty = [i for i, t in enumerate(pages) if len(t.strip()) < 20][:OCR_MAX_PAGES]
+    if not empty:
+        return pages
+    import hashlib
+    cache_dir = WS / "ocr_cache"
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    digest = hashlib.sha1(Path(f).read_bytes()).hexdigest()
+    cf = cache_dir / f"{digest}.json"
+    try:
+        saved = json.loads(cf.read_text(encoding="utf-8")) if cf.exists() else {}
+    except Exception:
+        saved = {}
+    pages = list(pages)
+    for i in empty:
+        txt = saved.get(str(i))
+        if not txt:
+            png = cache_dir / f"{digest}-p{i + 1}.png"
+            try:
+                d[i].get_pixmap(dpi=150).save(str(png))
+                txt = (ocr_page(png) or "").strip()
+            except Exception:
+                txt = ""
+            finally:
+                png.unlink(missing_ok=True)
+            if txt:
+                saved[str(i)] = txt
+        if txt:
+            pages[i] = SCAN_NOTE + txt
+    if saved:
+        cf.write_text(json.dumps(saved, ensure_ascii=False), encoding="utf-8")
+    return pages
 
 
 def _words(t):
@@ -486,7 +543,10 @@ def chat_with_file(message, attachment, limit=16000):
     else:
         parts = pick_passages(ask, files, limit)
         if not parts:
-            return message
+            return (f"{message}\n\n[ATTACHED FILE{'S' if many else ''}: {names}. Its text could not be read, even from "
+                    "the page pictures (it may be blank, a very blurred photo, or a protected file). Tell the user this in "
+                    "one or two lines and ask them to send a clearer copy, a photo (PNG/JPG) of the page, or to type the "
+                    "figures. Do NOT tell them to run OCR or use any other tool themselves.]")
         body = "\n".join(f"--- {n}, page {p} ---\n{t}" for n, p, t in parts)
     head = (f"[ATTACHED FILE{'S' if many else ''}: {names}. Below are "
             f"{'the pages that best match the question' if body is not whole else 'its full text'}. "
@@ -498,7 +558,8 @@ def chat_with_file(message, attachment, limit=16000):
 
 ACTION_WORDS = re.compile(r"\b(prepare|make|generate|create|run|process|reconcile|do the|do my|build|draft|extract|post|record|"
                           r"convert|register|journali[sz]e|journal entries|book (these|this|them)|brs|bank reconciliation|"
-                          r"financial statements|balance sheet|p ?& ?l|profit and loss|read these invoices)\b", re.I)
+                          r"financial statements|balance sheet|p ?& ?l|profit and loss|read these invoices|"
+                          r"amalgamat\w*|absorption|merger|purchase consideration|reali[sz]ation account)\b", re.I)
 QUESTION_START = re.compile(r"^\s*(what|why|how|who|when|where|which|explain|tell me|describe|summari[sz]e|is|are|does|did|"
                             r"should|teach|help me understand|what's|whats|can you explain|could you explain)\b", re.I)
 
@@ -790,7 +851,11 @@ def intake(card_id, history, message, current=None, attachment=None, brain="ws_r
         reply = "Noted: " + ", ".join(f"{labels.get(k, k)} = {v}" for k, v in picked.items()) + ". " + (reply if not re.fullmatch(r"\s*\w\W*", message or "") else "")
     code_q = card_questions(card_id, current, history, message)   # the card's own code decides what it still needs
     if code_q:
-        reply += " Before I finish, I need one more thing."
+        if re.search(r"\?|\bneed\b|let me know|please (provide|share|upload|tell|give|confirm)|press run", reply, re.I):
+            # 24 Dec: the AI's text asked for facts the card's code had already read ("I will need the purchase consideration")
+            # while the code asked only for the method. The code's question is the true list, so the AI's asks are dropped.
+            reply = "I have read the details you gave."
+        reply += " Before I finish, I need " + ("one more thing." if len(code_q) == 1 else f"{len(code_q)} answers from you.")
     ai_q = [str(q) for q in (r.get("questions") or [])]
     if facts.get("business_type") or any(k.startswith("business types") for k in facts):   # code guard: never re-ask what the file says
         ai_q = [q for q in ai_q if not re.search(r"(type|kind|form) of (business|entity|organi[sz]ation)|business type|sole propriet|partnership|\bLLP\b|company", q, re.I)]

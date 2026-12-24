@@ -166,7 +166,7 @@ class H(BaseHTTPRequestHandler):
         if p.startswith("/file/"):                                     # /file/<run_id>/<name>: dashboards, Excel, Power BI pack
             parts = p.split("/")
             types = {".html": "text/html", ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-                     ".zip": "application/zip", ".csv": "text/csv"}
+                     ".zip": "application/zip", ".csv": "text/csv", ".mp4": "video/mp4"}
             if len(parts) == 4 and Path(parts[3]).suffix in types:
                 f = (A.SANDBOX / parts[2] / parts[3]).resolve()
                 if A.SANDBOX.resolve() in f.parents and f.exists():

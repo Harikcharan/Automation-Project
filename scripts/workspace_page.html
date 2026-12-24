@@ -241,7 +241,7 @@ nav::-webkit-scrollbar{width:6px}nav::-webkit-scrollbar-thumb{background:var(--l
     <label class="search"><svg class="i"><use href="#i-search"/></svg><input id="search" placeholder="Search automations…" aria-label="Search automations"></label></div>
   <div class="view" id="view"></div>
 </main>
-<input type="file" id="file" hidden multiple accept=".csv,.tsv,.txt,.xlsx,.xls,.xml,.json,.pdf,.db,.sqlite,.jpg,.jpeg,.png,.zip"><input type="file" id="folder" hidden webkitdirectory multiple>
+<input type="file" id="file" hidden multiple accept=".csv,.tsv,.txt,.xlsx,.xls,.xml,.json,.pdf,.db,.sqlite,.jpg,.jpeg,.png,.webp,.gif,.zip,.mp4,.mov,.mkv,.webm,.avi,.mp3,.wav,.m4a,.ogg,.aac,video/*,audio/*"><input type="file" id="folder" hidden webkitdirectory multiple>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></symbol>
   <symbol id="i-acc" viewBox="0 0 24 24"><path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M4 17a3 3 0 0 1 3-3h12"/><path d="M8 8h7M8 11h5"/></symbol>
@@ -257,6 +257,7 @@ nav::-webkit-scrollbar{width:6px}nav::-webkit-scrollbar-thumb{background:var(--l
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
   <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2.5h8.5A1.5 1.5 0 0 1 21 9v9.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></symbol>
   <symbol id="i-clip" viewBox="0 0 24 24"><path d="M20 11.5 12 19.5a5 5 0 0 1-7-7l8-8a3.4 3.4 0 0 1 4.8 4.8L9.9 17.2a1.7 1.7 0 0 1-2.4-2.4L15 7.3"/></symbol>
   <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
 </svg>
@@ -383,6 +384,7 @@ function say(T, html, who){ if (who==="me") ACTIVE = T; const d = document.creat
 function composer(ph){ return `<div class="composer"><div class="attach" id="att" hidden></div><form class="cbox" id="cf">
    <button class="clip" id="clip" type="button" title="Attach files (Tally, Zoho, Excel, CSV, PDF, invoices…)" aria-label="Attach files">${ico("i-clip")}</button>
    <button class="clip" id="fold" type="button" title="Attach a whole folder (for example, a folder of invoices)" aria-label="Attach a folder">${ico("i-folder")}</button>
+   <button class="clip" id="shot" type="button" title="Share screen: pick a window or tab and the assistant explains what is on it" aria-label="Share screen">${ico("i-screen")}</button>
    <textarea id="q" rows="1" placeholder="${esc(ph)}" aria-label="Message"></textarea><button class="pri send" id="sendb">Send</button></form></div>`; }
 function wireComposer(T, onSend){
   const q = $("#q"), grow = () => { q.style.height="auto"; q.style.height=Math.min(160,q.scrollHeight)+"px"; };
@@ -394,12 +396,33 @@ function wireComposer(T, onSend){
     T.attach = u; showAttach(T); if (T.onAttach) T.onAttach(u); q.focus(); };
   $("#clip").onclick = () => pickFiles("#file", got);
   $("#fold").onclick = () => pickFiles("#folder", got);
+  $("#shot").onclick = async () => { const f = await grabScreen(T); if (!f) return;       // 23 Dec: share screen -> one picture -> explain it
+    const u = await upload(f, T); if (!u) return; T.attach = u; showAttach(T);
+    if (T.onAttach) { T.onAttach(u); q.focus(); return; }
+    if (!q.value.trim()) q.value = "Explain what is on this screen"; $("#cf").requestSubmit(); };
   showAttach(T); $("#log").appendChild(T.el); $("#log").scrollTop = 1e9; q.focus();
 }
 function showAttach(T){ const a = $("#att"); if(!a) return; a.hidden = !T.attach; if(T.attach){ a.innerHTML = `📎 ${esc(T.attach.name)} <button type="button" aria-label="Remove">✕</button>`; a.querySelector("button").onclick=()=>{ T.attach=null; T.lastAttach=null; showAttach(T); }; } }   // 23 Dec: ✕ also makes the chat forget the file
+/* Share screen: the browser asks which window/tab to share, we take ONE picture of it and stop sharing at once. */
+async function grabScreen(T){
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getDisplayMedia) { say(T, "This browser cannot share the screen. Take a screenshot and attach it with the 📎 button instead.", "ai"); return null; }
+  let stream;
+  try { stream = await navigator.mediaDevices.getDisplayMedia({video: true, audio: false}); }
+  catch (e) { return null; }                                   // the user pressed Cancel
+  try {
+    const v = document.createElement("video"); v.muted = true; v.playsInline = true; v.srcObject = stream; await v.play();
+    await new Promise(r => setTimeout(r, 400));                 // let the first real frame arrive
+    const c = document.createElement("canvas"); c.width = v.videoWidth; c.height = v.videoHeight;
+    c.getContext("2d").drawImage(v, 0, 0);
+    const blob = await new Promise(r => c.toBlob(r, "image/png"));
+    if (!blob) return null;
+    const d = new Date(), z = n => String(n).padStart(2, "0");
+    return new File([blob], `screen-${d.getFullYear()}${z(d.getMonth()+1)}${z(d.getDate())}-${z(d.getHours())}${z(d.getMinutes())}${z(d.getSeconds())}.png`, {type: "image/png"});
+  } finally { stream.getTracks().forEach(t => t.stop()); }
+}
 async function upload(file, T){ const r = await fetch("/api/upload",{method:"POST",headers:{"X-Filename":encodeURIComponent(file.name)},body:file}); const j = await r.json();
   if(!r.ok){ say(T, `<b>Could not attach the file.</b> ${esc(j.error)}`, "ai"); return null; } return j; }
-const OK_TYPES = /\.(csv|tsv|txt|xlsx|xls|xml|json|pdf|db|sqlite|jpe?g|png|zip)$/i;
+const OK_TYPES = /\.(csv|tsv|txt|xlsx|xls|xml|json|pdf|db|sqlite|jpe?g|png|webp|gif|zip|mp4|mov|mkv|webm|avi|mp3|wav|m4a|ogg|aac)$/i;
 function pickFiles(sel, then){ const inp = $(sel); inp.onchange = () => { const fs = [...inp.files]; inp.value = ""; if(fs.length) then(fs); }; inp.click(); }
 /* several files or a whole folder: uploaded one by one into ONE folder on the server, which then counts as one attachment */
 const BATCH = /^upload:(\d{8}-\d{6}-[a-z0-9]{4,12})$/;
@@ -758,6 +781,7 @@ async function sendAssistant(text){
     else if (j.kind==="chat") { const r = j.result; T.history.push({q:text, a:r.answer, notes:r.notes||""}); if (att) T.lastAttach = att;
       bub.innerHTML = md(r.answer) + r.charts.map(c=>`<img alt="Chart" src="/chart/${encodeURIComponent(r.run_id)}/${encodeURIComponent(c)}">`).join("")
         + ((r.files||[]).length?`<div class="files">${r.files.map(f=>`<a target="_blank" href="/file/${encodeURIComponent(r.run_id)}/${encodeURIComponent(f)}">⬇ ${esc(f)}</a>`).join("")}</div>`:"")
+        + (r.files||[]).filter(f=>/\.mp4$/i.test(f)).map(f=>`<video controls preload="metadata" style="max-width:100%;border-radius:8px;margin-top:8px" src="/file/${encodeURIComponent(r.run_id)}/${encodeURIComponent(f)}"></video>`).join("")
         + (r.check&&r.check.line?`<div class="fcheck ${r.check.status==="warning"?"warn":r.check.status==="ok"?"":"none"}">${esc(r.check.line)}</div>`:"")
         + `<div class="foot">${r.seconds}s · Finance Assistant${r.providers.length?" ("+esc(r.providers.join(", "))+")":""}</div>`
         + (r.run_id?`<div class="rate" style="display:flex;gap:6px;align-items:center;margin-top:6px;font-size:12px"><button type="button" class="ghost" data-g="1" title="Good answer">👍</button><button type="button" class="ghost" data-g="0" title="Wrong answer">👎</button><span class="fbo"></span></div>`:"");
